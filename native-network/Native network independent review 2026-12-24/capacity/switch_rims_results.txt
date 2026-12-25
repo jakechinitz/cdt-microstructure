@@ -1,0 +1,7 @@
+Rim ratio 0.2 switch and join entries -1.0 -0.19999999999999996 reverse error 7.231734605651638e-16
+Rim ratio 1 switch and join entries -1.0 -1.0 reverse error 6.874388274430114e-16
+Rim ratio 2 switch and join entries -1.0 -2.0 reverse error 1.7470146268909374e-15
+size 20 single counts 213 Counter({(1, 5, -4): 57, (3, 3, 0): 48, (5, 1, 4): 40, (2, 4, -2): 38, (4, 2, 2): 30})
+size 30 single counts 4473 Counter({(1, 5, -4): 2004, (2, 4, -2): 1457, (3, 3, 0): 380, (5, 1, 4): 349, (4, 2, 2): 283})
+size 10 joining at representative donor face Counter({(0, 6, -6): 60})
+size 20 joining at representative donor face Counter({(0, 6, -6): 120})

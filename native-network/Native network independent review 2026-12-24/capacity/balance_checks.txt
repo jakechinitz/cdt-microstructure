@@ -1,0 +1,71 @@
+Finished timing cases, mean corrected (40,60], raw, corrected [40,60]
+K2_scale1.5_crumpled_seed1 1.523914 1.64397 1.523389
+K2_scale1.5_crumpled_seed2 1.398538 1.496304 1.39897
+K2_scale1.5_flat_seed1 1.54936 1.829587 1.546467
+K2_scale1.5_flat_seed2 1.439114 1.548931 1.437819
+K2_scale1_crumpled_seed1 1.557689 1.672148 1.557054
+K2_scale1_crumpled_seed2 1.79989 1.992315 1.803339
+K2_scale1_flat_seed1 1.860718 1.992849 1.862319
+K2_scale1_flat_seed2 1.889698 1.996547 1.889856
+K3_scale1.5_crumpled_seed1 1.540453 1.657239 1.540671
+K3_scale1.5_crumpled_seed2 1.504139 1.611167 1.502951
+K3_scale1.5_flat_seed1 1.586268 1.851747 1.592044
+K3_scale1.5_flat_seed2 1.465122 1.57001 1.46405
+K3_scale1_crumpled_seed1 1.86052 1.998203 1.862945
+K3_scale1_crumpled_seed2 1.620522 1.781934 1.619458
+K3_scale1_flat_seed1 1.866976 1.994957 1.868475
+K3_scale1_flat_seed2 1.842239 1.995612 1.835198
+small (54, {6: 108}, {4: 54}, 0, 0)
+54 bonds 108 tested 75330 {'single turns pinch': 216, 'incident pinch': 19440, 'disjoint double turns pinch': 15336, 'disjoint cross gluings excluded': 34506, 'repeated neighbor': 5832}
+by loop count Counter()
+small (68, {4: 24, 6: 102, 10: 6}, {4: 68}, 0, 0)
+64 bonds 128 tested 105920 {'single turns pinch': 256, 'incident pinch': 24088, 'repeated neighbor': 6480, 'disjoint double turns pinch': 23100, 'disjoint cross gluings excluded': 51975, 'inspect': 20, 'disconnected': 1}
+by loop count Counter({128: 12, 130: 6, 132: 2})
+First shell, states, original seam endpoints, always negative 19 [0, 27] [0, 2, 6, 18, 27, 28, 30, 36]
+at 0 bends Counter({'-1/3': 6, '-19/60': 6, '-11/30': 3, '-4/15': 3, '-2/5': 1})
+at 27 bends Counter({'-19/60': 6, '-1/3': 6, '-4/15': 3, '-11/30': 3, '-2/5': 1})
+exterior range -23/6 -12/5
+138 bonds 276 tested 493902 {'single turns pinch': 552, 'incident pinch': 50728, 'repeated neighbor': 14472, 'disjoint double turns pinch': 131732, 'disjoint cross gluings excluded': 296397, 'inspect': 20, 'disconnected': 1}
+First shell, states, original seam endpoints, always negative 19 [0, 64] [0, 3, 12, 48, 64, 65, 68, 80]
+at 0 bends Counter({'-1/3': 6, '-19/60': 6, '-11/30': 3, '-4/15': 3, '-2/5': 1})
+at 64 bends Counter({'-19/60': 6, '-1/3': 6, '-4/15': 3, '-11/30': 3, '-2/5': 1})
+exterior range -23/6 -12/5
+Local bend, one pocket then openings A and B
+cells, total, positive, negative, counts +/-, RMS local, naive radius-0 mean theta 138 4.0 6.4 -2.4 10 20 0.198545 0.155067
+cells, total, positive, negative, counts +/-, RMS local, naive radius-0 mean theta 138 2.0 5.4 -3.4 9 26 0.176429 0.20982
+cells, total, positive, negative, counts +/-, RMS local, naive radius-0 mean theta 138 0.0 3.8333333 -3.8333333 10 30 0.147851 0.241961
+Eight-state unsigned Laplacian crossing t/a = 2/3
+Always-negative cells [0, 3, 7, 12, 13, 19, 28, 48, 49, 52, 64, 65, 68, 71, 77, 80, 83, 92, 113, 116]
+Example 0 [-0.4        -0.33333333 -0.33333333 -0.26666667 -0.33333333 -0.26666667
+ -0.26666667 -0.2       ]
+Cells never positive 128 sum over those per state [-2.4        -3.83333333 -3.83333333 -5.26666667 -3.83333333 -5.26666667
+ -5.26666667 -6.7       ]
+t/a, ground, first excited, ground weight on 000 0.5 -0.13050671997397864 1.3907910933420067 0.6218592167691149
+t/a, ground, first excited, ground weight on 000 0.6666666666666666 1.165794203665638e-16 1.792866666666665 0.5120000000000003
+t/a, ground, first excited, ground weight on 000 0.75 0.04930728646840791 1.9885890954894687 0.4697318119008156
+t/a, ground, first excited, ground weight on 000 1.0 0.15694543286588925 2.5623284776219633 0.378885438199983
+N, cutoff, balanced ground energy, mean k, reward mean k, minimum absolute reward eigenvalue
+128 400 2.1111589 1.0893516 395.5943744 0.3507896
+128 800 2.1111589 1.0893516 794.3449432 0.1562645
+1024 400 4.5379338 2.6180757 395.2605843 0.4202957
+1024 800 4.5379338 2.6180757 794.1257985 0.3681632
+8192 400 9.4854927 5.6978749 393.4510405 0.556497
+8192 800 9.4854927 5.6978749 792.7498362 1.4969241
+65536 400 19.4406509 11.8744564 387.8927347 5.7633252
+65536 800 19.4406509 11.8744564 787.6552562 1.6171019
+524288 400 39.3841011 24.2377185 375.7066725 14.0150891
+524288 800 39.3841011 24.2377185 775.6442381 8.1363167
+Saved final state, sites, bend/site, largest vertex share %, distance, max, fraction >60, loops of length 4/site
+g1 2008 -0.001992 1.84263 11.21672 29 0.0 1.5329
+g0 2008 -0.750996 3.01295 8.14681 16 0.0 0.6584
+L1_5 1008 0.003968 0.24802 19.74126 51 0.0 0.998
+L1_10 1008 -0.003968 0.39683 18.79295 51 0.0 1.0764
+L1_20 1008 -0.003968 0.49603 22.27086 61 2e-06 1.1925
+L0_5 1008 0.200397 0.24802 31.31954 80 0.05193 1.3343
+B1_2_.1 3072 0.046224 1.41602 10.30112 22 0.0 1.7223
+B1_2_.5 3072 -0.26237 1.70898 9.69058 21 0.0 1.3105
+B1_2_2 3072 -0.558594 2.01823 8.9972 19 0.0 0.9248
+B1_3_.5 3072 -0.212891 1.54622 9.81592 20 0.0 1.3574
+B0_2_.1 3072 0.061849 0.91146 12.71505 42 0.0 1.6094
+B0_2_.5 3072 -0.22526 1.6276 10.558 26 0.0 1.2887
+G held effective dimension upon first and last 2008-cell measurements 3.5175686784460427 4.204057429363941

@@ -1,0 +1,42 @@
+bond_records.py
+cycle 1 signed overlap 1 ordinary trace 1
+cycle 2 signed overlap 0 ordinary trace 1/2
+cycle 3 signed overlap 1/4 ordinary trace 1/4
+cycle 4 signed overlap 0 ordinary trace 1/8
+cycle 5 signed overlap 1/16 ordinary trace 1/16
+cycle 6 signed overlap 0 ordinary trace 1/32
+matchings verified incl. signed mode action 873
+bare 0 transported 1 reverse 1
+record overlap 1 P(B after one) 9/25 coherence 12/25 P(B after two) 576/625
+record overlap 1/2 P(B after one) 9/25 coherence 6/25 P(B after two) 432/625
+record overlap 0 P(B after one) 9/25 coherence 0 P(B after two) 288/625
+Full exchange c=0,s=1 carries A to B with probability one for every record overlap.
+
+matching_topology.py
+flat links pass b1=3
+single proposals Counter({('swap', 'links pass b1=4'): 252, ('swap', 'link failure'): 72, ('turn', 'links pass b1=3'): 8})
+uniform by port, (six share, link failure) Counter({(0.0, True): 72, (0.25, True): 8, (1.0, False): 1})
+3-way local changes, independent frames Counter({'link failure': 1180, 'links pass b1=5': 276, 'links pass b1=3': 2})
+
+odd_homology.py
+b1 modulo 2,3,5, flat (3, 3, 3)
+turn (3, 4, 3)
+turn (3, 4, 3)
+turn (3, 4, 3)
+turn (3, 4, 3)
+turn (3, 4, 3)
+turn (3, 4, 3)
+turn (3, 4, 3)
+turn (3, 4, 3)
+1417 (120, 248, 0, 0, 2) (3, 4, 3) [((0, 3), 16, 19, (1, 2, 0, 3)), ((3, 3), 19, 28, (1, 2, 0, 3)), ((12, 3), 28, 16, (1, 2, 0, 3))]
+1457 (120, 248, 0, 0, 2) (3, 4, 3) [((0, 3), 16, 28, (2, 0, 1, 3)), ((3, 3), 19, 16, (2, 0, 1, 3)), ((12, 3), 28, 19, (2, 0, 1, 3))]
+
+turn_witness.py
+0 1 six A-to-B contours become two triples [(0, 3, 4), (1, 2, 5)]
+0 2 six A-to-B contours become two triples [(0, 3, 4), (1, 2, 5)]
+1 7 six A-to-B contours become two triples [(0, 3, 4), (1, 2, 5)]
+1 10 six A-to-B contours become two triples [(0, 3, 4), (1, 2, 5)]
+2 5 six A-to-B contours become two triples [(0, 3, 4), (1, 2, 5)]
+2 9 six A-to-B contours become two triples [(0, 3, 4), (1, 2, 5)]
+3 4 six A-to-B contours become two triples [(0, 3, 4), (1, 2, 5)]
+3 6 six A-to-B contours become two triples [(0, 3, 4), (1, 2, 5)]

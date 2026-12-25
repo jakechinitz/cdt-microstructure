@@ -1,0 +1,72 @@
+V, edge orders, twice-chi of links, pinched faces, pinched cells
+flat (128, {6: 256}, {4: 128}, 0, 0)
+closed (pi1 trivial) (20, {4: 30}, {4: 20}, 0, 0)
+20 x 4 representative openings, all twists Counter({(False, '(138, {4: 24, 6: 250, 30: 2}, {4: 138}, 14, 16)'): 480, (True, '(142, {4: 24, 6: 250, 10: 6}, {4: 142}, 0, 0)'): 240})
+representative bank match False b1 mod 3 4
+representative bank match True b1 mod 3 3
+representative bank match False b1 mod 3 4
+representative bank match False b1 mod 3 4
+representative bank match False b1 mod 3 4
+representative bank match True b1 mod 3 3
+representative bank match True b1 mod 3 3
+representative bank match False b1 mod 3 4
+representative bank match False b1 mod 3 4
+flat cyclic quotient 138 (138, {6: 276}, {4: 138}, 0, 0)
+flat cyclic quotient 148 (148, {6: 296}, {4: 148}, 0, 0)
+two, second on (42, 0, 106, 0) (156, {4: 48, 6: 244, 10: 12}, {4: 156}, 0, 0)
+two, second on (128, 0, 64, 0) (156, {4: 48, 6: 250, 14: 6}, {4: 156}, 0, 0)
+
+old,new,loop excess | rows | rim folds | pinched faces | cells with repeated vertices | max order
+(6, 6, 0) 3 [(0, 0), (0, 0), (0, 0), (6, 6)] all faces embedded 3
+(6, 14, -12) 30 [(2, 2), (16, 16), (22, 22), (42, 42)] all faces embedded 0
+(6, 16, -14) 24 [(3, 3), (14, 17), (18, 22), (30, 40)] all faces embedded 0
+(6, 16, -12) 36 [(2, 3), (10, 17), (14, 21), (28, 30)] all faces embedded 0
+(7, 7, 0) 4 [(0, 0), (0, 0), (0, 0), (6, 6)] all faces embedded 4
+(7, 15, -16) 204 [(2, 3), (17, 32), (23, 33), (38, 74)] all faces embedded 0
+
+8 4 local choices 24 covers 0 Counter()
+10 5 local choices 10 covers 1 Counter({('sphere', ((4, 30),)): 1})
+12 [2, 2, 2] local choices 120 covers 128 Counter({'parity': 96, 'repeated': 32})
+12 [2, 4] local choices 118 covers 64 Counter({'parity': 64})
+12 [3, 3] local choices 114 covers 144 Counter({'parity': 72, 'repeated': 54, ('b1 mod 2 = 1', ((6, 24),)): 12, ('b1 mod 2 = 3', ((6, 24),)): 6})
+12 [6] local choices 120 covers 36 Counter({'parity': 36})
+14 012.012.012.345.346.356.456 local choices 198 covers 0 Counter()
+14 012.012.013.234.356.456.456 local choices 160 covers 0 Counter()
+14 012.012.013.245.346.356.456 local choices 174 covers 0 Counter()
+14 012.012.034.134.256.356.456 local choices 166 covers 0 Counter()
+14 012.012.034.135.236.456.456 local choices 160 covers 0 Counter()
+14 012.012.034.135.246.356.456 local choices 167 covers 0 Counter()
+14 012.013.014.234.256.356.456 local choices 141 covers 0 Counter()
+14 012.013.014.235.246.356.456 local choices 154 covers 0 Counter()
+14 012.013.023.145.246.356.456 local choices 162 covers 2 Counter({'parity': 2})
+14 012.013.024.135.246.356.456 local choices 175 covers 0 Counter()
+14 012.013.024.135.256.346.456 local choices 156 covers 0 Counter()
+14 012.013.024.145.256.346.356 local choices 146 covers 0 Counter()
+14 012.013.024.156.256.345.346 local choices 147 covers 0 Counter()
+14 012.013.045.146.234.256.356 local choices 127 covers 16 Counter({'parity': 16})
+14 012.013.045.146.235.246.356 local choices 138 covers 4 Counter({'parity': 4})
+14 012.034.056.135.146.236.245 local choices 105 covers 296 Counter({'parity': 288, ('b1 mod 2 = 3', ((6, 28),)): 8})
+
+area of faceted hex in channels 1.019884391315946
+height/d, radial length/d, volume/d^4, boundary bits, interior bits, end bits after seam deduction
+0.01 0.6209 0.03849 10.39793 -5.73021 3.647836
+0.05 0.62283 0.19245 10.982198 -6.301856 3.660458
+0.1 0.628822 0.3849 10.938322 -6.275948 3.64249
+0.2 0.65224 0.7698 9.422885 -4.963348 3.439652
+0.3 0.689505 1.154701 7.750543 -3.579868 3.150791
+0.5 0.79713 1.924501 5.434756 -1.700008 2.714863
+0.75 0.97361 2.886751 3.854847 -0.295342 2.539621
+1 1.177037 3.849002 2.961311 0.687013 2.62844
+1.5 1.623397 5.773503 2.010096 2.193879 3.18409
+2 2.094139 7.698004 1.517398 3.467692 3.965205
+4 4.04789 15.396007 0.763543 7.979789 7.723448
+10 10.019252 38.490018 0.305968 20.67935 19.965434
+trial cap expression
+90 end 3.8464 two ticks 10.7968 three ticks 12.3488
+104.478 end 3.07295307 two ticks 9.24990613 three ticks 10.80190613
+150 end 0.64106667 two ticks 4.38613333 three ticks 5.93813333
+180 end -0.9616 two ticks 1.1808 three ticks 2.7328
+matched-volume test at height 0.2, no volume term
+apex projection [0.         0.25515518 0.26516504] volume, boundary, inside, end [ 0.76980036  9.42288484 -4.96334819  3.43965225] three ticks 11.53534095
+apex projection [0, 3, 0.5] volume, boundary, inside, end [ 0.76980036  7.72031218 -9.25188043 -2.55145264] three ticks -0.44686884
+apex projection [0, 4, 0.5] volume, boundary, inside, end [ 0.76980036  7.72121137 -9.5148945  -2.81356752] three ticks -0.9710986

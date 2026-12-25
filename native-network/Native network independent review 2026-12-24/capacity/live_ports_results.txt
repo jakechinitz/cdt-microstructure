@@ -1,0 +1,4 @@
+40 initial openings. Ordered second steps Counter({'open': 1558, 'recruit': 80, 'pair': 40})
+class 23 common bonds 58
+shortest accepted orders 4
+shortest accepted orders 4

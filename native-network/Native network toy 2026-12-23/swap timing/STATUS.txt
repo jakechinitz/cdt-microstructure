@@ -1,0 +1,26 @@
+Thu Dec 24 16:05:46 2026
+SWAP TIMING runs. Flat space with one pocket is about 2.03 loops per cell. Crumpled is about 1.4 to 1.6.
+
+run                            state        tick of      loops/cell
+K2_scale1_flat_seed1           BETWEEN      60.0 of 60   1.861
+K2_scale1_crumpled_seed1       CRUMPLED     60.0 of 60   1.558
+K2_scale1_flat_seed2           BETWEEN      60.0 of 60   1.890
+K2_scale1_crumpled_seed2       BETWEEN      60.0 of 60   1.800
+K3_scale1_flat_seed1           BETWEEN      60.0 of 60   1.867
+K3_scale1_crumpled_seed1       BETWEEN      60.0 of 60   1.861
+K3_scale1_flat_seed2           BETWEEN      60.0 of 60   1.842
+K3_scale1_crumpled_seed2       CRUMPLED     60.0 of 60   1.621
+K2_scale1.5_flat_seed1         CRUMPLED     60.0 of 60   1.549
+K2_scale1.5_crumpled_seed1     CRUMPLED     60.0 of 60   1.524
+K2_scale1.5_flat_seed2         CRUMPLED     60.0 of 60   1.439
+K2_scale1.5_crumpled_seed2     CRUMPLED     60.0 of 60   1.399
+K3_scale1.5_flat_seed1         CRUMPLED     60.0 of 60   1.586
+K3_scale1.5_crumpled_seed1     CRUMPLED     60.0 of 60   1.540
+K3_scale1.5_flat_seed2         CRUMPLED     60.0 of 60   1.465
+K3_scale1.5_crumpled_seed2     CRUMPLED     60.0 of 60   1.504
+big260_K2_flat                 CRUMPLED     60.0 of 60   1.411
+big260_K2_crumpled             CRUMPLED     60.0 of 60   1.431
+big260_K3_flat                 CRUMPLED     60.0 of 60   1.431
+big260_K3_crumpled             CRUMPLED     60.0 of 60   1.430
+control_K0_flat                CRUMPLED     15.0 of 15   1.493
+control_K0_crumpled            CRUMPLED     15.0 of 15   1.407

@@ -1,0 +1,34 @@
+WHERE DO THE CLOCKS SIT? Written 24 Dec 2026, 19:25, before running.
+CHECK A. GPT's obstruction, own code: for each web, can ANY face values J satisfy (beta/2) q = A J (points x faces)? If not, that web is forced to zero. His counts: 15 of 19, 140 of 154.
+WHAT THE PAPER SAYS. C.8: "a tick renews every label once", and a label belongs to a shared face. Nothing in the paper ticks at a point. Jake: time is the updates between connections.
+ So the clocks belong to faces. A clock on face f moves its six points together, so the balance to demand is one per face: the six point balances of that face added up. This is A^T applied to the
+ point equations. GPT warned that dropping the untested part because it blocks growth is circular. The reason used here is the paper's sentence above, which was there first.
+CHECK B, tests that could kill it. (1) Flat crystal still balanced. (2) A fresh pocket at rest still NOT balanced. (3) No NEW resting empty webs in the torus lists that point balance forbade: if a bent web on a
+ torus can now rest, face balance is weaker than Einstein's theory and FAILS.
+CHECK C. The start: smallest web, equations on all webs of 10 and 20 cells. Does any of it survive? Controls: bend off, wrong sign, as before. Strengths: swap 0.514, growth 0.05 to 1.
+ PASS if (1)(2)(3) hold and the start survives. Direction of growth is judged as before: only if clearly beyond the bend-off control.
+KNOWN before running: GPT's one-web obstruction cannot occur with face clocks, by algebra (A^T A J = A^T q always has a solution). So check A's cure is automatic and proves nothing alone.
+
+ADDED 19:40, before running the third layer. Two layers no longer decide: with GPT's sharing (each cut face carries its own even share) the start survives for both kinds of clock. My 18:55 "nothing survives" came
+ from my own sharing choice. THIRD LAYER: equations also on the 154 webs of 30 cells; their swap neighbours and 40-cell webs are free unknowns. Clocks at points must give zero (GPT's proof) - that checks my code.
+ Clocks on faces: PASS if the start survives, FAIL if it is forced to zero.
+
+RESULTS, 24 Dec, evening
+CHECK A. GPT's counts reproduced with separate code: 15 of 19 and 140 of 154.
+CHECK B. Clocks on faces pass: flat crystal rests; fresh pocket does not; no bent web rests in the complete torus lists of 26 cells (7 webs) and 34 cells (188 webs). The 20-cell sphere web still rests.
+CHECK C, two layers: start survives with either kind of clock once each cut face carries its own even share. My 18:55 "nothing survives" was caused by my own sharing choice.
+THIRD LAYER (6,377 webs in play, equations on 174):
+  clocks at points, rule: start forced to zero (4e-16). This reproduces GPT's proof numerically.
+  clocks on faces, rule: start ALSO forced to zero (4e-16 at h 0.2, 4e-15 at h 1.0). FAIL by the mark.
+  wrong sign: zero for both. Bend off: a sliver survives (2e-6) for both.
+ So moving the clocks to the connections does not cure it. The trouble is many independent local balances plus an empty, bent start.
+WHERE MATTER SITS (paper): 24.6, "persistent closure failure", a CELL whose four face labels do not close, held against the refresh. 24.1: a cell is its label configuration. Postulate 3: localized committed
+ capacity. FACE_CONNECTIONS.md puts matter in the connections themselves. That is not the paper's statement, nor Jake's (matter = the connected tetrahedra, space = the relations between them).
+WHAT THAT SAYS ABOUT GPT'S TWO-CONNECTION SWAP (my inference): the commitment stays on its cell. It follows neither partner. A face label is one label shared by both cells, so a swap beside a matter cell leaves
+ the commitment whole only if the new partner's face carries the same label. No new angle is needed. In the paper's lattice test matter cells are protected from geometry moves by hand.
+NEXT. Put a matter cell in the start and carry it by that rule. Ask whether the three-layer balance then has a solution.
+THE PAPER ALREADY NAMES THIS PROBLEM (N.15, last paragraph): several local clocks are only consistent if moving two of them in either order differs by a sideways shift of space; anything left over "remains an
+ obstruction". The paper establishes one clock for the whole web, not many. So the first thing to test is order: for two neighbouring clocks, is the leftover only a sideways shift? If not, the local rule is
+ incomplete whatever the start contains. This goes before the matter test.
+
+CORRECTION. The label condition for a swap beside a matter cell was too strict. GPT's counterexample is right: ordinary neighbours may update. See "order of updates\ORDER_RULE.txt".

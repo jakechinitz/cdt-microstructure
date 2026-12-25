@@ -1,0 +1,14 @@
+===== fixed_cell.py =====
+move (1, 2, 7, 2, 1, 2) web 222237f7b57d to ab0297675fea A B C D 1 13 7 18
+unaffected three labels for A B C D [[-2, 2, 3], [-3, -2, 3], [-3, -2, 0], [-3, -1, 1]]
+active old shared labels 0 2 new shared labels 0 2
+allowed second label before and after [2, 3] [-1, 1, 2]
+ordered by A-class cell, then local port, labels in -3..3
+[[1, -1, 0, 3], [-2, 2, 0, 3], [2, 0, 1, -2], [-1, 3, -2, 0], [2, -1, 1, -3], [1, -2, -1, -3], [2, -2, 1, 3], [-2, -3, 2, 0], [3, 1, 2, -1], [3, 0, -1, -3]]
+B,C,D spectator triples with mark admissible at both partners 14000 different dimensions 8080
+===== order_probe.py =====
+primitive mismatch commutator on 3 spin slots rank 48 norm 5.196152422706633 triple product error 4.440892098500626e-16
+three-web skeleton, unit undirected swaps, commutator [[0.0, 1.0, -1.0], [-1.0, 0.0, 1.0], [1.0, -1.0, 0.0]]
+class 1 number of points 34 bend 14.0 rings 54
+class 2 number of points 32 bend 12.0 rings 52
+class 3 number of points 30 bend 10.0 rings 50

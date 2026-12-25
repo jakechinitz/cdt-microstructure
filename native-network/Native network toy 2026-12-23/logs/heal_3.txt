@@ -1,0 +1,10 @@
+      0 loops/cell 2.000 | corners in loops of 2:0.00 4:0.000 6:1.000 8:0.000 10:0.000 12+:0.000 | within 3,5 steps: 41 141 | acc 0.0000
+      3 loops/cell 1.464 | corners in loops of 2:0.00 4:0.000 6:0.630 8:0.000 10:0.000 12+:0.370 | within 3,5 steps: 41 145 | acc 0.0000
+    300 loops/cell 1.968 | corners in loops of 2:0.00 4:0.000 6:0.972 8:0.000 10:0.000 12+:0.028 | within 3,5 steps: 41 141 | acc 0.0009
+    600 loops/cell 1.984 | corners in loops of 2:0.00 4:0.000 6:0.984 8:0.000 10:0.000 12+:0.016 | within 3,5 steps: 41 141 | acc 0.0005
+    900 loops/cell 1.984 | corners in loops of 2:0.00 4:0.000 6:0.984 8:0.000 10:0.000 12+:0.016 | within 3,5 steps: 41 141 | acc 0.0004
+   1200 loops/cell 1.984 | corners in loops of 2:0.00 4:0.000 6:0.984 8:0.000 10:0.000 12+:0.016 | within 3,5 steps: 41 141 | acc 0.0004
+   1500 loops/cell 1.968 | corners in loops of 2:0.00 4:0.000 6:0.972 8:0.000 10:0.000 12+:0.028 | within 3,5 steps: 41 141 | acc 0.0003
+   1800 loops/cell 1.968 | corners in loops of 2:0.00 4:0.000 6:0.972 8:0.000 10:0.000 12+:0.028 | within 3,5 steps: 41 141 | acc 0.0003
+   2100 loops/cell 1.984 | corners in loops of 2:0.00 4:0.000 6:0.984 8:0.000 10:0.000 12+:0.016 | within 3,5 steps: 41 141 | acc 0.0003
+   2400 loops/cell 1.984 | corners in loops of 2:0.00 4:0.000 6:0.984 8:0.000 10:0.000 12+:0.016 | within 3,5 steps: 41 141 | acc 0.0003

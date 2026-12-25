@@ -1,0 +1,22 @@
+Bond isometry: all 16 matrix units, early vs internal preparation, history recovery and stationary action PASS
+Bare Q.11 bond Hamiltonian: initial ground-state probability 0.5 (conserved)
+record overlap, target probability, bond energy 1.0 1.0 0.0
+record overlap, target probability, bond energy 0.5 0.75 0.5
+record overlap, target probability, bond energy 0.0 0.5 1.0
+record overlap, target probability, bond energy -1.0 0.0 2.0
+Matching branches: raw vs common-frame old-bond overlap 0.0 1.0
+pockets, sites, A/B crossing pairs, pairs across original exterior 0 128 256 0
+pockets, sites, A/B crossing pairs, pairs across original exterior 1 138 276 2
+pockets, sites, A/B crossing pairs, pairs across original exterior 2 148 296 2
+Extra independent prepared halves, local rank required 0 1680
+Extra independent prepared halves, local rank required 1 3360
+Extra independent prepared halves, local rank required 4 26880
+Star clocks: per bond P(0,1,>=2) 0.3678794412 0.3678794412 0.2642411177
+Four ports all hit 0.4080070618822577 center hosts 0.3934693402873666 no star touching cell 0.0820849986238988
+ordered cell: rate 1 control H,Hcond,I (nats) 7.4198000236 5.3450248309 2.0747751927
+ordered cell: rate 1/2 control H,Hcond,I (nats) 7.4198000236 3.5876394034 3.8321606201
+unordered set: center-only residual at rate 1/2 H,Hcond,I (nats) 3.5485990127 2.0098099374 1.5387890753
+unordered set: residual reset at any incident star H,Hcond,I (nats) 3.5485990127 3.4808179464 0.0677810662
+Before marked correction: baseline raw survival deficit r 2.7755723380E-23
+Poisson mean 1 raw log-gap ratio 0.99999999999999999999998612214
+Poisson mean 0.5 raw log-gap ratio 0.49999999999999999999999306107

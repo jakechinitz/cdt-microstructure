@@ -1,0 +1,16 @@
+H.9 branches, eta, entropy, alpha, zeta 1280 0.029866844393522614 7.419800023570902 0.9975589107953374 0.005123584484947425
+Old-label controlled move: probability for label 1, history +/- trace distance 0.0 1.0
+Old-label controlled move: probability for label 1, history +/- trace distance 0.25 0.8660254038
+Old-label controlled move: probability for label 1, history +/- trace distance 1.0 0.0
+Same Q.11a connection: second matching probability 0.0
+Same Q.11a connection: second matching probability 0.25
+Same Q.11a connection: second matching probability 1.0
+Retained coupled dynamics, complete reset and exact export: 64 input matrix units PASS
+H.15 geometry off-diagonal, leading probability coefficient -0.3957874377284313 0.15664769586363686
+t=.17 vacuum, rest, basis packet 0.004508943351058305 0.004508943351058291 0.004507608354307845
+t=.17 range over starting normalized smaller orbitals [0.004463484519216696, 0.004508943351058299]
+harmonic transport error 3.996285148198217e-15
+Reverse: 14 missing linear amplitudes, t^4 probability coefficient range 0.0059133606322508405 0.00879681642454578
+No-geometry-hopping control: zero. Common scalar and harmonic mass invariance PASS
+Native seam 128 to 138 deleted / added bonds 1 21 with disconnected spare 2 2
+Native seam 138 to 148 deleted / added bonds 1 21 with disconnected spare 2 2

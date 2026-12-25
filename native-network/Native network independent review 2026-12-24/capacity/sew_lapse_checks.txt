@@ -1,0 +1,5 @@
+height 0.5 incoming strut max absolute 5.471404696283942e-16 outgoing derivatives Counter({-0.0: 48, 0.5: 14, -0.5: 6}) max discrepancy from q/2 8.326672684688674e-16
+height 1.0 incoming strut max absolute 9.91229679478457e-16 outgoing derivatives Counter({-0.0: 48, 0.5: 14, -0.5: 6}) max discrepancy from q/2 1.1102230246251565e-15
+independent finite difference 7 -0.4999999998034354 gradient -0.4999999999999989
+independent finite difference 1 0.4999999999810711 gradient 0.4999999999999995
+height 1.5 incoming strut max absolute 1.1801885007678287e-15 outgoing derivatives Counter({-0.0: 48, 0.5: 14, -0.5: 6}) max discrepancy from q/2 1.1801885007678285e-15

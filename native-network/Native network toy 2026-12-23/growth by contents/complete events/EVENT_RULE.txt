@@ -1,0 +1,31 @@
+GPT'S COMPLETE EVENT, ON FLAT SPACE. Written 24 Dec 2026, 18:58 New York, before running.
+HIS RULE (COMPLETE_EVENT.md): a pocket joins through one face and makes two joining bonds. Take the 4 cells at their ends and all their neighbours except those 4 (12 cells). Allow only swaps whose four cells are all
+ in that set. Tested by him on closed sphere webs only: every compatible combination works in every order, and loops change by -4 per swap and +4 per pair of swaps sharing two cells.
+CHECK 1. Same rule on flat boxes of 16, 24, 36, 54 cells plus one pocket. Marks: (a) every compatible combination legal (all subsets if 4,096 or fewer, else 3,000 random ones); (b) his loop law exact. FAIL on one
+ exception to (a); the law fails on one exception to (b).
+CHECK 2, only if (a) holds. A complete event that costs nothing: joining (+4 loops above flat) followed by swaps inside the event that give -4. Net zero. No price, no strength, no clock rate is chosen.
+ GROW by such events: face picked at random with equal chance (counting), then one of the net-zero completions picked with equal chance. No other swaps, ever. Start flat 128, end about 1000 cells, 3 seeds.
+ MARKS, the same as this morning's: mean distance within 25 percent of a flat box of equal size (8.3 at 1024 cells); biggest point under 1 percent and falling; growth of mean distance giving dimension 2.6 to 3.4
+ over the last factor 4. CONTROLS: (i) joinings with no swaps, (ii) joinings with one random allowed swap whatever its loop change.
+ If the net-zero rule does no better than the controls, the idea adds nothing.
+CHECK 1 RESULT: on all four flat boxes GPT's twelve-cell set contains none of the 18 legal swaps. (a) holds only because there is nothing to combine. His set does not work next to flat space.
+CHECK 1b, written before running. Take the 18 swaps themselves. Where are they (ends, neighbours, further; do the cut faces touch the six rim points)? Does every compatible combination work, and does the loop law hold?
+ A set defined by the joining rim itself, "both cut faces touch the rim", is the natural replacement. It must also reproduce his six on the 20-cell web, or it is a different rule.
+CHECK 1b RESULT: the 18 split into 6 that cut an edge-sharing pair with three rim points each (-2) and 12 with two rim points each (-4). On the 20-cell web the two-point set is exactly GPT's six.
+ RIM RULE: swaps whose two cut faces each touch the joining rim at exactly two of its six points. CHECK 1c: all compatible combinations of the rim set, marks (a), same holes, and (b), on the 20-cell web, the four flat
+ boxes, and a joining in an irregular web. Order: every step between legal combinations must itself be one of the listed swaps (legal ends, same holes).
+CHECK 1c RESULT: (a) FAILS away from the sphere. Flat boxes: 631 to 698 of 729 combinations illegal (sphere: 0 of 64). (b) the loop law holds for every legal combination on the sphere and flat boxes, breaks in
+ an irregular web. Constant across all flat boxes: 18 completions bring the total back to flat (12 single swaps, 6 interacting pairs).
+CHECK 2 GOES AHEAD WITH A CHANGED REASON, noted before running: I had tied it to (a). (a) is about independent clocks. If a joining and its finish are ONE decision with several outcomes (GPT's three-state choice), it
+ is enough that single completions are legal. Completions used: rim swaps, one or an interacting pair, with loop change exactly -4. If a joining has none, that joining does not happen. All marks unchanged.
+CHECK 2, first runs. zero-cost seeds 1, 2: dimension 2.91, 2.68; mean distance 9.54, 10.11; biggest point 0.79, 1.24 percent. Controls, one seed each: no swaps 2.41, 11.67; any swap 2.40, 10.60.
+ADDED before running: zero seed 3, any seeds 2 and 3, none seeds 2 and 3. Then ONE LONGER RUN of the zero rule to 2000 cells. It counts against the rule if the dimension over 500 to 2000 leaves 2.6 to 3.4, or if the
+ biggest point's share stops falling.
+
+CHECK 2 RESULTS, final
+ zero-cost rule, to 1008 cells: seeds 1, 2, 3: dimension 2.91, 2.68, 2.88; mean distance 9.54, 10.11, 9.39 (flat 8.3); biggest point 0.79, 1.24, 0.94 percent. Seeds 1 and 3 meet every mark, seed 2 misses one.
+ control, any one swap: 2.40, 3.16, 2.99; 10.60, 9.65, 9.33; 0.84, 0.69, 0.84 percent. Seeds 2 and 3 meet every mark. So the zero-cost choice does NOT make the shape better than any single swap.
+ control, no swaps: 2.41, 2.28, 2.61; 11.67, 13.43, 11.97. Fails on distance in all three.
+ LONGER RUN, seed 4 to 2008 cells: mean distance 8.09, 9.90, 11.09 (flat 10.39); dimension over 500 to 2000 is 4.30. OUTSIDE 2.6 to 3.4, so by the mark this counts against the rule. Biggest point 1.25, 1.09, 0.72 percent.
+ The biggest point still grows in size (26, 44, 58 corners; flat 4), and 69 percent of points have only 2 corners. Space is flat on average and very rough up close.
+WHAT STANDS: a joining always finds a zero-cost finish (none refused in about 440 joinings), total bend stays exactly 0, and one swap at the rim is what stops thin branches. WHAT FAILS: staying three-dimensional as it grows.

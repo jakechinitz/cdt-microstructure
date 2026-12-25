@@ -1,0 +1,43 @@
+WHY CELLS CAN APPEAR AND DISAPPEAR. Written 24 Dec 2026, about 11:45, before the searches below.
+IDEA. Space: every face of a cell is joined to exactly one other face. Use the same rule in time.
+ One cell lasting one tick is a block: cage x tick. It has 4 sides, a beginning and an end.
+ LAW: every side, beginning and end is joined to exactly one other. Spacetime has no loose ends and no edge.
+What an END can be joined to: (1) the beginning of a cell of the SAME kind: the cell goes on. (2) the end of a cell of the MIRROR kind: both stop.
+What a BEGINNING can be joined to besides an end: the beginning of a mirror cell: both start. A single cell can never appear alone.
+ (Same kind / mirror kind is forced by keeping one overall handedness.)
+WEIGHT. No new number. Each face at a tick boundary carries the paper's weight: 0.96 bit x (1 - corners/4), four corners being flat.
+ Swap: one loop with 8 corners instead of two with 4. Cost 1 unit. (Agrees with the swap cost already used.)
+ Pair birth, hand count: three old faces are opened. Each gets 6 corners: 3 x (-1/2). The face shared by the new pair has 2 corners: +1/2. Total cost 1 unit.
+ So the birth of a mirror pair should cost the same as a swap, 0.96 bit. The same for a pair death.
+WHERE A PAIR CAN BE BORN. Three faces must fit together like three faces of one cage, but belong to three different A cells and three different B cells.
+PREDICTIONS. (P1) none in flat space: there three such faces always belong to one cell. (P2) unknown beside a pocket and in crumpled space: count them.
+ASSUMED, NOT DERIVED: the block is a cage times a tick, and changes happen only at tick boundaries.
+SEARCH 1: count birth sites and death sites in flat, one pocket, opened pocket, crumpled webs. Check each with separate topology code.
+SEARCH 2: can the 10-cell pocket be born from flat space at one tick boundary under this law, and at what cost?
+WORKED OUT BEFORE THE SEARCH FINISHED: my hand count above (pair birth costs 1 unit) is WRONG. It ignored the corner-to-midpoint rule of H.9a.
+CLAIM. Under the block law with H.9a joints, no cell can appear or disappear in any spacetime of the form space x time.
+PROOF. 1. A side joint turns a corner into a midpoint and back (H.9a). A time joint joins equal cages, so corners stay corners.
+ 2. Go once round any face at a tick boundary. You must return with corners as corners. So the number of side joints passed is EVEN.
+ 3. Side joints and mirror joints (birth or death) each change the kind A/B. Going once round, the kind returns. So the number of mirror joints is EVEN too.
+    Round an edge that lasts through time there are only side joints, an even number, and no mirror joint.
+ 4. So the parity of mirror joints is a consistent label (a mod 2 cocycle). It is zero on every loop inside one moment of space, because those have no mirror joints.
+    In space x time every loop can be slid into one moment. So every closed path has an even number of mirror joints.
+ 5. A newborn cell and its mirror twin lie in the same connected space. Path: twin joint once, then back through space. ONE mirror joint. Contradiction.
+TEST. (T1) insert a pair by cutting three connections, in flat, pocket and crumpled webs: must never give legal space.
+ (T2) pocket birth: all 120 ways to pair 5 A with 5 B cells and all 12^5 ways to match them. Count those passing the face rule, then the edge rule
+ (space round every edge must close up as a sphere). Claim: none pass both plus the point rule. If any pass edge and point rules the proof is wrong.
+RESULTS (24 Dec, about noon)
+T2: 29,859,840 ways tried. 4,871,070 pass the face rule. 1,800 also close up round every edge and pass a two-colour test at every point.
+ So the birth of a pocket is NOT excluded by local checks alone. The claim holds only as worded in step 4, for spacetimes of the form space x time.
+WHAT THE SURVIVORS ARE. Twins are born into the same connected space. Go from one twin through the joined beginnings to the other, then home through space:
+ the arrow of time comes back REVERSED. This is true of every birth by joined beginnings, however many cells. Checked on the first 19 survivors: all five twin joints reverse it.
+ So these spacetimes have no consistent past and future.
+SHORT STATEMENT. If each cell lasts whole ticks, new cells can only be born by joining beginnings in pairs, and then time has no consistent direction.
+ The paper keeps one future direction (record order, P.8 to P.9, used in H.9a 2e). With that kept, the NUMBER OF CELLS NEVER CHANGES.
+NOT RUN: T1. The survivors were not checked to be true manifolds at every point (the point test is necessary, not sufficient). This does not affect the arrow argument.
+ASSUMED: the block is cage x whole tick (paper line 13135 uses this product complex). Change that and the result can change.
+WHAT IT MEANS FOR GROWTH. One of these must be true:
+ (a) the basic spacetime block is not "a cell lasting a tick". Some blocks have unequal beginnings and ends, as CDT's bricks do;
+ (b) the cell count is fixed and expansion is something else, such as more channels per connection;
+ (c) time's arrow is not consistent at births. The paper excludes this.
+ Candidate for (a), not derived: use the space rule (join by point inversion through a port) in four dimensions, with five ports instead of four, and slice it.

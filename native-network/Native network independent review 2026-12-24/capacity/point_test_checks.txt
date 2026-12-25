@@ -1,0 +1,24 @@
+2x2x2 classes 10 outside ids 0 largest point size counts {15: 10} all have some q<=-1 True minimum degree 2
+2x2x3 classes 331 outside ids 0 largest point size counts {15: 330, 20: 1} all have some q<=-1 True minimum degree 2
+2x3x3 ignoring truncated last row 20
+2x3x3 classes 9750 outside ids 18034 largest point size counts {15: 720, 20: 25, 25: 3342, 30: 347, 35: 5316} all have some q<=-1 True minimum degree 1
+3x3x3 classes 4481 outside ids 36422 largest point size counts {15: 113, 25: 2554, 30: 768, 35: 1046} all have some q<=-1 True minimum degree 2
+4x4x4 classes 86 outside ids 479 largest point size counts {15: 62, 25: 24} all have some q<=-1 True minimum degree 8
+19 interior second faces, overlap with original seam -> unique last block Counter({0: 7, 3: 6, 2: 6})
+zero overlap example second face and cut sizes ((55, 3, 63, 1, '3021'), [10, 20])
+old/created point nested commutator 0,2 0.027777777777777776
+original-face bracket 0.0 new bare point vs old bracket 0.02241083333333333
+single original point block eigenvalues [-0.27915057  0.08028224]
+sphere q Counter({1: 20})
+flat54 points 54 sum q 0 range 0 0 neutral points 54 neutral with non-flat hinges 0 top patterns [((6, 6, 6, 6), 54)]
+old-face incidence pairs by overlap, using exact insertion law Counter({3: 324})
+direct checks for both orders passed at faces 1 2
+a5 points 636 sum q 8 range -2 1 neutral points 456 neutral with non-flat hinges 89 top patterns [((6, 6, 6, 6), 367), ((4, 4, 8, 8), 89)]
+old-face incidence pairs by overlap, using exact insertion law Counter({3: 3792})
+direct checks for both orders passed at faces 12 13
+a8 points 636 sum q 8 range -3 1 neutral points 406 neutral with non-flat hinges 64 top patterns [((6, 6, 6, 6), 342), ((4, 4, 8, 8), 64)]
+old-face incidence pairs by overlap, using exact insertion law Counter({3: 3792})
+direct checks for both orders passed at faces 60 61
+g1 points 2004 sum q -8 range -72 1 neutral points 272 neutral with non-flat hinges 238 top patterns [((4, 4, 8, 8), 238), ((6, 6, 6, 6), 34)]
+old-face incidence pairs by overlap, using exact insertion law Counter({3: 12048})
+direct checks for both orders passed at faces 6 7

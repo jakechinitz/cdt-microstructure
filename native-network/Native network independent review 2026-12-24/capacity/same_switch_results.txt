@@ -1,0 +1,23 @@
+class 1 12 12
+class 2 16 16
+class 3 16 18
+class 4 14 17
+class 5 18 18
+class 6 12 18
+class 7 12 16
+class 8 16 16
+class 9 9 15
+class 10 12 16
+class 11 8 13
+class 12 6 12
+class 13 12 16
+class 14 5 12
+class 15 8 16
+class 16 6 16
+class 17 5 10
+class 18 20 20
+class 19 6 18
+endpoint checks Counter({'pinch': 61738, 'sphere': 295, 'H1mod2': 282, 'split': 1})
+single switches (old, identity twist, before and after intersection (points,edges)) Counter({(True, True, (2, 1), (6, 5)): 57, (True, True, (4, 3), (4, 3)): 48, (True, True, (6, 5), (2, 1)): 40, (True, True, (3, 2), (5, 4)): 38, (False, True, (5, 3), (5, 3)): 32, (True, True, (5, 4), (3, 2)): 30, (False, True, (6, 4), (4, 2)): 24, (False, True, (4, 2), (6, 4)): 23, (False, True, (6, 3), (6, 3)): 3})
+far (number old, number with identity twist, joint endpoint) Counter({(2, 2, 'sphere'): 504, (1, 2, 'sphere'): 225, (0, 2, 'H1mod2'): 70, (0, 2, 'sphere'): 29})
+breaks 70 example (4, (1, 0), (7, 3), (4, 2), (5, 1), -2, -2, 'H1mod2') types Counter({((5, 3), (5, 3), (5, 3), (5, 3), 0, 0, 'H1mod2'): 16, ((6, 4), (4, 2), (6, 4), (4, 2), 2, 2, 'H1mod2'): 9, ((4, 2), (6, 4), (4, 2), (6, 4), -2, -2, 'H1mod2'): 7, ((6, 4), (4, 2), (4, 2), (6, 4), 2, -2, 'H1mod2'): 7, ((4, 2), (6, 4), (5, 3), (5, 3), -2, 0, 'H1mod2'): 6, ((5, 3), (5, 3), (6, 4), (4, 2), 0, 2, 'H1mod2'): 5, ((6, 4), (4, 2), (5, 3), (5, 3), 2, 0, 'H1mod2'): 5, ((4, 2), (6, 4), (6, 4), (4, 2), -2, 2, 'H1mod2'): 3, ((5, 3), (5, 3), (6, 3), (6, 3), 0, 0, 'H1mod2'): 3, ((5, 3), (5, 3), (4, 2), (6, 4), 0, -2, 'H1mod2'): 2, ((4, 2), (6, 4), (6, 3), (6, 3), -2, 0, 'H1mod2'): 2, ((6, 3), (6, 3), (4, 2), (6, 4), 0, -2, 'H1mod2'): 2, ((6, 4), (4, 2), (6, 3), (6, 3), 2, 0, 'H1mod2'): 1, ((6, 3), (6, 3), (6, 4), (4, 2), 0, 2, 'H1mod2'): 1, ((6, 3), (6, 3), (5, 3), (5, 3), 0, 0, 'H1mod2'): 1})

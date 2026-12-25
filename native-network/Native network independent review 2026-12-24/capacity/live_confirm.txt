@@ -1,0 +1,2 @@
+max microscopic degree 41 Taylor order 64 norm tail <= 5.4833302632235e-75
+sum 1 closed up 4.5134240496675e-68 down 2.2576416674476e-69 active up 7.2879147369377e-05 down 2.7931867562868e-10

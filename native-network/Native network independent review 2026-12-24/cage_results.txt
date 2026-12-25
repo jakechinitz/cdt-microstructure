@@ -1,0 +1,72 @@
+flat_escape.py
+K sweeps allow_turns expected_sweeps_to_first_move P(no move by end)
+3 140 False 0.6099492 2.04597e-100
+3 140 True 0.11822 0
+5 400 False 23.91065 5.428738e-08
+5 400 True 1.693857 2.754414e-103
+8 1600 False 4438.148 0.6973201
+8 1600 True 64.98048 2.025143e-11
+12 1500 False 4755325 0.9996846
+12 1500 True 9927.048 0.8597597
+A0 p2, A1 p3, h 1 (0, 2, 3, 1) V E chi bad min_chi (122, 250, 0, 0, 2)
+A0 p2, A1 p3, h 3 (1, 0, 3, 2) V E chi bad min_chi (123, 250, 1, 1, 0)
+A0 p2, A1 p3, h 7 (2, 1, 3, 0) V E chi bad min_chi (122, 250, 0, 0, 2)
+Swept area in channel units for one and three ticks 0.3880030372057707 1.164009111617312
+Face area in channels projected and faceted 0.9615562255010933 1.0198843913159459
+If face exactly one, d/ch and 1/(d/ch)^2 0.395683356595712 6.387110557990992
+If face exactly one, d/ch and 1/(d/ch)^2 0.3842020276575057 6.774553781615435
+Target purity, third moment, implied support rank 0.764186651591754 0.5839812384710169 1.3085808263165304
+
+loop_trace.py
+Flat ((6, 256),)
+A0 p2, A1 q 3 h 1 hist ((6, 244), (12, 6)) geometry (122, 250, 0, 0, 2)
+A0 p2, A1 q 3 h 3 hist ((6, 244), (12, 6)) geometry (123, 250, 1, 1, 0)
+A0 p2, A1 q 3 h 7 hist ((6, 244), (12, 6)) geometry (122, 250, 0, 0, 2)
+A0 p2, A1 q 2 h 0 hist ((6, 245), (12, 4), (18, 1)) geometry (122, 250, 0, 0, 2)
+swap chi 0 ((6, 244), (12, 6)) count 228
+swap chi 0 ((6, 245), (12, 4), (18, 1)) count 24
+swap chi 1 ((6, 244), (12, 6)) count 24
+swap chi 1 ((6, 245), (12, 4), (18, 1)) count 48
+turn chi 0 ((6, 250), (18, 2)) count 8
+
+cage_check.py
+V E chi_space bad_links min_chi_link
+diamond (128, 256, 0, 0, 2)
+tube (128, 256, 0, 0, 2)
+single moves Counter({('swap', (122, 250, 0, 0, 2)): 252, ('swap', (123, 250, 1, 1, 0)): 72, ('turn', (124, 252, 0, 0, 2)): 8})
+Recorded net3 slices, 128 cells. ALL or END, number, E<=128, chi_space!=0, bad links present, min/max E, min/max chi_space
+24121 2 ALL 108 88 106 106 24 240 0 108
+24121 2 END 12 9 11 11 24 240 0 108
+24121 3 ALL 108 20 105 105 96 244 0 68
+24121 3 END 12 1 11 11 118 244 0 49
+24121 4 ALL 108 20 108 108 96 238 1 68
+24121 4 END 12 1 12 12 116 232 1 48
+24121 5 ALL 108 20 107 107 96 244 0 68
+24121 5 END 12 1 11 11 126 244 0 38
+24122 2 ALL 108 102 108 108 20 138 39 110
+24122 2 END 12 10 12 12 20 134 42 110
+24122 3 ALL 108 42 108 108 92 210 4 71
+24122 3 END 12 4 12 12 104 210 7 58
+24122 4 ALL 108 28 108 108 92 208 7 71
+24122 4 END 12 1 12 12 116 208 7 50
+24122 5 ALL 108 28 108 108 92 178 16 71
+24122 5 END 12 1 12 12 124 178 17 41
+net4/4s log endpoints, T=24. At most how many slices can have E>=130?
+k3 140 0.056 173 1
+k3b 148 0.059 182 1
+s3 400 1.018 3128 24
+k5 400 1.583 4864 24
+s5 800 1.772 5445 24
+k8 1600 1.974 6065 24
+s8 1600 2.0 6145 24
+k12 1500 2.0 6145 24
+
+cage_net4.c, net4 then net4s
+h 1 G 0231 E=250 time loss=2 spectrum 6:244 12:6
+h 3 G 1032 E=250 time loss=2 spectrum 6:244 12:6
+h 7 G 2130 E=250 time loss=2 spectrum 6:244 12:6
+PASS: both boundaries, KD=3 through 12, spatial counts, distinct, life, okstep
+h 1 G 0231 E=250 time loss=2 spectrum 6:244 12:6
+h 3 G 1032 E=250 time loss=2 spectrum 6:244 12:6
+h 7 G 2130 E=250 time loss=2 spectrum 6:244 12:6
+PASS: both boundaries, KD=3 through 12, spatial counts, distinct, life, okstep

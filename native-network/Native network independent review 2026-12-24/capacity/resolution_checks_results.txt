@@ -1,0 +1,9 @@
+diamond d(S),d(T1),d(T2),d(U) 247669456896 5159780352 4192321536 89579520
+cross ratio 16/13 positive epsilon (flow units) 1209323520/133 entropy derivative sign 0.5991205637178159 bits gained in rescaled units 2728406.6398861483
+one-link monotone P two channels 1/912 13/14592 equal order path product 5/4727808
+overlap of two positive one-step columns via U 0.0010700235266690376
+spectator microscopic strength/g min max, empty, full 0.13068920020702907 1.0810073341905533 0.13068920020702907 1.0003365481733477
+spectator strength/g when k=2, dependent on geometry at fixed depth [0.1405825  0.14157672]
+system amplitude ratio with spectator vs bare min max 0.9934382550249926 1.0503960108479373
+fixed outgoing budget ratio to original with spectator empty/full at k=10 0.9770084209183945 1.02469507659596
+independent orbit-stabilizer check of all 4756 class sizes passed

@@ -1,0 +1,11 @@
+d [2, 1, 1, 1, 1, 1, 1] one pulse at pi/2: old to new probability, total partial weight 0.09171808224482308 0.8165638355103538
+one pulse maps blank virtual reference to two possible Q.11 matchings 6.279686744851031e-16
+phase/pi 0.0 swap P 0.0 leakage norm 2.4030608944572407e-15 reverse error 1.3685102793291509e-14
+phase/pi 0.3333333333333333 swap P 0.24999999999999994 leakage norm 2.5222721112857998e-15 reverse error 1.3345227022106023e-14
+phase/pi 0.5 swap P 0.4999999999999999 leakage norm 2.6321070893442864e-15 reverse error 1.3152764557175738e-14
+phase/pi 1.0 swap P 1.0 leakage norm 2.8363439528001832e-15 reverse error 1.2670264175856777e-14
+controlled fermionic permutation: vacuum transfer error 9.860716975526152e-16 difference on whole register 5.656854249492381
+ordinary reversed path ordering difference 0.0
+eigenchannel record overlap 0 pi-reflection observed exchange 0.5
+eigenchannel record overlap 0.5 pi-reflection observed exchange 0.75
+eigenchannel record overlap 1 pi-reflection observed exchange 1.0

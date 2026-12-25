@@ -1,0 +1,20 @@
+cap boundary spacelike, timelike, null at 6/5 24 216 0
+future timelike struts in patch, including two seam banks 51 of 51
+edge signatures plus minus zero 254 36 0
+edge signatures plus minus zero 614 369 0
+top fractions [0.027401703877572018, 0.036242371559670784, 0.03623731963888889, 0.03623731963888889, 0.038820130622942386, 0.029439401567901233, 0.03315306809593621, 0.03315306809593621, 0.033158673531893, 0.04615694337037037] sum 7/20
+projection bound for 2 ordinary faces, in regular cells 1.0923564863414774
+necessary total area for 10 ordinary cells 21.43858050043119
+fractional time, pocket-region volume / site 0 0.0
+fractional time, pocket-region volume / site 0.25 0.20234375
+fractional time, pocket-region volume / site 0.5 0.30624999999999997
+fractional time, pocket-region volume / site 0.75 0.34453124999999996
+fractional time, pocket-region volume / site 1.0 0.35
+uncorrelated new cell register extension log2 107.14245517666123
+apex shift -0.1 action -2.2300012409675647e-13 max eq 1.45837729428648e-12 max absolute turn 1.7630341631047486e-13
+apex shift 0.0 action -2.2228089218820586e-13 max eq 1.4586244490039809e-12 max absolute turn 1.7630341631047486e-13
+apex shift 0.1 action -2.2376854800686988e-13 max eq 1.4604999600095923e-12 max absolute turn 1.7630341631047486e-13
+largest radial squared length difference 0.17777777777777803
+illustrative mixing angle, occupation weight 0 0.0
+illustrative mixing angle, occupation weight 0.3 0.08733219254516084
+illustrative mixing angle, occupation weight 0.9 0.6136010473465435

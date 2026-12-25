@@ -1,0 +1,49 @@
+IS THE ORDER PROBLEM IN THE THEORY OR IN MY MOVE RULE? Written 24 Dec 2026, 18:40 New York, before running.
+GPT (CELL_AND_CLOCKS.md): from the joined 20-cell web, 12 of 66 pairs of swaps are legal in one order only. Same final web, same moves.
+SUSPECT. My swap rule has two parts: (i) the web before and after must be legal (four different neighbours, ten different points, points = loops - cells), and (ii) the two cut faces must share exactly one
+ arc, before and after. Part (ii) was my safe way of keeping space's overall shape. The theory never asked for it.
+ARGUMENT. Two swaps on four different connections are re-pairings that do not touch each other, so the end web is the same in either order. If both single swaps are legal and the end web is legal, then with
+ rule (i) alone BOTH orders are legal. So all 12 one-way cases must vanish. TEST 1 checks this. It fails if any one-way case is left.
+PRICE. Rule (i) alone may allow new swaps that change the overall shape of space. TEST 2: count new swaps on several webs, and check holes (first homology, over whole numbers) before and after.
+ If new swaps change the holes, the looser rule is not harmless, and I say so.
+TEST 3. The clocks. Give each connection its own clock that drives only swaps cutting that connection (time is the updates between connections). For pairs of clocks compute the full leftover when their
+ order is exchanged, on webs without labels. Compare: old rule, looser rule. PASS if the leftover is zero for the looser rule. If not, report how much is left and which kind of pairs carry it.
+NOTE after test 1, before test 3: most new swaps change the bend by 6, the count for adding or removing a handle. So the working rule for test 3 is "legal before and after, connected, and same holes". The argument
+ above still applies to it: if both single swaps and the end web keep the holes, both orders are open. Holes are compared by ranks over 2, 3, 5 and a large prime.
+
+RESULTS SO FAR, 19:05
+TEST 1: all 12 one-way cases have a legal end web, so all 12 open under rule (i). The one-way cases were made by my own "one shared arc" rule.
+TEST 2: rule (i) alone is too loose. On the joined sphere web it adds 147 swaps that punch a handle and 1 that splits space. The old rule never changes the holes, but misses swaps that keep them: 36 on 12 sphere
+ webs (it had 151), 2 on 7 torus webs (it had 58). CORRECTED RULE: legal before and after, connected, same holes.
+TEST 3: NOT PASSED. With one clock per connection, order still leaves something over. From swaps alone: sphere 240 of 780 pairs (old rule 288), torus 396 of 1326 (old rule 420). Swap against bend: 312 and 750.
+TEST 4, written before running. C.8 says a clock is a causal chain of renewals and the longest chain gives the ticks. Then two updates that touch have a real order (one is in the other's past), and only updates
+ that share no cell must give the same result in either order. PASS: for every pair of swaps sharing no cell, on all sphere 20 and torus 26 webs, both orders are legal (corrected rule). Also a joining against
+ a swap that does not touch its two cells. FAIL: any pair breaks. Report also how touching pairs behave, and how many cells apart a broken pair can be.
+
+TEST 4 RESULT: FAIL as written. Pairs sharing no cell that break: sphere 208 of 1515, torus 108 of 207. Joining against a swap: never breaks (2,020 of 2,020).
+TEST 5, written before running. Bends live at points, so "touch" may mean sharing a point, not a cell. PASS: no pair of swaps whose cut faces share no point ever breaks, on the same lists and on a larger
+ irregular web (632 cells). There the check is legality and no bend jump of 6, since comparing holes is too slow. FAIL: one broken pair.
+
+TEST 5 RESULT: FAIL on the small sphere webs (70 of 828 far pairs break), clean on torus 26 (0 of 53) and irregular 632 (0 of 60). All 70 are pairs of two newly allowed swaps.
+TEST 6, written before running. A swap should be local: its own two connections must touch. LOCAL RULE: the two cut faces share at least one edge; legal before and after; same holes. PASS: with this rule
+ (a) no far pair breaks, and (b) GPT's 12 one-way pairs still open both ways. FAIL otherwise.
+TEST 6 RESULT: (b) passes, 12 of 12 open. (a) FAILS, same 70 far pairs: the culprits touch before the swap. TEST 7, last one, written before running: a move must be undoable by the same kind of move, so ask that
+ the two connections touch before AND after. Same marks (a) and (b).
+TEST 7 RESULT: (b) passes, (a) FAILS with the same 70 pairs. I stop changing the rule here. Another change would be fitting the rule to the test.
+
+SUMMARY, evening of 24 Dec
+STANDS
+ - GPT's 12 one-way pairs come from my "exactly one shared arc" rule. With legal ends and unchanged holes, all 12 are open both ways.
+ - Joining cells and swapping connections never interfere: 2,020 of 2,020.
+ - Far-apart pairs with at least one ordinary (old-rule) swap: 729 of 729 agree. Larger webs: 0 breaks in 113 far pairs.
+ - My swap rule was missing swaps that keep the holes: 82 missed next to 213 found on the 19 sphere webs.
+DOES NOT STAND
+ - No swap rule tried passes everything. 70 far pairs of newly allowed swaps break, all on the tiny sphere webs. Cause unknown. "Same holes" is weaker than "same shape", so some of these may be hidden changes of
+   shape.
+ - One clock per connection still leaves something over when the order is exchanged (test 3).
+GPT IS RIGHT ON LABELS. My rule (both old connections must carry the same label) holds only if all four cells keep their labels. His table checks by hand: every cell keeps four different labels and both new faces
+ agree. Ordinary cells renew every tick anyway, so only the matter cell needs protecting.
+READING, a proposal. C.8 defines a clock as a causal chain of renewals. Then the order of two updates that touch is real time, and only unrelated updates must agree in either order. That needs no adjustable clock at
+ every point. It replaces "every local clock balances" with "each history counts once, however unrelated updates are listed".
+NEXT. Sum over histories on the 10, 20, 30 cell webs, listing histories that differ only in the order of unrelated updates once. Marks: the start survives, and the lean toward size clearly beats the bend-off control.
+FOR GPT. (1) What are the 70 pairs: do the single swaps secretly change the shape (fundamental group, not only holes)? (2) What is the smallest bundle of changes that makes one complete event?

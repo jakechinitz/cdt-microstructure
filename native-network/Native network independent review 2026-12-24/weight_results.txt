@@ -1,0 +1,21 @@
+A0: 324 oriented local proposals with frame choices. Both boundaries together cost two nominal time bits.
+Lost spatial loops 6 in 324 proposals
+8 single turns tested. Each loses 4 spatial loops and 4/3 time units across both boundaries.
+swap duration 1: spatial loop loss 6, time loss 6/3
+swap duration 2: spatial loop loss 12, time loss 6/3
+turn duration 1: spatial loop loss 4, time loss 4/3
+turn duration 2: spatial loop loss 8, time loss 4/3
+Two binary channels, swap trace 1/2
+Three binary channels, cyclic trace 1/4
+Real trace factors of a binary order-dividing-three unitary: [Fraction(-1, 2), Fraction(1, 1)]
+Variant B postulated one-boundary factor 0.6299605249474366
+k=1: 2+6k=8, swap W1/W0=1/256, W2/W1=1/64, W2*W0/W1^2=4
+k=2: 2+6k=14, swap W1/W0=1/16384, W2/W1=1/4096, W2*W0/W1^2=4
+k=3: 2+6k=20, swap W1/W0=1/1048576, W2/W1=1/262144, W2*W0/W1^2=4
+k=4: 2+6k=26, swap W1/W0=1/67108864, W2/W1=1/16777216, W2*W0/W1^2=4
+k=5: 2+6k=32, swap W1/W0=1/4294967296, W2/W1=1/1073741824, W2*W0/W1^2=4
+conditional d, a_t: 1.0731 2.0234567650434245
+I.5 swept area divided by projected or faceted face area: 0.8164965809277259 0.769800358919501
+Widths in C.8 area units per tick, I.5 step, 3 ticks: 0.3880030372057707 0.7851073704914123 1.164009111617312
+Ticks for three C.8 area units: 7.731898238747554
+Face areas, projected and faceted, in C.8 area units: 0.9615562255010933 1.0198843913159459

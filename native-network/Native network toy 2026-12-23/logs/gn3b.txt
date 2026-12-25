@@ -1,0 +1,11 @@
+-- half scrambled --
+torn slices 0 of 24, points/cell 0.09, biggest point 0.442 |     80 space loops/cell 1.086 | six-loop share 0.353 four 0.000 | connections swapped per step 0.008 turned 0.014 | mean life 44.8 | acc 0.00036
+torn slices 0 of 24, points/cell 0.43, biggest point 0.163 |    230 space loops/cell 1.432 | six-loop share 0.564 four 0.001 | connections swapped per step 0.029 turned 0.018 | mean life 21.3 | acc 0.00067
+torn slices 0 of 24, points/cell 0.37, biggest point 0.195 |    380 space loops/cell 1.367 | six-loop share 0.518 four 0.001 | connections swapped per step 0.036 turned 0.019 | mean life 18.0 | acc 0.00064
+torn slices 0 of 24, points/cell 0.38, biggest point 0.176 |    530 space loops/cell 1.385 | six-loop share 0.522 four 0.002 | connections swapped per step 0.044 turned 0.016 | mean life 16.8 | acc 0.00061
+torn slices 0 of 24, points/cell 0.38, biggest point 0.159 |    680 space loops/cell 1.382 | six-loop share 0.515 four 0.002 | connections swapped per step 0.048 turned 0.014 | mean life 16.2 | acc 0.00058
+torn slices 0 of 24, points/cell 0.37, biggest point 0.174 |    830 space loops/cell 1.366 | six-loop share 0.508 four 0.002 | connections swapped per step 0.048 turned 0.015 | mean life 16.0 | acc 0.00056
+torn slices 0 of 24, points/cell 0.36, biggest point 0.183 |    980 space loops/cell 1.363 | six-loop share 0.504 four 0.002 | connections swapped per step 0.045 turned 0.018 | mean life 15.8 | acc 0.00055
+torn slices 0 of 24, points/cell 0.39, biggest point 0.183 |   1130 space loops/cell 1.389 | six-loop share 0.528 four 0.000 | connections swapped per step 0.047 turned 0.013 | mean life 16.7 | acc 0.00055
+torn slices 0 of 24, points/cell 0.40, biggest point 0.170 |   1280 space loops/cell 1.396 | six-loop share 0.529 four 0.001 | connections swapped per step 0.048 turned 0.014 | mean life 16.2 | acc 0.00054
+accepted moves in total 7892

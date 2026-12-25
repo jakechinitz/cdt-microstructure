@@ -1,0 +1,27 @@
+BITS PER TICK, AND A TEST WITH NOTHING LEFT TO ADJUST: written 24 Dec 2026, before the runs
+The conflict: a space loop earns 1 bit per tick (count) or about 0.4 (sizes).
+What separates them: the weight uses N = area / channel area for EVERY face (Q.11), and one channel = 4 ln2 L*^2 is what makes the counted
+G equal the measured G and gives the A/4G entropy. With one connection per face that fixes the cell. Then a space loop earns 0.39-0.40 per tick.
+Taking 1 per tick instead shrinks the face to 0.43 L*^2 and gives a G about 6 times too small.
+So: 0.4 stays, 1 per tick goes. My step "a loop earns 1 bit per tick" two messages ago is withdrawn.
+
+TEST (net4.c). One slice = one tick. 0.388 bit per space loop per tick, 1 bit per time loop, turning costs (2/3 bit).
+Every connection must last at least K ticks. K = 3 is the paper-gate minimum. K = 5 is the other reading. K = 8 and 12 for reference.
+No fitted number. The typical lifetime comes out of the run; it is not put in.
+FLAT START. MELTS if six-loop share falls below 0.5. HOLDS if it stays >= 0.9 in the last quarter. In between: UNDECIDED.
+A melt from a flat start is conclusive for this toy, because being stuck can only help flat. A hold is not conclusive.
+Hand estimate: scramble gains about 3 bits per connection per swap, flat earns 0.39 bit per connection per tick,
+so flat needs lifetimes near 8 ticks. Expect 3 and 5 to melt.
+
+RESULTS (128 cells, 24 one-tick slices, flat start, six-loop share at the end)
+min life   turning alone allowed                    turning only inside a swap (net4s.c)
+ 3 ticks   0.002 at 140 sweeps; second seed 0.003    0.34 at 400, still falling      MELTS (all three)
+ 5 ticks   0.70 at 400, still falling                0.80 at 800, still falling      UNDECIDED, losing ground
+ 8 ticks   0.97 to 0.98 through 1600                 1.000 through 1600              HOLDS (not conclusive: a flat start can be stuck)
+12 ticks   1.000 through 1500 (cut at time limit)    not run
+Reading: with the paper's own sizes and the 3-tick minimum swap, smooth space melts in this toy, with nothing adjusted.
+It would need connections lasting somewhere between 5 and 8 ticks or more. The exact number is not pinned down.
+At 8 ticks a space loop earns about 3 channels (3 take 7.6 ticks). Q.11b says the alpha = 7 counts are not a timelike area spectrum,
+so this match is noted and not used.
+Not shown: that the full theory fails. The toy has the counting weight only. It has no curvature cost beyond loops, no matter, no complex
+amplitudes (phases), fixed cell number, and one small box.

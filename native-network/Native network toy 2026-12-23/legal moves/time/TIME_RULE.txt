@@ -1,0 +1,38 @@
+LEGAL MOVES WITH TIME: written before any run (24 Dec 2026, about 10:30)
+A history is a web that changes only by legal two-bond swaps. Fixed cell number, so no growth.
+Weight of a history, all from the paper's second commitment (2^(channels x (1 - angle/full turn))):
+ (1) every space loop earns 0.388 bit per tick. Edge 1.0731 x tick 1 / channel 2.7657.
+ (2) a swap merges the two time loops round its two faces into one: loses 0.96 bit, weight w1 = 2^-0.96 = 0.514.
+     If the merged loop also comes back turned (6 of the 9 ways to join), it loses 5/3 x 0.96 bit, weight w3 = 0.330.
+ (3) ASSUMPTION: every legal swap has one chance per tick, and any number may happen in a tick (continuous-time form).
+     That is the most generous reading for crumpling. One chance per tick is not derived in the paper.
+Positive weights, no phases.
+WHAT DECIDES. Total weight grows like 2^(rate x ticks). The web type with the larger rate wins at long times.
+ Flat plus one pocket: rate = 0.388 x 280 bits plus a small gain from its own swaps (computed directly).
+ Crumpled: LOWER BOUND from a trial state 2^(beta x loops / 2): rate >= 0.388 <loops> + <sum over legal swaps of w x 2^(beta x change in loops / 2)> / ln 2,
+ averages taken in the static ensemble at beta bits per loop, best beta chosen. Bound is rigorous for the rule as stated.
+VERDICT RULE. CRUMPLED WINS if its lower bound beats flat. If the bound is below flat it is only a hint: then a direct history run decides.
+Also report the swap weight at which the two tie (scale factor s on w1 and w3).
+Checks: count at one pocket must give 18 with ten points kept. Forward and back swaps must balance (uniform ensemble: sum of swaps with +d = sum with -d).
+First count: one pocket 18 (check passed), every legal swap found is the straight kind (w1 only). Crumpled 138-cell sample: 16 swaps, about 0.11 per cell.
+Static ensemble, 138 cells, ten points kept, bits per cell per tick: flat plus pocket 0.787 from loops alone. Crumpled lower bounds 0.586 (beta 0 and 0.5), 0.750 (beta 1).
+Pinching allowed: about 1500 to 2100 legal swaps where the strict rule has 10 to 45.
+DIRECT HISTORY RUN, written before running: many copies carried forward in time together. Each hops through legal swaps at the rule's rates,
+and copies are multiplied or dropped by their weight (loops and swaps). No equilibrium assumed. Guide function 2^(beta loops/2), beta 1, divided out again.
+HEALS if a crumpled start climbs to 2.00 loops per cell or more. MELTS if a flat-plus-pocket start falls below 1.8. Controls: loop reward set to 0 (should not heal).
+FIRST DIRECT RUNS (interrupted at tick 6 and tick 2): flat plus pocket MELTS, 2.03 -> 1.52 loops per cell by tick 4. Growth rate 0.896 against 0.787 for flat.
+Crumpled start goes to the same place, 1.48. My expectation from the static lower bounds (flat wins) was wrong: those were lower bounds only.
+NEXT, written before running but AFTER seeing the melt: SWAP_COST_RULE (23 Dec) counted that a local swap needs at least 2 ticks, one tick is impossible.
+ Slices of 2 ticks with one chance per legal swap per slice = swap scale 0.5. Also 0.7 to bracket the tie, and 0.33 for the 3-tick reading.
+ Same marks: HEALS = crumpled start reaches 2.00. MELTS = flat start below 1.8. Both starts must agree or it is UNDECIDED.
+RESULTS (138 cells, ten points kept, one seed per run, 60 copies)
+swap scale 1.0 (one chance per tick): flat start MELTS, 2.03 -> about 1.55. Crumpled start stays, about 1.5. Runs cut by time limit at ticks 6.8 and 2.8.
+swap scale 0.5 (one chance per 2 ticks): flat start HOLDS 40 ticks. Crumpled start 1.38 -> 1.55 (ticks 2 to 6) -> flat plus pocket by tick 14, HEALS, stays to tick 37.
+   Growth rates agree from both starts: 0.809 bits per cell per tick.
+swap scale 0.7: flat start holds 30 ticks (rate 0.821). Crumpled start still crumpled at tick 6 (rate 0.817). Close to a tie, UNDECIDED.
+Scale 0.33 not run. 260 cells at 0.5: crumpled start, only 2.4 ticks reached at time of writing, no result.
+Topology recounted by separate code for the flat starts at 0.5 and 0.7: 3,3,3,3.
+Pinching allowed: static counts only. Swaps are abundant beside whole-celled webs, scarce once hubs form. NO verdict with time.
+WEAK POINT. "At least 2 ticks per swap" comes from the speed limit (23 Dec). Turning that into HALF the chances is a modelling step: slices of 2 ticks.
+ If swaps in different places could start on every tick, the scale could sit nearer 1, where space melts. This must be derived before claiming smoothness.
+Also not covered: moves of three or more bonds, phases, changing cell number, larger boxes, repeat seeds.

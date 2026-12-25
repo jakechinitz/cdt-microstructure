@@ -1,0 +1,6 @@
+-- half scrambled --
+    30 space loops/cell 1.805 | six-loop share 0.874 four 0.000 | connections swapped per step 0.000 turned 0.014 | mean life 74.0 | acc 0.00021
+    80 space loops/cell 1.253 | six-loop share 0.561 four 0.000 | connections swapped per step 0.000 turned 0.055 | mean life 18.3 | acc 0.00098
+   130 space loops/cell 0.728 | six-loop share 0.323 four 0.000 | connections swapped per step 0.007 turned 0.117 | mean life 8.1 | acc 0.00168
+   180 space loops/cell 0.267 | six-loop share 0.105 four 0.000 | connections swapped per step 0.021 turned 0.169 | mean life 5.2 | acc 0.00295
+   230 space loops/cell 0.064 | six-loop share 0.004 four 0.002 | connections swapped per step 0.031 turned 0.179 | mean life 4.8 | acc 0.00432

@@ -1,0 +1,26 @@
+SWAP TIMING FROM THE SPEED LIMIT. Written 24 Dec 2026, before any run with this rule.
+
+WHY THE LAST TEST WAS NOT GOOD ENOUGH
+"A swap needs 2 ticks" was turned into "half as many chances". That does not follow. Swaps in different places can start on any tick.
+What follows from "it takes K ticks" is narrower: the SAME connection cannot be in two swaps less than K ticks apart.
+
+WHAT IS TAKEN FROM WHERE
+ Space loop: 0.388 bit per tick (paper sizes, C.8 with H.9a). Swap: loses one time loop, 0.96 bit (paper weight).
+ K = 2: speed limit. The new partners are two hops apart, one hop per tick. This is a floor.
+ K = 3: the paper's own gate (whole tetrahedron, one mirror class per tick) needs exactly 3 layers. CONDITIONAL: the paper does not say that
+        connections are rearranged by that gate.
+ Independent review, 24 Dec: renewal and coherence do not fix the swap rate, and the paper gives no native rate. So K is not derived beyond the floor.
+RULE. Every legal swap may start at any time with weight 0.514 per tick. A connection made by a swap cannot take part in another for K ticks.
+ Nothing else is blocked. That is the LEAST restrictive reading, so it is the one kindest to crumpling.
+ Clock: the program uses continuous time. Counting tick by tick gives slightly more freedom (hand count: like a scale of 1.1 to 1.5, not more).
+ So every K is also run at scale 1.5, deliberately too kind to crumpling.
+
+RUNS. 138 cells, flat start and crumpled start, seeds 1 and 2, 100 copies, 60 ticks. K = 2 and 3, scale 1 and 1.5. Then 260 cells, K = 2 and 3, scale 1.
+ Control K = 0 scale 1: melted in the earlier short run, must melt again.
+MARKS (average of the last 20 ticks, loops per cell)
+ SMOOTH: both starts at 1.90 or more.   CRUMPLED: both starts at 1.75 or less.   Anything else UNDECIDED.
+READING
+ K = 2 smooth at scale 1 and 1.5: smooth from the speed limit alone, for this rule set. The strongest outcome.
+ K = 2 crumpled at scale 1: the speed limit is not enough. Space would then need K = 3 or something further.
+ Results that differ between scale 1 and 1.5: the clock detail matters, UNDECIDED.
+NOT TESTED: growth, de Sitter, stuttering, phases, moves of three or more connections, cells that pinch.

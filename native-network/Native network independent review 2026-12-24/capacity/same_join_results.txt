@@ -1,0 +1,12 @@
+complete four-port turn table (sews and identity) Counter({False: 13824, True: 6912})
+seed Aut by orientation Counter({(True, True): 60, (True, False): 60, (False, True): 60, (False, False): 60}) disjoint pair Aut 28800 joined 24
+direct child c994351758bc placements 6 actual two-web switches 120 splits 3 squared matrix element / k^2 360
+direct child e909b8a1a65c placements 36 actual two-web switches 720 splits 2 squared matrix element / k^2 1440
+direct child 9ee2d3c3cbba placements 36 actual two-web switches 720 splits 2 squared matrix element / k^2 1440
+direct child bf69a978d184 placements 36 actual two-web switches 720 splits 2 squared matrix element / k^2 1440
+direct child e95fcadd88bf placements 6 actual two-web switches 120 splits 2 squared matrix element / k^2 240
+20+10 joins by source count 19 per source 2400 all 45600 class pairs 154 reverse multiplicity Counter({1: 149, 2: 4, 3: 1})
+effective h/k for prepared components 10+10, 20+10 5.477225575051661 7.745966692414834
+three identical tens -> 20+10 -> 30, first and second h/k 9.486832980505138 7.745966692414834
+example label pairs (A sites, before B cells and maps, after) (0, 0) (5, 0) (10, (0, 1, 2, 3)) (15, (0, 1, 2, 3)) (15, (0, 1, 2, 3)) (10, (0, 1, 2, 3))
+10+10 frame-labelled joins Counter({False: 2400, True: 1200})

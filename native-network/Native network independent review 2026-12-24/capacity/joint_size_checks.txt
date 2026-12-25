@@ -1,0 +1,30 @@
+two marked faces, N, indices, gamma 54 0 1 0.25
+affected old 27 max abs commutator first order / exact 1.1479896015873019e-05 2.168404344971009e-19
+max direct 00 -> 11 in C 9.563655761024182e-05 min eig D -6.710812703655427e-18 unitary error 1.1102230246251565e-15
+stacked min singular value affected old 0.04100017825746242 new bare bend included bracket 0.001985915866615017
+invertible crossing blocks, smaller singular values [np.float64(0.005848369445552249), np.float64(0.00584836944555225)]
+newborn bends at first placement Counter({'7/10': 6, '1/10': 2, '1': 2})
+two marked faces, N, indices, gamma 632 433 1084 0.25
+affected old 9 max abs commutator first order / exact 5.297119987792993e-05 1.734723475976807e-18
+max direct 00 -> 11 in C 0.0002241083333333333 min eig D 7.15573433840433e-18 unitary error 8.881784197001252e-16
+stacked min singular value affected old 0.21365403633387112 new bare bend included bracket 0.0038801058887442536
+invertible crossing blocks, smaller singular values [np.float64(0.010828254128987129), np.float64(0.010828254128987129)]
+newborn bends at first placement Counter({'3/4': 6, '1/4': 2, '1': 2})
+two marked faces, N, indices, gamma 632 220 221 0.25
+affected old 9 max abs commutator first order / exact 5.297119987792993e-05 8.673617379884035e-19
+max direct 00 -> 11 in C 0.0002241083333333333 min eig D 7.15573433840433e-18 unitary error 6.661338147750939e-16
+stacked min singular value affected old 0.13578179855205424 new bare bend included bracket 0.0038801058887442536
+invertible crossing blocks, smaller singular values [np.float64(0.010828254128987129), np.float64(0.010828254128987129)]
+newborn bends at first placement Counter({'3/4': 6, '1/4': 2, '1': 2})
+64 bonds 128 tested 105920 {'single turns pinch': 256, 'incident pinch': 24088, 'repeated neighbor': 6480, 'disjoint double turns pinch': 23100, 'disjoint cross gluings excluded': 51975, 'inspect': 20, 'disconnected': 1}
+persistent negative sites [(0, '-4/15'), (2, '-1/15'), (6, '-1/15'), (18, '-1/15'), (27, '-4/15'), (28, '-1/15'), (30, '-1/15'), (36, '-1/15')]
+18 first openings from flat + pocket, total / minimum / maximum over cells
+Counter({('0', '-1/3', '7/10'): 12, ('2', '-11/30', '1'): 6})
+shape t, size h, min abs summed eigenvalue, min singular value of all local rows
+0.0719 0.049544125 0.04044908838067715 0.01896018264769657
+0.0719 5.84620675 0.06990813942629158 0.3136454907506502
+0.514 0.049544125 0.023859999999998993 0.01922130166812617
+0.514 5.84620675 0.02385999999999943 0.46156553209610734
+1.4 0.049544125 0.049054534397291585 0.01963047877648128
+1.4 5.84620675 0.2596129776834771 0.48380486859974925
+exact summed-zero t 0.134465 summed residual 5.009838150480653e-16 local residual 0.4617495238134156 best local residual 0.017712622117180506

@@ -1,0 +1,58 @@
+===== exact_pair.py =====
+dim,traces,overlap rank,symmetric route rank,trace(P1 P0)
+[49, 49, 7, 28, 28, 26201/2000]
+[126, -42, 0, 105, 63, 38451/500]
+[81, 9, 9, 81, 45, 58701/2000]
+mean sector transitions, keeping slots fixed, no forced sector conservation
+[3743/14000, 1191/3500, 5493/14000] [0.267357, 0.340286, 0.392357]
+[397/3000, 1831/3000, 193/750] [0.132333, 0.610333, 0.257333]
+[12817/54000, 1351/3375, 19567/54000] [0.237352, 0.400296, 0.362352]
+===== two_link.py =====
+bond overlap [[0.4999999999999999, 0.4999999999999999], [0.4999999999999999, 0.4999999999999999]] singular values [1.00000000e+00 7.85046229e-17]
+virtual vacuum overlap 0.0
+history overlap in common frame 0.9999999999999991
+endpoint recoupling in +/- bond basis [[0.5, 0.5, 0.5, -0.5], [0.5, 0.5, -0.5, 0.5], [0.5, -0.5, 0.5, 0.5], [-0.5, 0.5, 0.5, 0.5]]
+fusion sectors by number of nonmaximal pairs
+symmetry upper bound on rank 28 mean first switch at pi/2 0.27032887251200094
+sector 0 dim 49 rank of unchanged-slot projection 28 traces 49 7 mean retained fraction 0.26735714285714274
+bright singular spectrum (array([0.  , 0.04, 0.05, 0.1 , 1.  ]), array([21,  5,  1,  9, 13]))
+symmetry upper bound on rank 105 mean first switch at pi/2 0.6913175873220034
+sector 1 dim 126 rank of unchanged-slot projection 105 traces -42 0 mean retained fraction 0.6103333333333333
+symmetry upper bound on rank 81 mean first switch at pi/2 0.5164136563702187
+sector 2 dim 81 rank of unchanged-slot projection 81 traces 9 9 mean retained fraction 0.36235185185185176
+endpoint swaps map every sector exactly; neither is exchange-neutral
+same sector overlap rank by sector [np.int64(28), np.int64(105), np.int64(81)] minimum energy -1.4267866074600508e-15
+unitarity error 1.3322676295501878e-15 count commutator 1.778165364300455e-15
+coherent endpoint average rank by sector [np.int64(28), np.int64(63), np.int64(45)] minimum energy -1.4143530378868882e-15
+unitarity error 1.3322676295501878e-15 count commutator 7.919174968398236e-16
+same-sector average at pi/2 on four independent maximally mixed slots 0.5553970192251882
+bond-only switch probabilities at pi/2 0.9999999999999996 3.796827945246375e-32 0.5000000000000001
+gap/hop 0.0 uniform,relative,localized 1.0 1.0 1.0
+gap/hop 1.0 uniform,relative,localized 1.0 0.77281297 0.886406485
+gap/hop 2.0 uniform,relative,localized 1.0 0.316563836 0.658281918
+gap/hop 4.0 uniform,relative,localized 1.0 0.026263112 0.513131556
+exactly transported reference Hamiltonian has no state-dependent change in switch odds
+exclusion retained probability [0.86128691 0.85725017 0.8546186  0.85368863 0.8546186  0.85725017
+ 0.86128691] D range 0.14932760371480866 0.1581887574440834
+addressed record overlap, two independent sites, equal exclusion m=0 0.8536886266761152
+single addressed vacancy vs exclusion overlap 0.9239527188531428
+two-cell mark left/right overlap after 10 independent exports 0.2055866715814752
+location-aware reversible sorting, free-branch overlap 1.0000000000000018 fixed-slot vacuum vs one-mark overlap 0.9239527188531447
+local density ranks (both orientations) 1680 1440
+uniform endpoint lapse map rank 3
+clock columns for scalar links AB CD AD CB [[1, 1, 0, 0], [0, 0, 1, 1], [1, 0, 0, 1], [0, 1, 1, 0]]
+one common lapse maps to [1. 1. 1. 1.]
+===== route_symmetry.py =====
+joined -> 2 (0, 1, 9, 1, 1, 1) stabilizer 4 actions in spatial orientation [(0, 1, 2, 3), (2, 3, 0, 1)] exchange with even frame 0
+joined -> 2 (0, 2, 9, 0, 1, 1) stabilizer 4 actions in spatial orientation [(0, 1, 2, 3), (2, 3, 0, 1)] exchange with even frame 0
+joined -> 2 (0, 3, 9, 2, 1, 2) stabilizer 4 actions in spatial orientation [(0, 1, 2, 3), (2, 3, 0, 1)] exchange with even frame 0
+joined -> 2 (1, 0, 7, 3, 2, 0) stabilizer 4 actions in spatial orientation [(0, 1, 2, 3), (2, 3, 0, 1)] exchange with even frame 0
+joined -> 3 (1, 2, 7, 2, 1, 2) stabilizer 4 actions in spatial orientation [(0, 1, 2, 3), (1, 0, 3, 2), (2, 3, 0, 1), (3, 2, 1, 0)] exchange with even frame 0
+joined -> 3 (1, 3, 7, 1, 0, 1) stabilizer 4 actions in spatial orientation [(0, 1, 2, 3), (1, 0, 3, 2), (2, 3, 0, 1), (3, 2, 1, 0)] exchange with even frame 0
+joined -> 2 (2, 0, 8, 3, 2, 0) stabilizer 4 actions in spatial orientation [(0, 1, 2, 3), (2, 3, 0, 1)] exchange with even frame 0
+joined -> 3 (2, 2, 8, 2, 1, 1) stabilizer 4 actions in spatial orientation [(0, 1, 2, 3), (1, 0, 3, 2), (2, 3, 0, 1), (3, 2, 1, 0)] exchange with even frame 0
+joined -> 3 (2, 3, 8, 1, 0, 2) stabilizer 4 actions in spatial orientation [(0, 1, 2, 3), (1, 0, 3, 2), (2, 3, 0, 1), (3, 2, 1, 0)] exchange with even frame 0
+joined -> 2 (3, 0, 6, 3, 2, 0) stabilizer 4 actions in spatial orientation [(0, 1, 2, 3), (2, 3, 0, 1)] exchange with even frame 0
+joined -> 3 (3, 2, 6, 2, 1, 2) stabilizer 4 actions in spatial orientation [(0, 1, 2, 3), (1, 0, 3, 2), (2, 3, 0, 1), (3, 2, 1, 0)] exchange with even frame 0
+joined -> 3 (3, 3, 6, 1, 0, 1) stabilizer 4 actions in spatial orientation [(0, 1, 2, 3), (1, 0, 3, 2), (2, 3, 0, 1), (3, 2, 1, 0)] exchange with even frame 0
+20-cell representative move instances (side exchange, with even frames) Counter({(False, False): 148, (True, False): 65})

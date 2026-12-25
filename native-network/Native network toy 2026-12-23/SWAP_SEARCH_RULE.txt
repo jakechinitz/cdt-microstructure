@@ -1,0 +1,22 @@
+SWAP LENGTH BY SEARCH: rules written before the search (24 Dec 2026, about 06:30)
+No target value. 2, 3 or anything else is reported as found.
+From the paper:
+ R1 Every connection has two halves, one held by each cell (Q.11).
+ R2 The complete tetrahedron is the native gate: one gate may rearrange everything on one cell's four faces (H.8, H.9).
+    Taken here as both halves of its four connections, since a face record is shared by the two cells (C.8).
+ R3 Two cells that share a face cannot act at the same time. They would act on the same record.
+ R4 How many gates fit in a tick. C.8: a tick is one event per PAIR of cells; one mirror class renews every face. So one layer per tick.
+Mine, not in the paper: that swapping connections uses this same gate at this same rate.
+Alternatives also searched, to see how much the answer leans on each rule:
+ N1 a gate rearranges only the cell's own four halves; crossing a connection is a separate move taking a layer.
+ N2 as N1, but any number of own-cell rearrangements are free (this is last night's link count).
+Question: fewest layers that exchange the A halves of connections a1-b1 and a2-b2, where a1 and a2 share a neighbour c,
+with every other half back where it started.
+
+RESULTS (exact, all 108 local swaps, 128-cell network)
+Paper's gate (R1-R3): at least 3 layers, and a 3-layer schedule works for every one. So exactly 3.
+N1: 5. N2: 2. The answer depends on what counts as one move, not on the network.
+With R4 (one mirror class acts per tick): 3 layers = 3 ticks.
+This is a MINIMUM time for one swap. Nothing here sets the typical time, which can be longer.
+Conditional on: connections being rearranged by the same gate, at the same rate, as the label renewal. The paper does not say this.
+Not resolved: the size-based count gives about 0.4 bit per space loop per tick, not 1.

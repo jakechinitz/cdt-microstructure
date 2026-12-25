@@ -1,0 +1,13 @@
+raw out and orbit-normalized amplitudes [[   0 1200    0    0]
+ [   1    0    6    6]] [[ 0.         34.64101615  0.          0.        ]
+ [34.64101615  0.          4.89897949  3.46410162]]
+degree [1200   13   16   16   14   18   12   12   16    9   12    8    6   12
+    5    8    6    5   20    6]
+R 40 uniform in time difference model probability upper 0.0035608280336525064
+beta,degree diagonal 0 True join probability at 0.05 0.0006023152754063288 unitarity residual 5.64100669661749e-15
+beta,degree diagonal 0 False join probability at 0.05 0.6031728295583292 unitarity residual 7.658824144387602e-16
+beta,degree diagonal 0.26893 True join probability at 0.05 0.0007116633216398549 unitarity residual 6.058726832712008e-15
+beta,degree diagonal 0.26893 False join probability at 0.05 0.6028286459152575 unitarity residual 6.197916410673927e-16
+example reduced matrix ratio 1/5 fixed swap, h for preformed donor projected in two-component example 0.5630587891153108
+example reduced matrix ratio 1 fixed swap, h for preformed donor projected in two-component example 2.815293945576554
+example reduced matrix ratio 2 fixed swap, h for preformed donor projected in two-component example 5.630587891153108

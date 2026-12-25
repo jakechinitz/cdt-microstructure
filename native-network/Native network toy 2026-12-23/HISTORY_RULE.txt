@@ -1,0 +1,54 @@
+HISTORY TEST WITH TURNING: rule written before the runs (2026-12-24, 06:00)
+
+CORRECTION THAT FORCED THIS DESIGN. Last night "3 bits holds" came from a flat start. Counting states for the space-only toy shows
+scrambled space really wins below 4.55 bits per loop at 250 cells, 4.94 at 432, 6.05 at 2000, and the threshold grows with size without limit.
+So "3 holds" was flat space stuck in place, not flat space winning. A flat start alone proves nothing. Tests here start HALF flat, HALF scrambled.
+
+RULES OF THE HISTORY
+Step = 2 ticks. Each connection may take part in at most one swap per step, between cells sharing a neighbour. Any connection may turn.
+Weight: 3 bits per closed space loop, 1 bit per closed time loop. Because each step allows only local swaps, freedom per step per cell is bounded,
+so the runaway with size above should not occur. That is the reason to expect history to matter.
+Variant A: a turn between steps does not cost a time loop. Variant B: it does (loop counted corner by corner, a turned loop is worth 1/3).
+Estimate by hand, before running: scrambled freedom about 3.2 bits per connection per step in A, against 3.0 bits paid by flat space. Too close to call.
+In B turning costs, so flat should do better.
+
+TEST H1 (decides). Cells in half the box scrambled at every time (0.3 bits), other half flat. Then run at 3 and 1.
+ FLAT WINS if six-loop share rises to >= 0.90. SCRAMBLED WINS if it falls below 0.10. Otherwise UNDECIDED.
+TEST H2. Same with space bits 2, 4, 5 to find where the winner changes.
+TEST H3. Flat start at 3 and 1: holds >= 0.90? Secondary, since a flat start can be stuck.
+NOT TESTED: de Sitter or stuttering. The number of cells per slice is fixed here, so this toy cannot grow, shrink or stutter in volume.
+
+RESULTS (128 cells per slice, 12 slices, half flat and half scrambled start; six-loop share start -> end)
+          Variant A (turning free)            Variant B (turning costs a time loop)
+2 bits    0.32 -> 0.07  SCRAMBLED WINS        0.37 -> 0.29  undecided, falling
+3 bits    0.33 -> 0.36 (800 sweeps)           0.36 -> 0.49 (800 sweeps)
+          0.32 -> 0.32 (3200, new seed)       0.37 -> 0.50 (4000, new seed)
+          UNDECIDED, stalled                  UNDECIDED, rising but slowing
+4 bits    0.33 -> 0.36  undecided, stalled    0.40 -> 0.69  undecided, still rising
+H1 verdict at 3 and 1: UNDECIDED in both variants. H3 (flat start) was only run as an 8-sweep code check, so it has no result.
+One box size, one length in time, one or two seeds per setting. Stalled can mean balanced or merely stuck; this test cannot tell which.
+
+TURNING COST: worked out 24 Dec, about 06:30, before any further run
+1. Is turning a label refresh (free every tick)? NO. Paper Q.11a: "Persistent geometric orientation and refreshed capacity orientation have
+   separate operator roles." H.9a 2e: "The identifications belong to the geometric factor, which renewal does not replace."
+   Labels on faces refresh. How two cells are attached does not. Turning is attachment.
+2. Is turning free on the time loop because four cells still close? NO, if the weight is the one the paper states. The second commitment's
+   weight "sews to the Regge weight". If a connection is attached one way below a time boundary and turned above it, a point of the shared
+   face returns to itself only after three trips round. That face becomes a cone: three full turns, on a third of the face.
+   Regge count: (1/3 channel) x (2 full turns of excess) = 2/3 bit. A swap that also turns: 5/3 bit instead of 1.
+   These are exactly the values already coded as variant B (closed loop 3 units, turned loop 1 unit). So B is the reading. A is not.
+3. Still open: whether a connection may turn by itself at all. The paper's geometry changes by ball-for-ball replacements (2e), and a lone
+   turn is not one. If lone turns are not moves, turning only arrives with swaps. That gives scrambled space less freedom than B, not more.
+Second look at last night's B result at 3 and 1: 0.37 -> 0.50 then flat. 0.50 is exactly the half that started flat. It healed its own
+   edge and stopped. Nothing advanced. Call it a STANDOFF, not "rising".
+Hand count, before the runs below: flat earns 2 space loops per cell, so 2 x (bits per space loop) per cell per step.
+   Scramble's freedom per step under B: roughly 5 to 6 bits per cell. Expect: 2 loses, 3 at the edge, 4 and 5 win. 1 cannot win.
+Runs to do now: flat start at 3 and 1 in A and B (the H3 test never run); B at 5, half and half; B at 4, new seed.
+
+RESULTS of those runs (128 cells per slice, 12 steps)
+Flat start at 3 and 1 (test H3): HOLDS in both readings. Six-loop share 0.996 to 1.000 over 3000 sweeps. Secondary, since flat can be stuck.
+B at 4, new seed, half and half: 0.41 -> 0.74 at 800 sweeps, still rising. With the first seed (0.40 -> 0.69): smooth advances at 4. Pass mark 0.90 not reached.
+B at 5, half and half: 0.36 -> 0.50 at 800 sweeps, creeping up. SLOWER than at 4. The hand count said 5 would win comfortably. It did not show that.
+So the half and half test is not a clean measure of who wins: at higher weights everything moves less. The scrambled half is only two cells thick.
+Standing under reading B: 2 scrambled gains. 3 standoff at the half mark. 4 smooth advances. 5 unclear. One or two seeds each.
+This box size cannot decide 3. Needs larger boxes and several seeds per setting.

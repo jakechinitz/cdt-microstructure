@@ -1,0 +1,9 @@
+events per size Counter({(30, 1): 149, (20, 0): 18, (30, 2): 4, (10, 0): 1, (20, 2): 1, (30, 3): 1}) all sizes Counter({40: 5220, 30: 1137, 20: 19, 10: 1})
+h 0.2 beta 0.26893 t 1/20 P leave seed outward round 0.0039836836 0.0039836879 P30 lower 7.2644e-06 internal remainder upper 2.7763068494743475e-43 L norm upper 6.2380984282072
+h 0.2 beta 0.0 t 1/20 P leave seed outward round 0.0039815047 0.003981509 P30 lower 7.229e-06 internal remainder upper 1.8412247713357706e-42 L norm upper 6.2380984282072
+h 0.2 beta 0.26893 t 1/5 P leave seed outward round 0.0600824053 0.0601156884 P30 lower 0.0005285944 internal remainder upper 2.0485528768936062e-23 L norm upper 6.2380984282072
+h 0.2 beta 0.0 t 1/5 P leave seed outward round 0.0596130131 0.0596507601 P30 lower 0.0003772837 internal remainder upper 1.358584085560214e-22 L norm upper 6.2380984282072
+h 0.2 beta 0.26893 t 3/10 P leave seed outward round 0.1255075794 0.126142602 P30 lower 0.0 internal remainder upper 1.3257411211313584e-17 L norm upper 6.2380984282072
+h 0.2 beta 0.0 t 3/10 P leave seed outward round 0.123543397 0.1243315081 P30 lower 0.0 internal remainder upper 8.792210389379971e-17 L norm upper 6.2380984282072
+h 1.0 beta 0.26893 t 1/20 P leave seed outward round 0.0896043036 0.0896852676 P30 lower 0.0014976262 internal remainder upper 7.048164904641584e-30 L norm upper 13.5277492584687
+h 1.0 beta 0.0 t 1/20 P leave seed outward round 0.0902426368 0.0903196944 P30 lower 0.0016297306 internal remainder upper 1.6598283017153033e-30 L norm upper 13.5277492584687

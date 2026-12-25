@@ -1,0 +1,4 @@
+ambient mask orbits 5158
+classes, adjacent class pairs, marked partial states 4756 42514 8137218772716953521
+count by level [(0, 1), (1, 1), (2, 2), (3, 5), (4, 14), (5, 37), (6, 105), (7, 272), (8, 544), (9, 763), (10, 873), (11, 787), (12, 616), (13, 382), (14, 210), (15, 89), (16, 38), (17, 11), (18, 4), (19, 1), (20, 1)]
+direct extension-count histogram checks 54

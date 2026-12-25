@@ -1,0 +1,18 @@
+positive integer 4-determinants 1200 of 1200 min 6751526817024 max 22490204226960
+boundary side and top tetrahedra 36 240
+patch four-volume in units of V_site * height 21/80
+top three-volume in units of V_site 7/20
+open +/- apex displacements allowed individually in lattice units 702.3057770427541 452.6525636002961 785.1937718277518 424.06968526880235
+signed determinants min/max 0.00534704502777748 0.01781169473877231
+Regge action -2.2228089218820586e-13 max interior/exterior hinge turns 1.7630341631047486e-13 4.218847493575595e-15
+max interior edge equation, norm all interior 1.4586244490039809e-12 2.1551343816160236e-12 max boundary momentum 1.0097470878599686e-13
+all 4-simplex Gram min, worst condition number 4.338899256225017e-05 111336.68309035794
+4-volume, pre, post, cap, total 83.13843876330611 83.0603845394746 0.07805422383150926 166.27687752661222
+incoming 3-volume 83.13843876330611 new part 0.0
+outgoing 3-volume 83.13843876330614 new part 0.5388602512436496
+new cell volumes [0.04218768 0.05579878 0.055791   0.055791   0.0597675  0.04532492
+ 0.05104249 0.05104249 0.05105112 0.07106326] fraction of normal cell [0.0274017  0.03624237 0.03623732 0.03623732 0.03882013 0.0294394
+ 0.03315307 0.03315307 0.03315867 0.04615694]
+outgoing spatial hinges incl auxiliary 1796 max deficit, turns 4.0190073491430667e-14
+pocket internal face areas min/max, two banks, regular area 0.21762521157199988 0.8712383437505271 2.6419689627245813 2.6419689627245813 2.449489742783178
+time scaling, timelike tracked struts requires > 0.4055037400598158 all 240 cap boundary tetrahedra spacelike requires < 0.1734565444961338

@@ -1,0 +1,22 @@
+P3 rank 7 unpolarized weight 0.4375 twirled diagonal 0.4375
+fixed slots bright-only re-pair rank 28 over 49, mean squared overlap 3743/14000
+parent H overlap from one occupied end, samples [np.float64(0.5), np.float64(0.5), np.float64(0.5), np.float64(0.5), np.float64(0.5)]
+matching order [blank, AB, CD, AD, CB, old, new] [[0 1 1 1 1 0 0]
+ [1 0 0 0 0 1 0]
+ [1 0 0 0 0 1 0]
+ [1 0 0 0 0 0 1]
+ [1 0 0 0 0 0 1]
+ [0 1 1 0 0 0 0]
+ [0 0 0 1 1 0 0]]
+same result as fermionic right-end swap on vacuum 2.5410600282395265e-32 on full states difference norm 5.656854249492381
+gt 0.4 swap amplitude, probability, probability not complete 0.004087966330619031 1.6711468720274822e-05 0.28035448259247076
+gt 1.0 swap amplitude, probability, probability not complete 0.12704386432566397 0.016140143462797716 0.9037778979368982
+gt 2.0 swap amplitude, probability, probability not complete 0.8399331749634955 0.7054877384042579 0.28209562713397807
+record overlap 0 leading swap weight coefficient 0.006944444444444444
+record overlap 0.5 leading swap weight coefficient 0.017361111111111112
+record overlap 1 leading swap weight coefficient 0.027777777777777776
+g/Delta 0.1 half splitting signed -2.469104945988093e-05 ratio to leading 0.987641978395237
+g/Delta 0.05 half splitting signed -1.5576311819262903e-06 ratio to leading 0.9968839564328256
+g/Delta 0.02 half splitting signed -3.998000941418667e-08 ratio to leading 0.9995002353546667
+g/Delta 0.01 half splitting signed -2.4996876790152854e-09 ratio to leading 0.9998750716061141
+20 commuting preselected bonds, all-on probability at pi/2 1.0

@@ -1,0 +1,3 @@
+24 Dec 2026, about 11:40. Speed change only, made while the first two runs were going.
+web_fast.exe does a cheap test before an expensive one. Four test runs gave byte-for-byte the same data.csv, webs.txt and save.bin as the original code.
+Saved runs continue where they stopped. The rule and pass marks are unchanged. The launcher now uses all processor threads but one, still at low priority.

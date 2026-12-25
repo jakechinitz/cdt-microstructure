@@ -1,0 +1,10 @@
+     0 ring share 1.000 links changed per tick 0.000
+   200 ring share 0.139 links changed per tick 0.430
+   400 ring share 0.101 links changed per tick 0.489
+   600 ring share 0.091 links changed per tick 0.530
+   800 ring share 0.091 links changed per tick 0.556
+  1000 ring share 0.080 links changed per tick 0.581
+  1200 ring share 0.085 links changed per tick 0.579
+  1400 ring share 0.074 links changed per tick 0.598
+  1600 ring share 0.076 links changed per tick 0.602
+cells within r steps: 5 16 45 109 192 241 250 250 of 250 | accepted 0.0120

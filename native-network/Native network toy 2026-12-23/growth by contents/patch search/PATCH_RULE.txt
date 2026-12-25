@@ -1,0 +1,45 @@
+SEARCH FOR A PATCH: cells that join with little or no bend. Written 24 Dec 2026, about 12:45, before running.
+IDEA. The 10-cell pocket is a legal way to add cells to flat space. Legal swaps can then move connections at fixed cell number.
+ Question: can swaps spread the pocket's 10 cells out so that space is flat again, or flat except for a small rim?
+METHOD. Annealing (a search, not physics). Score to lower = sum over loops of (length - 6)^2 / 4. Flat = 0. One pocket = 24 + 6 x 4 = 48.
+ Moves: legal swaps only (whole faces, one arc, untorn, four different neighbours). Two versions: every cell keeps ten points throughout (strict),
+ and pinching allowed on the way but not at the end.
+OUTCOMES
+ PATCH FOUND: a legal web with 10 extra cells, score below 48, ten points in every cell, topology 3,3,3,3 by the separate recount.
+ FULL SPREAD: score 0 at 138 cells, meaning flat space can grow by 10 cells through legal steps alone.
+ NONE: nothing below 48 in the runs made. That is "not found", not "impossible".
+CONTROLS. (C1) Start from a crumpled 128-cell web: must be able to find flat (score 0). If it cannot, a miss at 138 means little.
+ (C2) Total loops minus 2 per cell must equal the sum over loops of (1 - length/6) in every result.
+CAUTION. In a small box a full spread can use the box's edges (different periods). Any find must be repeated in a larger box (1024 cells).
+FIRST METHOD FAILED, and for a reason I should have seen: legal two-connection swaps can be undone, and flat space has none. So swaps can never arrive at flat
+ space, at any cell count. Annealing always fell back to the pocket (score 48), also from a crumpled start, in boxes of 64 and 138 cells.
+SECOND METHOD, written before running: cut a hole of K cells out of flat space (1024-cell box) and try EVERY refill with K + 2, K + 4 ... cells whose
+ total score is at most C. Raise C step by step. Score per loop (length - 6)^2 / 4: four or eight = 1, ten = 4. Loops of two are not allowed.
+ The search is complete for the given hole, count and C. So "none" is a real answer for that hole and C.
+ Finds are pasted into the box and recounted: untorn, 3,3,3,3, four different neighbours, ten points in every cell.
+ Control: cutting one connection and adding 10 cells must find the pocket at score 48 and nothing cheaper.
+
+RESULTS, 24 Dec about 13:15
+Control passed: one connection cut, 10 cells added, score <= 48: the pocket and nothing else. (10 others are cheaper or equal but pinch cells and open false tunnels.)
+Holes of 1 to 24 cells, round and ring centred, adding 2, 4, 6 or 10 cells: NO refill at all, legal or not, up to these scores (complete searches):
+   1 and 2 cell holes: 14 (2 added only). 3-cell hole: 40 to 44 for 2, 4, 6 added. 6-cell: 28 to 44. 8-cell: 20 to 32. 10 to 12: 16 to 24. 14 to 16: 12 to 20. 18 to 24: 12 to 16.
+   Higher scores ran out of time (8 s each). Exact list in scan_r.txt, scan_c.txt.
+Strips (part of a layer, periodic along its length with period 2, holes of 8 to 16 cells, adding 4 or 8): none up to score 16, some up to 28. st1.txt, st2.txt.
+   The 3 x 2 strips were not reached. One of the strip holes (211) with 8 added has no complete search at 16.
+Refills kept these rules throughout: four different neighbours, no loop of two. Tears and pinches were allowed in the search and tested at the end.
+
+WHY THERE IS NO CHEAP PATCH
+Carrying a cell's orientation round a bent edge turns it by a third of a turn (loop lengths 4, 8, 10) about that edge. At a point of space the turns
+of all edges meeting there must cancel. Edges at a point run in different directions, so one or two turns cannot cancel. At least three are needed.
+Exception: edges with 12, 18, ... cells turn by nothing, but open the point up so that two others can cancel. Those are severe bends (score 9 or more).
+CHECK on 13 webs, 1,382 points: number of bent edges at a point is 0, or 3 and more. Never 1. Two occurs 32 times, every time with a loop of 12 or more present.
+So bent edges form a net with at least three at every point it touches. A thin rim, a single bent line round a patch, cannot exist.
+This is an argument plus a check, not a written-out proof.
+
+READING
+Perfect flat space is rigid: no swap (earlier), no cheap local way to take in cells (this search). The cheapest known is the pocket, score 48, 4 loops above flat.
+NOT EXCLUDED: larger patches with a thick rim (score above the limits), other hole shapes, longer strip periods.
+CONSEQUENCE. If empty space is the perfect diamond network, smooth local growth has no known cheap step.
+ALTERNATIVE, not tested: empty space is flat ON AVERAGE, a superposition or irregular web whose bends cancel. Then a joining step need not start from or
+end in a perfect crystal. C.8 already scatters events at random and calls the four-port network a coarse structure. H.9a lists the choice of diamond
+as needing dynamical selection. A perfect crystal also has preferred directions.

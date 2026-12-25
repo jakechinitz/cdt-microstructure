@@ -1,0 +1,7 @@
+c994351758bc births 6 seams [([0, 9, 15, 29], 12, 0), ([0, 14, 24, 29], 12, 0), ([9, 14, 15, 24], 12, 0)] within Counter() across Counter()
+e909b8a1a65c births 36 seams [([0, 9, 15, 24], 12, 4), ([0, 14, 16, 29], 12, 4)] within Counter({'both': 12}) across Counter({'both': 14, 'shared port': 2})
+9ee2d3c3cbba births 36 seams [([0, 9, 15, 24], 12, 6), ([1, 14, 19, 29], 12, 6)] within Counter({'both': 30}) across Counter({'both': 34, 'shared port': 2})
+bf69a978d184 births 36 seams [([0, 9, 15, 24], 12, 5), ([1, 14, 18, 29], 12, 5)] within Counter({'both': 20}) across Counter({'both': 25})
+e95fcadd88bf births 6 seams [([0, 9, 15, 24], 12, 6), ([4, 14, 19, 29], 12, 6)] within Counter({'both': 30}) across Counter({'both': 30, 'shared port': 6})
+all 30 cells (adjacent cells, allowed swaps) Counter({(12, 3): 44, (12, 4): 37, (12, 2): 33, (12, 5): 18, (12, 1): 17, (12, 6): 8, (12, 0): 3})
+between seam pairs direct children (representatives, no symmetry weighting) Counter({'both': 103, 'shared port': 10})

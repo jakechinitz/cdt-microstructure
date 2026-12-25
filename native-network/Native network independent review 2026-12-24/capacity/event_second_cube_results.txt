@@ -1,0 +1,6 @@
+c994351758bc 0 clash [] all compatible incl empty 1 pass incl empty 1 largest pass 0 first fail []
+e909b8a1a65c 8 clash [(2, 3), (4, 5)] all compatible incl empty 144 pass incl empty 144 largest pass 6 first fail []
+9ee2d3c3cbba 12 clash [(4, 5), (7, 8)] all compatible incl empty 2304 pass incl empty 2304 largest pass 10 first fail []
+bf69a978d184 10 clash [] all compatible incl empty 1024 pass incl empty 1024 largest pass 10 first fail []
+e95fcadd88bf 12 clash [(0, 1), (2, 3), (4, 5), (6, 7), (8, 9), (10, 11)] all compatible incl empty 729 pass incl empty 729 largest pass 6 first fail []
+all 154 by #moves,#clashes,any failure Counter({(3, 0, False): 44, (4, 0, False): 35, (2, 0, False): 33, (1, 0, False): 17, (5, 0, False): 16, (6, 0, False): 4, (0, 0, False): 1, (8, 2, False): 1, (12, 2, False): 1, (10, 0, False): 1, (12, 6, False): 1})

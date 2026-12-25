@@ -1,0 +1,21 @@
+CURVATURE TEST: rule written before the runs (2026-12-23, evening)
+Source: paper H.9a 2f: the flat inversion rule "fixes the incidence graph; curved states require metric or holonomy data".
+Metric data is out (cells have no size). So: holonomy. A neighbour is the mirror copy turned by one of the 12 rotations of the cell.
+Loops are the paper's six-ring word carried through the turned bonds. Full turn = six cells. Weight = one bit per closed loop. Nothing else.
+My extension, not in the paper: the discrete turning itself, and carrying the six-ring word through it.
+Commitment used: ports are "distinct interfaces to distinct neighbors" (B.4.3), so no double connections. Variant without it is run as a check.
+Already known before writing this: every single change to flat space loses loops.
+
+C1. Space only, 250 cells, local swaps + turns, from flat, at 1, 2, 3 bits per loop.
+    HOLDS if six-loops keep >= 0.90 of corners at the end. CURLS if loops per cell ends above 2.10. MELTS if it ends below 1.80 with six-loop share < 0.9.
+C2. Search for anything better than flat: scramble at 0.3 bits, then raise to 3 and 6 bits. Report best loops per cell found. Flat = 2.000.
+C3. Which loop lengths appear at all (4, 8, 10?).
+No prediction is favoured: curling up would be bad news, holding would be good news, and I report whichever happens.
+
+RESULTS (same evening)
+C1 space only, 250 cells, from flat, turning allowed: 1 bit MELTS (0.05 loops/cell by sweep 375). 2 bits MELTS. 3 bits HOLDS (six-loop share 0.976 at 3000; 0.988-1.000 over 16000 sweeps; 0.986-1.000 at 432 cells over 5000).
+   Without turning (old toy): 2 bits held, 1 bit melted. No curl-up at any setting: loops/cell never rose above 2.
+C2 16 cells: best found 2.125 loops/cell (2.25 if double connections allowed). So small curled networks beat flat slightly. Search not exhaustive.
+   54 cells scrambled then cooled: stays disordered at 3 bits (0.5 loops/cell), partly orders at 6 (1.2-1.9). Same hysteresis as before.
+C3 loop lengths seen: 4, 6, 8, 10, 12+. Four-loops are the positive-curvature ones (a third of a turn missing).
+Entropy count that matches: a connection free to turn has 3 settings = 1.58 bits, two connections per cell = 3.2 bits per cell. Flat pays 2 loops per cell.

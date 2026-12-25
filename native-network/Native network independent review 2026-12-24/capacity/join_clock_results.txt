@@ -1,0 +1,36 @@
+events per size Counter({(30, 1): 149, (20, 0): 18, (30, 2): 4, (10, 0): 1, (20, 2): 1, (30, 3): 1}) all sizes Counter({40: 5220, 30: 1137, 20: 19, 10: 1})
+free all 1 26893 rows,rank,seed forced,entry pivot 174 174 False True projection (np.float64(0.00462960562), array([0.00462961, 0.43290906, 0.51057457, 0.05188677]), np.float64(5.971371807480964e-14))
+free all 5 26893 rows,rank,seed forced,entry pivot 174 174 False True projection (np.float64(0.00025920568), array([2.592100e-04, 3.607080e-03, 7.368131e-02, 9.224524e-01]), np.float64(3.6760269580201044e-13))
+free all -1 26893 rows,rank,seed forced,entry pivot 174 174 False True projection (np.float64(0.00102040569), array([0.00102041, 0.00187827, 0.41838365, 0.57871767]), np.float64(2.970741845892354e-13))
+free all 1 0 rows,rank,seed forced,entry pivot 174 174 False True projection (np.float64(0.01643040728), array([0.01643041, 0.37221901, 0.54376213, 0.06758846]), np.float64(3.529060067702074e-14))
+free all 5 0 rows,rank,seed forced,entry pivot 174 174 False True projection (np.float64(0.00051632237), array([5.1632000e-04, 5.6482000e-03, 8.8257910e-02, 9.0557756e-01]), np.float64(2.6301039556762845e-13))
+free event 1 26893 rows,rank,seed forced,entry pivot 336 329 False True projection (np.float64(0.00017054693), array([1.7055000e-04, 6.5002900e-02, 4.0224604e-01, 5.3258052e-01]), np.float64(5.511821199737741e-14))
+free event 5 26893 rows,rank,seed forced,entry pivot 336 329 False True projection (np.float64(0.00020745832), array([2.0746000e-04, 2.8508900e-03, 6.1005570e-02, 9.3593608e-01]), np.float64(8.979319767484474e-13))
+free event -1 26893 rows,rank,seed forced,entry pivot 336 329 False True projection (np.float64(0.00059992486), array([5.9992000e-04, 1.1490500e-03, 2.6882819e-01, 7.2942284e-01]), np.float64(2.5631648038354694e-12))
+free event 1 0 rows,rank,seed forced,entry pivot 336 329 False True projection (np.float64(0.00562580732), array([0.00562581, 0.20184606, 0.3628332 , 0.42969493]), np.float64(1.15987161314312e-13))
+free event 5 0 rows,rank,seed forced,entry pivot 336 329 False True projection (np.float64(0.00044698292), array([4.4698000e-04, 4.8361300e-03, 7.8306330e-02, 9.1641056e-01]), np.float64(5.958758902392481e-13))
+free core 1 26893 rows,rank,seed forced,entry pivot 336 329 False True projection (np.float64(6.300928e-05), array([6.3010000e-05, 7.5274100e-03, 7.8161910e-02, 9.1424767e-01]), np.float64(2.1926297848838955e-14))
+free core 5 26893 rows,rank,seed forced,entry pivot 336 329 False True projection (np.float64(0.00019962143), array([1.9962000e-04, 2.6963700e-03, 5.6763720e-02, 9.4034029e-01]), np.float64(2.9886995560599844e-13))
+free core -1 26893 rows,rank,seed forced,entry pivot 336 329 False True projection (np.float64(0.00058428141), array([5.8428000e-04, 1.1208100e-03, 2.8210445e-01, 7.1619046e-01]), np.float64(1.671151389465379e-12))
+free core 1 0 rows,rank,seed forced,entry pivot 336 329 False True projection (np.float64(0.00448614134), array([0.00448614, 0.2805973 , 0.18488431, 0.53003225]), np.float64(3.2693974435285983e-14))
+free core 5 0 rows,rank,seed forced,entry pivot 336 329 False True projection (np.float64(0.00043179475), array([4.3179000e-04, 4.5892100e-03, 7.3808300e-02, 9.2117069e-01]), np.float64(2.763245928085074e-13))
+free seam 1 26893 rows,rank,seed forced,entry pivot 336 329 False True projection (np.float64(5.431014e-05), array([5.4310000e-05, 6.9259100e-03, 1.0300737e-01, 8.9001241e-01]), np.float64(1.678109797368229e-14))
+free seam 5 26893 rows,rank,seed forced,entry pivot 336 329 False True projection (np.float64(0.00019179519), array([1.9180000e-04, 2.6155000e-03, 4.8769840e-02, 9.4842287e-01]), np.float64(3.8478233320510614e-13))
+free seam -1 26893 rows,rank,seed forced,entry pivot 336 329 False True projection (np.float64(0.00065111147), array([0.00065111, 0.00128375, 0.44613708, 0.55192806]), np.float64(1.4046836857031294e-12))
+free seam 1 0 rows,rank,seed forced,entry pivot 336 329 False True projection (np.float64(0.002823193), array([0.00282319, 0.17159441, 0.31189596, 0.51368644]), np.float64(3.6276499925368726e-14))
+free seam 5 0 rows,rank,seed forced,entry pivot 336 329 False True projection (np.float64(0.00042258854), array([4.2259000e-04, 4.5366600e-03, 6.5091630e-02, 9.2994912e-01]), np.float64(3.5275746608624574e-13))
+free event+seam 1 26893 rows,rank,seed forced,entry pivot 498 482 False True projection (np.float64(4.290746e-05), array([4.2910000e-05, 3.8173900e-03, 6.4217470e-02, 9.3192224e-01]), np.float64(2.7797414570503488e-14))
+free event+seam 5 26893 rows,rank,seed forced,entry pivot 498 482 False True projection (np.float64(0.00018761414), array([1.8761000e-04, 2.5192300e-03, 4.5839400e-02, 9.5145376e-01]), np.float64(4.3801360206054833e-13))
+free event+seam -1 26893 rows,rank,seed forced,entry pivot 498 482 False True projection (np.float64(0.00051673505), array([5.1674000e-04, 9.4165000e-04, 1.8232866e-01, 8.1621295e-01]), np.float64(2.4555687846169144e-12))
+free event+seam 1 0 rows,rank,seed forced,entry pivot 498 482 False True projection (np.float64(0.00189256021), array([0.00189256, 0.17270434, 0.18230649, 0.64309662]), np.float64(6.430099875396749e-14))
+free event+seam 5 0 rows,rank,seed forced,entry pivot 498 482 False True projection (np.float64(0.00041300507), array([4.1301000e-04, 4.3573200e-03, 6.2242860e-02, 9.3298682e-01]), np.float64(3.059550329711001e-13))
+closed uniform 20 1 26893 rank,seed forced 20 True
+closed uniform 20 5 26893 rank,seed forced 20 True
+closed uniform 20 -1 26893 rank,seed forced 20 True
+closed uniform 20 1 0 rank,seed forced 19 False
+closed uniform 20 5 0 rank,seed forced 19 False
+closed uniform 30 1 26893 rank,seed forced 174 True
+closed uniform 30 5 26893 rank,seed forced 174 True
+closed uniform 30 -1 26893 rank,seed forced 174 True
+closed uniform 30 1 0 rank,seed forced 173 False
+closed uniform 30 5 0 rank,seed forced 173 False

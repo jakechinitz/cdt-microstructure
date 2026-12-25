@@ -1,0 +1,60 @@
+height, projection 0.3428683289882303 [ 0.          0.28815787 -0.53040138] radial lengths [0.85552281 0.82342341 1.19502859]
+min Gram eigenvalue 0.02433016759301666 interior deficits, turns and counts Counter({0.3041433: 120, -0.4689272: 60, -0.5314402: 40, -0.4389396: 40, 0.6499093: 30})
+max radial gradient by type 3.885780586188048e-16 3.191891195797325e-16 2.7755575615628914e-17
+bare cap boundary momenta on original 30 edges Counter({0.12959319: 30})
+cap action (area times turns), old seam convention bits 8.03815242700908 2.326929458171814
+finite difference step, largest derivative mismatch, Hessian asymmetry 1e-05 5.329070795756508e-10 1.2205514376972815e-09
+finite difference step, largest derivative mismatch, Hessian asymmetry 3e-06 5.921186272776305e-10 1.249000902703301e-10
+Hessian negative, positive, smallest absolute, operator drift 20 30 0.08060009737275152 1.7891648102767092e-08
+bare log scale momentum by vertex type [0.46229242 0.46229242] [0.0776559 0.0776559] [0.52773385 0.52773385]
+eps, old/new mixed singular values, new rows reached, uniform seam response norm 1e-05 [0.27537726 0.27537726 0.26080426 0.25797551 0.25797551 0.21507357] 14 0.6388373607230857
+input-output dimensions (6, 14) rank 6 last singular value 0.215073565377148 linear post relations 8 kernel error 3.7407647821578376e-17 post bracket 1.3646075014262935e-16
+input-output dimensions (7, 14) rank 7 last singular value 0.12139192606756959 linear post relations 7 kernel error 3.6550421789322065e-17 post bracket 1.7520770151121518e-16
+input-output dimensions (7, 43) rank 7 last singular value 0.4050673177845248 linear post relations 36 kernel error 1.7566482955673072e-16 post bracket 4.1879617181804643e-16
+reconstruct six max error 8.465450562766819e-16 post residual if perturbed 1.9598793603249154
+eps, old/new mixed singular values, new rows reached, uniform seam response norm 3e-06 [0.27537726 0.27537726 0.26080426 0.25797551 0.25797551 0.21507357] 14 0.6388373604174702
+input-output dimensions (6, 14) rank 6 last singular value 0.21507356537872396 linear post relations 8 kernel error 6.303989583502145e-17 post bracket 1.2237231235766445e-16
+input-output dimensions (7, 14) rank 7 last singular value 0.1213919261885657 linear post relations 7 kernel error 6.053927581759194e-17 post bracket 1.6474245010931689e-16
+input-output dimensions (7, 43) rank 7 last singular value 0.4050673182075161 linear post relations 36 kernel error 1.2691030291683111e-16 post bracket 7.270328009435194e-16
+reconstruct six max error 6.106226635438361e-16 post residual if perturbed 1.9598793602638882
+eight-dimensional projector drift 6.02634144828458e-10
+height, projection 0.6612808393322995 [0.         0.92350534 0.021698  ] radial lengths [1.24121926 0.67023431 0.82386707]
+min Gram eigenvalue 0.08486567904302192 interior deficits, turns and counts Counter({0.0016124: 120, 0.0319057: 60, -0.0499752: 40, -0.0106724: 40, -0.0111664: 30})
+max radial gradient by type 1.0972125985553305e-16 1.1492543028346347e-16 6.42715047849407e-16
+bare cap boundary momenta on original 30 edges Counter({0.1356139: 30})
+cap action (area times turns), old seam convention bits 9.546665289616367 2.9550230140666067
+finite difference step, largest derivative mismatch, Hessian asymmetry 1e-05 1.776357693751562e-10 1.3060366677031254e-10
+finite difference step, largest derivative mismatch, Hessian asymmetry 3e-06 2.960601159484229e-10 3.381807334168485e-11
+Hessian negative, positive, smallest absolute, operator drift 29 21 0.0006931202452172741 9.227220581975926e-10
+bare log scale momentum by vertex type [0.72037523 0.72037523] [-0.05909928 -0.05909928] [0.58678116 0.58678116]
+eps, old/new mixed singular values, new rows reached, uniform seam response norm 1e-05 [0.20958128 0.20958128 0.17866338 0.1620147  0.14517239 0.14517239] 14 0.3968533396229972
+input-output dimensions (6, 14) rank 6 last singular value 0.14517238518109452 linear post relations 8 kernel error 3.0956530920319544e-17 post bracket 1.2314986351712717e-16
+input-output dimensions (7, 14) rank 7 last singular value 0.011263023512376487 linear post relations 7 kernel error 2.4439271462051603e-17 post bracket 7.447324156950298e-17
+input-output dimensions (7, 43) rank 7 last singular value 0.4376754834738236 linear post relations 36 kernel error 4.557242481305335e-16 post bracket 3.852112318069903e-15
+reconstruct six max error 1.6653345369377348e-15 post residual if perturbed 2.087226855372742
+eps, old/new mixed singular values, new rows reached, uniform seam response norm 3e-06 [0.20958128 0.20958128 0.17866338 0.1620147  0.14517239 0.14517239] 14 0.3968533396824889
+input-output dimensions (6, 14) rank 6 last singular value 0.14517238516310804 linear post relations 8 kernel error 3.801840235662362e-17 post bracket 1.0765010877267353e-16
+input-output dimensions (7, 14) rank 7 last singular value 0.011263023485904066 linear post relations 7 kernel error 2.430736345531924e-17 post bracket 7.819709829583565e-17
+input-output dimensions (7, 43) rank 7 last singular value 0.43767548518122307 linear post relations 36 kernel error 4.3701705884483265e-16 post bracket 4.720662780998207e-15
+reconstruct six max error 8.881784197001252e-16 post residual if perturbed 2.0872268550736046
+eight-dimensional projector drift 6.131923905755759e-10
+height, projection 0.26977142206503835 [0.         0.85105233 0.69833147] radial lengths [1.23884363 0.74942482 0.39146435]
+min Gram eigenvalue 0.023614502463330023 interior deficits, turns and counts Counter({0.0233769: 120, -0.2267344: 60, 0.1833298: 40, 0.2088913: 40, 0.1313486: 30})
+max radial gradient by type 1.0408340855860843e-16 2.949029909160572e-17 4.718447854656915e-16
+bare cap boundary momenta on original 30 edges Counter({0.09325054: 30})
+cap action (area times turns), old seam convention bits 9.615680306093154 2.98375852450443
+finite difference step, largest derivative mismatch, Hessian asymmetry 1e-05 3.4638953649857025e-09 1.812144179158537e-08
+finite difference step, largest derivative mismatch, Hessian asymmetry 3e-06 5.92118916976451e-10 1.5467951364200871e-09
+Hessian negative, positive, smallest absolute, operator drift 44 6 0.03322638927118633 2.1339444576061998e-07
+bare log scale momentum by vertex type [0.63286745 0.63286745] [0.5404424 0.5404424] [-0.42348363 -0.42348363]
+eps, old/new mixed singular values, new rows reached, uniform seam response norm 1e-05 [0.13419963 0.13419963 0.1320384  0.12986802 0.12763124 0.12763124] 14 0.3234266989073046
+input-output dimensions (6, 14) rank 6 last singular value 0.127631240254007 linear post relations 8 kernel error 3.380824084909918e-17 post bracket 1.0394261727718802e-16
+input-output dimensions (7, 14) rank 7 last singular value 0.024188312513250945 linear post relations 7 kernel error 3.177772729956687e-17 post bracket 1.6631852284819707e-16
+input-output dimensions (7, 43) rank 7 last singular value 0.31589391806783906 linear post relations 36 kernel error 4.3624444481667696e-16 post bracket 1.7972984693655974e-15
+reconstruct six max error 1.9984014443252818e-15 post residual if perturbed 1.9904250390357294
+eps, old/new mixed singular values, new rows reached, uniform seam response norm 3e-06 [0.13419963 0.13419963 0.1320384  0.12986802 0.12763124 0.12763124] 14 0.3234266994936711
+input-output dimensions (6, 14) rank 6 last singular value 0.12763124057992423 linear post relations 8 kernel error 1.3827471118409648e-16 post bracket 1.0955011692280838e-16
+input-output dimensions (7, 14) rank 7 last singular value 0.0241883125337117 linear post relations 7 kernel error 1.3333721853922077e-16 post bracket 1.6079426595560472e-16
+input-output dimensions (7, 43) rank 7 last singular value 0.315893904485963 linear post relations 36 kernel error 2.953417304354804e-16 post bracket 1.3042141183040244e-15
+reconstruct six max error 1.2212453270876722e-15 post residual if perturbed 1.9904250379986559
+eight-dimensional projector drift 1.3364165780004117e-09

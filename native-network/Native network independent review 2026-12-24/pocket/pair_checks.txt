@@ -1,0 +1,18 @@
+k 1 events per history 404 bulk loop excess summed 16
+diagonal 1,4,12, ratio 1/4
+diagonal 1,4,16, ratio 1/4
+diagonal 1,4,20, ratio 1/4
+k 2 events per history 808 bulk loop excess summed 32
+diagonal 1,4,12, ratio 3/16
+diagonal 1,4,16, ratio 1/4
+diagonal 1,4,20, ratio 5/16
+k 3 events per history 1212 bulk loop excess summed 48
+diagonal 1,4,12, ratio 9/64
+diagonal 1,4,16, ratio 1/4
+diagonal 1,4,20, ratio 25/64
+k 10 events per history 4040 bulk loop excess summed 160
+diagonal 1,4,12, ratio 19683/1048576
+diagonal 1,4,16, ratio 1/4
+diagonal 1,4,20, ratio 1953125/1048576
+Extra cap pair in the uniform one-angle toy: bits 6.145906133333334 ratio 70.81122322799324
+Uniform normalized coupling bound for positive semidefinite tridiagonal transfer 0.7071067811865475

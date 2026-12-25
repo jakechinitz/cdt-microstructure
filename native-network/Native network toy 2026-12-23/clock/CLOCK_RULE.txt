@@ -1,0 +1,27 @@
+RANDOM OR PATTERNED: written before running (24 Dec, about 09:05)
+C.8 needs: (a) one event per two cells per tick, (b) events scattered at random (Poisson), (c) a clock = the longest chain of events, one step per tick.
+Check 1. Rigid pattern (one kind hosts, or the kinds take turns). Does the longest chain fix the cell size, as C.8 needs?
+Check 2. Random events, each renewing one cell and its four bonds. Rate per cell so that a bond is renewed once per tick on average.
+Check 3. Use only the web itself, no sizes: an event comes after another if they share a bond (same host or neighbouring hosts). Every cell fires at
+random with the same rate. Measure how fast the longest chain grows. Calling one step one tick then gives events per cell per tick with nothing
+put in. C.8 uses 0.5. No expected value. Report whatever comes out.
+
+RESULTS
+1. Rigid pattern: a host kind that fires every tick gives one chain step per tick whatever the cell size is, so the longest chain cannot fix the size.
+   If the kinds take turns, the nearest next event is 1.073 L* away after one tick, out of light's reach. Either way C.8's calibration is lost.
+   The review reaches the same point another way: independent random counts produce the rigid pattern with probability 3.5e-46 at 128 cells.
+2. Random events: each renews one whole cell and its four bonds. N cells have 2N bonds. Once per tick ON AVERAGE gives 4 x events = 2N, so N/2.
+   No choice of host kind, no coordination, no matching of residuals. Price: in any one tick 37 percent of bonds are skipped, and a given cell hosts
+   every other tick on average. O.7 and P.8 state complete replacement at every tick, which random events cannot do at any rate.
+3. Web-only clock, 524288 cells: 9.22 chain steps per cell firing, so 0.108 events per cell per tick, against 0.5 in C.8. G ratio would be 0.36.
+   This order lets influence pass between neighbours however short the delay, so it is not a light-cone order. C.8 already says the web is not the
+   event order. Consequence: 0.9975 rests on random events in a smooth spacetime and is not derived from the web alone.
+The C.8 wording I suggested at 08:55 put all events of a tick on one kind. WITHDRAWN: that pattern contradicts the random events C.8 needs.
+
+AFTER THE REVIEW'S BOND-SOURCE NOTE (24 Dec, about 09:25)
+Point 2 above ("once per tick on average") WITHDRAWN as a repair. H.4 of the paper: any memory kept from one pass to the next lowers the entropy per
+pass and raises the recurrence mass by e^(memory). Random renewal at mean one per interval keeps 2.075 nats, a factor of 8 if H.4 is applied directly.
+What can survive: count passes, not intervals. C.8 already defines a clock as a chain of renewals, so every step of that chain is a full renewal.
+New weak point: resetting a correct bond a second time changes nothing. So the state gives no reason for "each bond exactly once". One event per cell,
+each fully renewing its own cell, with every bond touched twice, meets H.8 and P.8 for every cell, treats both kinds alike and leaves no residual to
+assign. It gives N events and G0/G* = 1.583. The half count rests on one sentence of C.8: "a tick renews every label once".

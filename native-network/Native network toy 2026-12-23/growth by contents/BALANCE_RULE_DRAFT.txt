@@ -1,0 +1,49 @@
+BALANCE RULE FOR THE CELL NETWORK: DRAFT 1. 24 Dec 2026, about 12:50. No simulation of the full rule exists yet.
+
+THE RULE IN WORDS
+1. A state gives every allowed web a complex amplitude (paper: G.1, H.11). No web gets a reward.
+2. A state counts only if it balances at every cell:
+      contents + ripples  =  growth^2 / 39.6  +  0.269 x bend        (Planck masses per cell; growth in new cells per cell per tick)
+   As an operator:  C_c = m_c  +  (shape changes, positive)  -  (size changes)  -  0.269 b_c,   and C_c psi = 0 for every cell c.
+3. Size changes: a hop that adds or removes s cells, strength 9.91 N / s^2 in total for N cells. 9.91 = 39.6/4 follows from the paper's sizes.
+4. Shape changes: legal swaps at fixed cell number. Sign opposite to size changes (DeWitt metric, N.13). STRENGTH NOT FIXED BY THE PAPER.
+5. No outside clock. Time is read off the contents: their own renewals count the ticks. The paper's stock already obeys such a clock (section 20, O.3).
+
+WHERE EACH PART COMES FROM
+ bend term: second commitment, Q.11. contents term: H.6. size term and its sign: Einstein constraint with C.8 sizes, sign as in N.13.
+ "only balanced states count": H.10, N.13. Doing this cell by cell: OPEN in the paper (N.12, N.15, "many-clock refoliation").
+ Hop strength for a pocket set equal to the size term: MY CHOICE. Counting all placements of k pockets as one state: follows Q.11a's normalized
+ count shift, also a choice here.
+
+CHECKS RUN (bal/: local.py, uniform.py, froth.py)
+A. UNIFORM SPACE, contents as the clock. Contents 0: growth 0.0000 to 0.0001, although hops of order one per cell per tick are allowed.
+   Contents 0.0005 to 0.3 Planck mass per cell, hop of 2 cells: growth within 0.7 percent of the network formula, and within 1 percent of Einstein.
+   The size coefficient was put in, so the agreement tests the machinery and the clock. It is not independent evidence for the rate.
+   Hop of 10 cells: agrees below about 0.02, then falls short (0.2: 2.00 against 2.82). A discrete hop caps growth. Formula:
+   growth^2 = 39.6 m (1 - m/m_c), m_c = 39.6/s^2 = 0.396 for s = 10, 9.9 for s = 2. Far beyond any observed density.
+B. EMPTY SPACE WITH POCKETS (size and pockets only). Same numbers, one relative sign different.
+   Reward reading: pockets run to the end of the ladder (396 of 400 allowed). Balance reading: average 1.1 pockets at 128 cells, 24 at 524,288 cells;
+   share of space in pockets 7.8, 2.5, 0.69, 0.18, 0.046 percent. The froth is gone and the share falls with size.
+   In this truncated family no state balances exactly with zero contents: least 2.1 Planck masses at 128 cells, 39 at 524,288 (per cell it falls).
+   Shape changes carry the opposite sign and are missing here. They have to supply it.
+C. CELL BY CELL, real webs. One pocket: +6.4 loops on 10 cells, -2.4 on 20 cells, total +4. Flat: exactly zero in every cell.
+   Crumpled 138-cell web: every cell negative, total -86.
+D. A WHOLE EXTRA LAYER is flat: 4x4x4 (128 cells) to 4x4x5 (160 cells), all loops six, tunnels 3,3,3,3, checked by the recount code.
+
+CORRECTIONS THIS FORCES
+1. TEST 2 IN CONTENTS_TEST_RULE.txt CANNOT PASS. It asked for 4 loops at the committed cell "and none elsewhere". A pocket always has negative bend at its
+   seam (check C). WITHDRAWN before being run. Also, a closed box of this topology holding positive contents cannot sit still (Schoen-Yau, Gromov-Lawson).
+   New Test 2: contents placed on the pocket's cells; the seam must show growth. Total over the box, not one cell, is compared.
+2. "All growth traces back to contents" is too strong. Negative bend, or ripples (the paper's own Kasner case), also balance growth in empty space.
+   Right statement: empty FLAT space without ripples does not grow.
+3. "If the balance holds, crumpled space is not available" is not shown. It balances if it grows at about 2.3 per cell per tick. Excluding it needs a cap on growth.
+4. "N.14 marks the simulations' reading as wrong (5/3)" was an overreach. N.14's 5/3 is for the absolute value of the negative direction.
+   The simulations used the raw positive weight at fixed cell number. N.14 supports keeping the constraint; it did not test our simulations.
+
+WHAT BLOCKS A FULL SIMULATION
+ (i) THE JOINING MOVE. Every insertion known bends space. A pocket adds 4 loops; wider ones lose 12 to 16 and pinch. A whole layer adds none but is not local.
+     Candidate: PART of a layer. Its inside is flat like D, all bend sits on its rim. To find: the smallest legal rim that keeps every cell whole.
+ (ii) SHAPE STRENGTH, rule 4. Must come from the paper's ripple speed: ripples have to travel at c. That can fix it without a choice.
+ (iii) COMPATIBILITY. Balances at neighbouring cells must be able to hold together. Test on small webs.
+ (iv) SIZE. Amplitudes interfere, so the counting method used so far does not apply (N.14: signs cannot be removed). Exact work reaches small webs only.
+ORDER: (i), then (ii), then (iii) on small webs, then decide how to scale up.

@@ -1,0 +1,100 @@
+MOVE SEARCH: rules written before running (24 Dec 2026, about 07:45)
+A cell = the paper's ten-vertex cage (H.9a): four hexagon faces, corners and midpoints alternating. A shared face joins corners to midpoints
+(point inversion). Two mirror kinds, always joined A to B. Three ways to turn each join. All allowed.
+Build every ball of up to K cells by (1) attaching a cell to an outside face, (2) folding two neighbouring outside faces together when they
+meet in a single arc. Both steps keep it an ordinary ball, so no tears and no tunnels can appear.
+LEGAL MOVE = two different balls with the same outside surface (same hexagons, same kinds, same corner positions).
+Kinds balance forces the number of cells to change by 0 or an even number (A and B in pairs).
+Report: smallest cell-changing move; smallest move that keeps every cell's four neighbours distinct (paper B.4.3).
+If none up to the size reached: say "none up to K", not "none".
+
+RESULTS
+Balls were built only by the two steps above, so the list is not every possible ball.
+A. Neighbours may repeat: first same-outside pairs at 3<->7 and 5<->7 cells (outside 10 faces or fewer). First pocket that fits into one opened face: 8 cells (11 or more kinds).
+   All 11 pasted into flat space and rechecked with separate code: no tear, topology unchanged (3,3,3,3), for some turnings of the join.
+B. Four different neighbours required (B.4.3): first pocket at 10 cells, one kind. Checked the same way, see below.
+   1<->11, 2<->12, 3<->13 and 4<->14 are that pocket stuck on a smaller ball, not new moves. 10<->14 swaps one pocket for a bigger one.
+   Rearrangements at a FIXED number of cells first appear at 9 cells (outside up to 12 faces). Not separately rechecked.
+C. Every cell-adding move found under the strict rule hangs a pocket on ONE face. That is a bud, not a bend. No wide-necked cell-adding move up to
+   14 cells and 12 outside faces.
+flat {'cells': 128, 'points': 128, 'loops': 256, 'torn': False, 'tunnels': (3, 3, 3, 3), 'lengths': {6: 256}, 'four_distinct_neighbours': True}
+ball 0 added cells 10 | new points, new loops (14, 24) | lengths ((4, 24), (6, 250), (10, 6)) | distinct neighbours True
+ball 0 flip 0: LEGAL in 3 of 9 turnings
+ball 0 flip 1: LEGAL in 3 of 9 turnings
+
+WHAT THE 10-CELL POCKET DOES TO THE WEIGHT
+It adds 10 cells and 24 loops: 24 loops of four, while six flat loops of six become loops of ten. Loops per added cell 2.4, flat 2.0.
+At equal numbers of cells that is 4 more loops than flat, so the counting weight FAVOURS pockets: +4 x 0.388 = +1.55 bits per tick each,
+before any cost for adding cells and before the time loops used when a pocket appears or goes.
+So flat space may be unstable to budding. This is a hand count, not a simulation.
+
+REFILL SEARCH: written before running (24 Dec, about 08:30)
+Cut a real ball of flat space out (up to 16 outside faces), then look for every other filling with the same outside. Four different neighbours
+required everywhere, including the cells around the hole. A filling counts if, pasted back and recounted by separate code, space is untorn,
+its topology is 3,3,3,3, and it is no longer flat. The 10-cell pocket is excluded by name.
+Report smallest wide-necked move, its change in cells and in loops. "None up to this size" if none.
+
+REFILL RESULTS
+The 9-cell rearrangements found earlier cannot act on flat space: they need 12 outside faces or fewer, a 9-cell flat ball has at least 16.
+Six-cell ring of flat space (12 outside faces): refilled with 14 cells and with 16 cells. Seven-cell pieces (14 faces): refilled with 15.
+Every listed filling (97 and 212) was pasted into a 128-cell flat box and recounted by separate code (paste.py): untorn, topology 3,3,3,3,
+four different neighbours. The same-size fillings returned flat space itself and are trivial.
+These are wide-necked legal moves. Every one LOSES loops against flat at equal cells: 12 to 16 fewer. The one-face pocket gains 4.
+So the counting weight resists these bends and favours pockets. Long loops (up to 74) appear, so these are sharp bends, not gentle ones.
+The searches were capped (1.2 million and 400 thousand states each), so smaller refillings are not excluded.
+Not known: whether these moves together can reach every legal web.
+
+POCKET COST THROUGH TIME: method written before the numbers (24 Dec, about 08:05)
+Commitment 2 gives every shared face or edge-in-time a weight of 2^(channels x (1 - total angle/full turn)). Nothing else is used.
+A pocket that appears between two steps leaves a small four-dimensional gap whose surface is the pocket closed on itself. The gap is filled by one
+flat cap. Each of its faces carries the cap's own angle. THE CAP IS MY ADDITION; the paper has no rule for a new cell.
+Angles: a cell lasting one step takes a quarter turn at each of its faces (four around a face in flat space).
+Report cost of appearing, cost of vanishing (same by symmetry), and gain per tick. Pockets are suppressed only if the ends cost more than the middle earns.
+
+POCKET COST RESULTS
+Closed on itself the pocket is 10 cells, 20 faces, 20 points, 30 loops, every loop exactly four cells. Each cell of one kind touches four of the
+five of the other kind. A symmetric convex cap exists with these contacts: angle between neighbouring facets 104.478 degrees.
+Appearing: +3.07 bits. Vanishing: the same. Per tick while it exists: +1.55 bits. All three are FAVOURED, so the charge for change does not suppress it.
+The sign of the end cost depends on the cap: +3.85 bits at 90 degrees, +0.64 at 150, -0.96 at 180. Even at worst the pocket pays after about 1.3 ticks.
+Not included: how many ways there are to arrange pockets against how many ways to arrange tangles. That count can go either way and decides the phase.
+CDT comparison: slices of the smooth CDT phase are themselves tree-like, with baby universes joined by minimal necks (1111.6938 sec 5.3,
+1001.4581 sec 5). So pockets within a slice do not by themselves rule out a smooth four-dimensional universe.
+
+RULE FOR A NEW CELL (24 Dec, about 08:15)
+Question: do the commitments already fix what a new cell costs?
+1. Second commitment: a history has ONE weight, the trace of the angular transfer. Q.11: "the single weight of the second commitment sets D=1",
+   where D is any extra factor depending on how many points and cells a slice has. So a separate price per cell is excluded.
+2. Q.11, free edge lengths: the full-turn rule with the angle law is equivalent to flat subdivisions changing nothing, which also excludes a price
+   per vertex. Carrying this to the native web is an inference; the single-weight statement is the direct one.
+3. What is left: the angles, and one term proportional to four-volume, which the paper leaves as declared data. It charges flat cells and pocket
+   cells alike at equal volume, so it sets the size of the universe and cannot single out pockets.
+CONCLUSION: a new cell has no price of its own. The only open number is the volume term. The cap follows from geometry, with its shape assumed.
+4. Correction to the pocket section: the convex body with those facet directions has 20 further triangle contacts that the cage web does not have.
+   So 104.478 degrees is a symmetric estimate, not an exact match. The conclusion does not lean on it: for any convex cap (180 degrees or less)
+   a pocket lasting two ticks or more is favoured. At the three-tick minimum: +2.7 to +12.4 bits, best estimate +10.8.
+
+ATTACK ON THE POCKET RESULT: written before running (24 Dec, about 08:20)
+List closed sphere webs (four different neighbours) up to as many cells as is practical, each counted once up to relabelling. For each, loops minus 2 per cell.
+If the number of webs with a low loop count grows much faster than the 0.388 x loops reward (per tick) can offset, numbers can beat pockets.
+Balls are built with at most F outside faces. Repeat at two values of F to see whether the list is complete.
+
+ATTACK RESULTS
+Closed sphere webs, four different neighbours, each counted once: 10 cells: exactly 1 (loops minus 2 per cell = +10). 11 to 13 cells: none.
+14 cells: 4 found with up to 12 outside faces (-2, -2, 0, 0). The 10-face runs find none at 12 to 16, so lists at 14 and above are incomplete.
+The 12-face run stopped for lack of memory after 14.
+Opening a face and hanging a closed web there changes loops by (loops of that web) - 6. So the gain over flat is (loops - 2 cells) - 6:
+ 10-cell web +4. The 14-cell webs -8, -8, -6, -6. ONLY THE 10-CELL POCKET PAYS so far. The rule is exact and holds anywhere, also on a pocket,
+ so pockets can hang on pockets with the same gain each time.
+Weakest assumption: the weight is the Euclidean one, where positive curvature raises the weight. This is the well-known conformal problem of Euclidean
+gravity. In real time the same term is a phase and favours nothing. The paper leaves the Lorentzian continuation open.
+
+AFTER THE INDEPENDENT REVIEW (pocket/REVIEW.md, 24 Dec, about 08:35)
+Confirmed with my own code (pinch.py): every one of the 294 changed refills makes some cell meet itself at a point. The pocket does not.
+Count corrected: the files hold 93 and 208 fillings, not 97 and 212. Seven of those are flat space itself.
+Claim 3 WITHDRAWN AS STATED: "favoured for any cap" held only for a flat one-angle cap. The review's trial fillings of the same boundary at the same
+volume give -0.45 and -0.97 bits over three ticks. Rerun here, same numbers.
+How special are the sign-flipping fillings? Apex moved at random at the review's fixed volume: 0 percent negative within 2 edge lengths of centre,
+4 percent within 4, 10 percent within 16. In a sum of positive weights the few unfavourable ones do not cancel the rest.
+But the average weight of one end grows without limit as the filling is stretched: 2^3.6, 2^8.5, 2^20, 2^47 for ranges 2, 4, 8, 16. With volume free
+it also runs away (+20, +41, +82 bits at heights 10, 20, 40). So the Euclidean sum over fillings has no answer until allowed fillings are specified.
+Conclusion: neither "favoured" nor "not favoured" is established. The missing item is the rule for how one web turns into another.

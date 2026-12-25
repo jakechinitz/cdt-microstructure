@@ -1,0 +1,20 @@
+THE SMALLEST FAIR COMPETITION. Written 24 Dec 2026, 19:40 New York, before running.
+WORLD. Twenty cells, always. Either two separate smallest webs, or one of the 19 joined 20-cell webs. Moves: GPT's one switch, same strength everywhere (0.514): stay, rearrange, join, undo. Nothing prefers growth.
+ The two webs start apart. This is exact: the list is closed under the ordinary swaps.
+WHAT IS NOT DECIDED BY THE THEORY YET, so all choices are run: (a) the cost of having many moves open: H = -k x moves, or k x (number of open moves - moves); (b) bend: off, rewarded, or penalised at 0.269 a loop;
+ (c) whether each tick leaves a record in history (the paper's H.8 exports the old state every tick) or not.
+MEASURE: chance of being joined, averaged over ticks 50 to 100.
+MARKS. ROBUST GROWTH if joined wins (over 90 percent) in every version. DEPENDS if the answer changes with (a), (b) or (c): then no bigger simulation means anything until that choice is derived. NO GROWTH if never over 50.
+ALSO: compare GPT's pilot. Its 100 percent is sin^(2B), which PAIR_RULE check 5 found for any list of targets.
+
+RESULTS, 19:50. By the marks: DEPENDS.
+ joined after 50 to 100 ticks:  no records 0.17 percent (open moves cost) or 53 percent (moves only). A record every tick: 10 to 14 percent, or 91 to 92 percent.
+ Bend hardly matters: switching it off, rewarding it or penalising it moves these numbers by a few percent at most.
+ With records, given time, joined wins in all six versions (see long run). Reason: 87,360 labelled joined webs for every separate one. Without records it never settles.
+ So the undecided question is not the switch strength and not the bend. It is whether history keeps a record of which connections existed.
+WHAT THE PAPER SAYS (Q.11a). Exporting the old bond state directly leaves a perfect record: the overlap for the two tested matchings is zero. A special frame step can hide it, and the paper calls that step extra
+ specified data. Reading (mine): with nothing extra put in, a changed connection IS recorded. That is the version where growth wins by counting. The paper also uses the hidden version, so this is not settled.
+GPT'S PILOT. RESOLUTION.md states itself that it does not show a seed has to form or that space expands. Its 100 percent is sin^40, the same for any list of targets.
+LIMIT. Twenty cells and one possible joining. It says nothing about shape or about many joinings.
+CORRECTION, 19:55. Written too early: with records the long-run value is 0.95 in all six versions, that is 19 of the 20 KINDS of web. The records here tell kinds of web apart, so every kind ends up equally likely. The
+ 87,360 : 1 count would apply only if history could tell every labelled web apart. Joined still wins, by 19 to 1, not by 87,360 to 1.

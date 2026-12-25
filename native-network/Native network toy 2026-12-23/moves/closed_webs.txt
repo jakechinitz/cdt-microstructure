@@ -1,0 +1,38 @@
+FACE 0 1 6 2 4 3 5
+FACE 1 0 7 3 4 2 8
+FACE 2 0 9 1 5 3 7
+FACE 3 0 8 2 6 1 9
+k=1 balls 2 closed sphere webs 0:
+k=2 balls 1 closed sphere webs 0:
+k=3 balls 2 closed sphere webs 0:
+k=4 balls 6 closed sphere webs 0:
+k=5 balls 6 closed sphere webs 0:
+k=6 balls 5 closed sphere webs 0:
+k=7 balls 6 closed sphere webs 0:
+k=8 balls 15 closed sphere webs 0:
+k=9 balls 60 closed sphere webs 0:
+k=10 balls 221 closed sphere webs 1: loops-2k=+10:1
+k=11 balls 654 closed sphere webs 0:
+k=12 balls 1816 closed sphere webs 0:
+k=13 balls 7988 closed sphere webs 0:
+k=14 balls 33437 closed sphere webs 0:
+k=15 balls 143552 closed sphere webs 0:
+k=16 balls 566767 closed sphere webs 0:
+FACE 0 1 6 2 4 3 5
+FACE 1 0 7 3 4 2 8
+FACE 2 0 9 1 5 3 7
+FACE 3 0 8 2 6 1 9
+k=1 balls 2 closed sphere webs 0:
+k=2 balls 1 closed sphere webs 0:
+k=3 balls 2 closed sphere webs 0:
+k=4 balls 6 closed sphere webs 0:
+k=5 balls 26 closed sphere webs 0:
+k=6 balls 36 closed sphere webs 0:
+k=7 balls 66 closed sphere webs 0:
+k=8 balls 132 closed sphere webs 0:
+k=9 balls 384 closed sphere webs 0:
+k=10 balls 1188 closed sphere webs 1: loops-2k=+10:1
+k=11 balls 3840 closed sphere webs 0:
+k=12 balls 14226 closed sphere webs 0:
+k=13 balls 65252 closed sphere webs 0:
+k=14 balls 333282 closed sphere webs 4: loops-2k=-2:2 loops-2k=+0:2
