@@ -1,0 +1,10 @@
+-- half scrambled --
+    24 space loops/cell 0.771 | six-loop share 0.362 four 0.001 | connections swapped per step 0.158 turned 0.127 | acc 0.0199
+   124 space loops/cell 1.057 | six-loop share 0.448 four 0.005 | connections swapped per step 0.216 turned 0.124 | acc 0.0061
+   224 space loops/cell 1.109 | six-loop share 0.462 four 0.005 | connections swapped per step 0.228 turned 0.110 | acc 0.0043
+   324 space loops/cell 1.134 | six-loop share 0.474 four 0.004 | connections swapped per step 0.228 turned 0.106 | acc 0.0036
+   424 space loops/cell 1.151 | six-loop share 0.478 four 0.005 | connections swapped per step 0.230 turned 0.109 | acc 0.0031
+   524 space loops/cell 1.165 | six-loop share 0.487 four 0.006 | connections swapped per step 0.229 turned 0.101 | acc 0.0028
+   624 space loops/cell 1.177 | six-loop share 0.497 four 0.005 | connections swapped per step 0.225 turned 0.104 | acc 0.0025
+   724 space loops/cell 1.199 | six-loop share 0.502 four 0.004 | connections swapped per step 0.216 turned 0.104 | acc 0.0024
+   824 space loops/cell 1.212 | six-loop share 0.503 four 0.005 | connections swapped per step 0.214 turned 0.103 | acc 0.0022

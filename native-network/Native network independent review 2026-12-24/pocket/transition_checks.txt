@@ -1,0 +1,47 @@
+transition.py
+Pocket automorphisms preserving A/B 60 cut orbit 20, stabilizer 3
+For all 20 cuts the three compatible turns form a single orbit with exterior fixed.
+n, cells, events, shared faces, V, E, lengths 0 128 64 256 128 256 {6: 256}
+cut (0, 0, 64, 0, '0123') new banks (0, 0, 133, 1, '1320') (128, 0, 64, 0, '0123')
+n, cells, events, shared faces, V, E, lengths 1 138 69 276 142 280 {4: 24, 6: 250, 10: 6}
+cut (128, 0, 64, 0, '0123') new banks (128, 0, 143, 1, '1320') (138, 0, 64, 0, '0123')
+n, cells, events, shared faces, V, E, lengths 2 148 74 296 156 304 {4: 48, 6: 250, 14: 6}
+Second cut ('exterior', ((4, 48), (6, 244), (10, 12))) 231
+Second cut ('exterior', ((4, 48), (6, 245), (10, 10), (14, 1))) 18
+Second cut ('exterior', ((4, 48), (6, 246), (10, 8), (14, 2))) 6
+Second cut ('internal', ((4, 42), (6, 250), (8, 6), (10, 6))) 7
+Second cut ('internal', ((4, 43), (6, 250), (8, 5), (10, 5), (14, 1))) 6
+Second cut ('internal', ((4, 44), (6, 250), (8, 4), (10, 4), (14, 2))) 6
+Second cut ('seam', ((4, 48), (6, 250), (14, 6))) 2
+Reverse both insertions, exact initial face table recovered.
+Padded virtual port matchings verified after both right-mode exchanges.
+Bare and transported seam overlaps 0 1
+Two substeps with example sine 3/5, probabilities 16/25 144/625 81/625
+
+record_spectrum.py
+Bits log2 dimensions per addition: raw, residual, event labels 107.14245517666123 67.14245517666123 53.571227588330615
+Extra rank needed if each C.8 owner event has only 1680 dimensions 6.5625 factor per pair
+score multiplicities per unordered set [(-13, 1), (-11, 2), (-10, 1), (-9, 4), (-7, 8), (-5, 3), (-4, 4), (-1, 6), (1, 2), (5, 2), (11, 2)]
+128 138 cut score 132 max false small 2.4688675863e-15, visibility <= 4.9687700553e-08, purity check 2.0587084850e-10
+138 148 cut score 114 max false small 3.6362168409e-15, visibility <= 6.0301051739e-08, purity check 2.2079864382e-10
+128 148 cut score 454 max false small 1.8191069252e-32, visibility <= 1.3487427202e-16, purity check 1.7300151496e-20
+0 10 cut score 110 max false small 1.1401430081e-19, visibility <= 3.3766003732e-10, purity check 8.4034002976e-11
+Owner-event sequences [(64, 69, 74, 69, 64, 64), (64, 69, 69, 69, 69, 64), (64, 64, 64, 64, 64, 64)] totals [404, 404, 384]
+One local SWAP surplus purity 0.0006036302945384976982009633488 five independent copies 8.014107034330902565710501954E-17
+Small-spectrum controls passed.
+Q.11 iid sets, probability central set includes 0, none of four neighbors has 0: 0.01731819131740736065675846291
+Port letters and upper bound on agreement via one shared qubit: {-3: 0.1387131, -2: 0.1427498, -1: 0.1453814, 0: 0.1463114, 1: 0.1453814, 2: 0.1427498, 3: 0.1387131} 0.2926227466477722
+Alternative shared-label construction checked, color of cut 4
+
+tick.py
+Seven directed stay/neighbor reset channels: replacement and full old-state recovery verified.
+Tagged branch isometry residual 0.0
+Modulus of forbidden common scalar overlap 0.34641016151377546
+Prepared inactive partners False reference overlaps [[1.0, 0.818535, 0.67], [0.818535, 1.0, 0.818535], [0.67, 0.818535, 1.0]]
+Prepared inactive partners True reference overlaps [[1.0, 1.0, 1.0], [1.0, 1.0, 1.0], [1.0, 1.0, 1.0]]
+Barycentric slopes [-0.96592583 -0.25881905 -0.89657547  2.12132034] limiting end bits / R 4.767646613575442
+R, volume, end bits, bits/R 1 0.7698004 3.3200002 3.3200002
+R, volume, end bits, bits/R 4 0.7698004 17.6167542 4.4041885
+R, volume, end bits, bits/R 16 0.7698004 75.0439893 4.6902493
+R, volume, end bits, bits/R 64 0.7698004 303.9320283 4.7489379
+R, volume, end bits, bits/R 256 0.7698004 1219.3296345 4.7630064

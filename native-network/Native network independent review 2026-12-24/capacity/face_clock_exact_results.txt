@@ -1,0 +1,6 @@
+webs 6377 parents 174
+face rows 10020 destinations by parent count Counter({1: 3155, 2: 2871, 4: 145, 3: 26, 6: 6})
+h5 1 beta 26893 rank 3648 parent pivots 174 start row {0: -1} max fill 197 max bits 267
+h5 5 beta 26893 rank 3648 parent pivots 174 start row {0: -1} max fill 197 max bits 267
+h5 -1 beta 26893 rank 3648 parent pivots 174 start row {0: 1} max fill 197 max bits 267
+h5 1 beta 0 rank 3647 parent pivots 173 start row None max fill 197 max bits 78

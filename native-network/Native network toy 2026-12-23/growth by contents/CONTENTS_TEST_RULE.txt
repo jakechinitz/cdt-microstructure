@@ -1,0 +1,59 @@
+GROWTH SET BY CONTENTS: rule and tests. Written 24 Dec 2026, about 12:30, before any simulation of it.
+
+PRINCIPLE (Jake, 24 Dec): nothing is set from outside. No price for joining, no budget of events, no outside clock.
+READING (Claude, same day, NOT derived for this network): with no outside clock, only balanced histories count.
+BALANCE, per cell, in the network's own counts (Einstein's constraint with the paper's sizes):
+   m / m_P  =  theta^2 / 39.6  +  0.269 b
+   m = contents of the cell in Planck masses (hbar / c L*).  theta = new cells per cell per tick.  b = loops above flat, the cell's share.
+   b for one cell = sum over its 12 edges of 1/(cells round that edge), minus 2.
+   Sizes used: cell volume 1.9023 L*^3, edge 1.0731 L*, channel area 2.7657 L*^2 (C.8, H.9a, Q.11).
+
+TEST 0, arithmetic. DONE, PASSES.
+   A loop above flat counts 0.26893 nat per tick for a history (0.388 bit, Q.11 weight).
+   A mass M counts against a history by M c^2 tau / hbar per tick (survival weight, H.6).
+   Einstein's constraint on a still slice gives M = c^2 d (loops - 2 cells) / 4G. With the paper's G0 the two are the same number.
+   One pocket, 4 loops above flat: 1.07573 nat per tick; constraint mass 1.07575 Planck masses. One loop = 0.269 Planck mass.
+   This is an identity of the Regge weight. It shows the loop weight is the gravity side of the balance, with the right size. It is not new evidence.
+   One electron = 1.6e-22 of a loop. Contents per cell today = 3.3e-123 Planck mass, growth 3.6e-61 per cell per tick = 2.93 / (age in ticks).
+
+TEST 1, empty space holds still. EVIDENCE IN HAND, from searches made before this rule:
+   Flat space, 128 cells: 0 legal two-connection swaps of 286,848 (legal.c). Independent review: 0 of 424,832 one- and two-bond changes.
+   So empty flat space has no legal change at all at this size of move. Moves exist only beside a bend.
+   NOT covered: moves of three or more connections that keep every cell whole. None found up to the sizes searched; searches were capped.
+
+TEST 2, one committed cell. NOT RUN.
+   Put 1.076 Planck masses on one cell. PASS if the balanced states carry 4 loops above flat within two cells of it, and none elsewhere.
+   FAIL if the bend sits away from the contents, or if a different amount balances.
+
+TEST 3, even contents. NOT RUN.
+   Give every cell the same small contents m. PASS if the cell number grows by theta = 6.29 sqrt(m) per cell per tick, within 10 percent,
+   with loops per cell within 0.05 of 2.0. FAIL if space bends into pockets or crumples.
+
+WHY TESTS 2 AND 3 CANNOT RUN ON THE PRESENT SIMULATOR
+   It gives every place the same tick and treats the loop weight as a reward. That is an outside clock. Under it a pocket gains 1.55 bits
+   per tick in empty space, and contents would not touch the geometry at all. A simulator for these tests has to keep the balance
+   without a clock dealt out from outside. Its rule is to be written before it is built.
+
+CONSEQUENCE TO CHECK, not a result: a crumpled space with 1.5 loops per cell has b = -0.5. Balancing it needs theta = 2.3 new cells
+   per cell per tick, faster than one layer per tick. If the balance holds, crumpled space is not an available state.
+STATUS OF EARLIER RUNS (legal moves, swap timing): they follow the reward reading. They stay as a record of it.
+
+DIRECT CHECKS, 24 Dec about 12:45 (reading the paper; no new runs)
+A. Does the paper's own constraint construction already say "only balanced histories count"? YES, in three places.
+   H.10 (group averaging): the physical inner product inserts delta(C) = integral over every duration of e^{i tau C}. Exact at finite cutoff,
+      with an auxiliary clock.
+   N.13: for uniform geometries a positive physical inner product is built with NO auxiliary clock. The volume is the inside variable.
+   N.14: the scale direction (the size of space) has the opposite sign. Kept as a constraint on its rotated contour: G/G0 = 1.
+      Used as an ordinary positive weight: 5/3. Dropped: 4/3. Two wave modes alone: 0.
+      Also: the count histories cannot all be made positive, and replacing signs by absolute values "introduces a spurious ultraviolet mode".
+   So the reward reading used in the simulations is the one the paper's own check marks as wrong for the size of space.
+   OPEN IN THE PAPER: uneven geometries (local constraints), and how this construction relates to the positive single weight of the second
+   commitment. Section 23.1: the two are "not identified entry by entry". The positive weight needs a volume prescription, "an explicit choice".
+B. Pinned-defect experiment (24.6, J.7, CDT host): coordination lower by 0.0398 at the third shell round failure pins, 4.0 sigma.
+   Sign agrees with the balance (matter gives positive bend). Size not testable: the paper says it establishes neither curvature nor G.
+C. Growth side (J.14, CDT host at kappa0 2.202, Delta 0.326): G from the stiffness of the volume against G0 from the cell count:
+   1.064 (sigma of ln 0.089) at 32k, 1.060 at 16k, 0.893 at 64k. Supports the size of the growth term. That host's setting is set aside.
+STANDING: Test 0 passes. Test 1 has evidence. A is in the paper for uniform geometries. Tests 2 and 3 on the cage network are not run.
+
+CORRECTION, 24 Dec about 12:50. TEST 2 above is WITHDRAWN before being run: a pocket always has negative bend at its seam, so "none elsewhere" is impossible.
+The CONSEQUENCE paragraph (crumpled space not available) and check A's remark on 5/3 are also too strong. See BALANCE_RULE_DRAFT.txt, "Corrections".

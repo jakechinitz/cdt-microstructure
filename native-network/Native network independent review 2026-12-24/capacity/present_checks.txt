@@ -1,0 +1,2 @@
+broader layer two-hole sample (all applicable) 930 narrow adjacent 930 swap hubs 2938 intersections 0
+class 1 to 20 donor assembly 193 masks 39 classes 62 incidences, reduction residual 4.440892098500626e-16

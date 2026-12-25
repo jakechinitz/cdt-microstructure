@@ -1,0 +1,9 @@
+# Native network history pilot, 24 December 2026
+
+The question is whether the originally scrambled side gains six-step closures and whether the whole graph moves closer to diamond in its distance profile. The original final share thresholds of 0.90 and 0.10 remain in force. A partial rise has no equilibrium interpretation.
+
+Before new trajectories, fix variant B, L = 4, T = 12, 24 preparation sweeps at 0.3 space bits, one time bit, and 800 measurement sweeps. Compare space weights 3, 4, 5, 2 in that order with seed 24121. Repeat with seed 24122 if practical. Use the identical prepared network within each comparison. The preparation in net3.c restricts proposed A sites to z < L/2. Keep those site labels fixed and report the six-loop corner fraction on those A sites and on the other A sites separately. The B sites supply a check on the aggregate. Site labels need not describe a physical interface after rewiring.
+
+Keep the original console reports. Save the connectivity, transport and random generator words at every report. Compute all distances afterwards for every origin on every time slice, including connected components, mean volume at each integer radius, radius enclosing at least half the slice, and diameter. Compare the mean absolute difference of normalized volume profiles from the diamond reference, averaged over radii 1 through its diameter. Report both the discrepancy of the mean curve and the mean of individual discrepancies. The latter cannot hide opposing local changes. No cut on either determines a phase. Compare against a static tube and diamond first.
+
+This is a small exploratory comparison. The repeated sweeps of one history are not independent replicates. Equal weights of static examples need not imply equal thermodynamic probability. Preserve the original code, old logs, locked decisions and all active CDT runs.

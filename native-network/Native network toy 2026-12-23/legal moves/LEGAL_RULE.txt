@@ -1,0 +1,29 @@
+FIRST SIMULATION WITH LEGAL MOVES ONLY: written before running (24 Dec 2026, about 10:00)
+Move: two bonds exchange partners, any turning. Legal only if (review's disc test) the two faces are whole hexagons meeting in ONE unbroken arc, both
+before and after, the web stays untorn (points = loops - cells) and every cell keeps four different neighbours. The number of cells is fixed.
+Check A. Count all legal swaps beside one pocket. The review finds 18 with ten distinct points per cell: 6 giving 278 loops, 12 giving 276.
+Check B. After long runs recount topology with separate code (analyse): must still be 3,3,3,3.
+Question 1. Sheer numbers: with no weight at all, where do loops per cell settle? Above or below flat (2.000)?
+Question 2. With the paper's weight held for several ticks (0.388 bit per loop per tick), do pockets take over or does space open up?
+Question 3. Does one point collect a fixed share of space (a hub), and does that share shrink as the box grows?
+Space only. No history, no growth. Two starts for every setting where possible.
+Check A PASSED: 6 at 278 loops and 12 at 276 with ten points kept, matching the review. 30 more at 276 if pinching is allowed.
+Check B PASSED on every run so far.
+First runs, 138 cells, start one pocket: no weight, ten points kept: 1.36 loops/cell, biggest point 5 percent. Pinching allowed: 1.13 and 38 percent.
+Three ticks of weight: ten points kept 1.97 and 1.4 percent. Pinching allowed 1.19 and 27 percent.
+NEXT, before running: (i) faster choice of partner with its correction factor, must reproduce 1.36 and 5 percent. (ii) opposite starts at each weight.
+(iii) five pockets start, 178 cells: do pockets multiply, persist or dissolve? (iv) biggest-point share against box size at fixed weight.
+138 cells, ten points kept: no weight about 1.38 from both starts. 0.39 and 0.78 bits: crumpled from both. 1.16: starts disagree (2.01 and 1.68).
+1.94: BOTH starts end at 2.03 with biggest point 0.0109. The crumpled start healed to flat plus one pocket.
+SIZE TEST, before running: 442 cells at 1.94 bits, from crumpled and from flat. Heals = loops/cell back to 2.00 or more and biggest point below 0.01.
+If the crumpled start stays put at 1.94, try 2.72. Threshold rising with size would be bad news, as in the first toy.
+RESULTS OF THE SIZE TEST AND AFTER (loops/cell, biggest point share)
+442 cells, ten points kept, 1.94 bits: crumpled start 1.262 -> 2.009, back to exactly 888 loops by sweep 15000 and stayed. Flat start stayed. HEALS.
+442 cells: 0 bits 1.25, 0.78 bits 1.34, 1.35 bits 1.50, 1.55 bits 1.61: stays crumpled. Tipping point between 1.55 and 1.94.
+Pinching allowed, 138 cells, crumpled start: 1.94 bits stays crumpled (1.52), 3.1 bits heals fully (2.029). Tipping point higher.
+Five pockets, 178 cells, 1.94 and 2.72 bits: 2.10 to 2.11, so pockets move about but neither spread nor merge away. At 1.16 bits they crumple.
+Topology recounted by separate code after the runs marked with post.py: 3,3,3,3 every time.
+READING. One bit figure = one loop's reward over a slab. At 0.388 per tick, 1.55 is 4 ticks and 1.94 is 5 ticks, if space held still for that long.
+LIMITS. Space only, no time inside the run. Fixed cell number, so no growth, no de Sitter. A box with the topology of a torus. Two sizes. One or two seeds.
+The crumpled starts were made from flat space and may keep some memory of it (0.73 six-loops per cell against 1.94).
+Flat space with no pocket cannot make any legal two-bond swap, so every run needs at least one pocket to start.

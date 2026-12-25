@@ -1,0 +1,45 @@
+DOES A CELL HAVE A FIXED VOLUME? Written 24 Dec 2026, about 15:25. Answer sought in the paper's own cell, not in a new assumption.
+STEP 1 (seen before this note was written): the paper's cell is four faces of spin 3 with total spin zero: 7 shape states (H.12). Its volume operator, sqrt|J1.(J2xJ3)|,
+ has values 0, 1.102, 1.102, 1.654, 1.654, 2.172, 2.172 L*^3 with every face at the full area 4 ln2 L*^2. So face area is fixed and volume is not.
+CHECK V1. Same normalisation must reproduce the paper's pair numbers in C.8: 13 states, volumes from 1.63203 to 4.31909, average 2.86811. If not, step 1 is wrong.
+CHECK V2. Can a LOCKED pair (the paper's primitive pair, the 13-state sector) have zero volume? C.8's lower end 1.632 says no. Extend to 3 and 4 locked cells.
+PROPOSAL TO TEST AGAINST THIS: joining and making space are two different steps. A cell can join with zero volume. Space appears when cells lock in pairs.
+CHECK V3. GPT's flat birth: recompute all four-dimensional angles and all volumes from his squared lengths with separate code.
+
+RESULTS (24 Dec 2026, about 20:00 UTC)
+V1 PASS. My pair numbers are 1.63816 to 4.33531 at face area 4 ln2 = 2.7726. The paper quotes 1.63203 to 4.31909 at A_ch = 2.7657. The ratio 1.00376 is (2.7726/2.7657)^1.5. 13 states and gap 1.930124 reproduced.
+V2. A free cell can have zero volume. A locked pair cannot: at least 1.632 (0.43 of an ordinary cell each). Chains of 3 and 4 locked cells: at least 0.877 and 0.894 per cell in my units.
+   The most a locked pair can hold is 4.319, against the 3.805 the paper's event count needs: 13.5% spare.
+V3 PASS. 11,568 simplices, 21,300 inner hinges, largest angle error 5.3e-13 turns; both slices 54.0000000000 cells; smallest eigenvalue 4.0e-5. GPT's flat birth is a correct geometry.
+
+WHAT THIS DOES TO THE FLAT BIRTH AS A NATIVE MOVE. Two independent failures, both with inputs from the paper.
+ (a) Area. H.9a's face-wise lock gives every spatial face the full channel area. GPT's 19 internal faces have 9% to 36% of it.
+     Sharper: a flat-faced cell with four equal faces A has a shadow of at least 2/sqrt3 A = 1.1547 A in some direction.
+     Proof: |n1+n2|^2+|n1+n3|^2+|n1+n4|^2 = 6+2 n1.(n2+n3+n4) = 4, so one of them is at least 4/3; the flux through that pair of faces is a lower bound on the shadow.
+     A region bounded by two faces of area A has shadow at most A. So not even one full-area flat-faced cell fits in flat space behind the opened face, whatever its volume.
+     (Limit: crumpled faces are outside this proof.)
+ (b) Volume. The ten pocket cells split into five connected pairs (33 ways). If locked, they need at least 4.29 ordinary cells of volume.
+     GPT's own bound allows 1.07 to 1.09 behind two full faces in flat space. His pocket has 0.35. (Limit: assumes the ten are locked in pairs.)
+ So a native pocket set into otherwise unchanged flat space must bend it. The loop count is not a false signal there, though its exact size needs the true angles.
+
+ANSWER TO "FIXED VOLUME OR FIXED INFORMATION?" Fixed face area (one bit per face), variable volume, with a floor and a ceiling once locked.
+
+CONSEQUENCE 1, EMPTY FLAT SPACE. If Einstein's balance holds at every point and a birth changes only a finite region of empty flat space, the total mass is still zero.
+ The positive mass theorem's zero-energy case then says the new slice sits inside ordinary flat spacetime. A slice of flat spacetime with a fixed rim has volume factor sqrt(1-|grad f|^2) <= 1, so its volume can only fall.
+ Hence no local birth in empty flat space can add volume. Ten new locked cells could only appear by squeezing at least 7.5 old ones.
+ This is the reason the boiling found on 24 Dec (only the total balanced) should not survive balance at every point. Limit: the theorem is for smooth space; not proved for the web.
+CONSEQUENCE 2, WHY CELLS JOIN. Where space expands, locked cells can stretch 13.5% in volume on average and no further. After that new cells must join. No price or budget enters.
+
+ON POINT_BALANCE_REVIEW. I accept that the point equation fails on the two complete one-pocket lists, and that "labels do not matter" has not been shown to be the full set of three spatial conditions.
+ The largest-amplitude proof takes size changes with the same sign as swaps. Einstein's balance gives expansion the opposite sign to ripples. With one exit from flat the proof still holds with either sign, so the test needs a bigger list.
+
+FOR GPT TO ATTACK
+ 1. Does H.9a's lock apply to a cell the moment it joins, or only once paired? If only once paired, (b) has a loophole and (a) does not.
+ 2. Can faces crumple at full area enough to defeat (a)? The quantum face cosines have a spread of at least about 0.288.
+ 3. Is there a web version of the zero-mass argument, using sums of 2 - t/2 with true angles?
+NEXT TEST. Growth rule with no free price: volume per cell between the floor and ceiling, joining only where local room allows. Pass mark: no hubs (local dimension stays near 3) where the earlier ordinary-odds rules made hubs or branches.
+
+CORRECTION, 16:35. Consequence 1 is false for the web with point balance alone. See "empty pocket at rest\ZERO_MASS_RULE.txt". It stands for smooth space only.
+
+CORRECTION, 17:55. Consequence 2 (cells stretch 13.5 percent, then new ones must join) is WITHDRAWN. With equal faces and neighbours agreeing on face shape, one pocket forces every cell to be regular,
+ so volume per cell is fixed. The C.8 range is a quantum spread of a pair, not a stretch an expanding space can use. See "locked cell\LOCKED_CELL_RULE.txt".

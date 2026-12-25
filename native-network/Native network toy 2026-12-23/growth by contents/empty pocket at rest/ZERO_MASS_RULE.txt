@@ -1,0 +1,60 @@
+CAN AN EMPTY, RESTING POCKET BALANCE AT EVERY POINT? Written 24 Dec 2026, about 15:12 New York, before running.
+WHY. VOLUME_RULE consequence 1 says empty flat space cannot take in new cells if the balance holds at every point. Its proof (zero mass, smooth space) is not proved for the web.
+ This looks for a counterexample.
+SPACE. GPT's 64-cell web (54 flat + one pocket), each cell cut into 24 tetrahedra. Every edge length is free. True angles, not loop counts.
+CONDITIONS. (1) At every vertex the sum over its edges of length x bend / 2 is zero: empty space, at rest. (2) Every face has the full area. (3) Every cell volume is between 0.429 and 1.135.
+ Not flat is then automatic: flat space cannot hold it (VOLUME_RULE).
+MARKS.
+ LOOPHOLE if one geometry meets all three with vertex error below 1e-10, all tetrahedra real, and largest bend above 0.001 turn. Then point balance alone does not protect empty space.
+ NO LOOPHOLE FOUND if at least 20 different starts all fail. That is evidence, not proof.
+CONTROL. The same search on the 54-cell crystal with no pocket, starting far from flat. In smooth space only flat is possible.
+VARIANT B. Also ask that each cell's inside is flat (no bend at edges ending on the cell's own centre).
+NOTE, 15:20, before any verdict: the first solver jammed on thin tetrahedra (not counted as evidence). New method: turn the imbalance down step by step from the ordinary-cage
+ pocket (total bend +4) to zero, with a barrier that keeps pieces fat and volumes in range. Marks unchanged. If it stops part way, the fraction of the imbalance left is reported.
+FIRST RESULT, 15:35. Variant A meets the LOOPHOLE mark on the first start (vertex error 7e-13, faces exact, volumes 0.80 to 1.02, total 62.66 against 54). Control goes to flat.
+CHECKS ADDED, written before running: variant B (inside of every cell flat); variant C (all cells further than k steps from the opened face frozen at the ordinary flat shape, k = 2, 3, 4);
+ other starts; a separate high-precision recount of angles.
+CORRECTION, 15:50. The first LOOPHOLE result is VOID. The separate recount found tetrahedra that cannot exist: my test asked only for a positive determinant, which two wrong signs also give.
+ Now every piece must have all three leading minors positive (a real tetrahedron). Everything is rerun.
+CORRECTION OF THE CORRECTION, 16:05. The recount script had loaded the wrong web (a file-name test). With the full three-minor test the first result is reproduced unchanged. It was not void.
+ Variants B and C have not run properly yet: the solver stalls on repeated conditions. Its correction step is changed to a damped one.
+
+RESULTS, 16:35 New York, 24 Dec 2026
+A. LOOPHOLE FOUND (bending allowed inside cells). A resting, empty 64-cell space with the pocket balances at every vertex, all faces full, all volumes in range, all pieces real.
+   start 0: volume 62.66, vertex error 7e-13.  start 0.02/1: volume 61.40, vertex error 6e-14.  Both recounted at 40 digits by separate code.
+C. LOOPHOLE FOUND with the distance frozen flat: 28 cells frozen, volume 61.79; 46 cells frozen (18 free), volume 60.07. Frozen lengths did not move. Both recounted.
+   So a local birth that adds about 6 cells of volume to empty flat space passes the point balance. VOLUME_RULE consequence 1 is FALSE for the web with point balance alone.
+CONTROL. The 54-cell crystal, one start with spread 0.03: slid to flat (largest bend 1e-4, imbalance 2e-6 of the start, still falling).
+B. UNDECIDED (every cell a solid flat piece, which is closer to the paper's cell: four face labels, no inside structure).
+   Share of the starting imbalance left when each run stopped:
+   whole web free:  about 0.10 (start 0.04/1, resumed once, stopped by hand while still falling slowly); 0.577 (0.02/4, stalled); 0.763 (0.05/6, stopped at the time limit, steps tiny)
+   distance frozen, 3 steps: 0.622 (0.04/2, stalled).  Two more starts (0.06/3, 0.08/5) never fitted together and do not count. The very first try (perfect cages) could not move at all.
+   In every one the smallest cells sat on the volume floor 0.43. This is 4 usable starts, not the 20 the mark asks for.
+WHY THE SMOOTH PROOF FAILS HERE. In smooth space opposite bends side by side cost ripple energy, which is always positive. On the web, opposite bends around one point cancel for free.
+   GPT's POINT_BALANCE_REVIEW warned that a zero at a point can hide opposing bends. That is the mechanism.
+PROPOSED REPAIR. Count bends edge by edge as well as point by point, so that opposite bends cost something, as ripples do. Test: with that cost, is flat the only resting empty web?
+NOT DONE. The growth-with-room test announced earlier. It was put behind this one, because it leans on empty space being quiet.
+
+SECOND ATTEMPT AT B, written 17:02 before running. GPT's suggestion: do not make every point's error shrink in proportion. Start from the best saved solid-cell shapes and solve
+ all balance equations directly, any route allowed. Marks unchanged: a solution needs every vertex error below 1e-10, solid cells, full faces, volumes in range. Also saved starts 0.02/4, 0.05/6 and the frozen one.
+
+THE RIPPLE COST FROM THE PAPER'S WEIGHT, 17:15. Read before any new run: Q.11, "Flat subdivision and the fixed-length host".
+ The half-bond spectrum is flat, so the weight is exactly linear in the bend. A term quadratic in the bend would need an uneven bond spectrum, times its variance. The bond is I/2: variance zero.
+ So the paper's weight gives opposite bends NO cost. The repair announced at 16:35 (take an edge-by-edge cost from the angle weight) FAILS as stated. No cost will be put in by hand.
+TEST Q (quiet), written before running. A linear weight still gives one condition per spatial length: does the space STAY at rest? Quiet means clock rates N at the points (all positive)
+ and pulls on the locked faces exist so that no length starts to move: J_R^T N + J_A^T mu = 0. The flat crystal must pass with equal clocks. Apply it to the four loophole pockets.
+ If the leftover is not zero for any positive N, the pocket can appear at rest but cannot stay.
+TEST D (faithful cells), written before running. The web's bends live on its loops, that is on cage edges only. So: cells solid, AND no bend across the inside of a face (the spokes to
+ the drawn-in face centre are not real edges). Same balance, faces, volume range. Direct solve as GPT proposed, from irregular starts. Marks as before: a solution is a LOOPHOLE,
+ 20 failed starts is NO LOOPHOLE FOUND, fewer is undecided. Control: the 54-cell crystal with the same code, from irregular starts, must return to balance.
+
+RESULTS, 17:55 New York
+TEST Q. Flat crystal: leftover pull 2e-16, it can sit still. The four loophole pockets: leftover 0.004 to 0.015 with the best positive clocks, 0.08 to 0.21 with equal clocks, and no exact
+ solution with clocks of any sign (smallest singular value 0.015). So they can appear at rest but cannot stay at rest. This does not forbid them from appearing.
+B AGAIN (solid cells, faces may crease), GPT's direct solve. Balance error 0.022 from 2.236 at the start: 99 percent removed, volumes on the floor, then stuck. Not solved. Second start stuck at 1.03.
+TEST D (solid cells, smooth faces, bends only on the web's own edges). 14 starts finished, all failed: 65 to 81 percent of the imbalance is left. Stopped early, so by the mark written before (20) it is UNDECIDED.
+ Each run was also cut at 165 to 200 s while still creeping. Control crystal: flat again in 5 s (an easy control, since fitting alone already makes it flat).
+QUICK CHECK (seconds). At the ordinary-cage pocket, 1.423 of the 2.236 imbalance (64 percent) cannot be removed by any small change of shape. With creasing faces 1.258 (56 percent).
+ This matches where the long runs stick. It is a first-order statement: far-away shapes are not excluded.
+READING. What protects empty space, if anything, is the stiffness of the cell (solid, smooth full faces), not a new cost. The softer the cell, the easier the free pocket.
+METHOD FROM HERE. Short checks first. Long runs only when a short one cannot decide.

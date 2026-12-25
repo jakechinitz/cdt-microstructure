@@ -1,0 +1,29 @@
+seed24122_b2 0.2656 0.0534 0.4779 118.0911 4 0.0253 1
+Replay matches unmodified terminal state, including RNG words.
+24121 2 six 0.4001 -> 0.3050, prepared 0.0786 -> 0.1439, other 0.7216 -> 0.4661, ball5 115.64 -> 117.80, error 0.01856 -> 0.02452
+24121 3 six 0.4001 -> 0.6156, prepared 0.0786 -> 0.3872, other 0.7216 -> 0.8440, ball5 115.64 -> 115.50, error 0.01856 -> 0.01825
+24121 4 six 0.4001 -> 0.6787, prepared 0.0786 -> 0.4826, other 0.7216 -> 0.8748, ball5 115.64 -> 114.36, error 0.01856 -> 0.01541
+24121 5 six 0.4001 -> 0.6911, prepared 0.0786 -> 0.4996, other 0.7216 -> 0.8826, ball5 115.64 -> 113.82, error 0.01856 -> 0.01382
+Paired start digest 7f21c859969246f4625b40a68419d21c17cebb4cf9c0e9fb66d5221bf0894cbb
+24122 2 six 0.3623 -> 0.2656, prepared 0.0382 -> 0.0534, other 0.6864 -> 0.4779, ball5 116.29 -> 118.09, error 0.02036 -> 0.02531
+24122 3 six 0.3623 -> 0.4922, prepared 0.0382 -> 0.1990, other 0.6864 -> 0.7854, ball5 116.29 -> 116.50, error 0.02036 -> 0.02109
+24122 4 six 0.3623 -> 0.5260, prepared 0.0382 -> 0.2381, other 0.6864 -> 0.8140, ball5 116.29 -> 116.28, error 0.02036 -> 0.02041
+24122 5 six 0.3623 -> 0.5033, prepared 0.0382 -> 0.1957, other 0.6864 -> 0.8108, ball5 116.29 -> 116.47, error 0.02036 -> 0.02083
+Paired start digest 1d8c1dfb3e299c57975ee5f3375feaa32b262e4a8c2f9f2359d2f22105707168
+All histories matched their paired starts. All 864 slice graphs connected. All 864 variant B boundaries verified. First and last slice-0 curves checked with independent set expansion.
+
+seconds 42.7    824 space loops/cell 1.389 | six-loop share 0.616 four 0.003 | connections swapped per step 0.195 turned 0.048 | acc 0.0040
+begin [4, 12, 4, 1, 1, 800, 24, 24121]
+seconds 35.5    824 space loops/cell 1.529 | six-loop share 0.679 four 0.001 | connections swapped per step 0.139 turned 0.052 | acc 0.0024
+begin [4, 12, 5, 1, 1, 800, 24, 24121]
+seconds 32.6    824 space loops/cell 1.540 | six-loop share 0.691 four 0.002 | connections swapped per step 0.141 turned 0.058 | acc 0.0021
+begin [4, 12, 2, 1, 1, 800, 24, 24121]
+seconds 73.1    824 space loops/cell 0.733 | six-loop share 0.305 four 0.003 | connections swapped per step 0.465 turned 0.136 | acc 0.0148
+begin [4, 12, 3, 1, 1, 800, 24, 24122]
+seconds 49.0    824 space loops/cell 1.137 | six-loop share 0.492 four 0.005 | connections swapped per step 0.268 turned 0.090 | acc 0.0049
+begin [4, 12, 4, 1, 1, 800, 24, 24122]
+seconds 42.5    824 space loops/cell 1.228 | six-loop share 0.526 four 0.006 | connections swapped per step 0.224 turned 0.096 | acc 0.0028
+begin [4, 12, 5, 1, 1, 800, 24, 24122]
+seconds 41.0    824 space loops/cell 1.212 | six-loop share 0.503 four 0.005 | connections swapped per step 0.214 turned 0.103 | acc 0.0022
+begin [4, 12, 2, 1, 1, 800, 24, 24122]
+seconds 78.4    824 space loops/cell 0.668 | six-loop share 0.266 four 0.003 | connections swapped per step 0.470 turned 0.137 | acc 0.0161

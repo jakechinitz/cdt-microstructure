@@ -1,0 +1,15 @@
+SWAP COST: counting rule, written before any dwell-time simulation (2026-12-23)
+NOT BLIND: earlier runs already show the toy needs roughly 2.5-3 ticks per connection to hold.
+
+Inputs from the paper: one bond = one bit (Q.11). One bit per channel per tick, upper bound (transfer law).
+Top speed one L* per tick. Swap = two bonds among four ports (Q.11a). Local swap = the two A cells share a neighbour C.
+
+Count A (move the bond ends): A1 and A2 exchange one half-bond each through C.
+  Tick 1: A1->C and A2->C. Tick 2: C->A2 and C->A1. Each link carries one bit per tick. One tick is impossible (two hops).
+Count B (re-prepare bonds, send only the yes/no): all of B1-A1-C-A2-B2 must know. Centre C, two hops out.
+Both: 2 ticks (2.15 if a hop is the calibrated bond length 1.073 L*).
+NOT ADDED: a third tick for "renewal". Renewal happens every tick anyway, so adding it would be choosing the answer.
+This is a FLOOR on how long a connection lasts. It is not the typical time.
+
+TEST: slices of one tick, 0.388 bit per space loop per tick, 1 bit per time loop, every connection must last >= k ticks,
+swaps not synchronised. k = 1,2,3,4,5. Smooth start. Holds if ring share stays >= 0.9 in the last quarter.

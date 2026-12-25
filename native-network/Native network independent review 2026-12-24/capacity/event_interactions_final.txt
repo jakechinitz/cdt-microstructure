@@ -1,0 +1,6 @@
+c994351758bc interactions Counter()
+e909b8a1a65c interactions Counter({(1, -4): 8, (2, 4): 6})
+9ee2d3c3cbba interactions Counter({(1, -4): 12, (2, 4): 12})
+bf69a978d184 interactions Counter({(1, -4): 10, (2, 4): 8})
+e95fcadd88bf interactions Counter({(1, -4): 12, (2, 4): 12})
+total incl empty 6048 max degree Counter({2: 110, 1: 43, 0: 1}) coefficients Counter({(1, -4): 501, (2, 4): 277}) pairs without common cell 0 conflicts (common ports,common cells) Counter({(2, 2): 10}) compatible pairs (common cells,coefficient) Counter({(0, 0): 475, (2, 4): 277, (1, 0): 38})

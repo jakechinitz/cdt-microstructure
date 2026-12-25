@@ -1,0 +1,22 @@
+branch bare action 8.03815242700908
+64 old configurations, 16384 new, max norm-square error 0.0
+reverse error 5.551284527130373e-17
+max over 14 dressed flip residuals 1.4350469542821695e-16
+one bare flip residual 0.0026689108785440045 reverse norm after orthogonal excitation 1.0437190194264137e-17
+two original placements order defect, sample 1.1102230246251565e-16
+nested: frozen first flip vs carried first flip residual, fixed child string 0.002652406770028875 1.1139631921062113e-16
+branch bare action 9.546665289616367
+64 old configurations, 16384 new, max norm-square error 0.0
+reverse error 5.551284527130373e-17
+max over 14 dressed flip residuals 1.3067622439389687e-16
+one bare flip residual 0.004155477627251661 reverse norm after orthogonal excitation 1.0449228052635516e-17
+two original placements order defect, sample 1.1102230246251565e-16
+nested: frozen first flip vs carried first flip residual, fixed child string 0.004168547746558682 1.1578582660353032e-16
+branch bare action 9.615680306093154
+64 old configurations, 16384 new, max norm-square error 0.0
+reverse error 5.551284527130373e-17
+max over 14 dressed flip residuals 1.3077514117963315e-16
+one bare flip residual 0.0036529518425285267 reverse norm after orthogonal excitation 2.3356927627754527e-17
+two original placements order defect, sample 1.1102230246251565e-16
+nested: frozen first flip vs carried first flip residual, fixed child string 0.003645379226743054 1.070729810852063e-16
+naive equal coherent sum, norm-square min/max over seam 2.867685062641401 2.8718888664673843

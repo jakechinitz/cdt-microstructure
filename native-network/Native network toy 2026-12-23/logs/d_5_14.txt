@@ -1,0 +1,10 @@
+     0 ring share 1.000 links changed per tick 0.000 shortest life 99
+  3000 ring share 0.989 links changed per tick 0.001 shortest life 5
+  6000 ring share 0.985 links changed per tick 0.001 shortest life 5
+  9000 ring share 0.994 links changed per tick 0.000 shortest life 6
+ 12000 ring share 0.984 links changed per tick 0.001 shortest life 5
+ 15000 ring share 0.994 links changed per tick 0.000 shortest life 6
+ 18000 ring share 1.000 links changed per tick 0.000 shortest life 99
+ 21000 ring share 0.983 links changed per tick 0.001 shortest life 5
+ 24000 ring share 0.957 links changed per tick 0.003 shortest life 5
+cells within r steps: 5 17 41 84 145 202 236 248 of 250 | accepted 0.00003

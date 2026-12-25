@@ -1,0 +1,30 @@
+flat54
+N, faces, excess loops, longest ring 54 108 0 6
+support size min,median,max (20.0, 20.0, 20.0) radius from closer endpoint (2.0, 2.0, 2.0)
+total old loss min,median,max (2.4, 2.4, 2.4) loss weights row sums (2.0, 2.0, 2.0) {'same length': 108, 'proportional': 108, 'zero original': 108, 'already negative': 0}
+all incident pairs by rank of two losses and shared change {3: 324}
+square witness (0, 0, 27, 0, '0123') (0, 1, 28, 1, '0123') two path wedge singular values [0.57567382 0.10107809]
+witness minor [(0, ['2/5', '2/5', '-8/105']), (1, ['0', '2/15', '0']), (2, ['2/15', '0', '0'])] det 32/23625
+direct insertion, index exchange and inverse checks passed where tested
+a5
+N, faces, excess loops, longest ring 632 1264 4 14
+support size min,median,max (8.0, 20.0, 35.0) radius from closer endpoint (1.0, 3.0, 6.0)
+total old loss min,median,max (1.587302, 2.4, 3.0) loss weights row sums (1.759082, 2.006595, 2.129532) {'same length': 627, 'proportional': 39, 'zero original': 39, 'already negative': 1202}
+all incident pairs by rank of two losses and shared change {3: 3792}
+square witness (108, 1, 349, 0, '1032') (271, 0, 349, 3, '3210') two path wedge singular values [1.60835492 0.2795085 ]
+witness minor [(108, ['3/4', '1/4', '-1/6']), (271, ['1/4', '3/4', '-1/6']), (282, ['1/4', '1/4', '0'])] det 1/24
+direct insertion, index exchange and inverse checks passed where tested
+a8
+N, faces, excess loops, longest ring 632 1264 4 14
+support size min,median,max (8.0, 20.0, 33.0) radius from closer endpoint (1.0, 3.0, 6.0)
+total old loss min,median,max (1.650794, 2.4, 3.0) loss weights row sums (1.813443, 2.007229, 2.167763) {'same length': 566, 'proportional': 18, 'zero original': 18, 'already negative': 1227}
+all incident pairs by rank of two losses and shared change {3: 3792}
+square witness (55, 0, 370, 1, '1320') (55, 1, 520, 2, '0231') two path wedge singular values [1.60835492 0.2795085 ]
+witness minor [(7, ['1/4', '1/4', '-1/12']), (18, ['1/4', '0', '0']), (55, ['3/4', '3/4', '-1/6'])] det -1/192
+direct insertion, index exchange and inverse checks passed where tested
+g1
+N, faces, excess loops, longest ring 2008 4016 -4 80
+support size min,median,max (8.0, 32.0, 212.0) radius from closer endpoint (1.0, 7.0, 17.0)
+total old loss min,median,max (0.529304, 2.326923, 3.0) loss weights row sums (0.998922, 2.043142, 2.525167) {'same length': 537, 'proportional': 0, 'zero original': 0, 'already negative': 3668}
+all incident pairs by rank of two losses and shared change {3: 12048}
+direct insertion, index exchange and inverse checks passed where tested

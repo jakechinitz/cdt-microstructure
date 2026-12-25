@@ -1,0 +1,15 @@
+local halves replaced 1 untouched matrix units 64 reference test pass 1 full reset pass 1/64 gap 63/64
+local halves replaced 2 untouched matrix units 16 reference test pass 1 full reset pass 1/16 gap 15/16
+local halves replaced 4 untouched matrix units 1 reference test pass 1 full reset pass 1 gap 0
+4-edge mode check 4096 signed basis terms per partition, 3 partitions
+four hosts total 2 orbit sizes: multiplicities {1: 2} fixed with cut marked 2
+two hosts total 216 orbit sizes: multiplicities {6: 2, 12: 2, 30: 6} fixed with cut marked 0
+residual matchings total 44 orbit sizes: multiplicities {12: 2, 20: 1} fixed with cut marked 2
+symmetric separate neighbors: minimum failure probability 5/8 minimum mean disputed edges 3/4 correlated schedules per local pair 36
+cells, histogram of contributing groups per cell (four, two)
+closed 10 {1: 5, 4: 5} {3: 10} root rotations, fixed pairs (12, 0)
+flat 128 {1: 64, 4: 64} {3: 128} root rotations, fixed pairs (12, 0)
+one 138 {1: 69, 4: 69} {3: 138} root rotations, fixed pairs (3, 0)
+nested 148 {1: 74, 4: 74} {3: 148} root rotations, fixed pairs (3, 0)
+second attachment sites checked 276
+flat: fixed bins, conditioned independent Poisson 3.491474e-46 uniform distinct bins 8.350331e-38

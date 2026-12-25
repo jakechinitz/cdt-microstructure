@@ -1,0 +1,16 @@
+core root excess bonds, closed, up, down, raw excess cells [-4.90094785  0.11944886  0.02740483  0.01423561  0.13169225] conditional 1.1024990206140142 grid error 6.378495238934523e-08
+core root excess bonds, closed, up, down, raw excess cells [4.07176981 0.11816415 0.07916263 0.00654845 0.72614176] conditional 6.145195011444159 grid error 1.542367741302897e-07
+match20 root excess bonds, closed, up, down, raw excess cells [-8.81116975e+00  1.49744825e-01  7.16502693e-03  3.22994587e-02
+ -2.51344317e-01] conditional -1.678484162686212 grid error 9.21847540247267e-08
+match20 root excess bonds, closed, up, down, raw excess cells [-5.98809544  0.16331494  0.0195348   0.02822215 -0.08687345] conditional -0.5319381586966566 grid error 2.8377047461836113e-08
+core equal_choice excess bonds, closed, up, down, raw excess cells [-4.04956961  0.12349355  0.02603877  0.00853121  0.17507555] conditional 1.4176898523356412 grid error 2.5849814344613975e-08
+core equal_choice excess bonds, closed, up, down, raw excess cells [-3.63578068  0.14734732  0.01754317  0.01293662  0.04606557] conditional 0.3126325861568958 grid error 2.6781324661412365e-07
+core one_budget excess bonds, closed, up, down, raw excess cells [-9.13022645e+00  5.18784529e-02  9.19933835e-04  6.66659503e-03
+ -5.74666119e-02] conditional -1.107716377694814 grid error 8.981455529993854e-08
+core one_budget excess bonds, closed, up, down, raw excess cells [-6.91618633e+00  4.45798115e-02  5.23057354e-03  9.93857499e-04
+  4.23671605e-02] conditional 0.9503665227272801 grid error 9.71139063610238e-08
+marked root excess bonds, closed, up, down, raw excess cells [-4.85510129e+00  2.10974962e-01  2.13859073e-03  8.99982572e-03
+ -6.86123500e-02] conditional -0.32521560529396526 grid error 1.3455473507617555e-07
+marked root excess bonds, closed, up, down, raw excess cells [-3.87190643  0.19832835  0.00642503  0.00900459 -0.02579555] conditional -0.13006488820519496 grid error 1.2081613887104936e-07
+outer root excess bonds, closed, up, down, raw excess cells [-5.13294615  0.11319027  0.01690184  0.01409283  0.0681653 ] conditional 0.6022187583658059 grid error 7.153229500400649e-08
+outer root excess bonds, closed, up, down, raw excess cells [4.30730063 0.10834455 0.04765984 0.00702726 0.62088093] conditional 5.730615136940574 grid error 9.048446003578903e-08

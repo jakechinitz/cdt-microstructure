@@ -1,0 +1,24 @@
+WHAT COUNTS AS SPACE. 24 Dec 2026, about noon. Reading of the full paper, no new assumption.
+Jake's statement: space is the relationship map between the connected entangled tetrahedra.
+Test: list every way the paper measures "how much space" and see which survive.
+
+1. Size of a cell.            OUT. A cell is its four labels (24.1, C.8). Under the face-wise lock every face has the fixed area 4 ln2 L*^2 (H.9a 4a).
+2. More information per face. OUT. Every primitive face carries exactly one channel, one bit per cut (Q.11, abstract). The cell register is fixed at 1680 states.
+3. Exported history.          OUT. P.9: history is a non-geometric factor, about 10^120 times too large for the horizon, with no leading metric stress (O.3).
+4. The renewed labels.        OUT. Replaced every tick and state independent (P.9). What persists is who is joined to whom (H.9a 2e).
+5. Number of cells (volume, O.1 and C.8), area (Q.11), horizon capacity S_inf = pi R_A^2 / L*^2 (E.3, section 19).
+   ALL THE SAME COUNT: shared faces. One shared face = one bit = area 4 ln2 L*^2. A cell = four shared faces closing.
+   N cells have 2N shared faces. Horizon capacity = ln2 per face the horizon cuts (P.9).
+The paper in its own words: "its physical content is the pattern of local capacities, defects, and neighborhood relations" (4.1);
+"continuum geometry resides in connectivity and relational channel data at fixed microscopic event measure" (O.1).
+
+CAVEAT. The paper also has a "hosted" reading (24.1): cells have no size and the lattice is scaffolding. Nothing is countable there.
+The G calibration (C.8, G0/G* = 0.9975) uses the counted reading (face-wise lock), which the status table lists as a premise.
+So this definition selects the reading that already carries the G result.
+
+WHAT FOLLOWS
+a. The information that is space = the entanglement on shared faces among present cells. Not history.
+b. Every cell's four faces are always taken. A new relation cannot attach to existing cells. More space always means new cells, two new shared faces each.
+c. The growth question becomes: where do fresh entangled pairs come from? This is the paper's own open item (P.9, H.8: source of fresh capacity).
+d. Any answer must give about 1.46 new cells (2.9 shared faces) per horizon face per tick. Geometric identity, any epoch, flat space.
+NOT JOINED YET: C.8 scatters events at random and calls the four-port network a coarse structure.

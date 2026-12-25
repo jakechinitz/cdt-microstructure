@@ -1,0 +1,16 @@
+homology dimension over F2 (-1 unresolved, -c disconnected c components) Counter({0: 2912, 1: 1142, 2: 40, -3: 2}) unresolved []
+triples Counter({0: 194, 1: 24, -3: 2})
+masks [(0, (0, 54, 4095)), (1, (0, 52, 4095)), (2, (0, 52, 4095)), (512, (0, 52, 4095)), (3, (0, 54, 507)), (513, (0, 48, 2877)), (514, (0, 48, 2006)), (515, (1, 48, 0)), (4095, (0, 54, 3504))]
+all candidate toggle pairs [((0, 1), (9, 1)), ((0, 2), (9, 0)), ((0, 3), (9, 2)), ((1, 0), (7, 3)), ((1, 2), (7, 2)), ((1, 3), (7, 1)), ((2, 0), (8, 3)), ((2, 2), (8, 2)), ((2, 3), (8, 1)), ((3, 0), (6, 3)), ((3, 2), (6, 2)), ((3, 3), (6, 1))]
+arc True reachable incl reverse 2912 monotone 2834 all twelve 4344552 of 479001600
+from start conflicting pairs 12
+all states conflicting clocks by state, by rings 42 42 ring conflicts components [12]
+per order [j,reachable,full order,seqs] [(0, 1, 1, 1), (1, 12, 12, 12), (2, 66, 54, 120), (3, 194, 104, 900), (4, 369, 81, 5184), (5, 534, 18, 23124), (6, 641, 1, 87000), (7, 468, 0, 256644), (8, 411, 0, 712932), (9, 170, 0, 1483656), (10, 39, 0, 2721744), (11, 6, 0, 4344552), (12, 1, 0, 4344552)]
+ring histogram [(40, 48), (42, 640), (44, 720), (46, 840), (48, 300), (50, 264), (52, 60), (54, 40)]
+arc False reachable incl reverse 2912 monotone 2912 all twelve 42587136 of 479001600
+from start conflicting pairs 0
+all states conflicting clocks by state, by rings 66 66 ring conflicts components [12]
+per order [j,reachable,full order,seqs] [(0, 1, 1, 1), (1, 12, 12, 12), (2, 66, 66, 132), (3, 194, 194, 1164), (4, 369, 297, 8208), (5, 534, 210, 47664), (6, 641, 52, 252648), (7, 468, 0, 989568), (8, 411, 0, 4328928), (9, 170, 0, 13604976), (10, 39, 0, 29409552), (11, 6, 0, 42587136), (12, 1, 0, 42587136)]
+ring histogram [(40, 48), (42, 640), (44, 720), (46, 840), (48, 300), (50, 264), (52, 60), (54, 40)]
+first endpoint-only conflict 1 1 9 [(1, (52, 4095)), (3, (54, 507)), (513, (48, 2877)), (515, None)]
+full simultaneous choice (54, 3504)

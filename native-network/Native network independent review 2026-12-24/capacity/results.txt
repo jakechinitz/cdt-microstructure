@@ -1,0 +1,39 @@
+shared.py
+set-only star local failure, uniform 237362/1500625 0.15817542690545605
+set-only star local failure, Q.11 0.15874905068715608
+L, disjoint stars, bound on all sites matchable 4 8 0.25084447421211437
+L, disjoint stars, bound on all sites matchable 6 27 0.00939702359801138
+L, disjoint stars, bound on all sites matchable 8 64 1.567603801790601e-05
+conditional range 0.14509466628123896 0.17147031198832705
+single witness (zero in center, absent at all four neighbors) 0.017318191317407354
+separately, fresh independent A labels causing a B collision 0.6502906816408345
+local port law {-3: 0.13871309211509142, -2: 0.14274982543121517, -1: 0.14538139579175038, 0: 0.14631137332388613, 1: 0.14538139579175038, 2: 0.14274982543121517, 3: 0.13871309211509142}
+seven-letter agreement ceiling with iid residuals 0.28583237523636246
+residual entropy bits 6.704508698393569
+35 set multiplicities Counter({158: 8, 146: 6, 152: 4, 162: 4, 154: 3, 122: 2, 134: 2, 142: 2, 166: 2, 170: 1, 164: 1})
+compressed trace, trace-square ceiling, correlated agreement ceiling 3/2 5/4 5/6
+
+renew.py
+N, (groups, co-renewed adjacent edge pairs) per schedule
+(128, [(64, 384), (128, 128)])
+(138, [(69, 414), (138, 138)])
+all 276 second locations checked
+(148, [(74, 444), (148, 148)])
+independent A record test: probability one B has a collision 0.6502906816408345
+L, disjoint B stars, upper bound on all B injective 4 16 5.00397665457584e-08
+L, disjoint B stars, upper bound on all B injective 6 54 2.291865107389548e-25
+L, disjoint B stars, upper bound on all B injective 8 128 3.931173386553452e-59
+events/site, a/L*, area/L*^2, G0/G*, fit-only error, a^2/G0 0.5 2.5272583680740364 2.7656672213754843 0.9975035962568926 0.0010310558727837297 6.403019380549034
+event fraction implied IF bare equality is imposed 0.5018781624011204
+events/site, a/L*, area/L*^2, G0/G*, fit-only error, a^2/G0 1 3.1841460164594437 4.390223056605411 1.5834382580402533 0.0016366991770948825 6.4030193805490345
+bits/site owner, owner plus other orientations, loose shared+orientation, residual rank, residual entropy, local register 5.357122758833062 5.857122758833062 6.614709844115208 6.714245517666122 6.704508698393569 10.714245517666123
+N, excess log2 rank over loose, over injective owner+all orientations 10 0.9953567355091437 8.571227588330608
+N, excess log2 rank over loose, over injective owner+all orientations 128 12.74056621451704 109.71171313063178
+N, excess log2 rank over loose, over injective owner+all orientations 138 13.735922950026184 118.28294071896238
+N, excess log2 rank over loose, over injective owner+all orientations 148 14.731279685535327 126.854168307293
+small tensor test: prepared pure vector discrepancy 5.551115123125783e-17 Gram error 3.3306690738754696e-16
+
+origin.py
+full operator max error, isometry vs initialized unitary 2.220446049250313e-16
+coherent controlled states with a reference, norm error 2.0947646133377084e-16
+minimal purifier rank in this scaled example 4, old code dimension 2, joint minimum 8

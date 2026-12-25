@@ -1,0 +1,9 @@
+local masks 1126463 orbit states 95999 undirected orbit edges 876213 first level Counter({11: 19640, 12: 19092, 10: 14981, 13: 14531, 14: 8875, 9: 7778, 15: 4370, 8: 3017, 16: 1730, 7: 929, 17: 549, 6: 251, 18: 137, 5: 61, 19: 28, 4: 16, 20: 5, 3: 4, 2: 2, 0: 1, 1: 1, 21: 1})
+cap 8 shortest empty to full inf from empty 8
+cap 10 shortest empty to full 21.0 from empty 3533
+cap 12 shortest empty to full 21.0 from empty 10801
+cap 14 shortest empty to full 21.0 from empty 26036
+cap 16 shortest empty to full 21.0 from empty 49368
+cap 18 shortest empty to full 21.0 from empty 74184
+cap 20 shortest empty to full 21.0 from empty 90724
+cap 22 shortest empty to full 21.0 from empty 95999

@@ -1,0 +1,12 @@
+path multiplicities Counter({4: 72, 5: 48, 1: 36, 6: 24, 7: 12})
+target 1 rings 54 raw, units tau^2/144 largest -96 clocks (0, 0) (4, 1) witness -16
+target 1 rings 54 symmetric, units tau^2/576 largest -912 clocks (0, 0) (1, 1) witness -190
+target 4 rings 48 raw, units tau^2/144 largest 600 clocks (0, 0) (4, 1) witness 170
+target 4 rings 48 symmetric, units tau^2/576 largest 2940 clocks (0, 0) (4, 1) witness 865
+target 5 rings 50 raw, units tau^2/144 largest 218 clocks (0, 0) (1, 1) witness 64
+target 5 rings 50 symmetric, units tau^2/576 largest 858 clocks (0, 0) (1, 1) witness 347
+target 6 rings 46 raw, units tau^2/144 largest 192 clocks (0, 0) (4, 1) witness 37
+target 6 rings 46 symmetric, units tau^2/576 largest 960 clocks (0, 0) (4, 1) witness 127
+target 7 rings 46 raw, units tau^2/144 largest 192 clocks (0, 0) (4, 1) witness 50
+target 7 rings 46 symmetric, units tau^2/576 largest 960 clocks (0, 0) (4, 1) witness 256
+unlabelled class 4 test at transported clock pair (1,0),(1,2) {'raw A': Counter({'cells 0,4': 6324, 'witness': 170}), 'raw B': Counter({'cells 0,4': 6324, 'witness': 170}), 'sym A': Counter({'cells 0,4': 30450, 'witness': 865}), 'sym B': Counter({'cells 0,4': 30450, 'witness': 865})}

@@ -1,0 +1,39 @@
+NO-TEARING TEST: written 24 Dec 2026 before the runs. Prompted by the independent review (NATIVE_TICK_AUDIT.md).
+Claim checked here with separate code: a slice is an ordinary closed 3D space only if (vertices) = (loops) - (cells).
+Consequence: every ordinary space has MORE THAN 1 loop per cell. My melted webs had 0.06, so they were not space of any shape.
+TEST (net6.c, net6s.c): net4/net4s unchanged (0.388 per space loop per tick, 1 per time loop, turning costs, min life 3) plus one rule:
+every slice must satisfy vertices = loops - cells at all times. Topology is NOT fixed.
+"Melt" now has to be judged by the six-loop share, since loops per cell cannot fall below 1.
+ Flat start: MELTS if six-loop share < 0.5. HOLDS if >= 0.9 in the last quarter AND the number of accepted moves is large.
+ Accepted moves are printed, so a stuck run cannot be called a hold.
+No prediction. Forbidding tears removes most of the mess, but not provably enough.
+
+RESULT 1 (flat start, min life 3, no tearing): torn slices 0 throughout. With turns: six-loop share 0.53, 1.40 loops/cell, 8613 accepted moves.
+Swaps only: 0.52, 1.40, 973 accepted. Level from about 450 to 600 sweeps on. By the marks above: NEITHER melts nor holds.
+TEST 2, written before running: same rule, start fully scrambled (0.3 bits, tears still forbidden), new seed.
+ If it settles at the same share as the flat start (within 0.05), that is a real resting state. If not, at least one is stuck.
+ Also measured: share of all cell corners belonging to the single biggest point. Flat = 1/128 = 0.008. A large value means one giant hub.
+RESULT 2: settles at 0.52 (range 0.51 to 0.56). BUT the scramble had only reached 0.57 when released, so this was not a distinct start. Not decisive.
+Biggest point holds 0.17 to 0.20 of all corners, against 0.008 in flat space. A hub forms from both starts.
+TEST 3, before running: scramble with loops actively penalised (-2 bits each), then release at 0.388. Needs a start below 0.40 to count.
+ Settles within 0.05 of 0.52: resting state confirmed. Stays below: at least one start is stuck.
+TEST 3 first attempt INVALID: early-exit bound assumed positive weight, so the scramble rejected every move and left flat space. Fixed (absolute value), rerun.
+TEST 3 rerun, valid: starts at 0.32 and 0.35 settle at 0.54 and 0.53. Starts from flat (1.00) settle at 0.52 to 0.53.
+ So the state is reached from above and below in this box: a resting state, not a stuck one. Marked CONFIRMED by the rule above.
+State: about half the corners in six-loops, 1.38 to 1.40 loops/cell, average connection life about 16 ticks with a 3-tick minimum,
+ and one point holding 16 to 20 percent of all corners (flat: 0.8 percent).
+NOT shown: that this is smooth space. A hub that keeps a fixed share as the box grows would be a crumpled space. Needs larger boxes.
+Also: both scrambled starts still carried a third of the original lattice, which could act as a template. One box size, 24 ticks.
+Mean life counts connections that never change, so it is a rough number.
+Tearing check with rule off, same seed as run k3: 14 of 24 slices torn by sweep 13, all 24 by sweep 26.
+Paper support for the rule: J.1 states the engine rejects moves that break the closed-3-manifold condition of a slice.
+ The same rule for the native network is an inference; the paper does not state it there.
+Three-way test (THREEWAY_RULE.txt) was run WITH tearing allowed, so it needs repeating before it says anything about space.
+
+TOPOLOGY CHECK (topo.py, separate code, prompted by the review's RECORDS_AND_SWAPS.md)
+Number of independent loops through space that cannot be shrunk (b1, over a large prime, 2 and 3). Flat periodic box: 3, 3, 3.
+Single turns: all 8 give 3, 3, 4 (a twisted pocket is added). 60 random single swaps of 972: every one changes the count, to 4 or 5.
+So the review's claim is confirmed: every single turn or swap tried changes the topology of space.
+MY RESTING STATE (new flat start, 400 sweeps, share 0.56), slices 0,4,..,20: large prime 9,14,7,8,6,12 and mod 3 16 to 19, against 3.
+So the resting state is locally unbroken but full of extra tunnels and twisted pockets. It is not the original space with ripples.
+The paper's CDT host fixes the overall topology (S1 x S3). For the native network the paper leaves it open.

@@ -1,0 +1,40 @@
+EXACT AMPLITUDE RULE ON SMALL WEBS. Written 24 Dec 2026, about 13:55, before running.
+SETUP. Split the balance into size and shape. At a fixed number of cells N the shape part is
+   H = t x (sum over legal swaps of (1 - swap))  -  0.269 x (loops above flat).
+ The form t (1 - swap) is the paper's own for independent switches (Q.11a: t sum (1 - X_i)). t is the swap strength, NOT fixed yet.
+ Balance for the whole space: contents + E(N) = growth^2 N / 39.6, where E(N) is the energy of the shape state. E(N) = 0 for the perfect flat web, exactly,
+ because it has no legal swap. Pockets have bend energy -1.076 each but pay motion energy t for every legal swap beside them (18 for one pocket).
+CORRECTION TO WHAT I TOLD JAKE. At fixed N this H has only one sign of hopping, so its lowest state can be found with positive weights. The PC timing runs are
+ of that kind (with a different diagonal term and strength). "They use dice so they decide nothing" was too strong. The sign trouble enters with size changes only.
+QUESTION 1. Lowest energy E1(t) among all webs reachable from flat + one pocket by legal swaps. Is there a t_c above which E1 > 0, so that empty flat space beats
+ the pocket with nothing added? Hosts 16, 24, 36 cells and larger if they can be listed. Needs t_c to settle as the host grows.
+QUESTION 2. t from ripples. Einstein's kinetic term gives shape motion 6.61 p^2 per cell (p conjugate to strain; sizes from C.8). Measure the strain made by one swap
+ and the number of swaps per cell, and read off t. Compare with t_c.
+EXPECTED TROUBLE, noted before running: above t_c the lowest state is the perfect crystal, which has no swaps and so no ripples at all. Gravity waves need t < t_c,
+ or a state that is not the lowest. If t from ripples lands above t_c, this form of the rule fails.
+
+ANSWER 1, 24 Dec about 14:15. Lists of all webs reachable from flat + one pocket: hosts 16 (10 kinds, complete), 24 (331, complete), 36 (9,750 used, cut),
+ 54 (4,481 used, cut), 128 (86 used, cut). t_c = 0.115, 0.0797, 0.0741, 0.0719, 0.0718 nat per tick. Cutting the list changes it by less than 0.0001.
+ Above t_c every state built on one pocket costs energy and empty flat space costs none. No price was added: the pocket pays by its own motion.
+CHECKS TO BREAK IT, written before running
+ B1. Many pockets. If a cluster earns more bend energy per legal swap than one pocket does (1.076 / 18 = 0.0598), t_c rises. Try all placements of two pockets,
+     and webs searched for the highest ratio 0.269 x bend / legal swaps.
+ B2. Ripples. Strain made by one swap, from the web's own shape (energy of the three winding maps). t = 33 / (swaps per cell x strain^2).
+     The speed limit allows of order one swap per connection per tick, so t far above 1 cannot be carried by swaps.
+
+B1 RESULT. Two pockets, 60 random placements: legal swaps 36 to 42 for 8 loops. Bend energy per swap 0.051 to 0.060, never above one pocket's 0.0598. t_c not raised.
+B2 RESULT. One swap beside a pocket strains space by 0.84 to 1.25 (in cells). In one irregular 340-cell web: 0.72 swaps per cell, mean square strain 32, so ripples
+ at light speed need t about 1.4. One web, lopsided shape, so a rough number. The swap weight derived on 24 Dec from the paper (2^-0.96 per tick) is 0.514.
+ Both are far above t_c = 0.072. But above t_c the lowest state is the perfect crystal, which has no swaps, so no ripples. By the note written beforehand
+ this form of the rule FAILS for ripples as long as the number of cells is fixed.
+C. WITH CELLS ALLOWED TO JOIN (written after seeing A and B; not a registered test)
+ Balance with no contents: E = growth^2 N / 39.6. A pocket of positive energy can be paid for by growth. So above t_c empty space may boil: pockets appear, space
+ expands, and the total still balances. join.py: below t_c the balanced state stays near zero pockets; above t_c it spreads out to arbitrarily many.
+ Even below t_c a pocket has excited levels above zero, so the door is never fully shut.
+ This also limits this morning's check B in BALANCE_RULE_DRAFT.txt: "pockets fade" was computed with t = 0. It does not hold for t above t_c.
+ In Einstein's theory this decay does not happen, because the balance holds at every place: a local event cannot change the mass seen from outside (positive mass
+ theorem), and flat space has zero. Holding only the total does not protect empty space. SAME LESSON as the hub test: total is not enough, it must be cell by cell.
+NEXT: impose the balance region by region. A pocket may appear only if the region outside keeps zero mass. Test whether that shuts the door, on the small lists.
+ADDED: what "at every place" involves. Einstein's balance has FOUR conditions at each place. We have used one (energy). The other three (momentum) say how growth in
+ one place must match its neighbours. The positive mass theorem needs all four. The network version of the three is not written yet. That comes first.
+LIMITS: join.py stops at 400 pockets, treats pockets as independent and identical, and counts all placements as one state.

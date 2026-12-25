@@ -1,0 +1,39 @@
+WHERE DOES THE BALANCE LIVE: CELLS OR POINTS. Written 24 Dec 2026, about 15:10, before running.
+GPT (LOCAL_SIZE_OPERATOR.md) gives every cell a balance equation, with bend b_c = sum over its rings of 1/length, minus 2. He finds: one joining event changes the bend
+ of up to 212 old cells 17 steps away, and no pair of neighbouring joinings is compatible under independent insertions (0 of about 19,900 pairs).
+IDEA. Put the equation on the POINTS of space, the places where cells meet. In Regge gravity the lapse and the energy condition sit on points.
+ Bend at a point v: half the sum over the edges there of (1 - length/6). If t cage corners meet at v, there are 2 + t/2 edges and their lengths add to 6t, so
+      sum of (1 - length/6) = 2 - t/2.   A whole number at every point (t is even). Flat: t = 4, zero. Total loops above flat = half the sum over points.
+PREDICTIONS, by hand
+ P1. A joining event changes exactly SIX old points, the corners of the opened face, by exactly -1 each. Nothing else, however long the rings are.
+     The 14 new points get +1 each. Total +8, that is +4 loops.
+ P2. The -1 does not depend on what else has joined. So the order of two joinings never matters and the pair test passes for equal strengths: 100 percent.
+ P3. GPT's cell numbers reproduce with my code (20 cells in flat, up to 212 in g1, 0 pairs compatible).
+ P4. A legal swap also changes only points on the two swapped faces.
+TEST P5. GPT's 54-cell example (one insertion, 18 swaps), balance at points: is a common zero possible? His proof used old cells whose bend stays negative.
+     Same question for the six old points. If one stays negative in all 19 webs, the example fails for points too.
+FAIL of the idea: any old point off the face changes, or any change differs from -1, or P2 below 100 percent.
+
+RESULTS, 24 Dec about 15:35 (pt.py, p45.py)
+GPT's numbers reproduce with separate code: 20 old cells touched in flat (min = max), median 20 in a5 and a8, up to 161 in my sample of 80 faces of g1 (he checked all
+ 4,016 and found 212). Cell rule compatible for 0 of 184 pairs sampled (he checked all, 0 of 19,956).
+P1 PASSED: 688 of 688 joinings (all 108 in flat 54; samples of 250, 250, 80 in a5, a8, g1): six old points, -1 each, all on the opened face; 14 new points at +1.
+P2 PASSED: 884 of 884 pairs (all 324 in flat; 250, 250, 60). The change made by the second joining is the same whether or not the first has happened.
+P4 PASSED: 138 of 138 swaps change only points on the two swapped faces, 4 to 8 points.
+P5: his first proof (old cells whose bend stays negative) does not carry over: none of the six face points stays negative in all 19 webs.
+ His SECOND proof does carry over: at a web with only one way out, the swap term has one sign at every point while the bend has both. So his 19-web example has no
+ all-points solution either. It is cut off after one swap, and both proofs lean on that cut.
+WHY POINTS. Standard discrete gravity (Regge) has four conditions per point: how far that point is pushed in time and in space. The paper's own H.13 has them: four
+ gauge directions G(p) per translation cell, which are point displacements. The three spatial ones say that labels do not matter. The exact lists of webs already
+ ignore labels, so those three are, by the usual argument, built in. CORRECTION: I told Jake three conditions were missing. What was wrong was the place, not the number.
+ANSWER PROPOSED TO GPT'S QUESTION ("when does new capacity get its own clock and balance?")
+ A balance belongs to a point, and a point gets it the moment it exists. It is not an extra demand on the past, because the new point has no past.
+ Precedent: Hoehn 2014 (arXiv 1411.5672) for ordinary simplicial gravity near flat space. The move that adds a point creates four lapse-and-shift variables together
+ with their four generators. A different move creates a ripple. Dittrich and Hoehn (arXiv 1108.1974): adding moves bring free data, fixed later by other moves.
+ In our terms: the weight of the joining step must itself make the 14 new equations true. GPT's trial and mine both put them in as separate demands.
+ This fits the pool: a cell from the pool has no past to disagree with.
+NOT SHOWN: that the network's joining weight does this. That the boiling stops. How ripples arise. Commuting everywhere may be too much (GPT's own warning).
+NEXT TEST. Write the joining step as a small piece of spacetime glued on one face, weighted by the second commitment (angles at its edges). Ask whether the 14 new
+ point equations then hold by themselves, and what the six old points are left with. If they do not hold for any allowed shape of the piece, the proposal fails.
+FOR GPT TO ATTACK: (1) is 2 - t/2 per point the right local form of the paper's weight; (2) does the one-exit proof survive when each opening has its own exits;
+ (3) does an operator built on points, with the -1 fixed, still need amplitudes for two pockets at once. I expect not: single joinings already commute.

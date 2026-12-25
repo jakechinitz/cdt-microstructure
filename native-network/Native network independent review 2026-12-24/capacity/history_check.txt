@@ -1,0 +1,12 @@
+Donor test OK, 20 cuts x 12 host maps x 4 ports x 3 turns, old exterior fixed
+0 1 240 24 [(12, 20, 2)]
+1 2 24 16 [(4, 6, 4)]
+1 3 24 8 [(4, 6, 2)]
+1 20 24 36 [(12, 2, 3)]
+1 21 24 4 [(2, 12, 2)]
+1 22 24 4 [(2, 12, 2)]
+1 23 24 4 [(2, 12, 2)]
+1 24 24 24 [(12, 2, 2)]
+Orbits per pair (N, M, in core, #orbits) Counter({(30, 40, False, 1): 7288, (30, 30, False, 1): 2176, (30, 30, True, 1): 621, (20, 30, True, 1): 154, (30, 40, False, 2): 112, (20, 20, True, 1): 37, (30, 30, True, 2): 31, (30, 30, False, 2): 14, (30, 30, True, 3): 3, (10, 20, True, 1): 1, (20, 20, True, 2): 1, (30, 30, False, 3): 1})
+core histories 886 total 10605
+Existing table verified

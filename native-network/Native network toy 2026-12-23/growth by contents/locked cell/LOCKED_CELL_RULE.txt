@@ -1,0 +1,55 @@
+HOW STIFF IS THE PAPER'S CELL? Written 24 Dec 2026, 17:40 New York, before running.
+FROM THE PAPER (H.9a, 4 and 4a). (1) All faces carry the same area. A tetrahedron with four equal faces has four CONGRUENT faces (a disphenoid). (2) Neighbours agree on the shape of a shared face.
+ (3) Read face by face, the lock makes the cell regular. The paper calls (1) a theorem, (2) part of its metric completion, (3) a reading it does not derive.
+STEP (mine). From (1) and (2) alone: a disphenoid is fixed by its one face triangle, up to mirror. A shared face has one shape, so both cells have the same triangle, and so on through the
+ whole connected web. So every cell has the same shape. The only freedom left is two numbers for ALL of space, not per cell.
+TEST 1. Can the pocket web carry any shape but the regular one? A disphenoid with three different edges maps onto itself only under the 4 double swaps of its corners, not under turns of three.
+ Give each cell one of three settings. If settings exist that make every joining a double swap, unequal edges are allowed. If none exist, the cell must be regular.
+ (If two edges are equal the triangle is isosceles. Two of the six pairings then match, and even joinings still need the settings to agree, so the same test decides.)
+TEST 2. With regular cells the bend at a point is exactly 2 - t/2. Empty and at rest means t = 4 at every point. In the saved lists of webs with one pocket, is there any web with t = 4 everywhere?
+MARKS. If test 1 says regular and test 2 finds none: no resting empty pocket exists in these lists, with no added cost. If test 1 allows unequal edges, the two numbers must be scanned.
+LIMIT known now. (1) and (2) are written in the paper for tetrahedra with flat triangular faces. Our web uses cages with six-cornered faces. The step to cages is an assumption.
+
+RESULTS, 17:50 New York
+TEST 1. Crystal (54 and 36 cells): 0 clashes, so equal-face cells with unequal edges are allowed, the same shape everywhere. Pocket webs (64 and 46 cells): 12 and 10 clashes.
+ So one pocket anywhere forces every cell of the connected web to be regular. Bends are then exactly the loop counts.
+TEST 2. 14,659 listed webs (GPT counted 14,658; one cut-off row differs) with one pocket. In every one some point has 6 or more corners. None has 4 everywhere. Two lists are complete (16 and 24 starting cells), three are cut off.
+ By the mark: NO RESTING EMPTY POCKET in these lists. No cost was added. The free pockets found earlier today needed cells of different shapes side by side, which rule (2) forbids.
+WHAT FOLLOWS
+ a. Volume per cell is fixed. The regular cell also holds the most volume for its face area. So cells cannot stretch: my proposal that they stretch 13.5 percent before new ones join is WITHDRAWN.
+    More space means more cells, one for one.
+ b. GPT's largest-amplitude proof: a web with a point above 4 corners cannot solve the resting balance even with ripples, if every web it can swap to has such a point. All the listed webs do.
+    So on the two complete lists a web that has taken in one pocket cannot rest. It has to be changing size. Expansion or shrinking, the balance does not say which.
+ c. WHO PAYS. Each of the 14 new points needs 0.134 Planck masses of contents or ripples; each of the 6 seam points needs growth. Matter today is about 1e-123 Planck masses per cell.
+    So matter cannot pay at the size of one cell. Only the web's own ripples can. Growth strength needed at a point with bend -1: at least 0.067.
+FOR GPT TO ATTACK
+ 1. Does the shape argument carry over from flat triangular faces to six-cornered cage faces?
+ 2. Quantum cells have a spread in shape (C.8: face cosines at least about 0.288). Does agreement on average still force the regular cell?
+ 3. Is there a proof, not a list, that every web with an inserted pocket has a point above 4 corners?
+
+NEXT TWO CHECKS, written 24 Dec 18:05 before running
+CHECK 1. SIX-CORNERED FACES. Equal areas and agreeing faces alone do NOT force regular cages: this afternoon's irregular starts already had both. So something else must do it, or the argument fails.
+ What the paper's cell contains: four face arrows of equal length that add to zero. That leaves two shape numbers, no more. A cage has far more freedom, so a cage must be drawn FROM the
+ four arrows. The natural drawing stretches the ordinary cage by the same linear map that turns the ordinary arrows into the given ones (a, b, c along the cell's three axes).
+ Compute for random a, b, c: (i) are the 12 edges equal? (ii) does the face shape reveal a, b, c? (iii) what do the 12 inside angles add to?
+ CARRIES OVER if the face shape fixes a, b, c up to the four double swaps. If the angle sum is always 2 full turns, the total bend is loops - 2 x cells for ANY cell shapes with equal edges.
+CHECK 2. GROWTH RULE ON THE SMALLEST LIST. Webs: the flat 16, the 10 webs of 26 cells, and every 36-cell web one more pocket can make. At each point:
+ ripples (swaps, strength 0.514) - growth (joinings, strength h) - 0.269 q/2 = 0. Growth has the opposite sign, as in Einstein's balance. h is scanned: 0.05, 0.1, 0.2, 0.5, 1. Nothing is tuned.
+ The 36-cell webs have no equations of their own here, so a solution alone is weak evidence. The number that matters: how big the 36-cell amplitudes must be compared with the smaller webs.
+ PASS if a solution exists with 36-cell amplitudes no larger than the smaller webs' largest. FAIL if none exists. CONTROL: growth with the same sign as ripples, where GPT's proof expects trouble.
+
+RESULTS, 18:25
+CHECK 1. CARRIES OVER, for a cage drawn from the paper's four face arrows (2,000 random shapes, errors 9e-16):
+ all 12 edges are equal; all four faces are identical and their corner distances give a, b, c; the inside angles always add to exactly 2 full turns.
+ So the shape argument holds for six-cornered faces. A second result needs less: if edges agree in length across cells, total bend = loops - 2 x cells for ANY cell shapes, even different ones.
+ A web with a fresh pocket has total bend 4 and no shape can remove it. Resting and empty needs 0. So the free pocket is ruled out exactly, not only in lists.
+ WHAT IT RESTS ON: that a cell has no shape beyond its four face arrows. This is the paper's cell (two shape numbers, seven quantum shape states). A cage with extra freedom of its own reopens the hole.
+ Webs whose total is already 0 (after swaps) are not covered by this total argument. They need the regular-cell argument and the lists.
+CHECK 2. Smallest list: 7 webs of 26 cells (the saved list has 10; mirror and A/B copies counted once), 159 webs of 36 cells one joining away.
+ A solution exists at every growth strength tried, and for both ways of sharing the step back to flat (misfit 1e-15). The control with the wrong sign ALSO has solutions, so this test does not support the sign.
+ 75 different equations, 167 unknowns: the rule leaves a great deal open. The 36-cell amplitudes must exceed the smaller webs':
+   smallest possible largest amplitude for h = 0.05, 0.1, 0.2, 0.5, 1:  5.56, 2.79, 1.67, 1.27, 1.13  (control 6.62, 3.69, 2.35, 1.54, 1.27)
+ By the mark: NOT PASSED at any h, and not FAILED (solutions exist). UNDECIDED.
+READING. Balance at every point allows growth but does not choose it. Something has to pick one solution. Not a price: the starting state. H.10 averages a starting state over all durations, and
+ Many-Pasts sums every past. Together they give one definite state for a given start.
+NEXT TEST. Start = the smallest connected web the cell rules allow. Apply the average over durations on the small lists. Ask: is the result unique, and does its weight sit on larger webs?

@@ -1,0 +1,27 @@
+seed complete, D, full simple port and turn assignments, conditional fraction 14860167413760 26528870366488002947973120 1/1785233613312 5.601507794516487e-13
+symmetry reduced 497664
+k 0 completions 14860167413760 available 1200 d(child)/d(parent) histogram {'1/60': 1200}
+k 1 completions 247669456896 available 1056 d(child)/d(parent) histogram {'1/48': 288, '13/768': 768}
+k 2 completions 5159780352 available 936 d(child)/d(parent) histogram {'1/36': 72, '1/48': 288, '5/288': 576}
+k 3 completions 143327232 available 840 d(child)/d(parent) histogram {'1/24': 24, '1/48': 432, '7/384': 384}
+k 4 completions 5971968 available 768 d(child)/d(parent) histogram {'1/48': 768}
+k 5 completions 124416 available 482 d(child)/d(parent) histogram {'1': 2, '1/12': 12, '1/36': 324, '1/48': 144}
+k 6 completions 10368 available 434 d(child)/d(parent) histogram {'1': 2, '1/36': 432}
+k 7 completions 10368 available 433 d(child)/d(parent) histogram {'1': 1, '1/36': 432}
+k 8 completions 10368 available 432 d(child)/d(parent) histogram {'1/36': 432}
+k 9 completions 288 available 195 d(child)/d(parent) histogram {'1': 3, '1/24': 192}
+k 10 completions 288 available 194 d(child)/d(parent) histogram {'1': 2, '1/24': 192}
+k 11 completions 288 available 193 d(child)/d(parent) histogram {'1': 1, '1/24': 192}
+k 12 completions 288 available 192 d(child)/d(parent) histogram {'1/24': 192}
+k 13 completions 12 available 51 d(child)/d(parent) histogram {'1': 3, '1/12': 48}
+k 14 completions 12 available 50 d(child)/d(parent) histogram {'1': 2, '1/12': 48}
+k 15 completions 12 available 49 d(child)/d(parent) histogram {'1': 1, '1/12': 48}
+k 16 completions 12 available 48 d(child)/d(parent) histogram {'1/12': 48}
+k 17 completions 1 available 3 d(child)/d(parent) histogram {'1': 3}
+k 18 completions 1 available 2 d(child)/d(parent) histogram {'1': 2}
+k 19 completions 1 available 1 d(child)/d(parent) histogram {'1': 1}
+k 20 completions 1 available 0 d(child)/d(parent) histogram {}
+prefix checks: all 21 levels + 4 additional orderings, product of squared weights 1/14860167413760
+gt 0.11 complete weight 4.175035544654229e-39 partial 0.21532810275243452 reverse error 1.8164280463954845e-15
+gt 0.7853981633974483 complete weight 9.5367431640625e-07 partial 0.999998092651367 reverse error 6.983994701214454e-15
+gt 1.5707963267948966 complete weight 0.9999999999999993 partial 9.13885891196714e-31 reverse error 9.983788927102997e-15

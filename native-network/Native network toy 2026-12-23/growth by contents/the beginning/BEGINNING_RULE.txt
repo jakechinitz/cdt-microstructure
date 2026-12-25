@@ -1,0 +1,31 @@
+THE BEGINNING AND THE SUM OVER PASTS. Written 24 Dec 2026, 18:35, before running.
+STEP 1. Smallest closed web allowed by the cell rules used all day: A and B cells, even joinings, four different neighbours, ten different points per cell, points = loops - cells. Search every web of 8 cells
+ (the fewest that can give four different neighbours). Then 10 cells. Record which exist.
+STEP 2. The sum over pasts with every point balanced and all durations averaged (H.10) is one operation: take the start and keep only the part of it that satisfies every balance equation.
+ That answer is unique for a given start. Webs are counted once each, with weight 1 / (number of symmetries), as in Q.11b.
+ Layers: start, all webs one joining up (with every legal swap), and the webs two joinings up. The top layer has no equations of its own.
+MARKS. Look at the share of weight in each layer.
+ LEANS BIGGER only if weight rises outward AND does so clearly more than in the control with the bend switched off (0.269 -> 0). If the control does the same, the lean is only counting, not physics.
+ LEANS SMALLER OR STAYS if the start keeps most of the weight.
+ Growth strength h scanned 0.05 to 1, swap strength 0.514. Second control: wrong sign for growth.
+KNOWN LIMIT. Two joinings is very small. The top layer is favoured because it has no equations. That is why the control decides, not the raw share.
+
+RESULTS, 18:55
+STEP 1. No legal closed web of 8 cells. At 10 cells: 497,664 legal gluings, all of them ONE web (count = 5! x 12^5 / 60). 240 symmetries, those of the simplest four-dimensional solid (5-cell) with its mirror copy.
+ It has 20 points, 30 loops, all loops length 4, no legal swap. It is exactly the pocket with its open face closed. So "inserting a pocket" is the same event as joining the smallest closed web through one face.
+ Loops when two closed webs join through one face: always 6 fewer. Bookkeeping of total bend: smallest web alone +10, joining to flat space -6, swaps back to flat average -4. Sum 0.
+STEP 2. FAILED AS BUILT. With every point balanced, nothing of the start survives (10-cell part exactly zero) at every growth strength, with the bend off, and with the wrong sign.
+ The start alone, or with any one 20-cell web, is not yet excluded; it takes several webs' equations together. So the averaging gives no state from this start. How a swap or joining is shared among
+ its points was my choice (equal shares), so either that choice or the start without contents is wrong. The smallest web has bend +10 and would need 2.69 Planck masses of contents at rest.
+ Exploratory, whole-web balance only: weight does sit on bigger webs, but the bend-off control does the same. By the mark: ONLY COUNTING, no support for the rule.
+A RESTING EMPTY WEB THAT IS NOT FLAT EXISTS. One of the 19 webs of 20 cells has four corners at every point, regular cells, loops 20 of length 4 and 20 of length 8. It is a closed space without holes.
+ So "every web with a pocket has an overfull point" is false in general. It stays true in the torus lists. This is what smooth theory says too: a sphere can carry curvature that balances to zero everywhere,
+ a torus only if flat. GPT's item 3 in LOCKED_CELL_RULE: a proof must use the torus shape (or open flat space).
+COUNTING, THE NUMBER WORTH KEEPING. A 20-cell web has 120 ways to take in ten cells. Averaged over all 20-cell webs there are 0.08 ways to lose ten: only 1 kind in 19 (1.4 percent of labelled webs) can.
+ From flat 16: 3.4 percent of 26-cell webs can. No strength or price enters. Once a swap has happened, the way back is gone in one step.
+ Limit: this assumes webs are counted equally. Growth by plain odds made hubs and branches in this morning's runs, so counting can give a direction but not yet the right shape.
+NEXT. (1) Give the start its contents: matter that sits on the first cells. Find the least that lets the start survive the balance. (2) Put equal counting and the point balance together and see whether
+ hubs and branches are gone on the 26 and 34 cell lists.
+
+CORRECTION. "Nothing of the start survives" at two layers came from my own way of sharing a swap among points. With GPT's even share per face it survives two layers. At three layers it is forced to zero, as GPT
+ proved, for clocks at points and also for clocks on faces. See "clocks on faces\FACE_CLOCK_RULE.txt".

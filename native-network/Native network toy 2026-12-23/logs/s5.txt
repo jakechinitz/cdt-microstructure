@@ -1,0 +1,9 @@
+     0 space loops/cell 2.000 | six-loop share 1.000 four 0.000 | connections swapped per step 0.000 turned 0.000 | mean life 999.0 | acc 0.00000
+   100 space loops/cell 1.953 | six-loop share 0.955 four 0.000 | connections swapped per step 0.003 turned 0.000 | mean life 384.0 | acc 0.00000
+   200 space loops/cell 1.947 | six-loop share 0.949 four 0.000 | connections swapped per step 0.003 turned 0.000 | mean life 307.2 | acc 0.00000
+   300 space loops/cell 1.906 | six-loop share 0.909 four 0.000 | connections swapped per step 0.006 turned 0.000 | mean life 170.7 | acc 0.00000
+   400 space loops/cell 1.874 | six-loop share 0.882 four 0.000 | connections swapped per step 0.007 turned 0.001 | mean life 128.0 | acc 0.00001
+   500 space loops/cell 1.846 | six-loop share 0.854 four 0.000 | connections swapped per step 0.009 turned 0.001 | mean life 102.4 | acc 0.00001
+   600 space loops/cell 1.835 | six-loop share 0.846 four 0.000 | connections swapped per step 0.010 turned 0.001 | mean life 96.0 | acc 0.00001
+   700 space loops/cell 1.775 | six-loop share 0.800 four 0.000 | connections swapped per step 0.012 turned 0.001 | mean life 73.1 | acc 0.00001
+   800 space loops/cell 1.772 | six-loop share 0.799 four 0.000 | connections swapped per step 0.014 turned 0.001 | mean life 69.8 | acc 0.00001

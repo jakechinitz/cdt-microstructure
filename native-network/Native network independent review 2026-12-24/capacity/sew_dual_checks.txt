@@ -1,0 +1,13 @@
+relative correction norms, primal residual 0 93.13859875991966 11.555471600001745 1.902360895572358e-06
+negative or zero squared lengths of trial 142
+relative correction norms, primal residual 1 113.3049196332066 10.98964384362269 2.78997302251996e-06
+negative or zero squared lengths of trial 36
+relative correction norms, primal residual 2 108.09983635213426 13.228139788205063 2.3575595286223776e-06
+negative or zero squared lengths of trial 88
+iteration 0 necessary max fractional squared length change, A B C [4.15526659 5.2430739  5.13630875]
+iteration 1 necessary max fractional squared length change, A B C [6.03160908 6.88478495 7.10440442]
+iteration 2 necessary max fractional squared length change, A B C [7.02723915 7.42370469 7.85119526]
+iteration 3 necessary max fractional squared length change, A B C [7.65710258 7.70083585 8.32566813]
+iteration 4 necessary max fractional squared length change, A B C [8.10573319 7.89331356 8.73087804]
+iteration 5 necessary max fractional squared length change, A B C [8.44495384 8.04462407 9.11232893]
+iteration 6 necessary max fractional squared length change, A B C [8.71037087 8.16943663 9.47585472]

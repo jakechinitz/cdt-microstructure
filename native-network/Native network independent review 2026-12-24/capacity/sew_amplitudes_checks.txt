@@ -1,0 +1,17 @@
+sewn excesses relative to geometric mean of diagonal histories [5.58866268 7.09717555 7.16619056]
+Euclidean ratios [5.01736348 7.75444223 7.91044319] sum 20.682248903751532
+A one-step eigenvalues [-11.01704372  22.0796246 ] two-step eigenvalues [121.37525228 487.50982228] test unit-time transition |U10|^2 0.10734040194230826 generator off diagonal -0.3343205418290543
+B one-step eigenvalues [-19.48089481  30.54347569] two-step eigenvalues [379.50526258 932.90390707] test unit-time transition |U10|^2 0.048083240734542884 generator off diagonal -0.22113770767816066
+C one-step eigenvalues [-19.96772351  31.03030439] two-step eigenvalues [398.70998218 962.87979041] test unit-time transition |U10|^2 0.04629512498731476 generator off diagonal -0.21691528489789325
+ABC one-step eigenvalues [-60.23234769  71.29492857] two-step eigenvalues [3627.93570819 5082.96683942] test unit-time transition |U10|^2 0.00705732013089088 generator off diagonal -0.08410745878304386
+required product diagonal boost for nonnegative determinant 427.75541971673147
+equal 1/3 coherent coefficients
+birth weight range 0.9558950208804669 0.9572962888224612 max norm if treated as forced join 0.978415192452806
+output norm squared 0.9999999999999821 adjoint return error 1.4050056799281877e-16
+output norm squared 0.999999999999997 adjoint return error 1.3876683965370681e-16
+same strength, branch C opposite phase
+birth weight range 0.11292651463125225 0.11320028382640832 max norm if treated as forced join 0.33645249861816795
+output norm squared 1.0000000000000004 adjoint return error 1.1617041018203123e-16
+output norm squared 1.000000000000003 adjoint return error 9.808346574323986e-17
+orthogonal records, same coefficients: total joined weight 0.3333333333333333
+equal 1/sqrt(3) coefficients would require max birth weight 2.8718888664673834

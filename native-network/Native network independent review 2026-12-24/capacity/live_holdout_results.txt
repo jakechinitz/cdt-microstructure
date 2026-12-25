@@ -1,0 +1,6 @@
+direct unrestricted 20 switches Counter({'pinch': 3404, 'H1mod2': 147, 'sphere': 12, 'split': 1})
+one opening: correct reclosure vs all alternate single twists
+Counter({(False, 'pinch'): 80, (True, 'sphere'): 40})
+40 growth closures x 3 equivalent frame turns Counter({'sphere': 120})
+Counterexample 23 (7, 2, 13, 2, 2, 2) roles (1, 3) (4, 0)
+exceptional saved moves, destination inside 154, frame-consistent, geometry Counter({(False, False, 'sphere'): 17})

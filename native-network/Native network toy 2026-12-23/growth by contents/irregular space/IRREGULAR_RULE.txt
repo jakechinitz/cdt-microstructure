@@ -1,0 +1,67 @@
+IRREGULAR EMPTY SPACE: decision and test. Written 24 Dec 2026, about 13:20, before running.
+DECISION (Claude, working assumption): empty space is an irregular web that is flat on average: loops minus 2 per cell = 0 in total, with bends of both signs.
+ Reasons: a perfect crystal is rigid (patch search), C.8 scatters events at random, H.9a leaves the choice of diamond to the dynamics.
+HOW IRREGULAR WEBS ARE MADE. Flat box plus pockets, then legal swaps only, with weight exp(-score/T) and total bend held within 4 loops of zero.
+ Score per loop (length - 6)^2 / 4. T sets how irregular. Every cell keeps ten points and four different neighbours. Topology 3,3,3,3 rechecked separately.
+CHECK S (is it still space?). Count cells within r steps, against the flat crystal and against a crumpled web. It must grow like flat space, not faster.
+TEST J (joining). At random places cut a hole of K cells, refill with K + 2, all rules kept, new bend score at most the old score there plus 8.
+ Record the change in total bend. Same holes in the flat crystal as control (known: none).
+ PASS: 10 percent or more of places admit a legal joining step with ZERO net change in bend. FAIL: under 1 percent. Between: weak.
+ Because every step can be undone, the same count tells how easily cells can leave.
+NOT TESTED HERE: weights, amplitudes, rates.
+
+FIRST RESULTS, 24 Dec about 13:35
+Check S, first look: webs of 632 cells made from a 432-cell flat box plus 20 pockets, bend held within 4 of zero. Cells at 1..8 steps: 4 10.4 20 35 55 79 92 85.
+  Flat box of 432: 4 12 24 42 64 86 88 62. Crumpled web of 442: 4 11.8 30 68 120 130 67 11. So irregular but like flat space. Holds even with no score weight.
+Test J as written (add 2 cells in one step, zero change in bend): FAILS. 0 of 200 places, 171 of them complete searches. 4 places allow a join that lowers the bend by 8 or 10.
+  The flat control also gives 0 of 10.
+Start from crumpled: invalid as a cross-check. My window only allowed steps toward zero, and it froze at bend -214 and -202.
+WHAT I HAD MISSED: these webs already took in 200 cells by legal steps and came back to zero bend. Pocket in (+4), then swaps (-4). Even from perfect flat space:
+  pocket (+4 loops) then one of the review's 12 openings (-4) gives 138 cells with exactly two loops per cell. Joining works in two steps of 10 cells.
+TEST G (growth), written before running. Start 128 cells flat. Repeat: insert a pocket at a random face whenever bend is 0 or less, then legal swaps, no score
+  weight at all. HELD: bend kept within 4 of zero. FREE (control): same growth, bend not held. Grow to about 2000 cells.
+  Measure at 250, 500, 1000, 2000 cells: cells within r steps, mean distance, biggest point share.
+  SPACE GROWS if, with bend held, mean distance rises like (cells)^(1/3): local dimension from mean distance between 2.6 and 3.4 over the last factor 4,
+  and the biggest point's share keeps falling. It FAILS if mean distance grows more slowly than that (crumpling) or like a tree (dimension below 2.6).
+
+TEST G RESULT, 24 Dec about 13:50. One seed. HELD FAILS by the mark written above. FREE fails much faster.
+ cells            258    508    1008   2008 (after 60 s more)      flat box: 250 5.17, 432 6.22, 1024 8.31, 2000 10.39
+ HELD  mean dist  6.59   8.09   10.28  11.22    biggest point 2.1 1.7 1.9 1.8 percent    local dimension over the last factor 4: 4.2 (needed 2.6 to 3.4)
+ FREE  mean dist  5.25   6.27   7.31   8.15     biggest point 3.9 3.3 2.9 3.0 percent    bend falls to -1508
+ Reading: with only the TOTAL held, positive bend collects in pockets (1.5 fours per cell) and negative bend in one growing hub. It averages to zero and is not flat.
+ So balance in total is not enough. The principle asks for balance at every cell.
+TEST GL (local), written before running. Same growth, total held, plus the weight exp(-score/T) on every loop, a local pull toward flat.
+ In the balance rule this job belongs to ripple energy, which is positive for bends of either sign. The weight stands in for it. T is scanned, not chosen: 5, 10, 20.
+ Control: T = 5 with total NOT held. Same marks as TEST G. If one T passes and its neighbours fail, that counts as tuned.
+
+TEST GL RESULT, 24 Dec about 14:00. One seed each, 128 to 1008 cells, mean distance at the end (flat box of 1024: 8.3):
+ T 5: 19.7.  T 10: 18.8.  T 20: 22.3.  T 5 with total not held: 29.4.  Biggest point 0.25 to 0.5 percent (flat 0.1).
+ FAILS the other way: thin branches. Local dimension 258 to 1008 cells about 1.1 to 1.4. T = no weight gave a hub (4.2 at larger size). No T tried passes.
+ Known problem: space chosen by ordinary odds, without time, is known in the triangulation literature to give either a crumpled ball or a branched tree.
+TEST GB (growth where the balance puts it), written before running.
+ Random joining was my shortcut. The balance fixes the place: theta^2 = 39.6 (contents + ripples - 0.269 b). In empty space, ripples left out: theta = sqrt(10.66 x (-b))
+ where the bend b is negative, and no growth where b is zero or positive. b is averaged over all cells within 2 steps (MY CHOICE, r = 2; r = 3 also run).
+ Growth step: pockets of 10 cells, number per tick = sum of theta / 10, placed at faces of cells with chance proportional to theta there.
+ Swaps: s per cell per tick, s = 0.1 and 0.5 (not fixed by the paper, so scanned). Swaps have no score weight and no total is held.
+ Start: crumpled web, 442 cells, bend -326. Stop at 3000 cells or when growth stops.
+ PASS: bend per cell climbs to between -0.05 and +0.05, biggest point below 1 percent, and mean distance within 25 percent of a flat box of the same size.
+ FAIL: hub stays (biggest point 2 percent or more), or branches (mean distance more than 1.5 times flat).
+ CONTROL: same number of pockets at random faces.
+
+TEST GB RESULT, 24 Dec about 14:20. One seed each. Crumpled start (442 cells, bend -0.74 per cell, biggest point 2.8 percent) grown to 3072 cells.
+ placement r  s     bend/cell  biggest point  mean distance (flat 11.98)  growth/cell/tick at end
+ balance   2  0.1   +0.046     1.42 %         10.30                       0.90
+ balance   2  0.5   -0.262     1.71 %          9.69                       1.63
+ balance   2  2.0   -0.559     2.02 %          9.00                       2.37
+ balance   3  0.5   -0.213     1.55 %          9.82                       1.76
+ random    2  0.1   +0.062     0.91 %         12.72                       0.87
+ random    2  0.5   -0.225     1.63 %         10.56                       1.57
+ NOT PASSED in any setting. s = 2 fails outright (hub 2 percent or more). The rest fall between the marks.
+ Growing where the bend is negative was NO better than growing at random; the random control did slightly better. My idea that placement cures the hub is withdrawn.
+ The outcome follows the swap rate s, which the paper does not fix. Growth did not switch itself off.
+CONCLUSION OF THE DAY'S GROWTH TESTS
+ Every version that picks webs by ordinary odds fails: hub (no weight, total held), branches (local weight), or a rate-dependent mix (placement).
+ The one version in which pockets faded away used amplitudes with opposite signs for size and shape (BALANCE_RULE_DRAFT, check B). That was a simplified ladder.
+NEXT, decided: stop growing webs by odds. Compute the amplitude rule exactly on small webs: list every web reachable by pockets and legal swaps from a 54-cell
+ box, build the balance operator, solve it, and measure bend, hub and distances in the solution. Fix the swap strength first, from ripples moving at c.
+ PASS MARK for that test to be written before it runs.

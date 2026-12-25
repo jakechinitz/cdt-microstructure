@@ -1,0 +1,98 @@
+===== beginning_audit.py =====
+layers 1 19 154 start aut, entry aut 240 24
+weight totals 1/240 91/30 8675/72
+weighted flow 10 -> 20 and back under proj.py 0.08333333333333333 0.08333333333333333 back multiplicity needed 2.0
+bend-off lower bound 3.373174269426672e-05
+web 10 (20, {4: 30}, {4: 20}, 0, 0)
+web 20 (34, {4: 48, 8: 6}, {4: 34}, 0, 0)
+balanced20 (20, {4: 20, 8: 20}, {4: 20}, 0, 0) Counter({0: 20}) Counter({(4, 4, 8, 8): 20})
+incidence counting False
+0 -1 0.05 rows,rank 145 132 survival 3.37321641182e-05 shares [3.37320000e-05 2.45570150e-02 9.75409252e-01] residual 2.35e-16 last nonzero 0.0002187
+0 -1 0.1 rows,rank 145 132 survival 3.37321641187e-05 shares [3.37320000e-05 2.45570150e-02 9.75409252e-01] residual 2.23e-16 last nonzero 0.0004578
+0 -1 0.2 rows,rank 145 132 survival 3.37321641182e-05 shares [3.37320000e-05 2.45570150e-02 9.75409252e-01] residual 2.35e-16 last nonzero 0.0009335
+0 -1 0.5 rows,rank 145 132 survival 3.37321641182e-05 shares [3.37320000e-05 2.45570150e-02 9.75409252e-01] residual 2.35e-16 last nonzero 0.001592
+0 -1 1.0 rows,rank 145 132 survival 3.37321641187e-05 shares [3.37320000e-05 2.45570150e-02 9.75409252e-01] residual 2.23e-16 last nonzero 0.001622
+0.26893 -1 0.05 rows,rank 145 133 survival 4.71678571946e-28 shares undefined residual 3.15e-28 last nonzero 0.0004268
+0.26893 -1 0.1 rows,rank 145 133 survival 1.16714772607e-27 shares undefined residual 4.96e-28 last nonzero 0.0008883
+0.26893 -1 0.2 rows,rank 145 133 survival 2.29602149119e-27 shares undefined residual 6.98e-28 last nonzero 0.001725
+0.26893 -1 0.5 rows,rank 145 133 survival 4.00830841002e-27 shares undefined residual 9.22e-28 last nonzero 0.00254
+0.26893 -1 1.0 rows,rank 145 133 survival 4.94040287001e-27 shares undefined residual 1.03e-27 last nonzero 0.002523
+0.26893 1 0.05 rows,rank 145 133 survival 2.25480912638e-27 shares undefined residual 6.89e-28 last nonzero 0.0003654
+0.26893 1 0.1 rows,rank 145 133 survival 5.41079956227e-26 shares undefined residual 3.38e-27 last nonzero 0.0006628
+0.26893 1 0.2 rows,rank 145 133 survival 5.9513159312e-26 shares undefined residual 3.55e-27 last nonzero 0.001098
+0.26893 1 0.5 rows,rank 145 133 survival 1.21076585296e-26 shares undefined residual 1.6e-27 last nonzero 0.001685
+0.26893 1 1.0 rows,rank 145 133 survival 8.57452380445e-27 shares undefined residual 1.37e-27 last nonzero 0.001977
+incidence counting True
+0 -1 0.05 rows,rank 145 114 survival 0.000196492612263 shares [1.96493000e-04 5.44490900e-03 9.94358599e-01] residual 3.03e-16 last nonzero 0.01141
+0 -1 0.1 rows,rank 145 114 survival 0.000715253492253 shares [7.15253000e-04 8.57258800e-03 9.90712158e-01] residual 1.34e-15 last nonzero 0.02292
+0 -1 0.2 rows,rank 145 114 survival 0.00245737420861 shares [0.00245737 0.02520343 0.9723392 ] residual 4.79e-16 last nonzero 0.04538
+0 -1 0.5 rows,rank 145 114 survival 0.0063492829516 shares [0.00634928 0.06727465 0.92637607] residual 2.49e-15 last nonzero 0.1078
+0 -1 1.0 rows,rank 145 114 survival 0.00613977925184 shares [0.00613978 0.06243241 0.93142781] residual 3.54e-15 last nonzero 0.2072
+0.26893 -1 0.05 rows,rank 145 129 survival 9.77603465778e-06 shares [9.77600000e-06 1.33061000e-03 9.98659614e-01] residual 1.58e-18 last nonzero 0.003524
+0.26893 -1 0.1 rows,rank 145 129 survival 9.45482185599e-05 shares [9.45480000e-05 5.19767800e-03 9.94707773e-01] residual 7.01e-18 last nonzero 0.007288
+0.26893 -1 0.2 rows,rank 145 129 survival 0.000610163309424 shares [6.10163000e-04 1.70642600e-02 9.82325577e-01] residual 2.43e-17 last nonzero 0.01462
+0.26893 -1 0.5 rows,rank 145 129 survival 0.00253100352423 shares [0.002531  0.0407538 0.9567152] residual 4.18e-16 last nonzero 0.02472
+0.26893 -1 1.0 rows,rank 145 129 survival 0.00374068039561 shares [0.00374068 0.04814296 0.94811636] residual 5.88e-16 last nonzero 0.02579
+0.26893 1 0.05 rows,rank 145 129 survival 4.01452745891e-05 shares [4.01450000e-05 1.14564000e-03 9.98814215e-01] residual 6.84e-18 last nonzero 0.003139
+0.26893 1 0.1 rows,rank 145 129 survival 0.00296411508365 shares [0.00296411 0.00352088 0.993515  ] residual 7.61e-17 last nonzero 0.005815
+0.26893 1 0.2 rows,rank 145 129 survival 0.0132071123043 shares [0.01320711 0.0141806  0.97261229] residual 2.12e-16 last nonzero 0.01006
+0.26893 1 0.5 rows,rank 145 129 survival 0.00594723724922 shares [0.00594724 0.0317858  0.96226696] residual 3.55e-16 last nonzero 0.01643
+0.26893 1 1.0 rows,rank 145 129 survival 0.00548531108335 shares [0.00548531 0.04109325 0.95342143] residual 7.84e-16 last nonzero 0.01997
+===== beginning_exact.py =====
+middle rows, top rank, remaining tests 144 113 31
+ranks 15 18 0 0
+rule, surviving start only if M=2.6893+20h
+variable bend/swap ratio
+minor degree 5 gcd degree 5
+minor degree 7 gcd degree 2
+minor degree 8 gcd degree 2
+minor degree 5 gcd degree 2
+minor degree 5 gcd degree 2
+minor degree 8 gcd degree 2
+necessary factor x*(45*x - 29)/45
+root 29/45 nullity 1 modes [[-7/36, -7/8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]]
+root 0 nullity 1 modes [[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]]
+variable total contents per point
+minor degree 5 gcd degree 5
+minor degree 7 gcd degree 1
+necessary factor (28125*x + 56083)/28125
+root -56083/28125 nullity 1 modes [[-7/36, -7/8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]]
+variable total contents per corner
+minor degree 0 gcd degree 0
+necessary factor 1
+alternative incidence weighting
+middle rows, top rank, remaining tests 144 113 31
+ranks 15 0 0 0 0
+middle rank 15 modes [[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]]
+===== rest_audit.py =====
+d_1A_0_0 sum 62.66395529426386 min,max 0.8020141666260002 1.0180003703184708 10 new 8.423227762948066 old 54.240727531315784 unchanged regular cells 0
+min Gram eigenvalue 0.013391727606250113 max area error 1.5765166949677223e-14 point max,norm 6.99412749938233e-13 2.374087952210825e-12
+max bend at internal, face, cage edges 1.2922968819490648 0.5597421178842121 0.7308805099190951 net, absolute, squared -1.5351296622778676e-12 95.44409499984701 50.69370738719391
+directional max error 2.670760501644054e-09 max derivative 5.5716309123777625
+joint Jacobian (388, 1796) smallest singular 0.015278489160901654 derivative check 2.670760501644054e-09
+d_1A_0.02_1 sum 61.40074648621851 min,max 0.5084868453060408 1.0209704176331775 10 new 7.217039992920333 old 54.183706493298175 unchanged regular cells 0
+min Gram eigenvalue 0.0015057559810986324 max area error 5.551115123125783e-16 point max,norm 6.033368249447335e-14 1.0569813625793861e-13
+max bend at internal, face, cage edges 1.5368623885253974 0.7185919482132505 0.9676793077051737 net, absolute, squared -6.668277041654846e-14 105.94020246345262 65.10544314327556
+directional max error 4.773928807821903e-09 max derivative 10.95988559113763
+joint Jacobian (388, 1796) smallest singular 0.01472153028514259 derivative check 4.773928807821903e-09
+fr_A3_0_0 sum 61.793776322095816 min,max 0.6765046726424198 1.0510777152019064 10 new 7.757425861843519 old 54.03635046025229 unchanged regular cells 28
+min Gram eigenvalue 0.005646900444411746 max area error 4.440892098500626e-16 point max,norm 3.684552662974738e-15 1.3504455717746062e-14
+max bend at internal, face, cage edges 1.393626695992081 0.609188742174713 0.7991930750601979 net, absolute, squared -1.003155891687868e-13 106.07101682090003 58.61997878824068
+directional max error 2.1277095640925836e-09 max derivative 9.770560385807203
+joint Jacobian (388, 1796) smallest singular 0.016257939176748584 derivative check 2.1277095640925836e-09
+fr_A2_0_0 sum 60.06946595718059 min,max 0.4537788436208049 1.0212569466366148 10 new 6.102855136715638 old 53.96661082046496 unchanged regular cells 46
+min Gram eigenvalue 0.000504867303257354 max area error 4.440892098500626e-16 point max,norm 1.101063684671999e-13 2.884969985286713e-13
+max bend at internal, face, cage edges 1.5941850934443558 0.7691592455727958 1.2443155290676478 net, absolute, squared -9.654430033201322e-14 115.06176456757846 82.86090484413269
+directional max error 1.5996459934441987e-08 max derivative 57.53888253515824
+joint Jacobian (388, 1796) smallest singular 0.015936108332781168 derivative check 1.5996459934441987e-08
+matching 6.661338147750939e-16
+p_9_0.04_1 sum 57.998424930670964 min,max 0.42961643963266793 1.1243121894643358 10 new 5.495709403237987 old 52.50271552743297 unchanged regular cells 0
+min Gram eigenvalue 0.0006081837022738337 max area error 8.881784197001252e-16 point max,norm 0.08043206416944446 0.33187377258005785
+max bend at internal, face, cage edges 1.2434497875801753e-14 0.8661462352776166 0.6724253316015465 net, absolute, squared 0.5873544405659618 41.337312171535295 12.674224558514416
+matching 2.5469626407925716e-12
+p_3_0.04_2 sum 60.77039750568735 min,max 0.42900104670833283 1.1013786949749726 10 new 6.751138542353678 old 54.01925896333367 unchanged regular cells 28
+min Gram eigenvalue 6.413257381654002e-07 max area error 2.6201263381153694e-14 point max,norm 0.33867157785544505 1.409475203704763
+max bend at internal, face, cage edges 2.808420163091796e-12 0.5803107428000194 0.6437956133075875 net, absolute, squared 2.488647280546838 31.770421731844277 9.111051876726217
+regular cages sum 64.00000000000001 min,max 1.0000000000000002 1.0000000000000002 10 new 10.000000000000002 old 54.00000000000001 unchanged regular cells 64
+min Gram eigenvalue 0.09880823924534782 max area error 2.220446049250313e-16 point max,norm 0.5000000000000013 2.2360679774997894
+max bend at internal, face, cage edges 4.440892098500626e-16 2.220446049250313e-16 0.6666666666666667 net, absolute, squared 3.999999999999906 12.000000000000222 5.333333333333334

@@ -1,0 +1,9 @@
+consistent current frames 1
+consistent current frames 19
+consistent current frames 154
+periodic flat 16 consistent False
+periodic flat 54 consistent False
+periodic flat 128 consistent False
+initial cuts 1 component sizes 10 10 switch outcomes {'01': 'split', '02': 'sphere', '03': 'sphere', '04': 'sphere', '21': 'sphere', '20': 'H1mod2', '24': 'sphere', '23': 'sphere', '31': 'sphere', '30': 'H1mod2', '32': 'sphere', '34': 'sphere', '41': 'sphere', '40': 'H1mod2', '43': 'sphere', '42': 'sphere', '12': 'H1mod2', '10': 'H1mod2', '13': 'H1mod2', '14': 'H1mod2'}
+all 19 current 20-cell inputs Counter({'sphere': 295, 'H1mod2': 84, 'split': 1})
+154 current 30-cell inputs, exact matches and extra outcomes Counter({True: 4456, 'H1mod2': 3140, 'sphere': 756, 'link': 728, 'split': 160, False: 17})

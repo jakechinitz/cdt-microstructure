@@ -1,0 +1,52 @@
+DO SIX PLACEMENTS COUNT AS SIX OR AS ONE? Written 24 Dec 2026, 20:05 New York, before running.
+WHAT THE PAPER SAYS. Q.11b: the sum over histories "counts each relabeling class once", each divided by its own symmetry number C. Slices are sewn with a factor C(g) and the step used is
+ T~(g',g) = sqrt(C(g') C(g)) T(g',g). Section 22: alternatives with identical surviving records are the same physical state.
+STEP (mine). Web g has symmetry number C(g). Suppose m labelled placements lead from g to g', and n lead back. Placements related by a symmetry of g are one history. Adding one per class, divided by that history's own
+ symmetry number, gives m / C(g) (orbit counting). Then T~ = m sqrt(C(g')/C(g)). Since m/C(g) = n/C(g'), T~ = sqrt(m n).
+ So the answer is neither "six" nor "one": the step has strength sqrt(m n). That is GPT's MARKED version, the one where growth disappeared.
+CHECK 1. m/C(g) = n/C(g') and T~ = sqrt(mn) on all saved pairs, built from orbits, not assumed.
+CHECK 2. The paper's counting, GPT's three-layer web list, start at the 20-cell joined web, no unfinished states: does size grow? Versions: moves only / open moves cost; bend off / on; records off / on.
+ Records of kinds of web, and records of every labelled web.
+ MARK. Growth is required by the paper's counting only if the average size ends above 21 in every version. If it ends above 21 only with records, then records are what decides. The outer layer has no way further up,
+ so sizes near 40 mean "hit the wall", not a final value.
+CHECK 3, on the square-root completion rule. Section 22: "supplies no conditioning event", "no final-boundary dynamics". The rule weighs a step by how many legal finished webs lie ahead. Decide by reading: is that allowed?
+
+RESULTS, 20:20
+CHECK 1. HOLDS. 1,386 stored two-way pairs: m/C(g) = n/C(g') with no exception. On all 19 webs of 20 cells the faces fall into symmetry orbits whose sizes divide C. Strengths from GPT's start web: up 738, down 360
+ (squares), identical to his marked multiplicities (6,9), 3 x (36,6), (6,6) and (60,6). So the paper picks his MARKED version.
+CHECK 2. Average size from 20 cells, 10/20/30-cell list, 174 webs:
+   no records:           moves only 23.6 to 23.7; open moves cost 20.5 to 20.7
+   a record every tick:  all six versions end at 28.79, which is every kind of web equally likely (the list stops at 30, so this is hitting the wall)
+   wider list to 40 cells, no records, ticks 4 to 12: 25.2 and 20.7
+ By the mark: NOT REQUIRED without records (some versions stay under 21). With records every version grows.
+ GPT's marked run gave 19.8. The difference is his unfinished states and completion weights, not the counting: with the same strengths and no unfinished states no version falls below 20.
+CHECK 3. The square-root completion rule makes the present step depend on which finished webs lie ahead. Section 22, "No future pull": a record not yet formed supplies no conditioning event, no final-boundary
+ dynamics. So the rule cannot be drawn from Many-Pasts as the paper states it. GPT also notes it is "potentially nonlocal". It may stay as a toy, not as the reference.
+A NEW PROBLEM. With records, growth is far too easy: size jumps by up to 8 cells in 10 ticks. The real universe grows by about 1 part in 10^60 per tick. Counting gives a direction and no brake. The brake has to be the
+ balance with contents, which is not in this run.
+NEXT. (1) Records: does an ordinary tick with nothing changed leave the web readable? (2) Add the balance as the brake and ask for the rate, not only the direction.
+
+GPT'S CORRECTION (RELATIONAL_HISTORIES.md), 20:55. He is right: the three turns of a fresh ten-cell piece only rename its own cells, so they are ONE history, not three. I had counted 120 ways up from his start web; it is
+ 40. Every joining, up and down, was three times too strong against a swap. RERUN, written before running: same six versions, joinings divided by 3. Same mark: above 21 in every version.
+
+THE RECORD QUESTION, FROM THE PAPER. Written 21:05, before running.
+ P.2: "The exact intertwining identity preserves retained graph coherence" and "does not by itself equate history records for geometries with different numbers of physical events."
+ C.8: a tick renews every label once. H.8: each renewal exports the old state. P.9: exported records are never reused.
+ STEP (mine). A web of 30 cells exports ten cells' worth more each tick than a web of 20. So history tells SIZES apart, by how much was exported, but not arrangements of the same size.
+ Unconnected units have no relations and no ticks, so they export nothing.
+ VERSION R: every tick, coherence between different sizes is lost; coherence between arrangements of one size is kept. Joinings divided by 3 (GPT). Same six choices of cost and bend. Start 20 cells.
+ MARK: above 21 in all six at 2000 ticks. Report also 10 and 100 ticks, and no records at all for comparison.
+ KNOWN BEFORE RUNNING: such a process ends with every kind of web equally likely unless something blocks it. So the end value is no surprise. What matters is that no version is blocked, and how fast it goes.
+
+RESULTS, 21:15
+ GPT'S CORRECTION applied (squares from his start web: up 82, down 40, the same as his table). No records: 25.2 to 25.5 (moves only), 20.8 to 21.6 (open moves cost). One version below 21, so still not required.
+ VERSION R, history records size only: all six versions grow. After 10 ticks 23.4 to 26.2, after 100 27.3 to 28.5, after 2000 28.6 to 28.8 (the list stops at 30). PASS.
+ So on this small list the paper's own record rule is enough for growth, with no price, no reward, no completion rule and no choice of arrangement records.
+ WHAT IT RESTS ON: (1) my reading that unequal export tells sizes apart; the paper only says the identity does not equate them. (2) Spare units exist. (3) The equal-strength switch. (4) A list that ends at 30 cells.
+ NOT ANSWERED: the speed. Still several cells in ten ticks. The shape. Both open.
+ON GPT'S OPEN QUESTION (can two histories with the same first broken bond differ before any physical difference?). Section 22: alternatives with identical surviving records are the same present physical state. So no.
+ His route labels should be dropped, and routes that share a partial web should share the state. That changes his unfinished sector, which holds 88 percent of his probability.
+THE BRAKE, 21:30. P.9 is NOT one: the paper says the written history is not limited by the de Sitter entropy, so running out of history room cannot slow growth.
+ AN IDEA, not a result. In these runs a ready-made ten-cell piece joins in one step. GPT counted 22 elementary steps to take in ten truly unconnected units, with amplitude about g^22/3. If size is recorded each
+ tick, the chance per tick goes as that squared, about g^44/9. A growth of 3e-61 per cell per tick then needs g near 0.044. So an ordinary-looking strength per step can give an absurdly small rate,
+ and a constant rate per cell is de Sitter growth. WARNING: 0.044 was worked out from the answer. It is worth nothing unless g is derived from the paper without looking at it.

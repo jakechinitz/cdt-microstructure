@@ -1,0 +1,10 @@
+THREE-WAY TEST: written 24 Dec 2026 before the runs
+Paper's bond state (Q.11): old and new web have overlap 0 for a 2-way swap, 1/4 for a 3-way trade. The paper avoids this by its frame rule;
+this test asks what happens if it is NOT avoided. Per tick: 2-way forbidden, 3-way costs 2 bits, 4 or more left out.
+Everything else as net4: 0.388 bit per space loop per tick, 1 per time loop, turning costs, min life K.
+Hand estimate: three-way trades cost more but there are far more of them, about 3.6 bits of freedom per connection per event against 3.0 for swaps.
+PREDICTION: still melts at K = 3.
+Pass marks. Flat start: MELTS below 0.5, HOLDS >= 0.9. Half and half: SMOOTH WINS >= 0.90, SCRAMBLED WINS < 0.10, or say which way it moves.
+Because a flat start can be stuck, a hold there is not enough. The half and half run decides.
+
+RESULTS: flat start 1.00 -> 0.001 by sweep 200. Half scrambled 0.87 -> 0.004. MELTS, as predicted. Run with tearing allowed (see MANIFOLD_RULE.txt).

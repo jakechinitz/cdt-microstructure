@@ -1,0 +1,14 @@
+flat54 parent rows sum to 2, columns to 1. Nonzero parent bends 0 too large at E=2h 0
+E=2h parent test, h, E, max residual, mean occupied faces 0.049544125 0.09908825 8.239936510889834e-18 54.0
+first half plus test, total, worst region 1.8041124150158794e-16 0.09731385209848324
+a5 parent rows sum to 2, columns to 1. Nonzero parent bends 365 too large at E=2h 15
+a8 parent rows sum to 2, columns to 1. Nonzero parent bends 410 too large at E=2h 25
+g1 parent rows sum to 2, columns to 1. Nonzero parent bends 2000 too large at E=2h 1128
+archived 54 host shape graph, nodes, boundary nodes 4481 3868
+t, boundary diagonal, E, required number of plus choices (108), nearest integer total residual, lower bound on worst local residual
+0.0719 kept 0.000262545 107.856732083 0.014196217 0.000262893
+0.0719 omitted 0.000262545 107.856732131 0.014196212 0.000262893
+0.514 kept 2.075414382 2.636674667 0.754909553 0.10145233
+0.514 omitted 2.06952971 2.644329884 0.736913094 0.101459045
+1.4 kept 2.813574232 1.934046778 0.185679329 0.100832551
+1.4 omitted 2.734728025 1.990727835 0.025373488 0.100882809

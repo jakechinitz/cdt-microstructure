@@ -1,0 +1,32 @@
+CAN THE ONE SWITCH BUILD SPACE FROM PAIRS? Written 24 Dec 2026, 19:35 New York, before running.
+IDEA. An unconnected unit is a PAIR: one A cell and one B cell joined on all four faces, related only to each other. It has no relation to anything else, so it is nowhere in space. It also breaks the rule for space
+ (four different neighbours). GPT: a switch cannot create active cells or connections. With pairs it does not have to: every pair already has four connections, and switches only re-share them.
+CHECK 1. GPT's law, own code: loops change by 2e - 6, e = rim edges of the two cut faces that lie on the same loop, on all saved swaps of the 20, 26 (torus) and irregular webs.
+CHECK 2. Count for one pair: points, loops, is it closed (points = loops - 2 x number of A cells)?
+CHECK 3. Is there a chain of switches from 5 separate pairs to the smallest web (10 cells)? Every step must keep each piece closed and hole-free where checked. Intermediate webs need not obey the four-neighbour rule:
+ they are not yet space. Find a shortest chain found by search from the smallest web backwards. FAIL if none is found, or if the law breaks on the way.
+CHECK 4. Same for ONE joining to flat space: can 5 pairs be taken in by an open face region through switches alone, ending in the known pocket? (Follows from 3 plus the joining switch.)
+WHAT WOULD COUNT AGAINST: if the bend sum must go up along every chain, so that starting space costs more than pairs already hold.
+RESULTS SO FAR, 19:50. CHECK 1: law holds, 461 of 461 (sphere 213, torus 58, irregular 150, grown 40). CHECK 2: closed pairs come in two families: 2 points, 4 loops, bend 0 (all but 8 of this kind have holes of
+ some order; one is the smallest flat torus) and 4 points, 6 loops, bend +2 (hole-free kinds exist). Five hole-free +2 pairs: 30 loops, bend +10. Smallest web: 30 loops, bend +10. EQUAL, not arranged by me.
+CHECK 3 strict version, before running: every piece hole-free after every step, law obeyed at every step. If strict fails and only a chain through holes exists, say so.
+CHECK 3 so far. Relaxed (holes allowed on the way): FOUND, 14 switches from the smallest web back to five pairs, four hole-free (+2) and one holed (0); one more switch turns a holed pair into a hole-free one, as step
+ 13 of the same chain shows. Strict (no holes at any step): not found in 120 s, 3 pieces after 9 switches. Going deeper.
+CHECK 5, on GPT's FIRST_CONNECTION.md, written before running. His completion rule gives P = sin^40(gt) for ten cells. Suspicion: the same formula follows for ANY chosen list of targets with B connections, giving
+ sin^(2B). Then it tells us nothing about why space starts with ten cells or with legal webs. Test: matchings of 3+3 ports, once with all targets, once with an arbitrary silly list. If both give sin^6, suspicion confirmed.
+
+RESULTS, 24 Dec, evening
+CHECK 1. GPT's law, loops change by 2e - 6: 461 of 461 swaps, including three kinds of web he did not use (flat torus, irregular 632, grown 2008).
+CHECK 2. A lone A-B pair joined on all four faces is a closed piece. Two families: 4 loops (bend 0) and 6 loops (bend +2). Five 6-loop pairs have 30 loops and bend +10, exactly the smallest web's.
+CHECK 3. Relaxed: YES. 14 switches connect the smallest web and five separate pairs. Four of the pairs are the hole-free 6-loop kind, the fifth has 4 loops and is one switch from the 6-loop kind. Loops after each
+ step from the web: 30, 26, 24, 20, 22, 22, 22, 24, 24, 24, 26, 24, 22, 24, 28. The bend never goes above the +10 both ends have.
+ Strict (no holes at any step): NOT FOUND. Search gets to four pieces (three pairs and one four-cell web), then no match in the complete list of four-cell webs reachable from hole-free pairs. The search kept only the
+ 16 best webs a step, so this is UNDECIDED, not a no.
+CHECK 4 not run separately. Taking a finished ten-cell web into flat space is one more switch (law with e = 0).
+CHECK 5. GPT's completion rule: CONFIRMED EMPTY as evidence. sin^(2B) comes out the same to six digits for all matchings of 3+3, for a silly made-up list, for a single target and for a mixed one. The formula says how to
+ reach any list you hand it. It also needs to know how many finished webs lie ahead, which is a target set from outside.
+WHAT IS NEW. If the pool is made of pairs, one operation (re-share two connections) can turn pairs into space, join spaces, and rearrange space, with no new cells or connections made anywhere.
+WHAT IS NOT DERIVED. Why a pair is paired. Why switches between separate pairs may happen at all (GPT's "eligibility"). Any strength. Whether holes on the way are allowed.
+PAPER HOOKS. One event per pair of primitive cells (C.8). The primitive pair and its interaction (H.12). The closed two-cell dipole with all four faces matched (colour appendix).
+NEXT, short. (1) Put the pair pool and flat space together under equal switches and count: ways for space to take in a pair against ways to lose one. A pair is 2 cells, not 10, so growth could go in far smaller steps
+ than a pocket. Bend sum: pair +2, joining -6, so -4. One later swap of +4 would bring it to 0. (2) Is there a switch path that puts one pair into flat space and leaves it legal and flat?

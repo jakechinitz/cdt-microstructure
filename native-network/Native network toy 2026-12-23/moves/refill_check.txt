@@ -1,0 +1,25 @@
+could not paste: 0
+== 6 -> 6 cells
+     3 legal extra loops over flat +0 {6: 256}
+== 6 -> 14 cells
+    30 legal extra loops over flat -12 {4: 25, 6: 225, 8: 1, 10: 1, 16: 4, 18: 1, 20: 2, 42: 1}
+== 6 -> 16 cells
+    27 legal extra loops over flat -12 {4: 28, 6: 226, 8: 1, 12: 2, 16: 1, 18: 3, 28: 2, 30: 1}
+    12 legal extra loops over flat -14 {4: 25, 6: 226, 8: 2, 10: 2, 12: 1, 16: 2, 22: 1, 24: 1, 34: 1, 40: 1}
+    12 legal extra loops over flat -14 {4: 25, 6: 226, 8: 2, 12: 1, 16: 2, 18: 2, 22: 1, 24: 1, 28: 1, 30: 1}
+     4 legal extra loops over flat -12 {4: 24, 6: 227, 8: 2, 10: 1, 12: 4, 16: 2, 18: 1, 22: 1, 24: 1, 28: 1}
+     4 legal extra loops over flat -12 {4: 25, 6: 228, 8: 2, 16: 5, 18: 2, 28: 2}
+     1 legal extra loops over flat -12 {4: 21, 6: 229, 10: 4, 12: 4, 16: 5, 30: 1}
+could not paste: 0
+== 7 -> 7 cells
+     4 legal extra loops over flat +0 {6: 256}
+== 7 -> 15 cells
+    54 legal extra loops over flat -16 {4: 27, 6: 219, 8: 1, 10: 2, 16: 3, 20: 1, 22: 1, 30: 1, 62: 1}
+    27 legal extra loops over flat -16 {4: 28, 6: 219, 8: 1, 10: 1, 16: 3, 20: 1, 22: 1, 24: 1, 74: 1}
+    27 legal extra loops over flat -16 {4: 28, 6: 218, 8: 1, 10: 2, 12: 1, 16: 2, 20: 1, 22: 1, 24: 1, 74: 1}
+    24 legal extra loops over flat -16 {4: 27, 6: 217, 8: 2, 10: 2, 12: 1, 14: 1, 16: 3, 22: 1, 28: 1, 62: 1}
+    24 legal extra loops over flat -16 {4: 24, 6: 219, 8: 3, 10: 2, 12: 1, 16: 3, 18: 1, 26: 2, 48: 1}
+    24 legal extra loops over flat -16 {4: 26, 6: 217, 8: 2, 10: 3, 12: 1, 14: 1, 16: 3, 28: 2, 50: 1}
+    12 legal extra loops over flat -16 {4: 25, 6: 219, 8: 3, 12: 1, 16: 4, 24: 1, 26: 2, 42: 1}
+     8 legal extra loops over flat -16 {4: 23, 6: 220, 8: 1, 10: 4, 12: 1, 16: 1, 18: 1, 20: 2, 22: 2, 42: 1}
+     2 legal extra loops over flat -16 {4: 24, 6: 218, 8: 1, 10: 4, 12: 2, 16: 5, 26: 1, 50: 1}

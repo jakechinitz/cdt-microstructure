@@ -1,0 +1,22 @@
+1 singles 12 pairs 48 histories 60 types (common cells,orders) {(2, 1): 36, (2, 2): 12}
+2 singles 16 pairs 44 histories 60 types (common cells,orders) {(2, 2): 16, (2, 1): 28}
+3 singles 16 pairs 46 histories 64 types (common cells,orders) {(2, 1): 28, (2, 2): 18}
+4 singles 14 pairs 34 histories 46 types (common cells,orders) {(2, 1): 22, (2, 2): 12}
+5 singles 18 pairs 48 histories 72 types (common cells,orders) {(2, 2): 24, (2, 1): 24}
+6 singles 12 pairs 26 histories 38 types (common cells,orders) {(2, 1): 14, (2, 2): 12}
+7 singles 12 pairs 22 histories 36 types (common cells,orders) {(2, 1): 8, (2, 2): 14}
+8 singles 16 pairs 32 histories 52 types (common cells,orders) {(2, 2): 20, (2, 1): 12}
+9 singles 9 pairs 18 histories 24 types (common cells,orders) {(2, 1): 12, (2, 2): 6}
+10 singles 12 pairs 26 histories 40 types (common cells,orders) {(2, 2): 14, (2, 1): 12}
+11 singles 8 pairs 20 histories 28 types (common cells,orders) {(2, 1): 12, (2, 2): 8}
+12 singles 6 pairs 22 histories 26 types (common cells,orders) {(2, 1): 18, (2, 2): 4}
+13 singles 12 pairs 26 histories 36 types (common cells,orders) {(2, 2): 10, (2, 1): 16}
+14 singles 5 pairs 12 histories 14 types (common cells,orders) {(2, 2): 2, (2, 1): 10}
+15 singles 8 pairs 16 histories 22 types (common cells,orders) {(2, 2): 6, (2, 1): 10}
+16 singles 6 pairs 14 histories 16 types (common cells,orders) {(2, 1): 12, (2, 2): 2}
+17 singles 5 pairs 10 histories 10 types (common cells,orders) {(2, 1): 10}
+18 singles 20 pairs 50 histories 80 types (common cells,orders) {(2, 2): 30, (2, 1): 20}
+19 singles 6 pairs 30 histories 36 types (common cells,orders) {(2, 2): 6, (2, 1): 24}
+all 213 544 760
+from 1 Counter({(4, 1, True): 12, (4, 1, False): 12, (1, 1, False): 6, (1, 2, True): 6, (5, 1, False): 6, (5, 2, True): 6})
+pair transitions from 1, (Euler,max multiplicity), before and after Counter({(1, (1, 2), (1, 2)): 18, (2, (1, 2), (1, 2)): 12, (1, (1, 4), (1, 4)): 12, (1, (2, 4), (2, 4)): 6})
