@@ -1,0 +1,6 @@
+single D 0 price per cell -0.1100 gross 7.70 bent loops per cell 39  3s
+single D 1 price per cell -0.0894 gross 8.01 bent loops per cell 39  5s
+single D 2 price per cell -0.0754 gross 8.57 bent loops per cell 39  6s
+pair   D 0 price per cell -0.2200 gross 15.40 bent loops per cell 78  8s
+pair   D 1 price per cell -0.1788 gross 16.01 bent loops per cell 78  10s
+pair   D 2 price per cell -0.1509 gross 17.14 bent loops per cell 78  12s

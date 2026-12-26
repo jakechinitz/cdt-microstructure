@@ -1,0 +1,25 @@
+continuous time: size, phi, mean wait / Einstein wait
+  H 0.0060 size    5 phi      0.1  real 0.191 imag -15.452  1.5/phi 11.793
+  H 0.0060 size   10 phi      0.5  real 0.579 imag -3.535  1.5/phi 2.948
+  H 0.0060 size   20 phi      2.0  real 0.927 imag -0.769  1.5/phi 0.737
+  H 0.0060 size   40 phi      8.1  real 0.994 imag -0.185  1.5/phi 0.184
+  H 0.0060 size   80 phi     32.6  real 1.000 imag -0.046  1.5/phi 0.046
+  H 0.0060 size  160 phi    130.2  real 1.000 imag -0.012  1.5/phi 0.012
+  H 0.0060 size  320 phi    521.0  real 1.000 imag -0.003  1.5/phi 0.003
+  H 0.0006 size    5 phi      0.0  real 0.020 imag -157.184  1.5/phi 117.931
+  H 0.0006 size   10 phi      0.1  real 0.079 imag -39.153  1.5/phi 29.483
+  H 0.0006 size   20 phi      0.2  real 0.292 imag -9.491  1.5/phi 7.371
+  H 0.0006 size   40 phi      0.8  real 0.733 imag -2.096  1.5/phi 1.843
+  H 0.0006 size   80 phi      3.3  real 0.968 imag -0.470  1.5/phi 0.461
+  H 0.0006 size  160 phi     13.0  real 0.998 imag -0.115  1.5/phi 0.115
+  H 0.0006 size  320 phi     52.1  real 1.000 imag -0.029  1.5/phi 0.029
+whole ticks:
+  H 0.006 size 20 phi 2 Einstein wait 25.0 ticks, phase per tick 0.04 | mean/Einstein real 0.935 imag -0.819
+  H 0.006 size 40 phi 8 Einstein wait 12.5 ticks, phase per tick 0.33 | mean/Einstein real 1.009 imag -0.384
+  H 0.006 size 60 phi 18 Einstein wait 8.3 ticks, phase per tick 1.10 | mean/Einstein real 1.374 imag 0.322
+  H 0.006 size 75 phi 29 Einstein wait 6.7 ticks, phase per tick 2.15 | mean/Einstein real 1.128 imag -0.724
+  H 0.006 size 90 phi 41 Einstein wait 5.6 ticks, phase per tick 3.71 | mean/Einstein real 0.793 imag 0.138
+  H 0.006 size 110 phi 62 Einstein wait 4.5 ticks, phase per tick 6.77 | mean/Einstein real 3.776 imag -0.383
+  H 0.002 size 80 phi 11 Einstein wait 18.8 ticks, phase per tick 0.29 | mean/Einstein real 1.202 imag -0.079
+  H 0.002 size 130 phi 29 Einstein wait 11.5 ticks, phase per tick 1.24 | mean/Einstein real 0.676 imag -0.392
+  H 0.002 size 180 phi 55 Einstein wait 8.3 ticks, phase per tick 3.30 | mean/Einstein real 0.768 imag 0.164

@@ -1,0 +1,82 @@
+   pairs needing a backward step 1 | worst link misfit 1.24
+slide f0 g1 h2 size 1 | events 4380 (tested 674) pieces 7728 | outputs not joined 1 | inputs {3: 1, 4: 672, 5: 1} | walls not shared by two 0 | ordinary pieces 7728, others {} | pieces with a pair that no forward path joins 0 (by tick gap {}) | impossible: imaginary 0 real 0 | smallest 0.126 | 1s
+   pairs needing a backward step 30 | worst link misfit 1.05
+slide f0 g1 h2 size 2 | events 6382 (tested 1206) pieces 15864 | outputs not joined 0 | inputs {3: 6, 4: 1194, 5: 6} | walls not shared by two 0 | ordinary pieces 15686, others {'02234': 30, '00123': 28, '01334': 27, '01233': 27, '01224': 18, '01134': 16, '01223': 9, '01124': 8} | pieces with a pair that no forward path joins 0 (by tick gap {}) | impossible: imaginary 14 real 6 | smallest -0.398 | 6s
+   pairs needing a backward step 150 | worst link misfit 1.00
+slide f0 g1 h2 size 3 | events 8544 (tested 1900) pieces 26576 | outputs not joined 0 | inputs {3: 15, 4: 1870, 5: 15} | walls not shared by two 0 | ordinary pieces 25502, others {'00123': 148, '01233': 140, '02234': 136, '01334': 122, '01224': 119, '01134': 111, '01223': 51, '01124': 49} | pieces with a pair that no forward path joins 0 (by tick gap {}) | impossible: imaginary 85 real 35 | smallest -0.366 | 12s
+size 2 pieces 15864 with a two-way pair 681 | outputs not joined 0 | {tie-break: (impossible imaginary, impossible real, of the first with a two-way pair, smallest, not closing)} {'mean': (14, 6, 12, -0.398, 0), 'shorter': (121, 114, 119, -0.726, 0), 'own': (46, 44, 44, -0.361, np.int64(21))} 7s
+size 3 pieces 26576 with a two-way pair 1649 | outputs not joined 0 | {tie-break: (impossible imaginary, impossible real, of the first with a two-way pair, smallest, not closing)} {'mean': (85, 35, 63, -0.366, 0), 'shorter': (416, 380, 394, -0.636, 0), 'own': (188, 170, 166, -0.311, np.int64(102))} 18s
+size 2 events 4896 start: impossible 17 not joined 0 5s
+size 2 seed 0 tries 333 END impossible 10 not joined 0 120s 
+   [(0, -1, 0, 0), (0, -1, 0, 1), (0, -1, 1, 1), (0, 0, 0, 1), (0, 0, 1, 1)] ticks [-1, 0, 1, 1, 2] two-way pairs 0 score 0.05
+   [(1, 0, 0, -1), (1, 0, 0, 0), (1, 0, 1, 0), (1, 1, 0, 0), (1, 1, 1, 0)] ticks [0, 1, 2, 2, 3] two-way pairs 0 score 0.15
+   [(1, -1, 0, 0), (1, -1, 1, 0), (1, 0, 0, 0), (1, 0, 1, 0), (1, 0, 1, 1)] ticks [0, 1, 1, 2, 3] two-way pairs 0 score 0.15
+   [(1, 0, 0, 0), (1, 0, 1, 0), (1, 1, 0, 0), (1, 1, 1, 0), (2, 1, 1, 1)] ticks [1, 2, 2, 3, 5] two-way pairs 0 score 0.10
+   [(1, -1, 0, -1), (1, -1, 0, 0), (1, -1, 1, 0), (1, 0, 0, 0), (1, 0, 1, 0)] ticks [-1, 0, 1, 1, 2] two-way pairs 0 score 0.15
+   [(0, 0, -1, 0), (0, 0, 0, 0), (0, 1, 0, 1), (1, 0, 0, 1), (1, 1, 0, 1)] ticks [-1, 0, 2, 2, 3] two-way pairs 0 score 0.16
+   [(0, 0, 0, 0), (0, 1, 0, 1), (0, 1, 1, 1), (1, 0, 1, 1), (1, 1, 1, 1)] ticks [0, 2, 3, 3, 4] two-way pairs 0 score 0.17
+   [(0, 0, 0, 0), (0, 0, 1, 0), (0, 1, 1, 0), (1, 0, 1, 0), (1, 1, 1, 1)] ticks [0, 1, 2, 2, 4] two-way pairs 0 score 0.08
+   [(0, 0, 0, 0), (0, 0, 1, 0), (0, 1, 1, 1), (1, 0, 1, 1), (1, 1, 1, 1)] ticks [0, 1, 3, 3, 4] two-way pairs 0 score 0.16
+   [(0, 0, 0, 0), (0, 1, 0, 1), (1, 0, 0, 1), (1, 1, 0, 1), (1, 1, 1, 1)] ticks [0, 2, 2, 3, 4] two-way pairs 0 score 0.08
+size 2 events 4896 start: impossible 17 not joined 0 5s
+size 2 seed 1 tries 354 END impossible 8 not joined 0 120s 
+   [(0, 0, 0, 0), (0, 1, 0, 0), (1, 0, 0, 0), (1, 0, 1, 0), (1, 1, 1, 1)] ticks [0, 1, 1, 2, 4] two-way pairs 0 score 0.19
+   [(0, 0, 0, 0), (0, 1, 0, 0), (1, 0, 0, 0), (1, 1, 0, 1), (1, 1, 1, 1)] ticks [0, 1, 1, 3, 4] two-way pairs 0 score 0.18
+   [(0, 0, -1, 0), (0, 0, 0, 0), (0, 1, 0, 0), (1, 0, 0, 0), (1, 1, 0, 1)] ticks [-1, 0, 1, 1, 3] two-way pairs 0 score 0.13
+   [(0, 0, 0, 0), (0, 0, 1, 0), (0, 1, 1, 0), (1, 0, 1, 0), (1, 1, 1, 1)] ticks [0, 1, 2, 2, 4] two-way pairs 0 score 0.08
+   [(0, 0, 0, 0), (0, 1, 0, 1), (1, 0, 0, 1), (1, 1, 0, 1), (1, 1, 1, 1)] ticks [0, 2, 2, 3, 4] two-way pairs 0 score 0.08
+   [(0, 0, -1, 0), (0, 0, 0, 0), (0, 1, 0, 1), (1, 0, 0, 1), (1, 1, 0, 1)] ticks [-1, 0, 2, 2, 3] two-way pairs 0 score 0.16
+   [(0, 0, 0, 0), (0, 0, 1, 0), (0, 1, 1, 1), (1, 0, 1, 1), (1, 1, 1, 1)] ticks [0, 1, 3, 3, 4] two-way pairs 0 score 0.16
+   [(0, 0, 0, 0), (0, 1, 0, 1), (0, 1, 1, 1), (1, 0, 1, 1), (1, 1, 1, 1)] ticks [0, 2, 3, 3, 4] two-way pairs 0 score 0.17
+size 1 pieces 7728 with a two-way pair 0 | outputs not joined 0 | {tie-break: (impossible imaginary, impossible real, of the first with a two-way pair, smallest, not closing)} {'mean': (0, 0, 0, 0.064, 0), 'shorter': (0, 0, 0, 0.064, 0), 'own': (0, 0, 0, 0.064, 0)} 6s
+   inputs {3: 1, 4: 672, 5: 1} | events whose longest-path tick differs 0 | walls not shared by two 0 | same-tick pieces 0 | not ordinary 0
+size 2 pieces 15840 with a two-way pair 0 | outputs not joined 0 | {tie-break: (impossible imaginary, impossible real, of the first with a two-way pair, smallest, not closing)} {'mean': (14, 12, 0, -0.129, 0), 'shorter': (14, 12, 0, -0.129, 0), 'own': (14, 12, 0, -0.129, np.int64(14))} 17s
+   inputs {3: 4, 4: 1198, 5: 4} | events whose longest-path tick differs 0 | walls not shared by two 0 | same-tick pieces 0 | not ordinary 0
+size 3 pieces 26496 with a two-way pair 0 | outputs not joined 0 | {tie-break: (impossible imaginary, impossible real, of the first with a two-way pair, smallest, not closing)} {'mean': (54, 40, 0, -0.193, 0), 'shorter': (54, 40, 0, -0.193, 0), 'own': (54, 40, 0, -0.193, np.int64(54))} 22s
+   inputs {3: 9, 4: 1882, 5: 9} | events whose longest-path tick differs 0 | walls not shared by two 0 | same-tick pieces 24 | not ordinary 120
+size 2 events 4896 start: impossible 14 not joined 0 4s
+size 2 seed 0 tries 349 END impossible 14 not joined 0 140s 
+   [(0, 0, 0, 0), (0, 0, 1, 0), (0, 1, 0, 0), (0, 1, 1, 0), (1, 1, 1, 0)] ticks [0, 1, 1, 2, 3] two-way pairs 0 score 0.10
+   [(0, 0, -1, 0), (0, 1, 0, 0), (0, 1, 0, 1), (1, 1, 0, 0), (1, 1, 0, 1)] ticks [-1, 1, 2, 2, 3] two-way pairs 0 score 0.10
+   [(0, 0, 0, -1), (0, 0, 0, 0), (0, 0, 1, 0), (1, 0, 1, 0), (1, 1, 1, 0)] ticks [-1, 0, 1, 2, 3] two-way pairs 0 score 0.30
+   [(0, 0, 0, -1), (0, 1, 0, 0), (0, 1, 1, 0), (1, 1, 0, 0), (1, 1, 1, 0)] ticks [-1, 1, 2, 2, 3] two-way pairs 0 score 0.10
+   [(0, 0, -1, 0), (0, 0, 0, 0), (0, 0, 0, 1), (1, 0, 0, 1), (1, 1, 0, 1)] ticks [-1, 0, 1, 2, 3] two-way pairs 0 score 0.30
+   [(0, 1, 0, 0), (0, 1, 1, 0), (1, 1, 0, 0), (1, 1, 1, 0), (1, 2, 1, 0)] ticks [1, 2, 2, 3, 4] two-way pairs 0 score 0.10
+   [(0, 0, -1, 0), (0, 0, 0, 0), (1, 0, 0, 0), (1, 0, 0, 1), (1, 1, 0, 1)] ticks [-1, 0, 1, 2, 3] two-way pairs 0 score 0.31
+   [(0, 0, 0, -1), (0, 0, 0, 0), (1, 0, 0, 0), (1, 0, 1, 0), (1, 1, 1, 0)] ticks [-1, 0, 1, 2, 3] two-way pairs 0 score 0.31
+   [(0, 0, 0, 0), (0, 0, 1, 0), (0, 1, 0, 0), (0, 1, 1, 0), (0, 1, 1, 1)] ticks [0, 1, 1, 2, 3] two-way pairs 0 score 0.15
+   [(0, 0, 0, 1), (0, 1, 0, 1), (0, 1, 1, 1), (1, 1, 0, 1), (1, 1, 1, 1)] ticks [1, 2, 3, 3, 4] two-way pairs 0 score 0.10
+   [(0, 1, 0, 1), (0, 1, 1, 1), (1, 1, 0, 1), (1, 1, 1, 1), (1, 2, 1, 1)] ticks [2, 3, 3, 4, 5] two-way pairs 0 score 0.10
+   [(0, 1, 0, 0), (0, 1, 0, 1), (1, 1, 0, 0), (1, 1, 0, 1), (1, 2, 0, 1)] ticks [1, 2, 2, 3, 4] two-way pairs 0 score 0.10
+size 3 events 6686 start: impossible 54 not joined 0 11s
+size 3 seed 0 tries 217 END impossible 47 not joined 0 140s 
+   [(0, -1, 1, 0), (0, 0, 1, 0), (0, 0, 2, 0), (0, 0, 2, 1), (1, 0, 2, 1)] ticks [0, 1, 2, 3, 4] two-way pairs 0 score 0.06
+   [(0, 1, -1, 1), (0, 1, 0, 1), (1, 1, 0, 2), (1, 2, 0, 1), (1, 2, 0, 2)] ticks [1, 2, 4, 4, 5] two-way pairs 0 score 0.31
+   [(0, 0, 2, 1), (0, 1, 2, 1), (0, 1, 2, 2), (1, 1, 2, 2), (1, 1, 3, 2)] ticks [3, 4, 5, 6, 7] two-way pairs 0 score 0.34
+   [(0, 0, 2, 1), (0, 1, 2, 1), (1, 1, 2, 1), (1, 1, 2, 2), (1, 1, 3, 2)] ticks [3, 4, 5, 6, 7] two-way pairs 0 score 0.33
+   [(0, 1, -1, 1), (0, 1, 0, 1), (0, 1, 0, 2), (1, 1, 0, 2), (1, 2, 0, 2)] ticks [1, 2, 3, 4, 5] two-way pairs 0 score 0.30
+   [(0, -1, 1, 1), (0, 0, 1, 1), (0, 0, 2, 1), (0, 0, 2, 2), (1, 0, 2, 2)] ticks [1, 2, 3, 4, 5] two-way pairs 0 score 0.06
+   [(0, -1, 1, 1), (0, 0, 1, 1), (0, 0, 1, 2), (0, 0, 2, 2), (1, 0, 2, 2)] ticks [1, 2, 3, 4, 5] two-way pairs 0 score 0.06
+   [(0, -1, 0, 0), (0, 0, 0, 0), (0, 0, 1, 0), (0, 0, 1, 1), (1, 0, 1, 1)] ticks [-1, 0, 1, 2, 3] two-way pairs 0 score 0.06
+   [(0, -1, 1, 0), (0, 0, 1, 0), (0, 0, 1, 1), (0, 0, 2, 1), (1, 0, 2, 1)] ticks [0, 1, 2, 3, 4] two-way pairs 0 score 0.06
+   [(1, 1, 0, 1), (1, 2, 0, 1), (2, 1, 0, 1), (2, 2, 0, 1), (2, 2, 1, 2)] ticks [3, 4, 4, 5, 7] two-way pairs 0 score 0.10
+   [(1, 1, 0, 1), (1, 2, 0, 1), (2, 1, 0, 1), (2, 2, 0, 1), (2, 2, 0, 2)] ticks [3, 4, 4, 5, 6] two-way pairs 0 score 0.15
+   [(0, 1, -1, 0), (0, 1, 0, 0), (0, 1, 0, 1), (1, 1, 0, 1), (1, 2, 0, 1)] ticks [0, 1, 2, 3, 4] two-way pairs 0 score 0.30
+size 1 events 1668 start: impossible 2 not joined 0 1s
+size 1 seed 0 tries 82 END impossible 0 not joined 0 8s FOUND
+size 2 events 1668 start: impossible 37 not joined 0 1s
+size 2 seed 0 tries 1023 END impossible 8 not joined 0 80s 
+   [(0, -1, 0, -1), (0, 0, 0, -1), (1, 0, 0, -1), (1, 1, 0, -1), (1, 1, 0, 0)] ticks [-2, -1, 0, 1, 2] two-way pairs 0 score 0.10
+   [(0, -1, -1, -2), (0, -1, 0, -1), (0, 0, 0, -1), (1, 0, 0, -1), (1, 1, 0, -1)] ticks [-4, -2, -1, 0, 1] two-way pairs 0 score 0.10
+   [(0, -2, -1, -1), (0, -2, 0, 0), (0, -1, -1, 0), (0, -1, 0, 0), (1, -1, 0, 0)] ticks [-4, -2, -2, -1, 0] two-way pairs 0 score 0.12
+   [(0, 0, 0, 0), (0, 1, -1, 0), (0, 1, 0, 0), (1, 1, 0, 0), (1, 2, 0, 1)] ticks [0, 0, 1, 2, 4] two-way pairs 0 score 0.16
+   [(0, 0, -1, -1), (0, 0, 0, 0), (0, 1, -1, 0), (0, 1, 0, 0), (1, 1, 0, 0)] ticks [-2, 0, 0, 1, 2] two-way pairs 0 score 0.12
+   [(0, -2, 0, 0), (0, -1, -1, 0), (0, -1, 0, 0), (1, -1, 0, 0), (1, 0, 0, 1)] ticks [-2, -2, -1, 0, 2] two-way pairs 0 score 0.16
+   [(0, 1, 0, 1), (0, 2, -1, 1), (0, 2, 0, 1), (0, 2, 0, 2), (1, 2, 0, 1)] ticks [2, 2, 3, 4, 4] two-way pairs 0 score 0.14
+   [(0, 1, -1, 0), (0, 1, 0, 1), (0, 2, -1, 1), (0, 2, 0, 1), (1, 2, 0, 1)] ticks [0, 2, 2, 3, 4] two-way pairs 0 score 0.12
+size 1 pieces 922 with a two-way pair 0 | outputs not joined 0 | {tie-break: (impossible imaginary, impossible real, of the first with a two-way pair, smallest, not closing)} {'mean': (2, 0, 0, -0.04, 0), 'shorter': (2, 0, 0, -0.04, 0), 'own': (2, 0, 0, -0.04, np.int64(2))} 1s
+   edge kind across the slide (birth-like) | unit cells of edge in view about 15 | bad pieces seen up to sliding along the edge 2
+   inputs {3: 13, 4: 123} | events whose longest-path tick differs 0 | walls not shared by two 0 | same-tick pieces 0 | not ordinary 142
+size 2 pieces 920 with a two-way pair 0 | outputs not joined 0 | {tie-break: (impossible imaginary, impossible real, of the first with a two-way pair, smallest, not closing)} {'mean': (13, 0, 0, -0.115, 0), 'shorter': (13, 0, 0, -0.115, 0), 'own': (13, 0, 0, -0.115, np.int64(13))} 1s
+   edge kind along the slide (screw) | unit cells of edge in view about 15 | bad pieces seen up to sliding along the edge 2
+   inputs {4: 136} | events whose longest-path tick differs 0 | walls not shared by two 0 | same-tick pieces 78 | not ordinary 237

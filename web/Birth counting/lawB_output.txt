@@ -1,0 +1,6 @@
+C 0.47 40 ticks, size now e^10 | no births until tick 0 | then H = 0.082, spread 0.297 | predicted 0.331 | first and last [0.09 0.3  0.3 ] [0. 0. 0.]
+C 0.47 40 ticks, size now e^25 | no births until tick 0 | then H = 0.220, spread 0.293 | predicted 0.331 | first and last [0.13 0.29 0.29] [0. 0. 0.]
+C 0.47 80 ticks, size now e^40 | no births until tick 0 | then H = 0.164, spread 0.360 | predicted 0.331 | first and last [0.47 0.42 0.36] [0. 0. 0.]
+C 0.60 40 ticks, size now e^10 | no births until tick 0 | then H = 0.080, spread 0.363 | predicted 0.423 | first and last [0.09 0.38 0.36] [0. 0. 0.]
+C 0.60 40 ticks, size now e^25 | no births until tick 0 | then H = 0.218, spread 0.360 | predicted 0.423 | first and last [0.12 0.37 0.36] [0. 0. 0.]
+C 0.60 80 ticks, size now e^40 | no births until tick 0 | then H = 0.161, spread 0.420 | predicted 0.423 | first and last [0.6  0.51 0.42] [0. 0. 0.]

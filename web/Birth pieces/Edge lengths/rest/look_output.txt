@@ -1,0 +1,24 @@
+fewest for every pair | ordinary pairs changed 110 | not real imaginary 0  real 0 smallest 0.309
+most for every pair | ordinary pairs changed 0 | not real imaginary 720  real 624 smallest -0.082
+bad 24 ticks (0, 1, 3, 4, 5) eig (np.float64(-0.042), np.float64(0.035))
+    0-1 ticks 1 ord  space^2 1.000 | fewest 1 [(0, 0, 1, 0)]  most 1 [(0, 0, 1, 0)]
+    0-2 ticks 3 ord  space^2 3.667 | fewest 2 [(0, 0, 1, 1)]  most 3 [(0, 0, 2, 1)]
+    0-3 ticks 4 ord  space^2 2.667 | fewest 3 [(1, 0, 1, 1)]  most 4 [(1, 0, 2, 1)]
+    0-4 ticks 5 ord  space^2 1.000 | fewest 4 [(0, 0, 0, 0)]  most 5 [(0, 0, 1, 0)]
+    1-2 ticks 2 left space^2 1.000 | fewest 1 [(0, 0, 0, 1)]  most 1 [(0, 0, 0, 1)]
+    1-3 ticks 3 left space^2 1.333 | fewest 2 [(1, 0, 0, 1)]  most 2 [(1, 0, 0, 1)]
+    1-4 ticks 4 left space^2 1.000 | fewest 3 [(1, 1, 0, 1)]  most 3 [(1, 1, 0, 1)]
+    2-3 ticks 1 ord  space^2 1.000 | fewest 1 [(1, 0, 0, 0)]  most 1 [(1, 0, 0, 0)]
+    2-4 ticks 2 ord  space^2 1.333 | fewest 2 [(1, 1, 0, 0)]  most 2 [(1, 1, 0, 0)]
+    3-4 ticks 1 ord  space^2 1.000 | fewest 1 [(0, 1, 0, 0)]  most 1 [(0, 1, 0, 0)]
+bad 24 ticks (0, 1, 2, 5, 6) eig (np.float64(-0.186), np.float64(-0.157))
+    0-1 ticks 1 ord  space^2 1.000 | fewest 1 [(0, 1, 0, 0)]  most 1 [(0, 1, 0, 0)]
+    0-2 ticks 2 ord  space^2 1.333 | fewest 2 [(0, 1, 1, 0)]  most 2 [(0, 1, 1, 0)]
+    0-3 ticks 5 ord  space^2 3.667 | fewest 3 [(0, 1, 1, 1)]  most 5 [(0, 2, 2, 1)]
+    0-4 ticks 6 ord  space^2 1.333 | fewest 4 [(0, 0, 0, 0)]  most 6 [(0, 1, 1, 0)]
+    1-2 ticks 1 ord  space^2 1.000 | fewest 1 [(0, 0, 1, 0)]  most 1 [(0, 0, 1, 0)]
+    1-3 ticks 4 left space^2 1.333 | fewest 2 [(0, 0, 1, 1)]  most 3 [(0, 0, 2, 1)]
+    1-4 ticks 5 left space^2 1.000 | fewest 3 [(1, 0, 1, 1)]  most 4 [(1, 0, 2, 1)]
+    2-3 ticks 3 left space^2 1.000 | fewest 1 [(0, 0, 0, 1)]  most 1 [(0, 0, 0, 1)]
+    2-4 ticks 4 left space^2 1.333 | fewest 2 [(1, 0, 0, 1)]  most 2 [(1, 0, 0, 1)]
+    3-4 ticks 1 ord  space^2 1.000 | fewest 1 [(1, 0, 0, 0)]  most 1 [(1, 0, 0, 0)]

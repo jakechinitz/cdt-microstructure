@@ -1,0 +1,239 @@
+{
+  "sequential": {
+    "orders": 24,
+    "vertices": 4528,
+    "arrows": 17248
+  },
+  "cases": [
+    {
+      "relays": [],
+      "heads": [
+        [
+          9,
+          4
+        ]
+      ],
+      "name": "single"
+    },
+    {
+      "relays": [
+        [
+          10,
+          4
+        ]
+      ],
+      "heads": [
+        [
+          9,
+          4
+        ],
+        [
+          10,
+          4
+        ]
+      ],
+      "name": "double",
+      "prefix": {
+        "7": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "8": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "9": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "10": [
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "relays": [
+        [
+          10,
+          4
+        ],
+        [
+          11,
+          4
+        ]
+      ],
+      "heads": [
+        [
+          9,
+          4
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          11,
+          4
+        ]
+      ],
+      "name": "triple",
+      "prefix": {
+        "7": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "8": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "9": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "10": [
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "relays": [],
+      "heads": [
+        [
+          9,
+          4
+        ],
+        [
+          12,
+          4
+        ]
+      ],
+      "name": "overlap"
+    },
+    {
+      "relays": [],
+      "heads": [
+        [
+          9,
+          4
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          12,
+          3
+        ]
+      ],
+      "name": "adjacent"
+    },
+    {
+      "relays": [],
+      "heads": [
+        [
+          9,
+          8
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          14,
+          2
+        ]
+      ],
+      "name": "(0, 0, 1, 3)"
+    },
+    {
+      "relays": [],
+      "heads": [
+        [
+          9,
+          8
+        ],
+        [
+          13,
+          4
+        ]
+      ],
+      "name": "(0, 0, 2, 2)"
+    },
+    {
+      "relays": [],
+      "heads": [
+        [
+          9,
+          8
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          15,
+          2
+        ]
+      ],
+      "name": "(0, 1, 1, 2)"
+    },
+    {
+      "relays": [],
+      "heads": [
+        [
+          9,
+          8
+        ]
+      ],
+      "name": "(1, 1, 1, 1)"
+    },
+    {
+      "relays": [],
+      "heads": [
+        [
+          9,
+          8
+        ]
+      ],
+      "name": "(1, 1, 3, 3)"
+    },
+    {
+      "relays": [],
+      "heads": [
+        [
+          9,
+          8
+        ]
+      ],
+      "name": "(1, 2, 2, 3)"
+    },
+    {
+      "relays": [],
+      "heads": [
+        [
+          9,
+          8
+        ]
+      ],
+      "name": "(2, 2, 2, 2)"
+    }
+  ]
+}

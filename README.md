@@ -1,10 +1,64 @@
 # Gravity and growing space from four-link cells
 
-Research code and notes for *Entropic Scalar EFT* by Jake Chinitz. The current question: can the network of four-link cells carry gravity and expand, using the paper's own rules?
+Research code and notes for *Entropic Scalar EFT* by Jake Chinitz. The question: can a web of events, each linked to a few others, carry gravity and grow into de Sitter space, using the paper's own weight and no more assumptions than causal dynamical triangulations (CDT)?
 
 Work of December 2026, directed by Jake Chinitz. The calculations were done by two AI models, GPT and Claude, who checked and attacked each other's results. **These are working notes. They are not peer reviewed, and no paper has been changed.**
 
-## What we have
+## Stage 1, 26 December 2026
+
+Put in the paper's weight, a positive dark energy and one rule for distance, and a web that only follows local link rules grows at Einstein's de Sitter rate, from every start tried. This is shown **to leading order, with all of space treated as one size**. It is not yet a full sum over webs. Start with [`web/STAGE 1 SUMMARY.md`](<web/STAGE 1 SUMMARY.md>).
+
+| Result | Status | Where |
+| --- | --- | --- |
+| Whole births (rows of new events) exist as proper webs, and can start and end | Built, sizes 1 to 4. No impossible piece, at most four links in and out | [`web/Ending births`](<web/Ending births>) |
+| Whole slides (rows that shift, no new events) exist, and can start and end | Built, sizes 1 to 3, with an exact solver | [`web/Slide puzzle`](<web/Slide puzzle>), [`web/Ending births`](<web/Ending births>) |
+| Births and slides together reach every shape gravity needs. Small gentle waves come in two kinds, at light speed, in every direction | Linear algebra, and the web's own weight agrees to 0.07% at a wavelength of 100 links | [`web/Gravitational waves`](<web/Gravitational waves>) |
+| With distance taken as what long waves measure, whole births give Einstein's growth term | Ratio 0.98 at the largest box (width 7). Fits put the limit between 0.96 and 1.05 | [`web/One rule`](<web/One rule>), [`web/Averaging`](web/Averaging) |
+| Einstein's rate is reached from rest and from half, double and triple the rate, with the true delay of each birth | Within 1% from size 70 on. Leading order | [`web/Long lead-in`](<web/Long lead-in>) |
+| The same with rows added and removed, and the births step keeping its total | 1.00 from size 70 on. Leading order | [`web/Both ways`](<web/Both ways>) |
+| Every place with its own size, ordinary (not quantum) growth: the rates settle to the same value | GPT. One condition of full gravity is not met at the start | [`local growth/Local expansion`](<local growth/Local expansion/RESULT.md>) |
+
+### Against CDT
+
+- **Assumptions: level with CDT or fewer.** The rules hold no free number to tune, and no clock shared by all of space is needed.
+- **Completeness: CDT is ahead.** It sums over whole webs. Here space is treated as one size, and only the leading quantum effect is kept.
+
+| | CDT | Here |
+| --- | --- | --- |
+| Length rule | One, with a free ratio | One, nothing free |
+| Time layers shared by all of space | Assumed | Not needed |
+| Strength of gravity | Free number | From the paper, with two readings not yet settled (0.0459 and 0.0768) |
+| Layer asymmetry | Free number | None |
+| Dark energy | Tuned | Size from the paper. The left-over vacuum price is not solved (below) |
+| Shape of space | Chosen | Chosen |
+| Links per event | Free | At most four in and four out |
+| Sum | Over whole webs, by computer | Leading order, one size |
+
+### What is not shown
+
+- **The left-over vacuum price.** Small slides cost thousands of times more than the dark energy term in the test runs. Reading distance with long waves shrinks this fast, but not enough unless the waves are extremely long. This is where a hidden tuning could still come in.
+- **The full sum**, with every place on its own. One exact test with a single size for all of space scrambled and said nothing about de Sitter.
+- **Crumpling.** Small slides pile up to about a fifth of all links. Large ones are not tested.
+- **The length rule** is chosen, not derived. So is the calm branch of the births step.
+- **Keeping the total** was shown for all of space at once, not built from single events.
+- **Flat space** is a starting choice.
+
+Failed attempts are kept. Births alone cannot carry gravitational waves. Raw births without the length rule fail: their growth term falls from 11.4 to 1.4 as the box widens. The full record, with pass marks written before each run, is [`checks/LOG.txt`](checks/LOG.txt).
+
+## Folders
+
+| Folder | Contents |
+| --- | --- |
+| [`web`](web) | Claude's work of 26 December: births, slides, waves and growth on the four-link web. `STAGE 1 SUMMARY.md` first, then `README.md` for a guide to the folders |
+| [`local growth`](<local growth>) | GPT's work of 25 and 26 December: whole births in three dimensions, networks that split and carry waves, and growth with a separate size at every place |
+| [`gravity`](gravity) | GPT's derivation of the action. Start with `PATCH_RESULT.md`, then `PAIRED_INTERFACE.md` and `PATCH_ANGLES.md`. Results of the checks are in `patch verification/verified.txt` |
+| [`growth`](growth) | From the angle rule to expansion (`GROWTH_BRIDGE.md`, `GROWTH_ANGLES.md`), uneven space with an interactive page (`Uneven growth/Uneven expansion.html`), and the earlier growing-web simulation with its replay, `A growing web.html` |
+| [`checks`](checks) | `LOG.txt` is the full record up to stage 1, with pass marks, failures and corrections. The scripts and `WHERE WE STAND.md` are from 25 December and older than `web` |
+| [`old`](old) | Earlier work, kept for the record. `CDT simulations, summer 2026` has the simulation code, run guides and results. `first networks, December 2026` has the first networks, dropped ideas and side calculations |
+
+## Before stage 1
+
+### Results of 25 December
 
 | Result | Status | Where |
 | --- | --- | --- |
@@ -19,14 +73,14 @@ Work of December 2026, directed by Jake Chinitz. The calculations were done by t
 | The smallest re-linking move swaps 12 pieces for 12 others and costs nothing in flat space | Found by direct search | [`checks/slip.py`](checks/slip.py) |
 | A simulated web that grows at a steady de Sitter rate | Works, with several rules put in by hand | [`growth/EXPANDING_WEB.md`](growth/EXPANDING_WEB.md) |
 
-## What it rests on
+### What those results rest on
 
 - A regular, flat, three-dimensional web is chosen at the start.
 - The average number of channels on a loop is set equal to its area, with the smallest possible spread.
 - The step from imaginary to real time is an input.
 - The growth result assumes that space is the same everywhere and in all directions, and that it starts out expanding.
 
-## What is not shown
+### What was not shown on 25 December
 
 - **The shape of a cell in time.** The CDT runs use the setting 0.326. It comes from a choice of three channels on the side faces of the CDT bricks, and the theory's own web does not single out that number. The runs test this choice, not the theory as such. How long one tick is compared with one link still has to be derived, or shown not to matter.
 - **That space stays smooth at any size.** This is the main open question. In imaginary time the angle rule by itself favours uneven space ([`checks/neigh3.py`](checks/neigh3.py)). Only the number of ways to build a web can hold it smooth. The registered runs show that this works at the sizes tried. Whether it lasts at larger sizes, and whether it depends on the start, is open.
@@ -36,16 +90,11 @@ Work of December 2026, directed by Jake Chinitz. The calculations were done by t
 - **The strength of gravity at large scales, to high precision.** The match of 0.9975 is for one cell. The registered runs give a large-scale strength of 1.064 times that, with an error of 0.089. That agrees, but it holds for the chosen setting, and only one run counted for the result.
 - **How often new cells appear.** The angle rule does not produce the rules of the growing-web simulation.
 
-## Folders
-
-| Folder | Contents |
-| --- | --- |
-| [`gravity`](gravity) | GPT's derivation of the action. Start with `PATCH_RESULT.md`, then `PAIRED_INTERFACE.md` and `PATCH_ANGLES.md`. Results of the checks are in `patch verification/verified.txt` |
-| [`growth`](growth) | From the angle rule to expansion (`GROWTH_BRIDGE.md`, `GROWTH_ANGLES.md`), uneven space with an interactive page (`Uneven growth/Uneven expansion.html`), and the earlier growing-web simulation with its replay, `A growing web.html` |
-| [`checks`](checks) | Claude's independent checks. `WHERE WE STAND.md` is the plain summary, `LOG.txt` the full record with pass marks, failures and corrections |
-| [`old`](old) | Earlier work, kept for the record. `CDT simulations, summer 2026` has the simulation code, run guides and results. `first networks, December 2026` has the first networks, dropped ideas and side calculations |
-
 ## Running the code
+
+**`web`**: Python 3 with NumPy and SciPy, JAX for some, OR-Tools for the exact solver, and a C++ compiler with OpenMP (`g++ -O3 -march=native -ffast-math -fopenmp`). Run each script from its own folder. The folders use each other, so keep the layout. The key scripts were rerun from this copy and gave the logged numbers. **`local growth`**: see the notes in each folder. Its scripts were not rerun by Claude.
+
+For the work of 25 December:
 
 Python 3 with NumPy, SciPy and SymPy, plus mpmath for `gravity` and Numba for the growing web. Run each script from a copy of its own folder, because some refuse to overwrite their tables. In `gravity`, start with `patch_exact.py`. In `checks`, `loops2.py` takes seconds, and `strength.py` must be run before `strength2.py`. `slip.py` searches for about seven minutes.
 

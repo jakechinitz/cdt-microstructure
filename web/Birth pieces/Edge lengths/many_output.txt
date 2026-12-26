@@ -1,0 +1,4 @@
+ different pieces 354 loops 749
+seed 1 starts 48 solutions 0 | smallest leftover forces [0.0766 0.0984 0.1112 0.1128 0.1267 0.134 ] their smallest shape [0.0000e+00 1.0000e-05 1.5130e-01 8.4200e-03 1.1841e-01 8.6500e-02] ended on a flat piece 0.33 reach [4.1 4.7 4.  3.8 4.1 4.7]
+ different pieces 354 loops 749
+seed 2 starts 46 solutions 0 | smallest leftover forces [0.0715 0.0911 0.1062 0.1076 0.1105 0.1126] their smallest shape [0.      0.03232 0.07123 0.08065 0.04515 0.1407 ] ended on a flat piece 0.33 reach [4.4 3.8 5.4 4.4 3.9 3.9]

@@ -1,0 +1,5 @@
+# Can geometry survive changes without a fresh solve?
+
+Compare the old correction loop with an incremental update that retains the positions of surviving sites and starts new children with the previous owner's offset. Freeze untouched sites outside the reach of changed edges. Test the old conductance calibration with fewer iterations to isolate its separate costs. Then try a shared constitutive law on incident links, estimated from static strain alone. If fitted, publish inputs and constants. No per-stage, size or release-rule parameters. Use independent holdouts. Run first on small boxes. Do not call a static energy match a propagation pass.
+
+Tests kept from Irregular include the 5% endpoint field error at (1,−1,0) at width 45 on both schedules, the width-15 isolated-impulse check, plus one primitive axis when promising. Charge the four ports for geometry and field. Compare against 1050 rounds at width 45. State separate word-width assumptions and any remaining uncounted work. Check a fresh seed as well if the candidate survives. Keep the classical one-way coupling unchanged. Results are engineering tests only.

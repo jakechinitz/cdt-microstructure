@@ -1,0 +1,11 @@
+fewest-links rule second steps [-1.811 -1.811 -1.809] | fit -0.905 n^2 + 5.37 n + 4.62 worst miss 0.001 | at width 20: -250
+this morning, just-real lengths second steps [-1.16 -1.13] | fit -0.572 n^2 + 5.65 n + 1.41 worst miss 0.005 | at width 20: -115
+GPT ticks-only second steps [-104.84 -128.37] | fit -58.302 n^2 + 253.03 n + -317.21 worst miss 3.529 | at width 20: -18578
+same event | 4 -> 6 sum 42.72 not real 0 unique True no path 0 clear (np.float64(5.0), np.float64(23.0)) 37  5s
+same event | 5 -> 7 sum 36.99 not real 0 unique True no path 0 clear (np.float64(5.0), np.float64(25.0)) 41  13s
+next door, one tick later | 4 -> 6 sum 38.70 not real 0 unique True no path 0 clear (np.float64(5.0), np.float64(25.0)) 37  17s
+next door, one tick later | 5 -> 7 sum 34.37 not real 0 unique True no path 0 clear (np.float64(5.0), np.float64(27.0)) 41  23s
+same tick, apart | 4 -> 6 sum 40.28 not real 0 unique True no path 0 clear (np.float64(5.0), np.float64(23.0)) 37  26s
+same tick, apart | 5 -> 7 sum 22.99 not real 0 unique True no path 0 clear (np.float64(5.0), np.float64(26.0)) 41  33s
+inside unfinished edge | 4 -> 6 sum 24.06 not real 0 unique False no path 0 clear (np.float64(5.0), np.float64(27.0)) 37  37s
+inside unfinished edge | 5 -> 7 sum 17.20 not real 0 unique True no path 0 clear (np.float64(5.0), np.float64(29.0)) 41  43s

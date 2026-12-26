@@ -1,0 +1,24 @@
+### box, ticks, case: 4 30 1
+free links 2245  pieces touching them 7296  all pieces 92040
+start [168.0, 48.0, -0.20306084459332657, -0.17036869320382872, -2.0828834797655396]
+margin 0.02  left 3.60e-09  not real (imag, real time) 0 0  worst 0.0200 0.0466 -2.0821  1s
+EXAMPLE FOUND. bent loops 13348 of 84354  sum area x missing angle 12.32  ln W 0.57 (0.0459) 0.95 (0.0768)
+4-volume of stretched pieces: smallest 0.0153 largest 0.0825 (regular 0.0428)
+events per tick [64, 64, 64, 64, 64, 64, 64, 64, 67, 73, 82, 94, 106, 115, 121, 124, 125, 125, 125, 125, 125, 125]
+walls 98028 not shared by two 0 | space- or light-like walls 35088  folded 0
+### box, ticks, case: 4 36 2
+free links 5160  pieces touching them 15816  all pieces 220392
+start [940.0, 524.0, -1.0431371023938045, -0.8677309133240119, -2.0826342661495216]
+margin 0.02  left 0.00e+00  not real (imag, real time) 0 0  worst 0.0200 0.0220 -2.0778  1s
+EXAMPLE FOUND. bent loops 29588 of 178324  sum area x missing angle 27.27  ln W 1.25 (0.0459) 2.09 (0.0768)
+4-volume of stretched pieces: smallest 0.0137 largest 0.1118 (regular 0.0428)
+events per tick [64, 64, 64, 64, 64, 64, 66, 70, 80, 96, 114, 130, 146, 160, 174, 186, 198, 208, 214, 216, 216, 216, 216, 216, 216, 216, 216, 216]
+walls 209220 not shared by two 0 | space- or light-like walls 73284  folded 0
+### box, ticks, case: 4 36 3
+free links 5023  pieces touching them 15258  all pieces 218220
+start [528.0, 264.0, -1.0431371023938045, -0.8677309133240119, -0.526500812151998]
+margin 0.02  left 3.39e-11  not real (imag, real time) 0 0  worst 0.0200 0.0255 -0.5025  1s
+EXAMPLE FOUND. bent loops 28297 of 165812  sum area x missing angle 39.89  ln W 1.83 (0.0459) 3.06 (0.0768)
+4-volume of stretched pieces: smallest 0.0156 largest 0.1211 (regular 0.0428)
+events per tick [64, 64, 64, 64, 64, 64, 64, 64, 67, 73, 82, 97, 115, 133, 151, 169, 185, 197, 206, 212, 215, 216, 216, 216, 216, 216, 216, 216]
+walls 194190 not shared by two 0 | space- or light-like walls 67902  folded 0

@@ -1,0 +1,5 @@
+one birth 3 -> 4 {'S': 12.584, 'multi': 0, 'nopath': 0, 'notreal': 0, 'shapes': 40, 'smallest': 0.309, 'bent': (5044, np.float64(5.0), np.float64(18.0)), 'end': 27, 'maxT': 7}  1s
+one birth 4 -> 5 {'S': 11.617, 'multi': 0, 'nopath': 0, 'notreal': 0, 'shapes': 40, 'smallest': 0.309, 'bent': (8572, np.float64(5.0), np.float64(20.0)), 'end': 31, 'maxT': 7}  3s
+one birth 5 -> 6 {'S': 8.839, 'multi': 0, 'nopath': 0, 'notreal': 0, 'shapes': 40, 'smallest': 0.309, 'bent': (13036, np.float64(5.0), np.float64(22.0)), 'end': 35, 'maxT': 7}  7s
+one birth 6 -> 7 {'S': 4.25, 'multi': 0, 'nopath': 0, 'notreal': 0, 'shapes': 40, 'smallest': 0.309, 'bent': (18436, np.float64(5.0), np.float64(24.0)), 'end': 39, 'maxT': 7}  12s
+one birth 7 -> 8 {'S': -2.148, 'multi': 0, 'nopath': 0, 'notreal': 0, 'shapes': 40, 'smallest': 0.309, 'bent': (24772, np.float64(5.0), np.float64(26.0)), 'end': 43, 'maxT': 7}  23s

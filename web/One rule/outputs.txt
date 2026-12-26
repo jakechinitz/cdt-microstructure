@@ -1,0 +1,24 @@
+blur 0.71 width 3 relax 0 | one birth 12.850 | cross 55.677 | over 6 n dL^3 1.0046 | runs 80 | 1s of cpu
+blur 0.71 width 3 relax 1 | one birth 12.351 | cross 49.973 | over 6 n dL^3 0.9017 | runs 80 | 1s of cpu
+blur 1.00 width 4 relax 0 | one birth 12.409 | cross 72.803 | over 6 n dL^3 0.9852 | runs 185 | 3s of cpu
+blur 1.00 width 4 relax 1 | one birth 12.156 | cross 67.679 | over 6 n dL^3 0.9159 | runs 185 | 5s of cpu
+blur 1.22 width 5 relax 0 | one birth 12.740 | cross 90.316 | over 6 n dL^3 0.9778 | runs 350 | 20s of cpu
+blur 1.22 width 5 relax 1 | one birth 12.616 | cross 85.923 | over 6 n dL^3 0.9302 | runs 350 | 27s of cpu
+blur 1.58 width 6 relax 0 | one birth 12.066 | cross 109.053 | over 6 n dL^3 0.9838 | runs 652 | 110s of cpu
+blur 1.58 width 6 relax 1 | one birth 11.980 | cross 104.729 | over 6 n dL^3 0.9448 | runs 652 | 124s of cpu
+blur 1.73 width 7 relax 0 | one birth 12.785 | cross 126.636 | over 6 n dL^3 0.9793 | runs 1050 | 394s of cpu
+blur 0.71 width 5 relax 0 | one birth 20.549 | cross 84.506 | over 6 n dL^3 0.9149 | runs 308 | 14s of cpu
+blur 1.00 width 6 relax 0 | one birth 17.964 | cross 103.054 | over 6 n dL^3 0.9297 | runs 568 | 76s of cpu
+blur 1.00 width 6 relax 1 | one birth 18.050 | cross 100.077 | over 6 n dL^3 0.9029 | runs 568 | 87s of cpu
+blur 0.71 width 4 relax 0 | one birth 16.737 | cross 70.543 | over 6 n dL^3 0.9546 | runs 167 | 2s of cpu
+blur 1.00 width 5 relax 0 | one birth 15.163 | cross 88.202 | over 6 n dL^3 0.9549 | runs 336 | 11s of cpu
+blur 1.22 width 6 relax 0 | one birth 15.018 | cross 106.007 | over 6 n dL^3 0.9564 | runs 588 | 62s of cpu
+fraction fixed, plain blur : 1/n fit limit 0.959 (misfit 0.0060) | with 1/n^2 1.014 (0.0039)
+fraction fixed, relaxed    : 1/n fit limit 0.983 (misfit 0.0041) | with 1/n^2 1.049 (0.0008)
+endless box (slope in width), plain blur:
+   width of blur 0.71: slopes over Einstein [0.8047 0.7558]
+   width of blur 1.00: slopes over Einstein [0.8335 0.8039]
+   width of blur 1.22: slopes over Einstein [0.8494]
+   blocks this morning, same measure of width:  [(0.5, 0.729), (0.82, 0.785), (1.12, 0.826), (1.41, 0.855)]
+   limit from 1/width fit: 0.964 (misfit 0.0106), exact through three 1.231
+   blocks, 1/width fit limit 0.948

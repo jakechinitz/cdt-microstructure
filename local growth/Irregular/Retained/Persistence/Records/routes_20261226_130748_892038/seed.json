@@ -1,0 +1,46 @@
+[
+ {
+  "old": 182250,
+  "born": 178932,
+  "post": 361182,
+  "maxdepth": 9,
+  "worst_slot": 65,
+  "maxedge": 65,
+  "hops": 639646,
+  "min_slots": 2,
+  "necessary_real_defect": 2
+ },
+ {
+  "old": 361182,
+  "born": 945100,
+  "post": 1306282,
+  "maxdepth": 8,
+  "worst_slot": 26,
+  "maxedge": 26,
+  "hops": 650599,
+  "min_slots": 1,
+  "necessary_real_defect": 1
+ },
+ {
+  "old": 1306282,
+  "born": 1824160,
+  "post": 3130442,
+  "maxdepth": 7,
+  "worst_slot": 33,
+  "maxedge": 26,
+  "hops": 2369583,
+  "min_slots": 1,
+  "necessary_real_defect": 1
+ },
+ {
+  "old": 3130442,
+  "born": 1392664,
+  "post": 4523106,
+  "maxdepth": 16,
+  "worst_slot": 194,
+  "maxedge": 147,
+  "hops": 10251945,
+  "min_slots": 3,
+  "necessary_real_defect": 3
+ }
+]

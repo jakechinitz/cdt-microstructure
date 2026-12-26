@@ -1,0 +1,114 @@
+[
+ {
+  "case": "diagonal",
+  "force": 401,
+  "split": [
+   48,
+   53,
+   53,
+   53
+  ],
+  "scalar": 608,
+  "end": 0.0924717497679826,
+  "peak": 0.0924717497679826,
+  "geometry_position_only": 1728
+ },
+ {
+  "case": "seed0",
+  "force": 401,
+  "split": [
+   48,
+   53,
+   53,
+   53
+  ],
+  "scalar": 608,
+  "end": 0.03315731259988119,
+  "peak": 0.03361091796247055,
+  "geometry_position_only": 2304
+ },
+ {
+  "case": "seed1",
+  "force": 401,
+  "split": [
+   49,
+   53,
+   53,
+   53
+  ],
+  "scalar": 609,
+  "end": 0.033978681852440844,
+  "peak": 0.033978681852440844,
+  "geometry_position_only": 2304
+ },
+ {
+  "case": "seed2",
+  "force": 401,
+  "split": [
+   48,
+   53,
+   53,
+   53
+  ],
+  "scalar": 608,
+  "end": 0.03354433919742979,
+  "peak": 0.03355568269190354,
+  "geometry_position_only": 2304
+ },
+ {
+  "case": "threshold0",
+  "force": 401,
+  "split": [
+   48,
+   53,
+   53,
+   53
+  ],
+  "scalar": 608,
+  "end": 0.02584222048204526,
+  "peak": 0.02639414562468154,
+  "geometry_position_only": 1728
+ },
+ {
+  "case": "threshold1",
+  "force": 401,
+  "split": [
+   48,
+   53,
+   53,
+   53
+  ],
+  "scalar": 608,
+  "end": 0.02666720122541674,
+  "peak": 0.028351642738439042,
+  "geometry_position_only": 1728
+ },
+ {
+  "case": "threshold2",
+  "force": 402,
+  "split": [
+   48,
+   53,
+   53,
+   53
+  ],
+  "scalar": 609,
+  "end": 0.02634922342941249,
+  "peak": 0.026646231260258415,
+  "geometry_position_only": 1728
+ },
+ {
+  "case": "uncorrected",
+  "force": 401,
+  "split": [
+   48,
+   53,
+   53,
+   53
+  ],
+  "scalar": 608,
+  "end": 0.4175121889929561,
+  "peak": 0.4175121889929561,
+  "geometry_position_only": 432
+ }
+]

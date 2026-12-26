@@ -1,0 +1,37 @@
+[
+ {
+  "t": 0.0,
+  "k": 3,
+  "count_vs_continuous": 0.0,
+  "wave_vs_count": 0.0,
+  "wave_vs_continuous": 0.0
+ },
+ {
+  "t": 0.25,
+  "k": 4,
+  "count_vs_continuous": 0.1301940807626343,
+  "wave_vs_count": 0.001980257498936478,
+  "wave_vs_continuous": 0.13059524074462073
+ },
+ {
+  "t": 0.5,
+  "k": 5,
+  "count_vs_continuous": 0.09091717171527927,
+  "wave_vs_count": 0.0048220052808351085,
+  "wave_vs_continuous": 0.0920455933619125
+ },
+ {
+  "t": 0.75,
+  "k": 6,
+  "count_vs_continuous": 0.0438245949744939,
+  "wave_vs_count": 0.007002483767188295,
+  "wave_vs_continuous": 0.04132050440123582
+ },
+ {
+  "t": 1.0,
+  "k": 8,
+  "count_vs_continuous": 0.08349732097100007,
+  "wave_vs_count": 0.007838981260233373,
+  "wave_vs_continuous": 0.07591146765972209
+ }
+]

@@ -1,0 +1,8 @@
+width 3 -> 4 margin 0.03 sum 13.21 not real 0 0 clear (np.float64(5.0), np.float64(18.0)) 22  3s
+width 3 -> 4 margin 0.1 sum 13.29 not real 0 0 clear (np.float64(5.0), np.float64(18.0)) 22  3s
+width 4 -> 5 margin 0.03 sum 14.86 not real 0 0 clear (np.float64(5.0), np.float64(20.0)) 25  5s
+width 4 -> 5 margin 0.1 sum 14.93 not real 0 0 clear (np.float64(5.0), np.float64(20.0)) 25  5s
+width 5 -> 6 margin 0.03 sum 15.35 not real 0 0 clear (np.float64(5.0), np.float64(22.0)) 28  8s
+width 5 -> 6 margin 0.1 sum 15.43 not real 0 0 clear (np.float64(5.0), np.float64(22.0)) 28  9s
+width 6 -> 7 margin 0.03 sum 14.71 not real 0 0 clear (np.float64(5.0), np.float64(24.0)) 31  13s
+width 6 -> 7 margin 0.1 sum 14.78 not real 0 0 clear (np.float64(5.0), np.float64(24.0)) 31  14s

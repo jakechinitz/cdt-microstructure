@@ -1,0 +1,8 @@
+box 4 ticks apart 0 extra [8.23 8.23]  15s
+box 4 ticks apart 1 extra [8.66 3.12]  29s
+box 4 ticks apart 2 extra [-20.26   5.47]  44s
+box 4 ticks apart 4 extra [-0.3   0.44]  57s
+box 4 ticks apart 6 extra [0.19 2.42]  71s
+box 4 ticks apart 8 extra [-0.    0.82]  86s
+box 4 ticks apart 11 extra [-0.35 -0.  ]  102s
+box 4 sum of extra over time (both signs) 2 | smooth 6 L dL^2 at the mean width 92

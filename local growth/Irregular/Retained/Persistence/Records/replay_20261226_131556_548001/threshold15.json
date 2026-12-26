@@ -1,0 +1,30 @@
+{
+ "finish": 3,
+ "reserved": 32,
+ "hops": 1,
+ "peak_slots": 1,
+ "stored_sites": 13500,
+ "words": 13500,
+ "temporary_queue": 2,
+ "word_hops": 13500,
+ "n": 15,
+ "rule": "threshold",
+ "seed": 1207,
+ "forward_rounds": 1049,
+ "input_bytes": 108000,
+ "bit_error": 0,
+ "final": {
+  "t": 1.05,
+  "H": 0.21959444381140775,
+  "kinetic": 0.12661164971204183,
+  "strain": 0.0929827940993659,
+  "norm": 0.006656868570308244,
+  "peak": 0.0286350776312528,
+  "mean_p": 0.0014963550031100912,
+  "shadow": 0.2195778072577421,
+  "freq2": 4223.101805114675
+ },
+ "replay": true,
+ "checksum": "e35e014c6a3fd17b4631a8c446f714d6a31be659b2f988df74a07efcc96ed49a",
+ "cleared": true
+}

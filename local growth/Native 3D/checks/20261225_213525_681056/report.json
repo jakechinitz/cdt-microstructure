@@ -1,0 +1,619 @@
+{
+  "build": {
+    "metric.py": "64bf5d20452119a09dd143e742695e1640b6a98425089f268e8e6b15af4ede51",
+    "native.py": "839fda654ad7f8bcbb96cea448bc7e730bc18be717d8783d420305a277b0593c",
+    "suite.py": "efa7cd4b7853a454523c3f4269802db6d583be873e8b30355a41c24f980f589a",
+    "waves.py": "95c0c6eff91393829c28a5dc0bb13e1f74fa98036b432f251329e6308fb333fd"
+  },
+  "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "tests": [
+    {
+      "group": "geometry",
+      "test": "ports_4",
+      "ok": true,
+      "cells": 384,
+      "unique_edges": 448
+    },
+    {
+      "group": "geometry",
+      "test": "ports_8",
+      "ok": true,
+      "cells": 3072,
+      "unique_edges": 3584
+    },
+    {
+      "group": "geometry",
+      "test": "ports_12",
+      "ok": true,
+      "cells": 10368,
+      "unique_edges": 12096
+    },
+    {
+      "group": "geometry",
+      "test": "bad_port_refused",
+      "ok": true
+    },
+    {
+      "group": "geometry",
+      "test": "oblique",
+      "ok": true,
+      "cells": 384,
+      "V": 0.49999999999999994,
+      "tet_volume": 0.5000000000000001,
+      "max_deficit": 1.7763568394002505e-15,
+      "balance": 1.230696119285481e-13,
+      "energy": 6.153480596427403e-14,
+      "mean_rate": 0.0,
+      "min_rate": 0.0,
+      "max_rate": 0.0,
+      "max_shear": 0.0
+    },
+    {
+      "group": "geometry",
+      "test": "negative_edge_refused",
+      "ok": true
+    },
+    {
+      "group": "geometry",
+      "test": "coordinate_and_transpose",
+      "ok": true,
+      "coordinate": 3.552713678800501e-15,
+      "adjoint": 2.842170943040401e-14
+    },
+    {
+      "group": "finite",
+      "test": "action",
+      "ok": true,
+      "error": 6.822320486321587e-09
+    },
+    {
+      "group": "finite",
+      "test": "reverse",
+      "ok": true,
+      "error": 2.4077961846558082e-15
+    },
+    {
+      "group": "finite",
+      "test": "analytic_0",
+      "ok": true,
+      "error": 2.051160198809135e-15
+    },
+    {
+      "group": "finite",
+      "test": "analytic_1",
+      "ok": true,
+      "error": 2.051160198809135e-15
+    },
+    {
+      "group": "finite",
+      "test": "analytic_-1",
+      "ok": true,
+      "error": 2.051160198809135e-15
+    },
+    {
+      "group": "finite",
+      "test": "independent_linearization",
+      "ok": true,
+      "error": 1.0434131780812095e-08
+    },
+    {
+      "group": "finite",
+      "test": "flat_wave_speeds",
+      "ok": true,
+      "error": 0.005085545830071814,
+      "gauge": 1.05861963116107e-14,
+      "rows": [
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "samples": 16,
+          "error": 0.006413148855791251
+        },
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "samples": 32,
+          "error": 0.0016056069643709536
+        },
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "samples": 64,
+          "error": 0.00040154685030246995
+        },
+        {
+          "direction": [
+            1,
+            1,
+            0
+          ],
+          "samples": 16,
+          "error": 0.020326906949058032
+        },
+        {
+          "direction": [
+            1,
+            1,
+            0
+          ],
+          "samples": 32,
+          "error": 0.005085545830071814
+        },
+        {
+          "direction": [
+            1,
+            1,
+            0
+          ],
+          "samples": 64,
+          "error": 0.0012716346639772835
+        },
+        {
+          "direction": [
+            1,
+            -1,
+            1
+          ],
+          "samples": 16,
+          "error": 0.009159134814068048
+        },
+        {
+          "direction": [
+            1,
+            -1,
+            1
+          ],
+          "samples": 32,
+          "error": 0.002400937814451276
+        },
+        {
+          "direction": [
+            1,
+            -1,
+            1
+          ],
+          "samples": 64,
+          "error": 0.0006074154761697148
+        },
+        {
+          "direction": [
+            1,
+            1,
+            1
+          ],
+          "samples": 16,
+          "error": 0.002140465408740022
+        },
+        {
+          "direction": [
+            1,
+            1,
+            1
+          ],
+          "samples": 32,
+          "error": 0.0005353742994724797
+        },
+        {
+          "direction": [
+            1,
+            1,
+            1
+          ],
+          "samples": 64,
+          "error": 0.00013385970120816104
+        },
+        {
+          "direction": [
+            2,
+            1,
+            -3
+          ],
+          "samples": 16,
+          "error": 0.011084609582701521
+        },
+        {
+          "direction": [
+            2,
+            1,
+            -3
+          ],
+          "samples": 32,
+          "error": 0.002851115649034286
+        },
+        {
+          "direction": [
+            2,
+            1,
+            -3
+          ],
+          "samples": 64,
+          "error": 0.0007178005502064266
+        }
+      ]
+    },
+    {
+      "group": "finite",
+      "test": "flat_spectrum",
+      "ok": false,
+      "modes": 4095,
+      "gauge_error": 1.05861963116107e-14,
+      "growth": 2.494438257849295,
+      "worst_k_pi": [
+        0.0,
+        -1.0,
+        -1.0
+      ],
+      "eigenvalue": [
+        6.222222222222225,
+        -2.5068212972507327e-17
+      ],
+      "momentum_fraction": 9.397161335901615e-16,
+      "worst_mode_real": [
+        [
+          0.7742017690530638,
+          1.6540062912455894e-17,
+          4.385633522709349e-18
+        ],
+        [
+          1.6540062912455894e-17,
+          -0.2765006318046651,
+          0.4977011372483975
+        ],
+        [
+          4.385633522709349e-18,
+          0.4977011372483975,
+          -0.27650063180466544
+        ]
+      ],
+      "worst_mode_imag": [
+        [
+          0.0,
+          -2.5614868260350237e-32,
+          -3.9000081373841526e-33
+        ],
+        [
+          -2.5614868260350237e-32,
+          1.3877787807814457e-17,
+          -3.469446951953614e-17
+        ],
+        [
+          -3.9000081373841526e-33,
+          -3.469446951953614e-17,
+          -1.1796119636642288e-16
+        ]
+      ],
+      "max32": 0.005085545830071814,
+      "improving": true
+    },
+    {
+      "group": "finite",
+      "test": "linear_balance_closure",
+      "ok": false,
+      "start": 2.5319746028550777e-10,
+      "second_time_derivative": -14.222222251656392,
+      "analytic_acceleration": [
+        [
+          -1.7777777777777786,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          5.777777777777778,
+          4.000000000000001
+        ],
+        [
+          0.0,
+          4.000000000000001,
+          5.777777777777778
+        ]
+      ],
+      "direct_error": 1.0444649589658184e-09
+    },
+    {
+      "group": "finite",
+      "test": "long_wave_tensor",
+      "ok": true,
+      "errors": [
+        0.050358796448216565,
+        0.01278516923334261,
+        0.0032086359550407275
+      ]
+    },
+    {
+      "group": "control",
+      "test": "analytic_0.0",
+      "ok": true,
+      "error": 2.1570047335574464e-15
+    },
+    {
+      "group": "control",
+      "test": "analytic_-0.5",
+      "ok": true,
+      "error": 2.220446049250313e-15
+    },
+    {
+      "group": "control",
+      "test": "analytic_1.0",
+      "ok": true,
+      "error": 1.7763568394002505e-15
+    },
+    {
+      "group": "control",
+      "test": "polarization_0",
+      "ok": true,
+      "error": 7.482631181332522e-11
+    },
+    {
+      "group": "control",
+      "test": "polarization_1",
+      "ok": true,
+      "error": 1.1102230246251565e-15
+    },
+    {
+      "group": "control",
+      "test": "scalar_variation",
+      "ok": true,
+      "error": 5.777415434948807e-09
+    },
+    {
+      "group": "control",
+      "test": "reversal",
+      "ok": true,
+      "error": 4.577045339959618e-12
+    },
+    {
+      "group": "control",
+      "test": "damaged_rate_detected",
+      "ok": true,
+      "volume": 250.9623024324072,
+      "mean_rate": 0.09647314945528589,
+      "min_rate": 0.09566667660353584,
+      "max_rate": 0.12828140529546275,
+      "max_shear": 0.3533520898902548,
+      "energy": 0.016159350214633175,
+      "momentum": 0.17363203877810998,
+      "curvature_rms": 0.13815196501616653,
+      "curvature_peak": 0.1781304506373984,
+      "max_spacing": 0.5824788735366825
+    },
+    {
+      "group": "control",
+      "test": "convergence_0",
+      "ok": true,
+      "sampled_state_errors": [
+        1.3035832437363615e-05,
+        2.002860216565594e-08
+      ],
+      "peaks": [
+        3.815598007382832e-05,
+        1.0386640903650652e-07,
+        3.7817564553369643e-10
+      ],
+      "details": [
+        {
+          "n": 7,
+          "dt": 0.02,
+          "initial": {
+            "volume": 248.05772083554862,
+            "mean_rate": 0.0975776130581884,
+            "min_rate": 0.09757761305818836,
+            "max_rate": 0.09757761305818845,
+            "max_shear": 0.34146747027758406,
+            "energy": 3.547913830927868e-05,
+            "momentum": 1.1817055180399687e-06,
+            "curvature_rms": 0.1396162236514512,
+            "curvature_peak": 0.17370669730379737,
+            "max_spacing": 0.9030625168797745
+          },
+          "final": {
+            "volume": 253.86691170008618,
+            "mean_rate": 0.09534696467280239,
+            "min_rate": 0.0938136634075039,
+            "max_rate": 0.0966314450326979,
+            "max_shear": 0.332447298870063,
+            "energy": 2.999695974027078e-05,
+            "momentum": 3.815598007382832e-05,
+            "curvature_rms": 0.136375408619023,
+            "curvature_peak": 0.16866897528923958,
+            "max_spacing": 0.9266142918675768
+          },
+          "peak": 3.815598007382832e-05
+        },
+        {
+          "n": 11,
+          "dt": 0.02,
+          "initial": {
+            "volume": 248.05772083474642,
+            "mean_rate": 0.09757761310256902,
+            "min_rate": 0.097577613102569,
+            "max_rate": 0.09757761310256907,
+            "max_shear": 0.34171508890406865,
+            "energy": 6.954893885802171e-08,
+            "momentum": 1.9235278244678656e-09,
+            "curvature_rms": 0.13961622345651684,
+            "curvature_peak": 0.1744706667378484,
+            "max_spacing": 0.5746773900378872
+          },
+          "final": {
+            "volume": 253.8669117019034,
+            "mean_rate": 0.0953469647150679,
+            "min_rate": 0.09381086917431504,
+            "max_rate": 0.09667146947006529,
+            "max_shear": 0.33266554761706796,
+            "energy": 5.002847409257827e-08,
+            "momentum": 1.0386640903650652e-07,
+            "curvature_rms": 0.13637540739881313,
+            "curvature_peak": 0.16889208185658994,
+            "max_spacing": 0.5904575748097443
+          },
+          "peak": 1.0386640903650652e-07
+        },
+        {
+          "n": 15,
+          "dt": 0.02,
+          "initial": {
+            "volume": 248.05772083474636,
+            "mean_rate": 0.09757761310256907,
+            "min_rate": 0.09757761310256903,
+            "max_rate": 0.09757761310256911,
+            "max_shear": 0.3430561751286077,
+            "energy": 1.1232641206060379e-10,
+            "momentum": 2.719418021320336e-12,
+            "curvature_rms": 0.13961622345651697,
+            "curvature_peak": 0.17460935408824768,
+            "max_spacing": 0.42146145638932175
+          },
+          "final": {
+            "volume": 253.86691170190338,
+            "mean_rate": 0.09534696471506793,
+            "min_rate": 0.09378735453400829,
+            "max_rate": 0.09666183952520502,
+            "max_shear": 0.33395276371152477,
+            "energy": 1.7518249351144988e-10,
+            "momentum": 3.7817564553369643e-10,
+            "curvature_rms": 0.13637540739880713,
+            "curvature_peak": 0.1691936762482746,
+            "max_spacing": 0.43316635507276935
+          },
+          "peak": 3.7817564553369643e-10
+        }
+      ]
+    },
+    {
+      "group": "control",
+      "test": "time_0",
+      "ok": true,
+      "coarse": 2.536002796649228e-10,
+      "fine": 1.58020679874582e-11
+    },
+    {
+      "group": "control",
+      "test": "convergence_1",
+      "ok": true,
+      "sampled_state_errors": [
+        3.1344294106672166e-05,
+        6.37704894446145e-08
+      ],
+      "peaks": [
+        0.00011773467361177405,
+        3.5429723645132713e-07,
+        2.3879302730356633e-09
+      ],
+      "details": [
+        {
+          "n": 7,
+          "dt": 0.02,
+          "initial": {
+            "volume": 248.05678848859475,
+            "mean_rate": 0.09662105579926489,
+            "min_rate": 0.09662105579926487,
+            "max_rate": 0.09662105579926494,
+            "max_shear": 0.36355043195762254,
+            "energy": 6.662961558525499e-05,
+            "momentum": 6.498206790149803e-06,
+            "curvature_rms": 0.19416075409720338,
+            "curvature_peak": 0.3093960658148234,
+            "max_spacing": 0.9035176893244691
+          },
+          "final": {
+            "volume": 253.80905820257988,
+            "mean_rate": 0.09443653368675083,
+            "min_rate": 0.09247224863085153,
+            "max_rate": 0.09571775161488479,
+            "max_shear": 0.35321128684900355,
+            "energy": 5.726469521624006e-05,
+            "momentum": 0.00011773467361177405,
+            "curvature_rms": 0.18977555610701963,
+            "curvature_peak": 0.3002744260195238,
+            "max_spacing": 0.9294526863340987
+          },
+          "peak": 0.00011773467361177405
+        },
+        {
+          "n": 11,
+          "dt": 0.02,
+          "initial": {
+            "volume": 248.05678848817078,
+            "mean_rate": 0.09662105584106691,
+            "min_rate": 0.09662105584106685,
+            "max_rate": 0.09662105584106695,
+            "max_shear": 0.36954428936966643,
+            "energy": 1.9771301769389016e-07,
+            "momentum": 1.646907740122928e-08,
+            "curvature_rms": 0.19416075425780857,
+            "curvature_peak": 0.3129801045368228,
+            "max_spacing": 0.5751185723630788
+          },
+          "final": {
+            "volume": 253.80905820463198,
+            "mean_rate": 0.09443653372660213,
+            "min_rate": 0.09236117325639827,
+            "max_rate": 0.095825132893413,
+            "max_shear": 0.35908810338817904,
+            "energy": 1.5249418082452504e-07,
+            "momentum": 3.5429723645132713e-07,
+            "curvature_rms": 0.18977555355233663,
+            "curvature_peak": 0.3033265521648273,
+            "max_spacing": 0.5917541224868847
+          },
+          "peak": 3.5429723645132713e-07
+        },
+        {
+          "n": 15,
+          "dt": 0.02,
+          "initial": {
+            "volume": 248.05678848817075,
+            "mean_rate": 0.09662105584106698,
+            "min_rate": 0.09662105584106694,
+            "max_rate": 0.09662105584106702,
+            "max_shear": 0.3712704943824258,
+            "energy": 4.318437413219911e-10,
+            "momentum": 3.3799165583054984e-11,
+            "curvature_rms": 0.19416075425781057,
+            "curvature_peak": 0.3140908007663602,
+            "max_spacing": 0.4217703588999484
+          },
+          "final": {
+            "volume": 253.80905820463192,
+            "mean_rate": 0.0944365337266022,
+            "min_rate": 0.09232906412267262,
+            "max_rate": 0.09583816623588358,
+            "max_shear": 0.360676982354464,
+            "energy": 1.2135752888720042e-09,
+            "momentum": 2.3879302730356633e-09,
+            "curvature_rms": 0.1897755535523144,
+            "curvature_peak": 0.30427936531266886,
+            "max_spacing": 0.43401684615349323
+          },
+          "peak": 2.3879302730356633e-09
+        }
+      ]
+    },
+    {
+      "group": "control",
+      "test": "time_1",
+      "ok": true,
+      "coarse": 1.2598948134767696e-09,
+      "fine": 7.81454623233202e-11
+    }
+  ],
+  "seconds": 6.965521799400449,
+  "held": [
+    "flat_spectrum",
+    "linear_balance_closure"
+  ],
+  "production": "BLOCKED",
+  "admission": "OPEN - no fully 3D physical birth law"
+}

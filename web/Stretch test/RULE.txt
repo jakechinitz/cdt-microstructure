@@ -1,0 +1,19 @@
+WHERE DOES THE MISSING FACTOR OF FIVE COME FROM? Written 26 Dec 2026, after 11:21, before running.
+WEB. Flat four-link box of width n, 24 pieces per event, no events added. Length of a joined pair = mean over the chains of links between them (the fewest-links rule).
+A. EVEN STRETCH. Every link scaled by a(t), a slow small bump. Known answer: sum of area x angle = 3 int L L'^2 dt, L = 1.4548 n a. MARK: within 10% for slow change.
+B. SOFT BIRTHS. A birth of strength e: links that would have been doubled by a real birth are made (1+e) long instead, in space and in ticks (also run: space only). Whole birth is about e = 1. Cross term of two births, averaged over ALL landing spots, summed over ALL time gaps. Known answer for small e: 6 L dL^2, dL = 1.4548 e. MARK: within 10% at e = 0.02.
+C. SAME, e up to 1. No mark, it shows where the value drops.
+READING. A fails: my measure is wrong. A passes, B fails: birth is not what I think or 6 L dL^2 is the wrong yardstick. A and B pass, C drops: strong stretching at the fronts, not small boxes, if the drop is the same for every n.
+GUESS. A 90%. B 80%. C drops well below at e = 1: 65%.
+RESULTS A, B, C: A PASS (0.97 to 1.01 when slow; 0.89 at the fastest). B PASS (0.996 n=3, 0.996 n=4, 1.05 n=5 with a sample of spots; space only 1.009). C: still 0.99 at e 0.2, 1.05 and 1.03 at 0.5. At e 0.8 and 1 pieces become impossible, NOT USABLE. (First run of B was wrong: the birth started too near the edge of the window. Fixed.)
+D. WHOLE BIRTHS, EXACT AVERAGE. The four families are alike, so spots with the same four remainders cost the same (checked on one case). Every different spot, weighted by how many there are. Mark: ratio to 6 L dL^2 within a factor 2. If it stays near 0.2 the shortfall belongs to whole births.
+
+WHERE DOES THE MISSING FACTOR OF FIVE COME FROM? FROM WHOLE BIRTHS. NOT THE BOX, NOT THE LENGTH RULE. (26 Dec, 11:21 to 11:30. "Free webs 2026-12-26/Stretch test/RULE.txt")
+ A. Even stretch: web / known 0.97 to 1.01 when slow (0.89 for the fastest). PASS.
+ B. Soft births (a link that a birth would double is made 1+e long, flat web, all landing spots, all gaps): e 0.02 gives 0.996 (n 3), 0.996 (n 4), 1.05 (n 5, one spot in 25); space only 1.009. PASS. So 6 L dL^2 is the right yardstick and gentle births carry Einstein's growth term.
+ C. Holds at e 0.2 (0.99) and 0.5 (1.05 n 3, 1.03 n 4). At 0.8 and 1 this knob makes impossible pieces: not usable.
+ D. Whole births, exact average by symmetry over the landing spots of the original web: n 3: 11.5 against 73.9 = 0.16 (all gaps 0 to 7). n 4: 9.4 against 92.4 = 0.10 (gaps 0 to 4 complete, 5 and 6 not, they look small). FAILS. Not improving with width. Replaces the rough 14 +- 5 and 18 +- 9.
+    Spots where one birth starts far outside the other's reach (remainders add to gap + 2n) nearly cancel the whole cost (total about 0 for 4 to 6). Checked: space does grow 64 to 216 there.
+ LIMITS. n 3 and 4 only. Landing spots on events that the first birth made are not covered (the builder only takes spots of the original web), and that is about half of the later events at n 4.
+ MEANING. The weight of the average shape is Einstein's. The average of the weights of the separate jagged shapes is not. The paper's fourth commitment (a present supported by many compatible pasts) may favour the first reading. NOT checked in the paper yet, NOT derived.
+ NEXT. (1) read the paper for which of the two it means. (2) test the first: lengths averaged over many pasts, then the weight.

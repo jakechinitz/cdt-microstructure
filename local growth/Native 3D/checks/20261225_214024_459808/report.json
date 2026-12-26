@@ -1,0 +1,471 @@
+{
+  "build": {
+    "aligned.py": "367a00d5ecfddb86b4add32450528409fdf722e86274b4a069d0d2dd32e2624c",
+    "collocated.py": "991e595f62eb9e436abeb0a8c6e990e9ea055f03d401707ac93553b4e3bd8194",
+    "diagonal.py": "d3eb322c93f5c0d7f02af2882708b8cc6f044a05ea9c7b6ae41df6459d3a2e49",
+    "fixtures.py": "f0615faa0c7b53865a48f95e413590463786d1e754f4d06f987c0b6116552fb7",
+    "mass_check.py": "c2e0b3c1ada9e26ca4b1ba5e353295ca4f5e4746b3f3604c45a5f2d40d798846",
+    "metric.py": "64bf5d20452119a09dd143e742695e1640b6a98425089f268e8e6b15af4ede51",
+    "native.py": "e350bcaf7e38a79425f3fb6c288293ca6b8f1c66cf37db6e7a545984f11666d4",
+    "suite.py": "c65403711057751f92fa374309e5568a119337ec945f64c5b5598318aaeef45e",
+    "waves.py": "0825a08a281298d21e054022f159391e23ac4262549ef53be38a39896a73c50e"
+  },
+  "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "tests": [
+    {
+      "group": "geometry",
+      "test": "ports_4",
+      "ok": true,
+      "cells": 384,
+      "unique_edges": 448
+    },
+    {
+      "group": "geometry",
+      "test": "ports_8",
+      "ok": true,
+      "cells": 3072,
+      "unique_edges": 3584
+    },
+    {
+      "group": "geometry",
+      "test": "ports_12",
+      "ok": true,
+      "cells": 10368,
+      "unique_edges": 12096
+    },
+    {
+      "group": "geometry",
+      "test": "bad_port_refused",
+      "ok": true
+    },
+    {
+      "group": "geometry",
+      "test": "oblique",
+      "ok": true,
+      "cells": 384,
+      "V": 0.49999999999999994,
+      "tet_volume": 0.5000000000000001,
+      "max_deficit": 1.7763568394002505e-15,
+      "balance": 1.230696119285481e-13,
+      "energy": 6.153480596427403e-14,
+      "mean_rate": 0.0,
+      "min_rate": 0.0,
+      "max_rate": 0.0,
+      "max_shear": 0.0
+    },
+    {
+      "group": "geometry",
+      "test": "negative_edge_refused",
+      "ok": true
+    },
+    {
+      "group": "geometry",
+      "test": "coordinate_and_transpose",
+      "ok": true,
+      "coordinate": 3.552713678800501e-15,
+      "adjoint": 2.842170943040401e-14
+    },
+    {
+      "group": "finite",
+      "test": "action",
+      "ok": true,
+      "error": 6.822320486321587e-09
+    },
+    {
+      "group": "finite",
+      "test": "reverse",
+      "ok": true,
+      "error": 2.4077961846558082e-15
+    },
+    {
+      "group": "finite",
+      "test": "analytic_0",
+      "ok": true,
+      "error": 2.051160198809135e-15
+    },
+    {
+      "group": "finite",
+      "test": "analytic_1",
+      "ok": true,
+      "error": 2.051160198809135e-15
+    },
+    {
+      "group": "finite",
+      "test": "analytic_-1",
+      "ok": true,
+      "error": 2.051160198809135e-15
+    },
+    {
+      "group": "finite",
+      "test": "independent_linearization",
+      "ok": true,
+      "error": 1.0434131780812095e-08
+    },
+    {
+      "group": "finite",
+      "test": "flat_wave_speeds",
+      "ok": true,
+      "error": 0.005085545830071814,
+      "gauge": 1.05861963116107e-14,
+      "rows": [
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "samples": 16,
+          "error": 0.006413148855791251
+        },
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "samples": 32,
+          "error": 0.0016056069643709536
+        },
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "samples": 64,
+          "error": 0.00040154685030246995
+        },
+        {
+          "direction": [
+            1,
+            1,
+            0
+          ],
+          "samples": 16,
+          "error": 0.020326906949058032
+        },
+        {
+          "direction": [
+            1,
+            1,
+            0
+          ],
+          "samples": 32,
+          "error": 0.005085545830071814
+        },
+        {
+          "direction": [
+            1,
+            1,
+            0
+          ],
+          "samples": 64,
+          "error": 0.0012716346639772835
+        },
+        {
+          "direction": [
+            1,
+            -1,
+            1
+          ],
+          "samples": 16,
+          "error": 0.009159134814068048
+        },
+        {
+          "direction": [
+            1,
+            -1,
+            1
+          ],
+          "samples": 32,
+          "error": 0.002400937814451276
+        },
+        {
+          "direction": [
+            1,
+            -1,
+            1
+          ],
+          "samples": 64,
+          "error": 0.0006074154761697148
+        },
+        {
+          "direction": [
+            1,
+            1,
+            1
+          ],
+          "samples": 16,
+          "error": 0.002140465408740022
+        },
+        {
+          "direction": [
+            1,
+            1,
+            1
+          ],
+          "samples": 32,
+          "error": 0.0005353742994724797
+        },
+        {
+          "direction": [
+            1,
+            1,
+            1
+          ],
+          "samples": 64,
+          "error": 0.00013385970120816104
+        },
+        {
+          "direction": [
+            2,
+            1,
+            -3
+          ],
+          "samples": 16,
+          "error": 0.011084609582701521
+        },
+        {
+          "direction": [
+            2,
+            1,
+            -3
+          ],
+          "samples": 32,
+          "error": 0.002851115649034286
+        },
+        {
+          "direction": [
+            2,
+            1,
+            -3
+          ],
+          "samples": 64,
+          "error": 0.0007178005502064266
+        }
+      ]
+    },
+    {
+      "group": "finite",
+      "test": "flat_spectrum",
+      "ok": false,
+      "modes": 4095,
+      "gauge_error": 1.05861963116107e-14,
+      "growth": 2.494438257849295,
+      "worst_k_pi": [
+        0.0,
+        -1.0,
+        -1.0
+      ],
+      "eigenvalue": [
+        6.222222222222225,
+        -2.5068212972507327e-17
+      ],
+      "momentum_fraction": 9.397161335901615e-16,
+      "worst_mode_real": [
+        [
+          0.7742017690530638,
+          1.6540062912455894e-17,
+          4.385633522709349e-18
+        ],
+        [
+          1.6540062912455894e-17,
+          -0.2765006318046651,
+          0.4977011372483975
+        ],
+        [
+          4.385633522709349e-18,
+          0.4977011372483975,
+          -0.27650063180466544
+        ]
+      ],
+      "worst_mode_imag": [
+        [
+          0.0,
+          -2.5614868260350237e-32,
+          -3.9000081373841526e-33
+        ],
+        [
+          -2.5614868260350237e-32,
+          1.3877787807814457e-17,
+          -3.469446951953614e-17
+        ],
+        [
+          -3.9000081373841526e-33,
+          -3.469446951953614e-17,
+          -1.1796119636642288e-16
+        ]
+      ],
+      "max32": 0.005085545830071814,
+      "improving": true
+    },
+    {
+      "group": "finite",
+      "test": "linear_balance_closure",
+      "ok": false,
+      "start": 2.5319746028550777e-10,
+      "second_time_derivative": -14.222222251656392,
+      "analytic_acceleration": [
+        [
+          -1.7777777777777786,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          5.777777777777778,
+          4.000000000000001
+        ],
+        [
+          0.0,
+          4.000000000000001,
+          5.777777777777778
+        ]
+      ],
+      "direct_error": 1.0444649589658184e-09
+    },
+    {
+      "group": "finite",
+      "test": "long_wave_tensor",
+      "ok": true,
+      "errors": [
+        0.050358796448216565,
+        0.01278516923334261,
+        0.0032086359550407275
+      ]
+    },
+    {
+      "group": "control",
+      "test": "analytic_0.0",
+      "ok": true,
+      "error": 2.1570047335574464e-15
+    },
+    {
+      "group": "control",
+      "test": "analytic_-0.5",
+      "ok": true,
+      "error": 2.220446049250313e-15
+    },
+    {
+      "group": "control",
+      "test": "analytic_1.0",
+      "ok": true,
+      "error": 1.7763568394002505e-15
+    },
+    {
+      "group": "control",
+      "test": "polarization_0",
+      "ok": true,
+      "error": 7.482631181332522e-11
+    },
+    {
+      "group": "control",
+      "test": "polarization_1",
+      "ok": true,
+      "error": 1.1102230246251565e-15
+    },
+    {
+      "group": "control",
+      "test": "scalar_variation",
+      "ok": true,
+      "error": 5.777415434948807e-09
+    },
+    {
+      "group": "control",
+      "test": "reversal",
+      "ok": true,
+      "error": 4.577045339959618e-12
+    },
+    {
+      "group": "control",
+      "test": "damaged_rate_detected",
+      "ok": true,
+      "volume": 250.9623024324072,
+      "mean_rate": 0.09647314945528589,
+      "min_rate": 0.09566667660353584,
+      "max_rate": 0.12828140529546275,
+      "max_shear": 0.3533520898902548,
+      "energy": 0.016159350214633175,
+      "momentum": 0.17363203877810998,
+      "curvature_rms": 0.13815196501616653,
+      "curvature_peak": 0.1781304506373984,
+      "max_spacing": 0.5824788735366825
+    },
+    {
+      "group": "aligned",
+      "test": "force",
+      "ok": true,
+      "linear": 7.581840932857631e-09,
+      "nonlinear": 3.5915714846623814e-09
+    },
+    {
+      "group": "aligned",
+      "test": "Aligned_symbol",
+      "ok": true,
+      "count": 4095,
+      "growth": 0.00031207488393845213,
+      "gauge": 1.0168665112568362e-14,
+      "momentum": 2.5347916425779192e-14,
+      "extra": 1.02854502810004e-07,
+      "speed_sq_min": 0.9999999999999976,
+      "speed_sq_max": 1.6295008537501883,
+      "balance_row": 1.7821468366310277e-15,
+      "closure": 2.8435583831733384e-14,
+      "dispersion": [
+        0.015422088127488909,
+        0.003975064882089319,
+        0.001001420071889525
+      ]
+    },
+    {
+      "group": "aligned",
+      "test": "Relaxed_symbol",
+      "ok": true,
+      "count": 4095,
+      "growth": 0.0003539031453545753,
+      "gauge": 7.632458116710141e-15,
+      "momentum": 9.715357565607917e-15,
+      "extra": 1.252782964220358e-07,
+      "speed_sq_min": 0.9999999999999974,
+      "speed_sq_max": 1.0000000000000024,
+      "balance_row": 1.7772239894833365e-15,
+      "closure": 1.2434497875801753e-14,
+      "dispersion": [
+        0.006413148855794026,
+        0.0016056069643813897,
+        0.00040154685032633974
+      ]
+    },
+    {
+      "group": "collocated",
+      "test": "aligned_action",
+      "ok": true,
+      "scalar": 4.235500866700548e-09,
+      "inverse": 4.440892098500626e-16,
+      "tangent": 4.171297973698529e-09
+    },
+    {
+      "group": "collocated",
+      "test": "aligned_reversal",
+      "ok": true,
+      "reverse": 4.413136522884997e-15,
+      "analytic": 2.051160198809135e-15
+    }
+  ],
+  "scope": "quick",
+  "seconds": 2.402746899984777,
+  "held": [
+    "flat_spectrum",
+    "linear_balance_closure"
+  ],
+  "known_comparators": [
+    "flat_spectrum",
+    "linear_balance_closure",
+    "finite_3d_1"
+  ],
+  "unexpected": [],
+  "production": "BLOCKED",
+  "admission": "OPEN - no fully 3D physical birth law"
+}

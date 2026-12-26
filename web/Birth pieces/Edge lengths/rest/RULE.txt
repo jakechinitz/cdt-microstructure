@@ -1,0 +1,19 @@
+THE LEFTOVER LENGTHS. Written 26 Dec 2026, 10:17, before running. Runs of a minute or two only.
+A slow link (one family step that takes several ticks) moves one step in space and T ticks in time. So every joined pair has link paths, and each path lands somewhere.
+CANDIDATES, the only choice being which path counts when paths land in different places:
+ A the path with the MOST links (for ordinary pairs this is the path of one-tick steps, so the old rule is a special case)
+ B the path with the FEWEST links
+ C the mean landing place of all most-link paths, if A is not unique
+MARKS, in this order. 1 the landing place is unique. 2 every piece is real in imaginary time. 3 and in real time. Cost is reported afterwards and is not used to choose.
+TWO BIRTHS (same rule): cost of two births against smooth growth for the same widths. Mark: within a factor 2 of it, and not growing with width.
+
+RESULT: landing places always unique. A: 720 pieces not real. B (leftovers only): 48 not real.
+NOT ON THE LIST, found while looking at the 48 bad pieces, before any cost was seen: D = the path with the FEWEST links for EVERY joined pair. 0 of 92,040 pieces not real. No length left free.
+D IN WORDS: every link moves one step in space along its own family; ticks only set time.
+WHY IT MUST BE REAL (to check): if inside each piece the fewest-link path between two corners is the chain's own steps, the four steps are four different families, so the space part S is always that of the regular piece (rank 3) and only times t differ. Then S + tt'/9 is positive and S - tt'/9 has one time and three space directions, for any positive ticks.
+ADDED 10:22, before running cost: mark as before (fixed, near +10, not growing with width; two births within a factor 2 of smooth growth). Also: no time folds with these lengths.
+
+RESULT D (26 Dec, about 10:25). First cost table (S = 6.4 n + 4.5) was WRONG: 868 pairs were read two ways by neighbouring pieces. The "must be real" argument fails for the same 868. Redone with one shared length per pair:
+ real: every piece, in every case run (one birth at widths 3 to 7; two births, 8 cases). Landing place unique in all but one case (inside unfinished edge, 4 to 6: mean used).
+ one birth, widths 3..7: 12.584, 11.617, 8.839, 4.250, -2.148 = -0.905 n^2 + 5.37 n + 4.62 to 0.001. MARK FAIL: there is an n^2 price.
+ two births, 4 to 6 / 5 to 7: same event 42.7 / 37.0, next door 38.7 / 34.4, apart 40.3 / 23.0, inside unfinished edge 24.1 / 17.2.

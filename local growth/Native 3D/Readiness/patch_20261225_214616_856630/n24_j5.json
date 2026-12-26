@@ -1,0 +1,73 @@
+{
+  "n": 24,
+  "cells_before": 82944,
+  "cells_after": 82958,
+  "ports_checked": true,
+  "ports_recovered": true,
+  "index": 8927,
+  "best": {
+    "increase": 0.14798000733133118,
+    "volume_ratio": 15.000000000000004,
+    "inner_edges": 18,
+    "extra_deficit": 3.1696789820460816,
+    "parent_kinetic": -0.012194855128675786,
+    "parent_shear": 0.10199549165129693,
+    "inner_R_over_V": [
+      105.67660138163247,
+      67.40103598826752,
+      71.56724833297271,
+      104.9783322555134
+    ],
+    "inner_kinetic": [
+      -0.01219485512867579,
+      -0.01219485512867579,
+      -0.01219485512867579,
+      -0.01219485512867579
+    ],
+    "internal_balance": 105.68879623676114,
+    "all_vertex_integrated_change": 2.2342612631364966,
+    "exterior_reconstructed": true
+  },
+  "subdivision": {
+    "increase": -5.377642775528102e-17,
+    "volume_ratio": 0.9999999999999949,
+    "inner_edges": 18,
+    "extra_deficit": 1.2434497875801753e-14,
+    "parent_kinetic": -0.012194855128675786,
+    "parent_shear": 0.10199549165129693,
+    "inner_R_over_V": [
+      -3.7695148071109433e-13,
+      -3.699958389326187e-12,
+      -2.314269906935073e-12,
+      -1.5733195494303476e-12
+    ],
+    "inner_kinetic": [
+      -0.0121948551286758,
+      -0.012194855128675868,
+      -0.012194855128675757,
+      -0.012194855128675793
+    ],
+    "internal_balance": 0.012194855128298848,
+    "all_vertex_integrated_change": 1.3921159509952844e-05,
+    "exterior_reconstructed": true
+  },
+  "no_addition": {
+    "cells": 82944,
+    "V": 855.8363901544387,
+    "tet_volume": 855.2073841778858,
+    "max_deficit": 0.03593301144266503,
+    "balance": 0.016113953767780232,
+    "energy": 0.00016012646212086937,
+    "mean_rate": 0.07587797161531584,
+    "min_rate": 0.06136981621074191,
+    "max_rate": 0.08465350798908144,
+    "max_shear": 0.15339586289623844
+  },
+  "count_eligible": 0,
+  "minimum": 105.68879623676118,
+  "median": 136.62297529023488,
+  "maximum": 164.5324396606232,
+  "max_original_shear": 0.1765220978104763,
+  "least_required_peak_shear": 14.537922917778351,
+  "minimum_fixed_shape_error_any_uniform_T": 18.83530642055665
+}

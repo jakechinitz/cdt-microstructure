@@ -812,3 +812,315 @@ CORRECTION, 25 December 21:25, after Jake. THE SETTING 0.326 IS NOT PRESCRIBED B
  What stands: the angle rule, G0 = A_ch/(4 ln 2), and everything today that did not use the runs.
  What changes: the runs (shapes at 16k to 64k, R = 1.064 +- 0.089, the split at 260k) test the choice of 3 channels. They do not test the theory as such.
  STILL TO DERIVE before a full simulation: the shape of a cell in time (how long a tick is against a link), or a reason why it does not matter.
+
+ON PAPER 9. HOW SHOULD LENGTHS BE COUNTED? (rule and marks in rule/RULE.txt, written 21:58 before running; run 25 Dec, about 22:05)
+ Inputs from the paper: Q.11 flat scaffolding carries no weight; Q.11b W is the whole weight, each relabeling class once; N.11 spatial measure det(g)^(-1/2).
+ 1. SIZE POWER, by hand. Added diagonal in a flat piece: needs s^(-1/2) (s = length^2). Added point, its four free slides counted once: s^(-9/2). Regular web = 1 point + 10 diagonals per event: s^(-19/2) for 15 lengths.
+    From N.11 carried to four dimensions (known Fradkin-Vilkovisky/Leutwyler form g^00 g^(-3/2)): s^(-7) for 10 metric numbers = s^(-19/2) for 15 lengths. MARK 1 PASS. (Both assume Einstein's action near flat space, so this is a consistency check, not outside evidence. If slides are counted per volume instead of per label the first number is s^(-15/2).)
+ 2. SHAPE. FAIL. No one set of powers of lengths, areas, volumes does both moves: left-over spread 0.41 to 0.51 in ln, mark was 0.05. Agrees with the published theorem that no local rule exists in 4D (Dittrich, Kaminski, Steinhaus, arXiv 1404.5288).
+ 3. FOUND ON THE WAY, not in the marks. The cost of an added point has the wrong sign in 100% of flat pieces. SPIKE TEST (spike.py): one event pulled out to height h, total volume held at 768 events: ln W = 1.0, 3.6, 21, 82, 547, 1831 at h = 2, 4, 16, 64, 1000, 10000. Grows like sqrt(h), without end. Any power rule changes the count only by powers of h, which lose. So with free lengths, in imaginary time, the sum is infinite for EVERY such counting rule.
+ CONSEQUENCES. a. The free-length web simulation (Web simulation 2026-12-25) was the wrong set-up. Its drift to spikes is this effect. Its runs were stopped by me and say nothing about whether the theory's web crumples. b. "Derive the counting rule for lengths" was the wrong question.
+ 4. WHAT THE PAPER SAYS. H.10 "Candidate selection principle" and H.9a: under the face-wise lock, histories are built from cells of FIXED edge length, and only the linking is summed. The paper marks this as a premise. The argument above gives it a reason: free lengths have no finite sum.
+ 5. ON THE FOUR-LINK WEB. If a link's length depends only on how many ticks it spans, all 24 pieces per event are one and the same shape: length^2 = 10/9, 16/9, 2, 16/9 for 1, 2, 3, 4 ticks (link d = 1). At a fixed number of pieces there are finitely many webs, so the sum is finite. No length measure, no alpha/Delta setting.
+ RULE NOW PROPOSED. Lengths are not counted. Every piece is the same. Each distinct web counts once, times W.
+ STATUS. Premise in the paper, now motivated. Not derived from the five commitments alone. Assumes imaginary time and that length = ticks spanned survives re-linking. The loop areas in this web are not whole channels (smallest about 0.23), which is still unexplained.
+ NEXT. Re-linking moves that keep every piece on five successive ticks, then the web run with this rule.
+
+LIGHT-SPEED MISMATCH: NOT A CONFLICT. I.2/I.5's a_t/d = (4/3) sqrt(1+rho) is for another grid (diamond x time, with its own "wait here" link) and the choice rho = 1. At rho = 0 it is 4/3 = four ticks of the four-link web at 1/3. GPT reaches the same view on its own. The two clocks are never shown to be the same clock.
+ STILL OPEN: the strength per link^2. C.8's site volume gives link d = 1.0731 L*, strength 0.0459. C.8's volume per event (3.8046 L*^4) set equal to the web's (1.0264 d^4) gives d = 1.3875 L*, strength 0.0768. Not decided.
+
+WEB SIMULATION, SECOND BUILD: FIXED LENGTHS (marks in Web simulation 2026-12-25/fixed/RULE.txt, 22:15, before running)
+ STRICT (every piece on five successive ticks). On paper: each wall on four successive ticks has one piece before and one after, so the number of pieces is the SAME AT EVERY TICK. Space cannot grow or shrink. Computer: 6,480 of 6,480 walls so; 0 of about 77,000 small moves per 10 sweeps allowed. GPT proved more (Fixed histories/FOR_CLAUDE.md): the regular past forces the next layer.
+ WIDE (pieces may hold events of the same tick; MY widening, not in the paper):
+  Mark 0 PASS. No spikes.
+  Mark 1 PASS as written, on small webs: busiest event's share 0.023, 0.009, 0.0063 at 4, 5, 6 wide (1/size would give 0.023, 0.012, 0.007). Walk dimension 3.88 against 4.16 (4 wide), 3.91 against 4.07 (6 wide). Not crumpled.
+  Mark 2 FAIL. Regular and scrambled starts differ by 13% in weight per event.
+  FOUND, not in the marks: THE WEB STUTTERS. Heavy and light ticks alternate, about 900 and 2,100 pieces. Local measure 0.87 to 1.55 against 0.29 to 0.45 shuffled, in all 11 runs. In wider webs opposite regions cancel in the total (6 wide: 48% one way, 52% the other), so the total misses it.
+  It is there with the weight switched off (1.06), stronger at the higher strength (1.55 and 1.16). So it comes from the counting of webs under this wide rule, not from the theory's weight.
+ Guess written before (65% crumples): wrong.
+
+CHECK OF GPT's "Fixed histories" (22:28). Read, not rerun. Two checks of my own (wall.py, and a count on its saved catalogue).
+ 1. Rigidity: agrees with mine and is stronger. The two together: strict pieces cannot give an expanding space, by any move.
+ 2. THE 6 <-> 26 SWAP FOLDS TIME. It adds 12 pieces at one tick step and 8 at the next (old side 2 and 4, new side 14 and 12). By the wall argument that is only possible if some walls lose the before/after rule. In its chosen example 10 of the 21 inner walls have both pieces on the same side in time (6 with the past missing, 4 with the future missing). In ALL 270 swaps of its catalogue the new side has such walls, never fewer than 6. Its check of each event's past and future does not look at walls.
+    The walls are light-like in real time (eigenvalues 0, 4/3, 4/3), so this is a turn-back of the time direction, not a matter of slicing.
+ 3. THE SPEED 1/3 TEST CANNOT FAIL. If U leaves the two spin states alone (U W = W), the long-wave speed is unchanged for any phase and any positions of the wires (difference 9e-16 in 2,000 random cases). It follows in one line: W^+(x_out U - U x_in)W = W^+(x_out - x_in)W. So it is a property built in, not evidence.
+ MEANING. Expansion needs pieces that the strict rule leaves out. The question is which pieces a birth makes.
+
+WHICH PIECES DOES A BIRTH MAKE? (25 Dec, 22:34 to 22:45. Marks in "Birth pieces"/RULE.txt, each written before its run.)
+ IDEA. A birth copies a sheet of the web from one event on. Away from the start the copy is an ordinary extra layer. Where the copy begins the extra layer must close to nothing. It is closed by merging the copy of a not-copied event with the event AFTER it (UP) or with the event itself (DOWN).
+ OPEN SPACE, one sheet. UP: all walls shared by two, every inner event closed like a sphere, no time fold, all pieces the ordinary regular one. DOWN: flat pieces. UP kept.
+ CLOSED BOX, one birth (one sheet in each family), 4 wide and 5 wide:
+  a PASS  every wall shared by two, every event closes like a sphere (count check: Euler numbers of links, not a full sphere proof).
+  b PASS  no folded wall (35,088 and 79,536 space- or light-like walls, tested with the actual lengths below).
+  d PASS  events per tick 64 -> 125 and 125 -> 216; pieces per tick 1,536 -> 3,000.
+  f PASS  afterwards the web is exactly regular again: 24 pieces per event.
+  e FAIL  links in are always 4. Links out are more than 4 at 110 events near the birth, 11 at worst (4 events).
+  g In between there are pieces with a link that SKIPS ticks (2 to 7 ticks). They live from tick 6 to 16 for a birth at tick 8, box 4. This is how the no-growth rule for strict pieces is escaped, without folding time.
+  c "Length by ticks only": FAIL (some of these pieces are flat). "Length by the longest path": landing places are unique, but 2,245 joined pairs at the birth have no such path: rule not defined there. FAIL.
+  k PASS  keep every length the rule gives, free only those 2,245: lengths exist that make all 92,040 pieces real shapes, in imaginary time and in real time (one time, three space). Box 5 the same (178,824 pieces).
+    Example: ln W = +0.57 (strength 0.0459) or +0.95 (0.0768) in box 4; 0.58 and 0.97 in box 5. So the cost sits at the birth and does not grow with the box. This is ONE example of lengths, not the best one and not a rule. No volume term.
+ TWO BIRTHS. First version of the code followed the sheet into the past and failed; now forward only. Exact end (216 events per tick, walls fine) for: second after the first healed, same tick far apart, one tick later next door, same event twice. NOT for a second birth started inside the first one's unfinished edge: 342 to 488 pieces could not be read. Real lengths found for two of the good cases (220,392 and 218,220 pieces, no folds).
+ MEANING. A birth now has an explicit four-dimensional piece-by-piece form: a move that makes space bigger, gives a proper space at every stage and does not fold time.
+ OPEN. (1) the lengths at the edge (candidate: those that leave ln W stationary); (2) events with more than four links out; (3) births inside an unfinished edge; (4) how often births happen. No de Sitter claimed.
+
+EDGE LENGTHS OF A BIRTH (26 Dec, 09:35 to 10:10. Marks in "Edge lengths"/RULE.txt, written before each run.)
+ GPT's birth filling ("Birth walls", "Collisions") is better than mine and is used from here on: exactly four links out, and births inside an unfinished edge work.
+ 1. PICK THE LENGTHS BY A STATIONARY WEIGHT: FAIL. All 2,741 undefined links free (200 kinds after the four-family symmetry), 94 starts, no solution; smallest leftover force 0.07. Not a proof. GPT proved a related statement (q(6) cannot be picked this way if lengths depend on ticks only); its two edges checked here with separate code: R' = -1.794 at 4/3, never positive; mixed determinant always negative. Agrees.
+ 2. COST OF ONE BIRTH AGAINST WIDTH, sum(area x missing angle), GPT's filling, widths 3, 4, 5, 6:
+    GPT's length rule (ticks only)      -81.7  -241.5  -506.1  -899.1   grows about as width^3
+    its control                         -16.4   -62.4  -135.7  -241.4   the same
+    LANDING-PLACE RULE (below)          +13.2   +14.9   +15.4   +14.7   does not grow
+    smooth Einstein growth (yardstick)  about +10 to +12 at every width, positive
+    LANDING-PLACE RULE: two events joined by a complete path of one-tick steps are as far apart as that path says (steps in space, ticks in time). The rest (pairs with no such path) only have to make every piece real, in imaginary and real time.
+    All pieces real at every width (margins 0.03 and 0.10 give the same to 0.1).
+ MEANING. "Length by ticks only" charges each birth a price that grows with the size of space. That is not Einstein-like. With landing places the price is a fixed small number, close to smooth Einstein growth, though nothing was fitted to it.
+ NOT SETTLED. The filler lengths are not unique: other real fillings in box 4 gave sums from about 4 to 15 (and up to 37 when pushed towards stationary). So the exact weight of a birth is not fixed, only its size and that it does not grow. One birth at a time. No volume term.
+
+THE LEFTOVER LENGTHS (26 Dec, 10:17 to 10:28. "Edge lengths/rest/RULE.txt")
+ RULE D, "FEWEST LINKS": the distance between two joined events is read from the path with the fewest links between them. Each link is one step in space along its family; ticks set only the time. No length left free. Not on the list of candidates written first; found from the 48 bad pieces of candidate B, before any cost was seen.
+ PASS: every piece real in imaginary and real time in all 13 histories run (one birth at widths 3 to 7, two births in 8 cases, including inside an unfinished edge). Landing place unique in 12 of 13.
+ FAIL: the cost of one birth is not steady. Sum(area x angle) at widths 3 to 7: 12.58, 11.62, 8.84, 4.25, -2.15, exactly -0.905 n^2 + 5.37 n + 4.62. There is a price for the AREA of a birth's front, 0.042 in ln W per n^2 at strength 0.0459. Small now, large for a big space (-250 at width 20).
+ CORRECTION. The 10:10 entry says the just-real lengths give a price that "does not grow". WRONG. 13.21, 14.86, 15.35, 14.71 bends the same way: -0.57 n^2 + 5.65 n + 1.41. It only looks flat at widths 3 to 6. GPT's tick-only lengths still grow faster (about n^3).
+ TWO BIRTHS cost more than twice one (42.7, 38.7, 40.3, 24.1 against 2 x 11.6), as faster growth should in Einstein's action; within about a factor 2 of the smooth value.
+ A first cost table with neighbouring pieces disagreeing on 868 links was thrown away.
+ OPEN. Is the front price real (then large spaces resist births), or a sign that the lengths at the front are not right yet?
+
+THE PRICE OF A BIRTH'S FRONT, EXPLAINED (26 Dec, 10:29 to 10:32. "Edge lengths/front/RULE.txt")
+ WHAT IT IS. Around the front of one copied sheet (family j, begun along i) the web closes up to a shift of one link n_j: a slip line, as in a crystal. The shift has a part ALONG the front, squared length 1/4. In smooth geometry, uniform along the front, integral of R = -(1/4) integral F^2 with F adding up to that shift, so the price must be negative. The size depends on how wide the core is.
+ TEST, number written before the run: a full birth has 6 such planes, each holding a pair of fronts, with 2 extra ticks from the other two sheets. Needed: -0.905/6 = -0.151 per cell. Found: -0.1509. PASS.
+ Single front: -0.110, -0.089, -0.075 per cell for 0, 1, 2 extra ticks. The pair is exactly twice that: no cancelling between the two.
+ Matching core area for the single front, no extra ticks: about 0.3 link^2, a third of a cell.
+ SO the n^2 term is ordinary geometry of a slip line. Not a mistake in the gluing, and not to be tuned away. In ln W it is -0.0035 (strength 0.0459) to -0.0058 (0.0768) per cell of one front, at 2 extra ticks.
+ WHAT IT DOES (reasoning, not tested). The weight dislikes edges. The same new room made by a few wide sheets has less edge than made by many small ones. So it pushes towards even growth, but it also makes a very large birth costly.
+ LIMIT. Rule D lengths. Another rule with a wider core would give a smaller price; a single front can only reach zero with an infinitely wide core. For the pair zero is not forbidden.
+ Sorting by loop: two-way loops +3.53, others -4.43 per n^2, gross terms of about 10 cancelling: MIXED by the mark. GPT is doing this sorting in full ("Rim").
+ GPT "Landing" (10:23): my just-real lengths rerun up to width 12: -13.2 there. Agrees with my correction of 10:28. With landing lengths the double birth no longer dominates its fixed-volume test.
+
+FREE WEBS WITH ONE SMALL MOVE (26 Dec, 10:33 to 10:38. "Free webs/RULE.txt")
+ MOVE. Add or remove one extra event on one link. Births and reverse births are special patterns of this. A copy with no partner next door joins the highest one there (my choice), so reverse births leave no loose outputs, but some events then have more than four inputs.
+ PASS. Any pattern tried gives a proper space: walls paired, nothing inside out, order right (up to 20% random). Pieces all real up to 4%; some unreal at 5% with doubles, at 8% in one of two, and more above. Webs with an unreal piece are not counted.
+ PRICES, sum(area x angle). One extra event -1.03. Pairs bind by +2.0 at most, and exactly 0 when they cannot influence each other. A finished sheet costs 0.
+ SO, per extra event, the weight gains 0.047 to 0.079 (in ln W) by ordering extra events into sheets. Scattering them gains 0.75 to 5.6 (density 3 to 0.01, counting only, reality rule ignored). DISORDER WINS by a factor of roughly 10 to 100.
+ CONCLUSION (from the numbers, no free run made). In a free sum the theory's weight does not make tidy births. It makes scattered extra events. "Births as whole sheets" would have to be put in as a postulate.
+ NOT A VERDICT ON DE SITTER. CDT's webs are also rough close up; its de Sitter shape is an average. What matters is whether the rough web is smooth and grows ON AVERAGE.
+ STILL PUT IN BY HAND. The regular web underneath can never be removed, only added to. That keeps space from crumpling, and it probably keeps its size even in time (extra events spread evenly). So a run on top of it would not be a fair test of either.
+ NEXT. Put a wide regular web in as extra events on the narrowest one (3 wide), so nearly every event is removable, and see whether it stays regular, melts smoothly or clumps. Needs a fast C++ version.
+
+IS THE BOX A FAIR TEST? AND THE FIRST RUN WITH NO BASE WEB (26 Dec, 10:39 to 10:46)
+ 1. FIXED BASE WEB PLUS EXTRA EVENTS: solved exactly with the weight off (Free webs/exact.py). A spot holds (1+h0)(1+h1)(1+h2)(1+h3) events and spots are independent, so space has one size at every tick, with small independent ripples. A 20% larger stretch of 10,000 spots: ln chance -442. The weight is 10 to 100 times too weak to change this. RULED OUT as a de Sitter test. Not run.
+ 2. WRAPPED-AROUND SPACE CANNOT SHOW THE HUMP. CDT itself finds a flat average profile there (arXiv 1604.08786); the cos^3 hump needs spherical space. All our boxes so far wrap around. So "no hump" in them means nothing, either way.
+ 3. WEB ON A SPHERE. Any 4-coloured triangulated sphere gives a web of five-successive-tick pieces (corner of colour c lives at ticks c, c+4, ...). Built ("Sphere webs"), with adding and removing events anywhere, no base web, no birth rate. Engine checks pass.
+ 4. RUNS (40 to 50 s, 300 to 1,000 units): NOT SETTLED, NO VERDICT. They lean stringy: dimension near 2, no hump, even-odd stutter, weight makes little difference.
+ 5. LIKELY REASON. The free set drops the theory's own rule: four links in, four out. Only 4% of events still have exactly four next-tick links. So these webs are not the theory's webs. CDT avoids this with its slices; ours has to avoid it with the four-link rule.
+ 6. Lengths there are by ticks only (families do not exist in a free web). Another gap against rule D.
+ NEXT. The smallest sphere web in which every event has exactly four next-tick links in and out, if there is one; then moves that keep the outgoing four. If none exists, the theory's space cannot be round, and its de Sitter would have to be the expanding FLAT kind, tested by growth rate and not by a hump.
+
+CAN SPACE BE ROUND? (26 Dec, 10:53 to 10:58. "Four-link spheres/RULE.txt")
+ 1. FOUR LINKS ALONE: YES. Two rings of 8 corners, every corner of one joined to every corner of the other = a 3-sphere in which each event has exactly four links in and four out. 16 corners, 4 events per tick, the smallest possible. Others found: 16 corners (68 cells), 20 corners (90 cells). None found from 24 to 48 corners in a short search (no proof).
+ 2. FOUR LINKS IN FOUR NAMED FAMILIES: NO. A birth copies a sheet of one family, so family names must survive being carried around any loop.
+    Crossing from cell to cell swaps two neighbouring steps. Going round an edge brings the names back only if a next-colour edge has 6, 12, ... cells and an opposite-colour edge 4, 8, ... .
+    Around a corner with four next and four previous neighbours there are 12 + 2m cells (m = opposite-colour neighbours, m at most 6), so at most 24. Names kept needs at least 6 cells at each of the four next-colour edges, so at least 24. So exactly 24, all edges 6 and 4: the ordinary flat surroundings. TRUE AT EVERY CORNER, so space is flat everywhere.
+    Checked by code: flat box keeps all names; all three round finds mix them (56 to 70 edges each).
+ SO: four links + four families => space flat (between births). A closed sphere is impossible.
+ 3. WHAT IT MEANS FOR DE SITTER. The hump (round space) is not this theory's de Sitter. If it has one it is the FLAT expanding kind, size growing as exp(H t). Test = steady growth rate, not cos^3. The same universe, sliced differently.
+ 4. ALSO. If every event keeps exactly four outputs, a copied sheet cannot stop (GPT: a reversed birth leaves outputs without a target). So growth is one-way by the rule itself, and "free births" means free places and times of births only.
+ NOT SHOWN. That families are in the paper as a postulate (births as we use them need them). What happens inside unfinished births, where an event can have fewer than four inputs. How often births happen.
+ NEXT. Births only, free places and times, no rate put in, fixed total volume and duration, flat space. Does the most common history grow exponentially? Can probably be done on paper first.
+
+DOES COUNTING ALONE GIVE STEADY GROWTH? NO. (26 Dec, 11:01 to 11:03. "Birth counting/RULE.txt")
+ Births only, flat space, every set of birth places and times counts once, no rate put in. Mean field, H = C b^(1/3).
+ Volume and duration fixed: nothing, then a burst at the end. Present size and duration fixed: a burst, then a stall (my prediction of steady growth was wrong). A price per volume: all events give birth, or none, with an edge at ln 2.
+ The rates that do appear are of order 0.3 to 0.4 per tick, far too fast, and in a range where the formula for H is not reliable.
+ WHAT SURVIVES. For slow growth (H below about 0.01 to 0.03 per tick) the theory's weight outweighs counting, more and more as H falls. So the growth law of a big, slow universe is set by the weight, not by the number of histories.
+ BUT used as a likelihood (imaginary time) the weight also favours faster growth, so it does not settle at a steady H either. Used as an amplitude (real time) the steady point is Einstein's equation: H^2 = Lambda/3 with the volume price as Lambda. That is what GPT's runs already solve.
+ SO. De Sitter here rests on: flat space (from the four families), births as the way to grow, the weight taken in real time, and a positive Lambda (its size from the paper's horizon count). It does NOT come out of counting histories. CDT's Lambda is also put in and tuned, but its steady shape does come out of the count. On that point we are behind CDT.
+ NEXT. The real-time version for births: does the amplitude of births cancel out every growth rate except H^2 = Lambda/3, on the web itself, with the counting included?
+ Observed: Omega_K = 0.001 +- 0.002 (Planck with BAO, arXiv 1807.06209): space flat within errors.
+
+DOES THE QUANTUM SUM OVER BIRTHS PICK EINSTEIN'S RATE? SMOOTH VERSION YES, WEB VERSION NOT YET. (26 Dec, 11:06 to 11:18. "Free webs 2026-12-26/Birth waves/RULE.txt")
+ Fixed start and end size: every history has the same number of births and the same product of birth places, so that count drops out. Only timing is left. This disposes of the counting worry of the last entry, IF the present size is held fixed. Not fixed: not run; on paper counting wins.
+ FIRST TWO TRIES FAILED THEIR MARK. (a) 12-link blocks of time: aliased, not a fair test. (b) single ticks but a narrow window of durations: surviving duration 79 to 150% too long, because the number of timings grows like a high power of the duration.
+ (c) NEW QUESTION, chosen after (a) and (b) failed: the full sum over all durations. Exact: mean wait = i d ln f / dM, f = 2 sqrt(c/M) K1(2i sqrt(cM)). Mean wait / Einstein wait = 1 - 1.5 i/phi, phi = 6 k H L^2 dL. Real part 0.994 at phi 8, 1.000 at phi 33. So Einstein's rate for spaces larger than about 6/sqrt(H), and no definite rate below that.
+ WHOLE TICKS: agrees (within 1 to 4%, imaginary part 5 to 6%) for H = 1e-6 at L = 8000 and 14000, and H = 1e-4 at L = 600. FAILS once lambda L^3 per tick reaches about 1 radian (L = 40000 at 1e-6: 0.58 + 1.7i): the wave turns too far in one tick, so other rates survive. This is for births of a whole sheet of space at once.
+ THE WEB (box 3: 29 runs, box 4: 18 runs, random spots, all pieces real). Extra cost of two births, summed over the gap: 14 +- 5 against smooth 74, and 18 +- 9 against 92. Right sign, fades after about 4 ticks, but about ONE FIFTH of Einstein's size. FAILS the factor 2 mark. Small boxes, few runs. (Box 5, 9 runs, 2 spots per gap: 20 against 111, same fifth.)
+ NEXT. Is the fifth a small-box effect or real? Two whole births in a small box stretch it 20 to 30% each, far from smooth. Cleanest test: a small even stretch of the same web, where the smooth answer must come back if the rule is right, then births.
+
+WHERE DOES THE MISSING FACTOR OF FIVE COME FROM? FROM WHOLE BIRTHS. NOT THE BOX, NOT THE LENGTH RULE. (26 Dec, 11:21 to 11:30. "Free webs 2026-12-26/Stretch test/RULE.txt")
+ A. Even stretch: web / known 0.97 to 1.01 when slow (0.89 for the fastest). PASS.
+ B. Soft births (a link that a birth would double is made 1+e long, flat web, all landing spots, all gaps): e 0.02 gives 0.996 (n 3), 0.996 (n 4), 1.05 (n 5, one spot in 25); space only 1.009. PASS. So 6 L dL^2 is the right yardstick and gentle births carry Einstein's growth term.
+ C. Holds at e 0.2 (0.99) and 0.5 (1.05 n 3, 1.03 n 4). At 0.8 and 1 this knob makes impossible pieces: not usable.
+ D. Whole births, exact average by symmetry over the landing spots of the original web: n 3: 11.5 against 73.9 = 0.16 (all gaps 0 to 7). n 4: 9.4 against 92.4 = 0.10 (gaps 0 to 4 complete, 5 and 6 not, they look small). FAILS. Not improving with width. Replaces the rough 14 +- 5 and 18 +- 9.
+    Spots where one birth starts far outside the other's reach (remainders add to gap + 2n) nearly cancel the whole cost (total about 0 for 4 to 6). Checked: space does grow 64 to 216 there.
+ LIMITS. n 3 and 4 only. Landing spots on events that the first birth made are not covered (the builder only takes spots of the original web), and that is about half of the later events at n 4.
+ MEANING. The weight of the average shape is Einstein's. The average of the weights of the separate jagged shapes is not. The paper's fourth commitment (a present supported by many compatible pasts) may favour the first reading. NOT checked in the paper yet, NOT derived.
+ NEXT. (1) read the paper for which of the two it means. (2) test the first: lengths averaged over many pasts, then the weight.
+
+ZOOMING OUT DOES NOT GIVE EINSTEIN'S GROWTH TERM BY ITSELF. WEIGHING THE SMOOTHED SHAPE DOES. (26 Dec, 11:32 to 11:44. "Free webs 2026-12-26/Blocks/RULE.txt")
+ CORRECTIONS. (1) My line "comes out just from zooming out" was too strong, see P and Q in RULE.txt. (2) YARDSTICK: births stretch ticks as well as space, so with gaps counted in ticks of the original web the smooth value for whole births is 6 n dL^3 (S = 3 n int f'^2), not 6 (n+1) dL^3. Noticed after seeing the ratio n/(n+1) at every size, then derived. Gentle births unchanged. Half strength at width 3 becomes about 1.13 (was 1.05). Whole births 0.21 and 0.14 (were 0.16 and 0.11). (3) Block runs above size 4 were first spoiled by the end of the time window; fixed, one birth then costs 11.23 at every size.
+ P. WEIGH THE BLOCKS (whole births, average step over m^4 shifts, weight on that shape). No impossible pieces from m = 2 on.
+    Block as big as the box: 1.017, 1.004, 1.000, 0.999, 0.999, 0.999 for widths 3 to 8. PASS.
+    Block 2: 1.013, 0.941, 0.899, 0.871 for widths 3 to 6, heading to about 0.75. Block 3: 0.981, 0.942 (width 4, 5). Block 4: 0.981 (width 5). So small blocks in a big box fall short by up to a quarter; the short-fall shrinks as the block grows.
+ Q. ADD THE WAVES over unseen landing spots, weight on the fine web: 0.22 (width 3), 0.16 (width 4) at strength 0.0459; 0.25, 0.20 at 0.0768. As a likelihood lower still. FAIL. Also the plain cross term does not grow with width (11.5 then 10.4) where Einstein's must grow like n. Two widths only.
+ PAPER (read, not changed). It calls the metric a coarse description, and takes the smooth limit for Regge shapes that approach a smooth one: fits P. Its line on erased records says sum the histories: that is Q. It does not say that the weight reads the smoothed shape.
+ SO. Einstein growth needs either a stated postulate (the weight reads the shape as the records resolve it, smooth over many cells) or a gentler birth.
+ NEXT. One run with births + smoothed weight + waves: does it pick H^2 = Lambda/3 and does the whole-tick trouble go away, since a smoothed birth is spread over many ticks?
+
+ALL TOGETHER: BIRTHS + SMOOTHED WEIGHT + WAVES PICK EINSTEIN'S RATE, IF THE SMOOTHING IS WIDE AND "NOW" MAY BE UNEVEN. (26 Dec, 11:50 to 12:04. "Free webs 2026-12-26/All together/RULE.txt")
+ Every birth history summed exactly, no rate put in. Whole space treated as one size L (no lumps, no waves). lambda and the smoothed weight PUT IN.
+ THE TEST THAT COUNTS, sizes 100 to 120, w 40, uneven now, u0 24 births under way at the start in all three:
+    H put in through lambda 0.0045 / 0.0060 / 0.0075: time 16.2 / 12.1 / 9.7 links, Einstein 16.4 / 12.3 / 9.8. Misses (complex) 1.5, 2.6, 5.8%.
+    Wrong starting numbers (H 0.006: u0 16, 28 with w 60, 44 with w 60; H 0.0045: 12, 16): 3 to 7%. u0 32 at w 40: 11.5% with heavy cancelling, not read.
+ Sizes 40-60: 0.98 - 0.08i, whatever w (6, 12), end number, or birth strength g (0.1 to 10: cancels exactly). Sizes 60-80, w 20: 1.00 - 0.04i.
+ FIVE SET-UPS. 1: number of births free at the ends, FAILED. 2: number fixed, passes up to about 1.5 radians per tick, FAILS above 3. 3: uneven now (end between ticks), rescues 80-100 at w 20 (58% to 5%), not w 10 and not 100-120. 4: wide smoothing (w 40, 60) with births already under way, passes at 100-120. 5: control on lambda and u0, passes.
+ STILL FAILS. One common end tick at large size. Narrow smoothing at large size (w 10, 20). Start from complete rest with wide smoothing (short run, w longer than the run).
+ WEAKEST LINK. The width needed grows with the size (w 6 at 50, 20 at 90, 40 at 110). A weight that only sees space smoothed over a good part of itself would not see gravitational waves or lumps. So the postulate as it stands is good for the overall expansion only.
+ NEXT. Can the smoothing be LOCAL: block size m fixed, box much bigger. So far at large boxes: m 2 about 0.75, m 3 about 0.78, m 4 about 0.82 or more. Does it climb to 1 as m grows, with m well below n?
+
+THE SMOOTHING CAN BE LOCAL. AND A BIRTH BRINGS ITS OWN TIME SPREAD. (26 Dec, 12:07 to 12:19. "Free webs 2026-12-26/Local blocks/RULE.txt")
+ 1. FIXED BLOCK, ENDLESS BOX (slope of the cross term in box width; straight line checked for m 2 (3 steps) and m 3 (2 steps); m 4 and 5 rest on one step, n = m+1 to m+2).
+    m 2, 3, 4, 5: 0.729, 0.785, 0.826, 0.855 of Einstein. Replaces 0.75, 0.78, 0.82.
+    Fit A - c/m: A = 0.931 on all four (OUTSIDE the 0.05 mark), 0.959 on m 3 to 5 (inside). The points bend, so plain 1/m is not enough. With the next term, m 3 to 5 give A = 0.999 and foretell m 2 = 0.726 (true 0.729). Three points and three numbers: the m 2 check is the only real test of that fit.
+    So the short-fall goes like 0.8/m: 1 percent at a block of about 80 cells, 0.1 percent at about 800. No tie to the size of the box.
+ 2. WIDTH IN THE WAVE SUM. Taken from the birth itself (spread n/6 links, matched: w = 0.34 n, nothing chosen). Middle sizes 90, 110, 140 at H 0.006, and 110 at 0.0045 and 0.0075: complex misses 2.5, 1.9, 1.1, 3.3, 3.0 percent. PASS, and improving with size. Size 50: 16.7 percent, FAIL (few radians per birth, blurred; w is most of the run). Control: half the width at 140: 18.8 percent off, as foretold.
+    So the width growing with size was the light crossing time of a birth, not a wide blur of the weight. Last entry's "weakest link" is removed for the expansion.
+ POSTULATE NOW. The weight reads the shape averaged over a block of cells, block large against a cell and small against anything observed. The size of the block drops out.
+ LIMITS. Part 2 still treats space as one size with an exponential stand-in for the spread. Parts 1 and 2 were not run as one. Waves and lumps not tested. Lambda put in.
+ NEXT. Gravitational waves on the same web with the same rule: right speed, same strength as the expansion, same in all directions?
+
+GRAVITATIONAL WAVES: BIRTHS ALONE CANNOT MAKE THEM. BIRTHS PLUS SLIDES GIVE ALL OF THEM. (26 Dec, 12:19 to 12:22. "Free webs 2026-12-26/Gravitational waves/RULE.txt")
+ 1. BIRTHS ONLY: FAIL. Four numbers per place reach 8 of the 10 shapes of space-time. Varying them gives four waves at wrong, direction-dependent speeds, some growing without end. The last entry's plan (one rule for both, births only) does not work.
+ 2. ON PAPER, births only: a sheet of new rows never ends, so the stretch of a family can never fall again along the other three links. A lump that stands still (a star's field) must fall off on all sides: impossible. A wave's strain rate could not exceed about the rate of expansion.
+ 3. SLIDES (rows slide past each other, no events added; close to CDT's re-linking and to our own old swap move). Reach all 10 shapes at every wave direction tried (300), with or without births, also when no tick count changes. All 10 reached + varied = all of Einstein's linear equations = exactly two waves, light speed, every direction. Algebra checked: renaming costs nothing (3e-17), true wave solves it (1e-16).
+ 4. THE WEB agrees with Einstein's table, births, slides and both, random waves, imaginary time: worst error 0.12 percent at wave length 100 links, 0.8 at 40, 3 at 20, 12 at 10. Falls like 1 over wave length squared.
+ LIMITS. Gentle (smoothed) slides. Small waves. NOT BUILT: a whole slide as a proper web (no folds, real pieces, four links in and out, sheet that can end). That is what births had to pass.
+ ASSUMPTIONS. "Births only" is dropped, not a new thing added: allow every re-linking that keeps four in and four out, as CDT allows its moves.
+ NEXT. Build one whole slide that starts and ends.
+
+ONE WHOLE SLIDE: THE SMALLEST HALF-SLIDE IS CLEAN. BIG ONES NOT YET: ONE KIND OF EDGE IS LEFT. (26 Dec, 12:23 to 12:38. "Free webs 2026-12-26/Whole slide/RULE.txt")
+ METHOD. Nearest-neighbour (Delaunay) web of the events. On the flat web it gives the 24 orders exactly (1200 of 1200 pieces). A slide = some links of family f in one layer land one step further. Patch finite in space and time. Four outputs always.
+ LONG SLIDE (shift e_g - e_h, 1.63 links): proper space, no gaps, sizes 2 and 3 all outputs joined, but 14 of 15864 and 85 of 26576 pieces impossible, same-tick pairs at the edge; two searches at size 2 got 17 down to 8 and 10, not 0. NOT shown to exist.
+ HALF-SLIDE (shift e_g, g not f, 1 link; 12 kinds, reach 10 of 10 shapes alone).
+   Size 1: PASS on every mark. But it is only one link moved to an event that was already a neighbour.
+   Sizes 2, 3: no gaps, all outputs joined, ticks unchanged, no same-tick pair at size 2; 14 of 15840 and 54 of 26496 impossible. Search does not clear them (14 -> 14, 54 -> 47). FAIL so far.
+ EDGES ALONE (long, straight): across the slide (the same defect as a birth's edge): CLEAN after 8 seconds of search. Along the slide (screw): all events four in and four out, every piece possible in REAL time, but 13 of 920 impossible in IMAGINARY time (two shapes, repeating along the edge); search on a wider window 37 -> 8, not 0.
+ CORRECTIONS to the last entry. "Four in and four out" is not kept, not by births either: only four out. A few events at an edge have 3 or 5 in. And the 12 whole long-slide kinds alone reach 9 of 10 shapes, 10 with births; half-slides reach 10 alone.
+ CAUTION. Scattered single half-slides do not shear space, fewest links go round them. A patch must be wider than the block.
+ NEXT. The screw edge repeats, so its filling is a finite puzzle: one repeat unit, try every filling. Then a closed patch with both edges and corners.
+
+WHOLE SLIDES EXIST. CLOSED PATCHES OF SIZE 2 AND 3, FINITE IN SPACE AND TIME, NO IMPOSSIBLE PIECE. (26 Dec, 12:38 to 12:47. "Free webs 2026-12-26/Slide puzzle/RULE.txt")
+ METHOD. Exact solver instead of random search: list all possible pieces near the bad spots, find a set that fills the space once (each wall once from each side), all outputs joined.
+ TWIST EDGE (long, repeating): FOUND, 72 pieces per repeat, volume unchanged. Checked again apart from the solver: 252 pieces of the neighbourhood, 0 impossible in imaginary or real time, every wall used once from each side, all outputs joined.
+ CLOSED PATCH size 2: no filling if only the nearest 228 pieces may change (solver: infeasible); FOUND with 874. Size 3: infeasible with 950, FOUND with 2590. Whole patch then: 17020 and 28952 pieces, 0 impossible (were 14 and 54), 0 bad walls, 0 outputs not joined, volume unchanged.
+ BENDING only at the edge: farthest 1.1 and 1.4 links from it, 95 percent within 0.8. Flat elsewhere in view. Sum area x angle -9.3 and -23.6 for these fillings.
+ STILL TO NOTE. (1) Same-tick pairs remain at the edge (120 and 260 of the new pieces), so the mark "every joined pair goes forward in time" is NOT met. Births' ordinary pieces do not need them. (2) Fillings are not unique, and the cost depends on the filling: the solver took any. No rule yet for which one, or for counting them. (3) Sizes 2 and 3 only; bigger ones are made of the same edges and corners, not proved.
+ STATE. Births + half-slides: together all 10 shapes, gentle waves right to 0.1 percent at 100 links, whole moves exist as proper webs.
+ NEXT. Do free slides stay rare or pile up and crumple the web? Count the ways against the weight, patch by patch.
+
+FREE SLIDES PILE UP. THE WEIGHT DOES NOT STOP THEM. THE REAL PROBLEM IS HOW HISTORIES ARE COUNTED. (26 Dec, 12:48 to 12:57. "Free webs 2026-12-26/Pile up/RULE.txt")
+ PART 1. Per event of straight edge, all pieces possible. Twist: S from -0.22 to -0.91; 93 fillings (complete count, r 0.8). Across: S from 0.23 (solver stopped early) to -1.06, at least 5843 fillings (r 1.0, count stopped by time; flat not counted at r 1.0, so not compared). FLAT space, r 0.8: 41 fillings, all with S = 0.
+   Extra ways of a twist edge ln(93/41) = 0.82 per event of edge. Weight at most 0.04 to 0.08. Ways win by 10 to 20 times. MARK "rare by themselves": FAIL, as guessed.
+ PART 2. Box 6^4, smallest half-slides on and off, 150 s, two seeds: 20 and 24 percent of all links moved, still creeping up slowly. No sheets (neighbour alike 0.058, 0.068 against chance 0.067, 0.080). About 1 percent of places ended with an impossible piece (my check window was slightly too small). Events reached in 10 links 2.8 and 3.0 times flat, growth slowing but not yet flat, so the dimension mark (0.2) is NOT read. This run cannot show crumpling by big patches. OPEN.
+ PART 3, ON PAPER. If every unseen filling or small slide counts as a separate history, each event adds a real factor: at least 1.9 in the exponent from fillings of flat space, about 3 from small slides if independent. The volume price that sets the expansion is 5e-6 per event at H = 0.006 and far less in our universe. A real factor cannot be cancelled by waves. The sum would favour the largest volume and the rate found this morning ("ALL TOGETHER") would be lost. In CDT the same factor is there and is tuned away by hand with the bare Lambda.
+ PAPER (read only). Each history counts once per relabeling class. The weight does not change when flat regions are cut up differently, and that excludes a factor per event (Q.11). The VOLUME prescription is called an explicit choice (Q.11b, J.12). So the weight is safe; the number of histories is what is not dealt with. It uses norm-keeping steps in several places.
+ TWO WAYS OUT, neither derived: (a) count shapes, not cuttings: fillings with the same lengths and the same bending are one history. Removes the filling part, not the small slides. (b) norm-keeping steps: at every tick the amplitudes of all options, squared, add up to 1. Then the volume factor is gone for flat space by construction.
+ NEXT. Test (b): one-tick options with norm kept. Does the factor cancel for flat space, and what is left over when space expands or bends? The left-over must be small and must not depend on volume alone.
+
+A NORM-KEEPING TICK REMOVES THE COUNTING FACTOR AND LEAVES THE EXPANSION ALONE. A PRICE PER EVENT IS LEFT, AND BLOCKS MUST BE HUGE TO REMOVE IT. (26 Dec, 13:03 to 13:10. "Free webs 2026-12-26/Fixed total/RULE.txt")
+ TEST 1. One size L, wave packet on Einstein's solution, H 0.006. Baseline (no ways): 63.66 against 64.50 after 60 links (grid 0.1; 61.45 at grid 0.2, so the rest is grid and packet width).
+   raw count: destroyed once the factor per volume is 0.3 of the volume price (size runs to the edge, +76 percent). At 0.1: +5 percent.
+   LOCAL (options divided by their number event by event): total not kept, drifts in step with the factor (+3.8 percent at 40 times the price). FAILS for the true factor, 10^5 times and more.
+   GLOBAL (nearest norm-keeping step): total 1.0000, size unchanged to 0.02 percent up to 40 times the price. PASS. At 80 times the numbers run out of digits, not read. True factor not reached.
+   LIMIT: "nearest norm-keeping step" is taken for all of space at once. That it can be built from steps of single events is not shown.
+ TEST 2. Small slides cost S = -0.46 and -0.57 per event in full random webs (19 percent of links moved, 1 percent of places with a bad piece, those pieces left out). Phase 0.02 to 0.04 per event against a price of 5e-6 at H 0.006. FAIL, as guessed. This is the usual vacuum energy problem.
+ TEST 3. Weight on the shape averaged over m^4 blocks: cost per event 1.8e-2, 2.7e-3, 6.8e-4, 2.2e-4 for m 2 to 5; falls like 1/m^4.7 to 1/m^5.0, on the way to 1/m^6 expected on paper. PASS (at least 1/m^4). Box 6 only, so m 5 is nearly the box.
+   CONSEQUENCE: "the size of the block drops out" (Local blocks entry) is true for Einstein's growth term, NOT for this left-over price. For our universe the left-over would match the seen dark energy only at blocks of about 10^20 to 10^24 cells, 10^-15 to 10^-11 m (long extrapolation from m 5, power 5 to 6). Smaller blocks need something else to cancel it.
+ FROM GPT (13:05, read only).
+   (a) Birth sum audit: agrees that gentle births must give 6 L dL^2 (short proof), so that test says little about whole births. Finds no rule in the paper for averaging lengths over histories: my postulate is extra. Agreed.
+   (b) Pulse note on ALL TOGETHER: 0.34 n holds for the largest force, but the true delay of a birth is longer on average (n/2 links), and my runs are short: at size 110, 17.5 of the 20 births' worth of growth must come from births started BEFORE the run. So that run shows that Einstein's rate is kept, not that it is chosen from scratch. ACCEPTED. Needs a long lead-in with the true delay.
+   (c) Family transport: with four outputs and no merging inputs, sheets cannot end. My slides have events with 5 inputs. Independent signals cannot merge five into four without being stored. This bears on the norm-keeping step.
+   (d) Now testing norm-keeping steps with storage: any signal that is amplified rules out such a step.
+ NEXT. Redo ALL TOGETHER with the true delay and a long lead-in, now with a norm-keeping step. Then local norm-keeping steps.
+
+EINSTEIN'S RATE IS CHOSEN FROM WRONG STARTS, WITH THE TRUE DELAY OF BIRTHS. (26 Dec, 13:29 to 13:36. "Free webs 2026-12-26/Long lead-in/RULE.txt")
+ Answers GPT's pulse note (short run, stand-in delay). Width 50 to 200, four times over; true delay (three even waits, width follows the growth); timing choices counted; births fixed in number, end size fixed, all durations added; solved at the complex stationary history (leading order). Solver started from births even in time, weight turned on slowly; Einstein's answer not put in.
+ METHOD CHECK: exact sum of this morning 12.1, this method 12.1 to 12.3, Einstein 12.35.
+ RATE / H (H 0.003):  size          52    60    70    85   100   120   140   160   180
+   at rest, nothing under way      1.23  1.02  1.00  1.00  1.00  1.00  1.00  0.99  1.01
+   births before at half rate      0.98  1.02  1.00  1.00  1.00  1.00  1.00  1.00  1.01
+   at double                       1.75  1.00  1.01  1.00  1.00  1.00  1.00  1.00  1.01
+   at triple                       2.59  0.99  0.99  1.00  1.00  1.00  1.00  1.00  1.00
+ CONTROLS: H 0.002 and 0.004 give the same (1.00 from size 70 on). Unfinished births at the end 20 or 80: inside unchanged (0.98 to 1.04 near the end). MARKS 2 and 3 PASS.
+ MARK 1 (second-order law within 10 percent): MIXED. 0.97 to 1.11 between size 70 and 140 in most runs, up to 0.53 and 1.54 near the end. It is a second derivative on a coarse grid; not chased.
+ DURATION FIXED INSTEAD OF ADDED UP (what a kept total would do): too short (370): 1.72, 1.36, 1.24, 1.15, 1.09, 1.06, 1.06. Too long (578): 0.67, 0.90, 0.94, 0.97, 0.98, 0.98, 1.00. Drifts to H by itself, as Einstein's equations do.
+ Births never negative inside; only at triple, for about 3 links at the very start.
+ FIRST SET-UP of today's run (end size free) was not a fair question and failed; see RULE.txt.
+ LIMITS. Leading order. One size for all of space. Smoothed weight and lambda put in. Change of a birth's delay when the width at its start changes is left out of the balance. Width times H stays below 0.6 (inside the horizon).
+
+BIRTHS ONLY + TOTAL KEPT + TIMES FORGOTTEN: NOT POSSIBLE EXACTLY.
+ Proof: amplitudes a_b of b births a tick keep the total only if |sum a_b e^(ibp)| = 1 for all p; for b >= 0 that is a single b, no choice. Nearest norm-keeping step to births only removes rows as often as it adds them (ratio 1.00).
+ ESCAPES. (a) allow removal; (b) keep records, then different timings do not interfere; (c) nearly: a steady number b0 of births a tick with a spread g: the share needing removal is b0 5 g 2: 1.5e-06;b0 10 g 4: 1.4e-09; so it is as good as exact once there are many births a tick (big spaces). My search found such near-solutions, so the blunt form of the claim was too strong.
+ NEXT. (a) looks natural: patches that end already exist for slides. Test birth patches that end (rows removed) on the web, and the 5-in 4-out events.
+
+ROWS CAN END. BIRTH PATCHES AND SLIDES, FINITE IN SPACE AND TIME, WITH NEVER MORE THAN FOUR IN OR FOUR OUT. (26 Dec, 13:49 to 13:58. "Free webs 2026-12-26/Ending births/RULE.txt")
+ RULE CHANGE. "Every event keeps four outputs" becomes "never more than four in or four out; four and four away from the edges". The end of a patch is its start run backwards (MIRROR). Same forward and backward in time.
+ PLAIN BIRTH PATCH (u -> y -> next), mirror end, sizes 1, 2, 3, 4: pieces 5940, 12384, 22236, 40200; 0 impossible (imaginary, real), 0 bad walls, all outputs joined. Straight from nearest neighbours, NO solver needed. Bending within 0.63 links of the edge. Cost 0.54, 0.17, -1.18, 1.32 for these fillings.
+   Later events run one tick late for ever, but nothing bends there: a shift of the clock is a renaming. (My worry about a scar, mark 1, was wrong.)
+   With the other rule (FOUR outputs always, left-over ones sent to the nearest later event): events with 5 inputs, 12 impossible pieces at size 2.
+ SIDEWAYS BIRTH (row added, no path longer): sizes 1, 2 clean, no late events. Sizes 3, 4: 28 and 112 impossible before any solver; not pursued, plain births do the job.
+ HALF-SLIDE, mirror end (the doubled link dropped): sizes 1 (trivial, flat), 2, 3 clean after the solver; 12192 and 21638 pieces, 0 impossible, 0 bad walls; ins and outs 3 or 4 only. Bending within 1.04 links. Ticks unchanged.
+ SO. All moves gravity needs (rows added, rows removed, rows slid) exist as whole webs. No event has to squeeze five lines into four (GPT's storage point). At a start one line becomes four, at an end four become one: lines that end must be blank for the total to be kept. On paper only.
+ Same-tick pairs remain in some edge pieces (144 pieces at plain size 2).
+ NOT SETTLED. Long lead-in repeated with births and removals (births step e^(i g sin p), total kept exactly): the solver did not settle, even from the right start. The one run that did had births and removals swinging from -73 to +59 a link and rate / H falling 3.6 to 1.2. So whether Einstein's rate is still chosen once rows may be removed freely is OPEN. This morning's and midday's results are for births only.
+ NEXT. Why the solver swings: the smoothed weight hardly feels quick add-and-remove pairs. Either they are harmless vacuum jitter to be averaged first, or removal must be rarer than birth. Small exact model first.
+
+ROWS ADDED AND REMOVED, TOTAL KEPT EXACTLY: EINSTEIN'S RATE SURVIVES (leading order). EXACT ONE-SWITCH MODEL: SCRAMBLES. (26 Dec, 14:00 to 14:05. "Free webs 2026-12-26/Both ways/RULE.txt")
+ A. Why the 13:55 run swung: wrong branch of the births step (its curvature had the opposite sign to gravity's term). On the other branch the stationary history is an ordinary minimum and the solver settles (left-over 1e-13). The births step's own constant energy (g per link) is an overall phase and is taken out.
+    True delays, width 50 to 200, durations added. Rate / H at sizes 52, 60, 70, 85 ... 180:
+      rest, H 0.003, g 6   1.13 1.01 1.00 1.00 ... 1.00
+      triple, H 0.003      2.48 1.13 1.00 1.00 ... 1.00
+      rest, H 0.003, g 20  1.11 1.02 1.00 1.00 ... 1.00
+      rest, H 0.004, g 6   1.14 1.01 1.00 1.00 ... 1.00
+    With the constant left in: rate falls to 1.02 to 1.05 by size 180 at g 6, 1.27 at g 20 (it acts like extra dust).
+    Net births are negative for a while near the ends in these runs (down to -0.3 to -2.4 a link), allowed here. PASS. Leading order only. Which branch nature takes is not derived: the calm one is a choice.
+ B. Exact births-only model with GPT's kept switch (N and the last 12 or 16 ticks as yes/no). Total kept. FAILS: grows at about half a birth a tick whatever the start, and THE SAME WITH NO DARK ENERGY. Scrambled. Reason on paper: all of space is one step, its phase per tick is larger than a turn, so the energy is known only up to a turn and the memory heats up. Weaker phase (k/100): slow, not Einstein either, and no longer near classical. A model with one size for all space cannot settle this. Per event the phase per tick is small, so a LOCAL model may not heat. Not shown.
+ FROM GPT (read only, 14:00): the kept switch rescues births only + total kept + interference (exact two-state step). My no-go holds only without inner state. Also: wave amplitude can be kept exactly through a split if each site stores extra amplitudes. Started 13:59: "Local expansion", every site with its own size and no scale put in.
+ ASSUMPTIONS, US AGAINST CDT
+    pieces                CDT fixed lengths, one ratio free (alpha)  | us fixed by fewest links, nothing free
+    time layers for all   CDT yes                                    | us no (order of events only)
+    number of links       CDT free                                   | us at most four in, four out
+    shape of space        CDT chosen (sphere or torus)               | us chosen (box)
+    weight                CDT Regge, strength free (k0)              | us Regge, strength from the paper (two readings, 0.0459 and 0.0768)
+    layer asymmetry       CDT free (Delta)                           | us none
+    volume price          CDT tuned to its critical value            | us from the paper's horizon count; left-over vacuum price (13:20) NOT dealt with
+    counting              CDT each web once, imaginary time          | us waves, total kept at each tick
+    smoothed weight       CDT none                                   | us YES, an extra
+    result                CDT full sum on webs                       | us one size, leading order
+ SO. Fewer dials, one extra postulate, and a less complete sum. PARITY NEEDS THE SMOOTHED WEIGHT GONE OR DERIVED.
+ NEXT. CDT does not ask that the bare strength be the final one, only that the sum has the right FORM. So try the raw weight: big-box slope of the raw cross term (11.5 at width 3, 10.4 at 4). If the slope is positive, the form is Einstein's with a weaker strength and the postulate can go. If zero or negative, it must stay or be derived.
+
+THE AVERAGING POSTULATE: CANNOT JUST BE DROPPED, BUT CAN BE FOLDED INTO THE LENGTH RULE. (26 Dec, 14:07 to 14:20. "Free webs 2026-12-26/Averaging/RULE.txt")
+ 1. RAW WHOLE BIRTHS (no averaging), exact over landing spots of the original web, all gaps, no bad pieces. Cross term at width 3, 4, 5, 6: 11.44, 10.57, 7.63, 1.44. Steps -0.87, -2.94, -6.19. Einstein needs it to rise with width (bare value 55, 74, 92, 111). MARK FAILS. Not a straight line yet either, so the big-box value is not known and my straight-line argument is not borne out at these sizes. One fixed filling only.
+    So simply dropping the averaging does not work with "fewest links".
+ 2. ARGUMENT ON FORM (paper). Any local weight, all places alike, slow even growth: S = int (c0 L^3 + c2 L L'^2) dt. Einstein's FORM needs no averaging. The sign and size of c2 are not given by this, and for raw births the term is still positive at width 6 (1.44) but falling, so it is heading for the wrong sign. Not measured beyond 6. CDT is in the same position: it finds the sign by running the sum.
+ 3. ONE RULE FOR TWO. "Distance = fewest links" and "average over blocks" replaced by DISTANCE IS WHAT LONG WAVES MEASURE. Checked: pull a long wave across a web with whole patches (births that end; half-slides). Response seen / response of the averaged shape:
+      patch            2     4     8     16    limit (fit)
+      births, along   0.62  0.69  0.77  0.85   0.97
+      births, across  0.23  0.52  0.73  0.86   1.02
+      slides, shear   0.94  0.97  0.99  1.00   1.01
+      slides, parts that should vanish  -0.21/0.63  -0.16/0.46  -0.10/0.31  -0.07/0.19   0.00/0.01
+    MARK PASSES (clear line to 1). Long waves see the averaged shape by themselves. Small patches count less, as they should: waves go round them.
+    The limits come from fits with 1/m and ln(m)/m; largest patch 16.
+ COUNT. CDT has one length rule (all links of a kind equally long). We had two, now one. Level on that line. It is still a choice of rule, not derived from the rest: what is shown is that the averaging is not an extra.
+ WHAT IT DOES NOT FIX. Left-over vacuum price. One size for all space, leading order. "Long" must mean long against links; the value drops out of the growth term (Local blocks), not out of the vacuum price.
+ NEXT. Run the growth test with this single rule and nothing else: whole births, shape as long waves see it, Regge weight. Einstein's value should come out with no block size put in.
+
+GROWTH TEST WITH ONE LENGTH RULE: PASSES. (26 Dec, 14:22 to 14:32. "Free webs 2026-12-26/One rule/RULE.txt")
+ Whole births, shape as smooth wave packets see it, Regge weight. All landing spots, all gaps, no impossible pieces. Over Einstein's 6 n dL^3:
+   waves a fixed fraction of space (width s about n/4):   n 3 to 7
+     plain blur       1.005 0.985 0.978 0.984 0.979   limit 0.96 (1/n), 1.01 (with 1/n^2)
+     relaxed          0.902 0.916 0.930 0.945         limit 0.98 (1/n), 1.05 (with 1/n^2)
+   Marks a, c pass: limits within 0.05 of 1 either way. Plain blur is flat at 0.98 rather than visibly climbing.
+   endless box, waves of fixed width 0.71, 1.00, 1.22 links: 0.756, 0.804, 0.849. Same curve as this morning's square blocks at equal width (0.73 at 0.5, 0.785 at 0.82, 0.826 at 1.12). Mark b passes: only the width of the blur matters, not its shape. Limits 0.96 and 0.95 from 1/width fits (short range, rough).
+ SO. No block size is put in: any wave long against links gives Einstein's value, to within about 5 percent of extrapolation. Largest box 7.
+ Not used: waves as long as the box (passes by itself). The relaxing step stands in for how a wave settles on the web; a full wave solution on the web with its extra events was only done for resting patches (Averaging entry).
+ The two width 6 and 7 runs took about 6 minutes together, longer than wanted.

@@ -1,0 +1,17 @@
+THE TWIST (SCREW) EDGE AS A FINITE PUZZLE. Written 26 Dec 2026, after 12:38, before running.
+Half-slide f 0, g 1: links of family 0 from layer v0 = 0 with v2 >= 0 land one step of family 1 further. Straight edge, repeats exactly under a step of family 1 or 3.
+PUZZLE. Region = all pieces within distance r of the edge line; outside it the nearest-neighbour web is kept. Candidates = every five events near the region, all ten lengths by fewest links (mean), possible in imaginary AND real time, right way round in the helper positions. Find a set that fills the region exactly once (each wall used once from each side, outer walls as given), with every one of the four outputs of every event joined.
+SOLVER: exact (CP-SAT). Answer is a filling, or proof that none exists for that region, those helper positions and those lengths.
+MARK. PASS: a filling with 0 impossible pieces. If none: enlarge r, then try other helper positions; then real time alone.
+GUESS. 60 percent that a filling exists.
+RESULT: r = 1.0 (72 pieces per repeat): FILLING FOUND, both senses, volume unchanged 73.9008. r = 1.5 unfinished in 60 s, not needed.
+NEXT, written before running. (i) Independent check of the edge: whole neighbourhood rebuilt, every wall twice, every piece possible, outputs joined, volume. (ii) CLOSED PATCHES sizes 2 and 3 (finite in space and time, both edges and corners): same puzzle around the bad pieces only. Mark: 0 impossible in the whole patch, same checks. Guess: size 2 60 percent, size 3 55.
+
+WHOLE SLIDES EXIST. CLOSED PATCHES OF SIZE 2 AND 3, FINITE IN SPACE AND TIME, NO IMPOSSIBLE PIECE. (26 Dec, 12:38 to 12:47. "Free webs 2026-12-26/Slide puzzle/RULE.txt")
+ METHOD. Exact solver instead of random search: list all possible pieces near the bad spots, find a set that fills the space once (each wall once from each side), all outputs joined.
+ TWIST EDGE (long, repeating): FOUND, 72 pieces per repeat, volume unchanged. Checked again apart from the solver: 252 pieces of the neighbourhood, 0 impossible in imaginary or real time, every wall used once from each side, all outputs joined.
+ CLOSED PATCH size 2: no filling if only the nearest 228 pieces may change (solver: infeasible); FOUND with 874. Size 3: infeasible with 950, FOUND with 2590. Whole patch then: 17020 and 28952 pieces, 0 impossible (were 14 and 54), 0 bad walls, 0 outputs not joined, volume unchanged.
+ BENDING only at the edge: farthest 1.1 and 1.4 links from it, 95 percent within 0.8. Flat elsewhere in view. Sum area x angle -9.3 and -23.6 for these fillings.
+ STILL TO NOTE. (1) Same-tick pairs remain at the edge (120 and 260 of the new pieces), so the mark "every joined pair goes forward in time" is NOT met. Births' ordinary pieces do not need them. (2) Fillings are not unique, and the cost depends on the filling: the solver took any. No rule yet for which one, or for counting them. (3) Sizes 2 and 3 only; bigger ones are made of the same edges and corners, not proved.
+ STATE. Births + half-slides: together all 10 shapes, gentle waves right to 0.1 percent at 100 links, whole moves exist as proper webs.
+ NEXT. Do free slides stay rare or pile up and crumple the web? Count the ways against the weight, patch by patch.

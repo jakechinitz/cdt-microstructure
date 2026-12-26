@@ -1,0 +1,260 @@
+{
+ "overlap": {
+  "max_intersection": 2,
+  "nonempty": 18,
+  "histogram": {
+   "2": 18
+  }
+ },
+ "examples": {
+  "10": {
+   "old": 10,
+   "new": 22,
+   "boundary": 24,
+   "old_links": 16,
+   "new_links": 16,
+   "added": 0,
+   "removed": 0,
+   "same_vertices": true,
+   "complete_primitive": true,
+   "area_change": 15.923192318151933,
+   "logW_change": -0.09201926026504392,
+   "four_volume_change": 0.5132002392796673,
+   "masks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    12,
+    16,
+    24
+   ],
+   "times": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     4
+    ]
+   ]
+  },
+  "15": {
+   "old": 15,
+   "new": 17,
+   "boundary": 29,
+   "old_links": 16,
+   "new_links": 16,
+   "added": 0,
+   "removed": 0,
+   "same_vertices": true,
+   "complete_primitive": true,
+   "area_change": 2.6474647462046517,
+   "logW_change": -0.01718368300485567,
+   "four_volume_change": 0.08553337321327788,
+   "masks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    12,
+    16,
+    17,
+    18,
+    24
+   ],
+   "times": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     4
+    ]
+   ]
+  },
+  "16": {
+   "old": 16,
+   "new": 16,
+   "boundary": 30,
+   "old_links": 16,
+   "new_links": 16,
+   "added": 0,
+   "removed": 0,
+   "same_vertices": true,
+   "complete_primitive": true,
+   "area_change": -2.220446049250313e-16,
+   "logW_change": -6.407912004541458e-17,
+   "four_volume_change": 0.0,
+   "masks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    12,
+    16,
+    17,
+    18,
+    20,
+    24
+   ],
+   "times": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     4
+    ]
+   ]
+  },
+  "suspended": {
+   "old": 16,
+   "new": 16,
+   "boundary": 24,
+   "old_links": 16,
+   "new_links": 14,
+   "added": 0,
+   "removed": 2,
+   "same_vertices": true,
+   "complete_primitive": false,
+   "area_change": 0.4509386099353673,
+   "logW_change": 0.13013488586636374,
+   "four_volume_change": 0.0,
+   "masks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    12,
+    13,
+    16,
+    17,
+    24,
+    25
+   ],
+   "times": [
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     4
+    ]
+   ]
+  },
+  "two": {
+   "old": 2,
+   "new": 30,
+   "boundary": 8,
+   "old_links": 5,
+   "new_links": 16,
+   "added": 11,
+   "removed": 0,
+   "same_vertices": false,
+   "complete_primitive": false,
+   "area_change": 40.8387565658867,
+   "logW_change": 0.8486268291285067,
+   "four_volume_change": 1.1974672249858902,
+   "masks": [
+    0,
+    1
+   ],
+   "times": [
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     4
+    ]
+   ]
+  }
+ }
+}

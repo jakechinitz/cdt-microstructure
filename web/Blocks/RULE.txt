@@ -1,0 +1,17 @@
+ZOOMING OUT. Written 26 Dec 2026, after 11:32, before running.
+CORRECTION. My last message said a rise under blocking would mean Einstein's gravity "comes out just from zooming out". Too strong. There are two different things:
+ P. WEIGH THE BLOCKS. Take whole births, measure the steps between blocks of m links (average step over all shifts of the block, m^4 of them), put the weight on that shape. This ASSUMES the weight acts on the coarse shape.
+ Q. ADD THE WAVES. Keep the weight on the fine web, add exp(i k S) over the landing spots the coarse view cannot tell apart, read off the effective cost. This is what the paper's line on erased records says (sum the histories the record cannot separate). No new assumption.
+MARK, both: growth term within 10% of 6 L dL^2.
+GUESS. P passes from m = 2 on: 90%. Q stays near 0.1 to 0.2: 80%.
+READING. P passes, Q fails: Einstein's growth needs the coarse shape as a stated postulate, or a different birth.
+
+ZOOMING OUT DOES NOT GIVE EINSTEIN'S GROWTH TERM BY ITSELF. WEIGHING THE SMOOTHED SHAPE DOES. (26 Dec, 11:32 to 11:44. "Free webs 2026-12-26/Blocks/RULE.txt")
+ CORRECTIONS. (1) My line "comes out just from zooming out" was too strong, see P and Q in RULE.txt. (2) YARDSTICK: births stretch ticks as well as space, so with gaps counted in ticks of the original web the smooth value for whole births is 6 n dL^3 (S = 3 n int f'^2), not 6 (n+1) dL^3. Noticed after seeing the ratio n/(n+1) at every size, then derived. Gentle births unchanged. Half strength at width 3 becomes about 1.13 (was 1.05). Whole births 0.21 and 0.14 (were 0.16 and 0.11). (3) Block runs above size 4 were first spoiled by the end of the time window; fixed, one birth then costs 11.23 at every size.
+ P. WEIGH THE BLOCKS (whole births, average step over m^4 shifts, weight on that shape). No impossible pieces from m = 2 on.
+    Block as big as the box: 1.017, 1.004, 1.000, 0.999, 0.999, 0.999 for widths 3 to 8. PASS.
+    Block 2: 1.013, 0.941, 0.899, 0.871 for widths 3 to 6, heading to about 0.75. Block 3: 0.981, 0.942 (width 4, 5). Block 4: 0.981 (width 5). So small blocks in a big box fall short by up to a quarter; the short-fall shrinks as the block grows.
+ Q. ADD THE WAVES over unseen landing spots, weight on the fine web: 0.22 (width 3), 0.16 (width 4) at strength 0.0459; 0.25, 0.20 at 0.0768. As a likelihood lower still. FAIL. Also the plain cross term does not grow with width (11.5 then 10.4) where Einstein's must grow like n. Two widths only.
+ PAPER (read, not changed). It calls the metric a coarse description, and takes the smooth limit for Regge shapes that approach a smooth one: fits P. Its line on erased records says sum the histories: that is Q. It does not say that the weight reads the smoothed shape.
+ SO. Einstein growth needs either a stated postulate (the weight reads the shape as the records resolve it, smooth over many cells) or a gentler birth.
+ NEXT. One run with births + smoothed weight + waves: does it pick H^2 = Lambda/3 and does the whole-tick trouble go away, since a smoothed birth is spread over many ticks?

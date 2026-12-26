@@ -1,0 +1,31 @@
+width 4 sum 11.617 kinds 153 two-way links 868 part on two-way loops 11.882  4s
+width 5 sum 8.839 kinds 153 two-way links 1324 part on two-way loops 34.361  9s
+width 6 sum 4.250 kinds 153 two-way links 1876 part on two-way loops 63.898  18s
+width 7 sum -2.148 kinds 153 two-way links 2524 part on two-way loops 100.492  31s
+n^2 total -0.9053  on two-way loops 3.5287  on others -4.4339
+ -11.156 ticks (6, 1) space^2 (1.0, 1.0, 0.0) missing angle -0.3984  counts [144, 288, 480, 720]
+ -11.013 ticks (1, 6) space^2 (1.0, 1.0, 0.0) missing angle -0.3933  counts [144, 288, 480, 720]
+   9.301 ticks (5, 1) space^2 (1.333, 1.0, 1.0) missing angle 0.3631  counts [216, 384, 600, 864]
+   9.183 ticks (1, 5) space^2 (1.0, 1.333, 1.0) missing angle 0.3585  counts [216, 384, 600, 864]
+   8.490 ticks (5, 1) space^2 (1.0, 1.0, 0.0) missing angle 0.3537 two-way counts [144, 288, 480, 720]
+   8.153 ticks (1, 5) space^2 (1.0, 1.0, 0.0) missing angle 0.3397 two-way counts [144, 288, 480, 720]
+  -7.069 ticks (1, 1) space^2 (1.0, 1.0, 1.333) missing angle -0.5411  counts [216, 384, 600, 864]
+  -6.695 ticks (4, 1) space^2 (1.333, 1.0, 1.0) missing angle -0.3022 two-way counts [216, 384, 600, 864]
+  -6.542 ticks (1, 4) space^2 (1.0, 1.333, 1.0) missing angle -0.2953 two-way counts [216, 384, 600, 864]
+   4.215 ticks (1, 1) space^2 (1.0, 1.0, 1.333) missing angle 0.3226  counts [216, 384, 600, 864]
+   3.835 ticks (1, 2) space^2 (1.0, 1.333, 1.0) missing angle 0.2397  counts [216, 384, 600, 864]
+   3.728 ticks (2, 1) space^2 (1.333, 1.0, 1.0) missing angle 0.233  counts [216, 384, 600, 864]
+   2.708 ticks (5, 1) space^2 (1.0, 1.0, 1.0) missing angle 0.1102 two-way counts [144, 288, 480, 720]
+  -2.096 ticks (1, 1) space^2 (1.0, 1.0, 1.333) missing angle -0.1604  counts [144, 288, 480, 720]
+  -2.084 ticks (1, 1) space^2 (1.0, 1.0, 1.333) missing angle -0.1595  counts [144, 288, 480, 720]
+  -1.429 ticks (6, 1) space^2 (0.0, 1.0, 0.0) missing angle -0.1133 two-way counts [48, 108, 192, 300]
+  -1.408 ticks (4, 1) space^2 (1.333, 1.0, 1.333) missing angle -0.1263 two-way counts [108, 192, 300, 432]
+   1.350 ticks (4, 2) space^2 (1.333, 1.333, 1.0) missing angle 0.0479 two-way counts [216, 384, 600, 864]
+  -1.278 ticks (1, 1) space^2 (1.0, 1.0, 1.333) missing angle -0.0978  counts [216, 384, 600, 864]
+  -0.726 ticks (4, 3) space^2 (1.333, 1.0, 0.0) missing angle -0.0486 two-way counts [108, 192, 300, 432]
+  -0.373 ticks (5, 2) space^2 (1.0, 1.333, 0.0) missing angle -0.012 two-way counts [144, 288, 480, 720]
+   0.000 ticks (1, 4) space^2 (1.0, 1.333, 1.0) missing angle 0.3686  counts [144, 192, 240, 288]
+   0.000 ticks (1, 2) space^2 (1.0, 1.333, 1.0) missing angle 0.2802  counts [144, 192, 240, 288]
+  -0.000 ticks (6, 1) space^2 (0.0, 1.0, 0.0) missing angle -0.5339 two-way counts [48, 72, 96, 120]
+  -0.000 ticks (1, 5) space^2 (1.0, 1.0, 0.0) missing angle -0.5933 two-way counts [36, 48, 60, 72]
+   0.000 ticks (1, 2) space^2 (1.0, 1.333, 1.0) missing angle 0.2541  counts [72, 96, 120, 144]

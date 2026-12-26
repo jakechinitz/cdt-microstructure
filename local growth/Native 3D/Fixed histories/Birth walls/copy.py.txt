@@ -1,0 +1,1 @@
+This folder contains analytical combinatorial checks, not a production run. See birth.py and RESULT.md.

@@ -1,0 +1,6 @@
+width 3 plain average, all spots, gaps 0 to 7: 11.5 of 73.9 = 0.16
+   strength 0.0459: waves added, effective cost 12.1 = 0.16 of known (fading 4.0) | as likelihood 6.9 = 0.09
+   strength 0.0768: waves added, effective cost 13.7 = 0.19 of known (fading 6.7) | as likelihood 3.5 = 0.05
+width 4 plain average, all spots, gaps 0 to 7: 10.4 of 92.4 = 0.11
+   strength 0.0459: waves added, effective cost 11.6 = 0.13 of known (fading 8.6) | as likelihood 1.2 = 0.01
+   strength 0.0768: waves added, effective cost 14.9 = 0.16 of known (fading 14.8) | as likelihood -5.2 = -0.06

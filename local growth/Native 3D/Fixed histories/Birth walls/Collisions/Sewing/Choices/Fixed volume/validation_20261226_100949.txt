@@ -1,0 +1,6 @@
+raw walks in band before symmetry weights 0 2158
+glued volume 0 6777.737950147455 worst interior profile discrepancy 7.105427357601002e-14
+raw walks in band before symmetry weights 1 3321
+glued volume 1 6663.8444617751975 worst interior profile discrepancy 8.526512829121202e-14
+matched {'q': 0, 'counts': [0, 152, 0, 2, 2, 0, 0, 0, 0, 0, 0, 2, 0], 'D': 356, 'V4': 48020.926713626606, 'lnW': -94.43668295237946}
+matched {'q': 1, 'counts': [0, 152, 0, 2, 2, 0, 0, 0, 0, 0, 0, 2, 0], 'D': 356, 'V4': 47561.27082791671, 'lnW': -126.8167701461518}

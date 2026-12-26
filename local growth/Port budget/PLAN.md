@@ -1,0 +1,5 @@
+# Four ports at the front
+
+Use the saved speed-limited 27-origin metric run, the five masks (0, 27, 189, 513, 729 refined parents) and the order-4 active wave stencil. Assign one active coefficient per corresponding site in its own parent. Benchmark one real word per directed port per exchange, four incoming and four outgoing, simultaneous bidirectional links. Complex waves stand for two real experiments. This is an engineering budget. A word is not a microscopic bit, and no conversion between solver time and native ticks is presumed.
+
+Measure the dependency distance, a shortest-path traffic schedule and rank across cuts. Try to reduce messages by routing identical signals together. Count costs for one application separately from a whole time step. Distinguish necessary bounds from the costs of particular routes. The full uniform phase retains the option of a local site basis. Test cheaper approximations on the earlier 5% final long-wave criterion. Keep the old propagation controls and disclose all new assumptions. Compare shorter pulses and the worst error if possible. No change to the gravity or growth schedule.

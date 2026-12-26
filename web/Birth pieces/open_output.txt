@@ -1,0 +1,14 @@
+===== up pieces 166350 events 10711
+  piece ticks (0, 1, 2, 3, 4) count 3462 | imaginary time: smallest 0.374  4-volume 0.04277 | real time signs -+++
+  inner walls not shared by two: 0  folded walls: 0 {}
+  inner events not closing like a sphere: 0  pieces around an event: {84: 1, 90: 6, 100: 12, 120: 346, 126: 1, 130: 9, 140: 27}
+  one-tick neighbours (in,out): {(4, 4): 383, (2, 4): 6, (3, 4): 12, (1, 4): 1}
+===== down pieces 166350 events 10711
+  piece ticks (0, 1, 2, 3, 4) count 3006 | imaginary time: smallest 0.374  4-volume 0.04277 | real time signs -+++
+  piece ticks (0, 1, 2, 3, 5) count 162 | imaginary time: smallest 0.2479  4-volume 0.04277 | real time signs -+++
+  piece ticks (0, 1, 2, 4, 5) count 126 | imaginary time: smallest -0.0  4-volume 0.0 | real time signs -0++
+  piece ticks (0, 1, 3, 4, 5) count 96 | imaginary time: smallest -0.0  4-volume 0.0 | real time signs -0++
+  piece ticks (0, 2, 3, 4, 5) count 72 | imaginary time: smallest 0.23  4-volume 0.04277 | real time signs -+++
+  inner walls not shared by two: 0  folded walls: 0 {}
+  inner events not closing like a sphere: 0  pieces around an event: {84: 1, 90: 6, 100: 12, 120: 346, 126: 1, 130: 9, 140: 27}
+  one-tick neighbours (in,out): {(1, 4): 2, (4, 4): 337, (3, 4): 24, (4, 3): 27, (2, 4): 12}

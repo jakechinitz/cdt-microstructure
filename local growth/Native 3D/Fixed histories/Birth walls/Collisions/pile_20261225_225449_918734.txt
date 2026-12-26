@@ -1,0 +1,5 @@
+[(0, 0, 0, 8)] 6 shuffled orders each on 11764 arrows agree
+[(0, 0, 0, 8), (2, 1, 3, 11)] 6 shuffled orders each on 19160 arrows agree
+[(0, 0, 0, 8), (1, 0, 0, 9)] 6 shuffled orders each on 21048 arrows agree
+[(0, 0, 0, 8), (0, 0, 0, 8)] 6 shuffled orders each on 22016 arrows agree
+[(0, 0, 0, 8), (2, 1, 3, 11), (1, 0, 1, 10)] 6 shuffled orders each on 31636 arrows agree

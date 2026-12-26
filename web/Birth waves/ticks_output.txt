@@ -1,0 +1,10 @@
+whole ticks, slower growth: mean wait / Einstein wait
+  H 1e-04 L    300 phi      3.6 wait 145 ticks, phase per tick 0.012 | real 0.975 imag -0.413
+  H 1e-04 L    600 phi     14.4 wait 73 ticks, phase per tick 0.099 | real 1.041 imag -0.051
+  H 1e-04 L   1200 phi     57.7 wait 36 ticks, phase per tick 0.793 | real 1.332 imag -0.094
+  H 1e-04 L   3000 phi    360.6 wait 15 ticks, phase per tick 12.393 | real 0.891 imag -0.087
+  H 1e-06 L   3000 phi      3.6 wait 1455 ticks, phase per tick 0.001 | real 0.973 imag -0.421
+  H 1e-06 L   8000 phi     25.6 wait 546 ticks, phase per tick 0.024 | real 1.013 imag -0.059
+  H 1e-06 L  14000 phi     78.5 wait 312 ticks, phase per tick 0.126 | real 1.009 imag -0.064
+  H 1e-06 L  40000 phi    641.0 wait 109 ticks, phase per tick 2.938 | real 0.584 imag 1.735
+  H 1e-06 L 100000 phi   4006.5 wait 44 ticks, phase per tick 45.900 | real 10.212 imag -0.155

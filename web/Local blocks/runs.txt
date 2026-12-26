@@ -1,0 +1,15 @@
+block 3 width 4 | cross 72.507
+block 2 width 5 | cross 83.020
+block 3 width 6 | cross 101.510
+block 4 width 5 | one birth 13.591 | cross 90.663 | over 6 n dL^3 0.9815 | runs 392 | 19s of cpu
+block 4 width 6 | one birth 16.113 | cross 105.930 | over 6 n dL^3 0.9557 | runs 652 | 128s of cpu
+block 5 width 6 | one birth 13.057 | cross 109.157 | over 6 n dL^3 0.9848 | runs 736 | 174s of cpu
+block 5 width 7 | one birth 15.099 | cross 124.955 | over 6 n dL^3 0.9663 | runs 1140 | 492s of cpu
+
+w 17 | H 0.0060 sizes 40-60 w 17 U1 6 eta 0.10 g 1 | phase per tick 0.56, per birth 12, births per tick 0.10 | time 31.7-1.0i Einstein 27.7+1.4i ratio 1.139-0.093i MISS 16.7% | cancelling 2e-02, ticks 2139
+w 30.6 | H 0.0060 sizes 80-100 w 30.6 U1 18 eta 0.10 g 1 | phase per tick 3.47, per birth 39, births per tick 0.18 | time 15.0+0.4i Einstein 15.1+0.8i ratio 0.992-0.023i MISS 2.5% | cancelling 7e-02, ticks 672
+w 37.4 | H 0.0060 sizes 100-120 w 37.4 U1 27 eta 0.10 g 1 | phase per tick 6.41, per birth 59, births per tick 0.22 | time 12.1+0.5i Einstein 12.3+0.6i ratio 0.984-0.011i MISS 1.9% | cancelling 2e-01, ticks 685
+w 37.4 | H 0.0045 sizes 100-120 w 37.4 U1 20 eta 0.10 g 1 | phase per tick 3.61, per birth 45, births per tick 0.16 | time 16.1+1.2i Einstein 16.4+0.8i ratio 0.981+0.027i MISS 3.3% | cancelling 2e+00, ticks 915
+w 37.4 | H 0.0075 sizes 100-120 w 37.4 U1 34 eta 0.10 g 1 | phase per tick 10.01, per birth 74, births per tick 0.27 | time 9.8+0.2i Einstein 9.8+0.5i ratio 0.995-0.029i MISS 3.0% | cancelling 6e-02, ticks 550
+w 47.6 | H 0.0060 sizes 130-150 w 47.6 U1 43 eta 0.10 g 1 | phase per tick 13.37, per birth 97, births per tick 0.28 | time 9.6+0.4i Einstein 9.6+0.5i ratio 0.996-0.010i MISS 1.1% | cancelling 7e-01, ticks 864
+w 24 | H 0.0060 sizes 130-150 w 24 U1 22 eta 0.10 g 1 | phase per tick 13.37, per birth 97, births per tick 0.28 | time 7.8+0.2i Einstein 9.6+0.5i ratio 0.813-0.023i MISS 18.8% | cancelling 4e+00, ticks 864

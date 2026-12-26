@@ -1,0 +1,14 @@
+size 2 | pieces 16992 impossible 14 (imaginary 14 real 12)
+region 874 pieces, events 162, possible candidates 476798  12s
+ANSWER: OPTIMAL  50s
+CHECK whole patch: pieces 17020 impossible imaginary 0 real 0 | bad walls 0 | outputs not joined 0 | volume 17426.6069 was 17426.6069 | new-part pieces with same-tick pair 120
+size 3 | pieces 28884 impossible 54 (imaginary 54 real 40)
+region 950 pieces, events 240, possible candidates 664024  18s
+ANSWER: INFEASIBLE  50s
+size 3 | pieces 28884 impossible 54 (imaginary 54 real 40)
+region 2590 pieces, events 381, possible candidates 1617667  51s
+ANSWER: OPTIMAL  178s
+CHECK whole patch: pieces 28952 impossible imaginary 0 real 0 | bad walls 0 | outputs not joined 0 | volume 29611.5323 was 29611.5323 | new-part pieces with same-tick pair 260
+size 2 | bent triangles 1330 | sum area x angle -9.33 | farthest from the edge of the patch 1.13 links, 95 percent of the bending within 0.81 | window reaches about 2.8
+size 3 | bent triangles 2858 | sum area x angle -23.55 | farthest from the edge of the patch 1.42 links, 95 percent of the bending within 0.82 | window reaches about 3.4
+CHECK of the edge: pieces per repeat 252 | impossible imaginary 0 real 0 | walls not used once from each side 0 | events in new part 10 outputs not joined 0 | new-part pieces with a same-tick pair 42 (before 12 )

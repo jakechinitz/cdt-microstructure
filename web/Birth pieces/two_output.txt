@@ -1,0 +1,5 @@
+second after the first has healed | unread [0, 0, 0, 0, 0, 0, 0, 0] | sheets placed 8 of 8 | ok  walls with more than two pieces 0, events per tick at the end [216, 216, 216, 216]
+same tick, far apart | unread [0, 0, 0, 0, 0, 0, 0, 0] | sheets placed 8 of 8 | ok  walls with more than two pieces 0, events per tick at the end [216, 216, 216, 216]
+one tick later, at a neighbour | unread [0, 0, 0, 0, 0, 0, 0, 0] | sheets placed 8 of 8 | ok  walls with more than two pieces 0, events per tick at the end [215, 216, 216, 216]
+three ticks later, elsewhere | unread [0, 0, 0, 0, 0, 342, 267, 488] | sheets placed 8 of 8 | ok  walls with more than two pieces 0, events per tick at the end [177, 201, 220, 233]
+same event twice | unread [0, 0, 0, 0, 0, 0, 0, 0] | sheets placed 8 of 8 | ok  walls with more than two pieces 0, events per tick at the end [216, 216, 216, 216]

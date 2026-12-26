@@ -1,0 +1,17 @@
+WHICH LOOPS CARRY THE PRICE PER AREA OF A BIRTH'S FRONT? Written 26 Dec 2026, after 10:29, before running. A minute or two.
+Rule D lengths ("fewest links"). One birth, widths 4 to 8. Sort every bent loop by kind (its three lengths, its missing angle). Count each kind at each width, take the n^2 part.
+A link is TWO-WAY if two pieces that share it have different chains of steps between its ends (868 at width 4).
+MARKS
+ 1 the kinds add up to -0.905 per n^2.
+ 2 GLUE problem: at least 90% of the price (net) sits on loops that hold a two-way link. REAL price: at most 10%. In between: mixed, say so.
+ 3 Then the same for one sheet alone in open space (one front, no crossings): price per unit of front. Does one flat front already cost, or only the crossings of fronts?
+
+RESULT 1, 2: total -0.905 as before. Two-way loops +3.53, others -4.43: MIXED. Gross terms of about 10 each cancel to 2%. (GPT is sorting the loops by star, "Rim"; not repeated here.)
+ON PAPER, before running. Around the front of ONE sheet (family j, entering along i) the path closes up to a shift n_j. Its part along the front (spanned by l and m) has squared length 1/4. In smooth geometry with everything the same along the front: integral of R = -(1/4) integral F^2 plus nothing else at fixed size along the front, and F must add up to that shift. So a single front MUST have a negative price, about -(1/4)/(8 x core area) x 1.0887 per cell.
+ In a full birth the front of sheet j along i and the front of sheet i along j lie on the same plane. Together the shift is n_j - n_i. Its part ALONG the front is zero. So the price is NOT forced for the pair. A leftover price then belongs to how the core is filled.
+TEST. Straight fronts, same everywhere along l and m. D = extra ticks from the other two sheets (2 in a full birth).
+ M1 pair with D = 2 gives -0.905/6 = -0.151 per cell (6 planes): then the area price of a birth is explained.
+ M2 single front negative for D = 0, 1, 2.
+ M3 report the pair for D = 0, 1, 2.
+
+RESULT (10:32). M1 PASS: pair, D = 2: -0.1509 per cell; 6 x that = -0.905. M2 PASS: single front -0.110, -0.089, -0.075 for D = 0, 1, 2. M3: the pair costs exactly twice a single front at every D. The along-shifts of the two fronts do NOT cancel: they sit one step apart and each pays by itself.

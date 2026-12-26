@@ -1,0 +1,15 @@
+  N 4 FOUND cells 64, opposite-colour neighbours: 2 x16
+  N 4 FOUND cells 68, opposite-colour neighbours: 2 x8 3 x8
+N 4 corners per colour: tries 1460992 accepted 12044 | lowest miss at that size 0 | hits 621, different kinds 2
+  N 5 FOUND cells 90, opposite-colour neighbours: 3 x20
+N 5 corners per colour: tries 1266688 accepted 20933 | lowest miss at that size 0 | hits 1, different kinds 1
+N 6 corners per colour: tries 1484032 accepted 41939 | lowest miss at that size 18 | hits 0, different kinds 0
+N 7 corners per colour: tries 1620736 accepted 61008 | lowest miss at that size 12 | hits 0, different kinds 0
+N 8 corners per colour: tries 2076928 accepted 91242 | lowest miss at that size 26 | hits 0, different kinds 0
+N 9 corners per colour: tries 1945600 accepted 77781 | lowest miss at that size 12 | hits 0, different kinds 0
+N 10 corners per colour: tries 2065408 accepted 72289 | lowest miss at that size 22 | hits 0, different kinds 0
+N 12 corners per colour: tries 1841920 accepted 57807 | lowest miss at that size 38 | hits 0, different kinds 0
+N 6 corners per colour: tries 6104064 accepted 481085 | lowest miss at that size 2 | hits 0, different kinds 0
+N 7 corners per colour: tries 7116544 accepted 657937 | lowest miss at that size 10 | hits 0, different kinds 0
+N 8 corners per colour: tries 6273024 accepted 635377 | lowest miss at that size 24 | hits 0, different kinds 0
+N 10 corners per colour: tries 6513920 accepted 529101 | lowest miss at that size 10 | hits 0, different kinds 0

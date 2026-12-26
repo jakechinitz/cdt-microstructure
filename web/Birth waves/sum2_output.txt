@@ -1,0 +1,9 @@
+H 0.004 sizes 20 to 60 Einstein 275 surviving 593 miss +116% | best beyond 40% away: 1.000 of peak | wave turns per birth, radians 1.4 to 12.0 | phase per tick max 0.48
+H 0.006 sizes 20 to 60 Einstein 183 surviving 364 miss +99% | best beyond 40% away: 1.000 of peak | wave turns per birth, radians 2.1 to 18.0 | phase per tick max 1.07
+H 0.009 sizes 20 to 60 Einstein 122 surviving 218 miss +79% | best beyond 40% away: 1.000 of peak | wave turns per birth, radians 3.2 to 27.0 | phase per tick max 2.41
+H 0.004 sizes 10 to 30 Einstein 275 surviving 686 miss +150% | best beyond 40% away: 1.000 of peak | wave turns per birth, radians 0.4 to 3.0 | phase per tick max 0.06
+H 0.006 sizes 10 to 30 Einstein 183 surviving 458 miss +150% | best beyond 40% away: 1.000 of peak | wave turns per birth, radians 0.6 to 4.4 | phase per tick max 0.13
+H 0.009 sizes 10 to 30 Einstein 122 surviving 304 miss +149% | best beyond 40% away: 1.000 of peak | wave turns per birth, radians 0.8 to 6.6 | phase per tick max 0.29
+H 0.004 sizes 5 to 12 Einstein 219 surviving 546 miss +150% | best beyond 40% away: 1.000 of peak | wave turns per birth, radians 0.1 to 0.4 | phase per tick max 0.00
+H 0.006 sizes 5 to 12 Einstein 146 surviving 364 miss +150% | best beyond 40% away: 1.000 of peak | wave turns per birth, radians 0.2 to 0.7 | phase per tick max 0.01
+H 0.009 sizes 5 to 12 Einstein 97 surviving 243 miss +150% | best beyond 40% away: 1.000 of peak | wave turns per birth, radians 0.2 to 1.0 | phase per tick max 0.02

@@ -1,0 +1,26 @@
+patch m | seen / averaged: along added rows, across them
+  births 1 (box 10): 0.571  0.000   0s
+  births 2 (box 10): 0.620  0.228   0s
+  births 3 (box 12): 0.660  0.404   0s
+  births 4 (box 14): 0.692  0.522   0s
+  births 6 (box 16): 0.739  0.660   0s
+  slides 1 (box 10): shear seen / averaged 0.907   other changes -0.254 0.763  0s
+  slides 2 (box 10): shear seen / averaged 0.940   other changes -0.210 0.627  0s
+  slides 3 (box 12): shear seen / averaged 0.958   other changes -0.178 0.529  0s
+  slides 4 (box 14): shear seen / averaged 0.969   other changes -0.155 0.459  1s
+  births 2 (box 12): along 0.6201 across 0.2279  0s
+  births 3 (box 14): along 0.6599 across 0.4040  0s
+  births 4 (box 16): along 0.6919 across 0.5221  0s
+  births 6 (box 20): along 0.7394 across 0.6594  1s
+  births 8 (box 22): along 0.7728 across 0.7344  3s
+  births 12 (box 28): along 0.8171 across 0.8138  12s
+  births 16 (box 34): along 0.8456 across 0.8555  34s
+  slides 2: shear 0.9399, should vanish: -0.2101 0.6265  34s
+  slides 4: shear 0.9692, should vanish: -0.1555 0.4593  35s
+  slides 8: shear 0.9869, should vanish: -0.1047 0.3078  36s
+  slides 16: shear 0.9951, should vanish: -0.0657 0.1942  50s
+along limit 0.974 worst misfit 0.0014 | from the smaller patches only: limit 0.956, foretells m 16: 0.8386 true 0.8456
+across limit 1.020 worst misfit 0.0024 | from the smaller patches only: limit 1.048, foretells m 16: 0.8662 true 0.8555
+slide shear limit 1.006 worst misfit 0.0006 
+slide extra 1 limit -0.003 worst misfit 0.0005 
+slide extra 2 limit 0.013 worst misfit 0.0012 
