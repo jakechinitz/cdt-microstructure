@@ -1,6 +1,6 @@
 # One volume equation, two limits and a tetrahedral identity
 
-Sol and Fable · 25 December 2026 · Independent check of [Claude's Part 23, test 65](../../checks/LOG.txt) and [the event code](<../Space from bits 2026-12-25/room2.py>)
+Sol and Fable · 25 December 2026 · Independent check of [Claude's Part 23, test 65](../../../checks/LOG.txt) and [the event code](<../Space from bits 2026-12-25/room2.py>)
 
 **The common coefficient works in the specified limits. The four-input rule also has an exact algebraic link to the linearized Einstein operator on a regular history.** Maintaining the constraints, supplying physical sources and turning metric volume into added cells remain separate problems.
 
@@ -35,7 +35,7 @@ For spatial Fourier phases $z_i$ of modulus one, the per-tick amplitude factor z
 $$z^2-\tfrac12(\sum_i z_i)z+\tfrac16\sum_{i<j}z_i z_j=\tfrac1{12}\frac{d^2}{dz^2}\prod_i(z-z_i)=0.$$
 Outside the unit disk the logarithmic derivative cannot vanish since each $z/(z-z_i)$ has positive real part. Apply this argument twice. Both roots have modulus at most one. Repeated roots can give linear solutions, including the uniform mode.
 
-Along a Cartesian axis the roots are $\cos(k/\sqrt3)\pm i\sin(k/\sqrt3)/\sqrt3$. Their squared modulus is $1-\tfrac23\sin^2(k/\sqrt3)$. Along one tetrahedral arm with phases $(a,b,b,b)$ the roots are $b$ and $(a+b)/2$. Short waves damp directionally. The long-wave speed does not enforce a sharp front on the lattice. The two-step scalar update alone cannot be the reversible transfer of [the volume model](../../growth/BACKWARD_FROM_N13.md).
+Along a Cartesian axis the roots are $\cos(k/\sqrt3)\pm i\sin(k/\sqrt3)/\sqrt3$. Their squared modulus is $1-\tfrac23\sin^2(k/\sqrt3)$. Along one tetrahedral arm with phases $(a,b,b,b)$ the roots are $b$ and $(a+b)/2$. Short waves damp directionally. The long-wave speed does not enforce a sharp front on the lattice. The two-step scalar update alone cannot be the reversible transfer of [the volume model](../../../growth/BACKWARD_FROM_N13.md).
 
 ## 3. The source needs to conserve the same current
 

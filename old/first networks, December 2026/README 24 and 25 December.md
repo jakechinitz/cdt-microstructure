@@ -6,7 +6,7 @@ Work of 23 to 25 December 2026, directed by Jake Chinitz. Calculations were done
 
 ## Where it stands, 25 December
 
-The question is now narrower: how do expansion, light and gravity appear on a web of cells with four links each? Start with [`Space from bits 2026-12-25/WHERE WE STAND.md`](<../checks/WHERE WE STAND.md>).
+The question is now narrower: how do expansion, light and gravity appear on a web of cells with four links each? Start with [`Space from bits 2026-12-25/WHERE WE STAND.md`](<../../checks/WHERE WE STAND.md>).
 
 **Main results**
 
@@ -21,7 +21,7 @@ The question is now narrower: how do expansion, light and gravity appear on a we
 | Births at a fixed chance per new cell act like a cosmological constant | width within 5.9% | test 58, `order3.cpp` |
 | A lossless wave rule for light on four links | exact loss-free, one speed for long waves | test 44a, `wave.py` |
 
-**GPT's growing web.** [`Boundary growth 2026-12-25/EXPANDING_WEB.md`](../growth/EXPANDING_WEB.md) describes a working simulation that approaches de Sitter expansion. New volume can host further births, and that feedback sets a steady rate. On the largest web, with 221,184 regions, the rate came within 0.1% of the predicted value, and a test wave froze as expected, with a 1.23% error. Before this upload the smallest case was rerun from the code here and matched the saved run.
+**GPT's growing web.** [`Boundary growth 2026-12-25/EXPANDING_WEB.md`](../../growth/EXPANDING_WEB.md) describes a working simulation that approaches de Sitter expansion. New volume can host further births, and that feedback sets a steady rate. On the largest web, with 221,184 regions, the rate came within 0.1% of the predicted value, and a test wave froze as expected, with a 1.23% error. Before this upload the smallest case was rerun from the code here and matched the saved run.
 
 It is an effective model. The three-dimensional web, the shared clock, the birth chance, the way growth fronts add and the wave law were all put in by hand. It shows how the theory could be completed. It does not derive expansion from the theory. Open `A growing web.html` in a browser for the replay.
 

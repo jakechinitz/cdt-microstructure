@@ -2,7 +2,7 @@
 
 Sol and Fable · 25 December 2026 · Homogeneous research model
 
-[Derivation and assumptions](VOLUME_DERIVATION.md) · [Numerical checks](<../archive/Boundary growth 2026-12-25/VOLUME_CHECKS.md>) · [Earlier spatial simulation](EXPANDING_WEB.md) · [Earlier matching exercise](FROM_THE_PAPER.md)
+[Derivation and assumptions](VOLUME_DERIVATION.md) · [Numerical checks](<../old/first networks, December 2026/Boundary growth 2026-12-25/VOLUME_CHECKS.md>) · [Earlier spatial simulation](EXPANDING_WEB.md) · [Earlier matching exercise](FROM_THE_PAPER.md)
 
 **Yes in a conditional model.** I removed the stochastic birth rate, the rule forbidding shrinkage and the superposition of growing sheet fronts. An equal-volume quantum step with both directions allowed can start from its least-volume state with zero mean velocity, expand as a matter solution, and approach exponential expansion if vacuum density settles above zero in the allowed range.
 

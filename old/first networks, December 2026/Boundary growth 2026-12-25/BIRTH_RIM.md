@@ -2,7 +2,7 @@
 
 25 December 2026 · Sol and Fable · Paper calculation only
 
-[Claude's consolidation](<../../checks/WHERE WE STAND.md>) · [Part 25 and rim notes](../../checks/LOG.txt) · [Rim metric](../../checks/rim.py) · [Weak-field code](../../checks/grav2.py) · [Previous junction argument](ROOM_AND_VOLUME.md) · [Full manuscript](<../../01 Current Papers/Full/Entropic Scalar EFT.tex>)
+[Claude's consolidation](<../../../checks/WHERE WE STAND.md>) · [Part 25 and rim notes](../../../checks/LOG.txt) · [Rim metric](../../../checks/rim.py) · [Weak-field code](../../../checks/grav2.py) · [Previous junction argument](ROOM_AND_VOLUME.md) · [Full manuscript](<../../01 Current Papers/Full/Entropic Scalar EFT.tex>)
 
 **Verdict.** With the copied-sheet metric used in rim.py, the edge of a birth fails the tidal-field comparison. More generally, no choice of four sheet thicknesses in that metric can produce the stationary weak field of isolated ordinary stock. The obstruction survives changes to the speed, sign, shape and superposition of the sheets at linear order. It does not apply to the general symmetric ten-component perturbation in grav2.py.
 
@@ -77,7 +77,7 @@ Here u is fractional extra spatial volume. In link coordinates the additional me
 
 **Wave counting.** For any nonzero complex null difference covector D, the map $H^{ab}\mapsto D_a H^{ab}$ on the ten symmetric components has rank four. For example choose a vector w with $D_aw^a=1$ and use $H=w\otimes v+v\otimes w-(D\cdot v)w\otimes w$ to reach any v. Residual gauge variations $D^a\xi^b+D^b\xi^a-g^{ab}(D\cdot\xi)$ are in the kernel and have rank four. A vanishing variation first gives $D\cdot\xi=0$ by tracing and then $\xi=0$ by contracting with w. This proves $10-4-4=2$ algebraically for nonzero on-shell symbols. The zero covector is exceptional. Mode count alone does not establish undamped propagation or positive physical norm at every lattice wavelength.
 
-**The field tested for conservation differs from the metric source.** In [conserve.py](../../checks/conserve.py) and part (b) of grav2.py, near-end booking makes the first-index divergence of $J^{ab}=L^a p^b$ telescope after accounting for startup. Here L is the one-hot outgoing link current. This is a valid improvement over my earlier density-only source. In parts (c,d) the code explicitly takes the symmetric part. The earlier residual does not cover that operation.
+**The field tested for conservation differs from the metric source.** In [conserve.py](../../../checks/conserve.py) and part (b) of grav2.py, near-end booking makes the first-index divergence of $J^{ab}=L^a p^b$ telescope after accounting for startup. Here L is the one-hot outgoing link current. This is a valid improvement over my earlier density-only source. In parts (c,d) the code explicitly takes the symmetric part. The earlier residual does not cover that operation.
 
 A counterexample occurs before the breakup. Take the resting segment with $p^a=P/4$ for all four link indices. At an ordinary turn with incoming link 0 and outgoing link 1, only the previous occupied site contributes to the incoming sum. For $D_a=1-P_a$,
 $$D_aJ^{ab}=0,\qquad D_aJ^{ba}=P\,\delta^b_1-(P/4)\delta^b_0.$$
@@ -85,7 +85,7 @@ Thus the symmetric part has divergence $P/2$ in component 1. This is a local sou
 
 ## 7. Cross-check against Claude's new slip matrix
 
-The later [sheets.py](../../checks/sheets.py) allows a general coframe perturbation B with $h=gB+B^Tg$. The following calculation makes contact with section 5 without fitting a source. In the link basis, write J for the matrix of ones. The time projector is $P_t=J/4$ and the spatial projector is $P_s=I-J/4$. A common spatial scale perturbation A and clock perturbation n are
+The later [sheets.py](../../../checks/sheets.py) allows a general coframe perturbation B with $h=gB+B^Tg$. The following calculation makes contact with section 5 without fitting a source. In the link basis, write J for the matrix of ones. The time projector is $P_t=J/4$ and the spatial projector is $P_s=I-J/4$. A common spatial scale perturbation A and clock perturbation n are
 $$B=A P_s+nP_t=A I+(n-A)J/4.$$
 Even expansion in conformal time gives $n=A$, hence $B=AI$. For the stationary weak field put $n=-A$. This yields
 $$\boxed{B=A(I-J/2).}$$

@@ -1,6 +1,6 @@
 # Deriving the reversible volume operator
 
-[Overview](REVERSIBLE_VOLUME.md) · [Checks](<../archive/Boundary growth 2026-12-25/VOLUME_CHECKS.md>) · [Full paper](<../../01 Current Papers/Full/Entropic Scalar EFT.tex>)
+[Overview](REVERSIBLE_VOLUME.md) · [Checks](<../old/first networks, December 2026/Boundary growth 2026-12-25/VOLUME_CHECKS.md>) · [Full paper](<../../01 Current Papers/Full/Entropic Scalar EFT.tex>)
 
 ## 1. Separate microscopic premises from the selected gravity branch
 

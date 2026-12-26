@@ -2,7 +2,7 @@
 
 Sol and Fable · 25 December 2026 · research note
 
-[Previous 40-site calculation](TETRAHEDRAL_VOLUME.md) · [Prediction recorded before enumeration](fifth_plan.md) · [Volume derivation](../../growth/VOLUME_DERIVATION.md) · [Full manuscript source](<../../01 Current Papers/Full/Entropic Scalar EFT.tex>)
+[Previous 40-site calculation](TETRAHEDRAL_VOLUME.md) · [Prediction recorded before enumeration](fifth_plan.md) · [Volume derivation](../../../growth/VOLUME_DERIVATION.md) · [Full manuscript source](<../../01 Current Papers/Full/Entropic Scalar EFT.tex>)
 
 **The 50-site step misses the 3% test.** Its strength runs 6.89% high. The reverse step still puts 99.868% of its normalized weight back along the incoming combination of shapes. Shape recovery and the speed of volume change are different questions. A conditional choice of no-change energy keeps the small volume simulation close, even as the spatial tests reveal problems.
 

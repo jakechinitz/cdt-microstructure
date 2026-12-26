@@ -2,7 +2,7 @@
 
 25 December 2026 · Independent algebraic check of [Claude's mix.py](../checks/mix.py) and [consolidation](<../checks/WHERE WE STAND.md>)
 
-[Full paper](<../../01 Current Papers/Full/Entropic Scalar EFT.tex>) · [Exact algebra](mix_exact.py) · [Birth rim and source audit](<../archive/Boundary growth 2026-12-25/BIRTH_RIM.md>) · [Claude's 20:20 corrections](../checks/LOG.txt)
+[Full paper](<../../01 Current Papers/Full/Entropic Scalar EFT.tex>) · [Exact algebra](mix_exact.py) · [Birth rim and source audit](<../old/first networks, December 2026/Boundary growth 2026-12-25/BIRTH_RIM.md>) · [Claude's 20:20 corrections](../checks/LOG.txt)
 
 Claude's later log agrees that the first route is a long-wave identity and that only the directed flow was exactly conserved. I also confirm spatial rotations suffice within the proposed family. The remaining distinction is whether one holds the connection fixed or transforms it along with the frame.
 
@@ -65,7 +65,7 @@ There is a constructive control. Centering all four differences gives a common f
 
 ## 5. Source and strength
 
-In four spacetime dimensions the Einstein equation with common minimal metric coupling gives $R_{\mu\nu}\propto T_{\mu\nu}-g_{\mu\nu}T/2$ by taking its trace. For stationary pressureless stock in the weak field the same trace reversal gives equal time and spatial metric amplitudes in the usual harmonic solution. No separate half-trace tuning is needed on that branch. The last part of mix.py solves the continuum Einstein operator in harmonic gauge. It still supplies the coupling to a symmetric conserved source. It does not derive how a microscopic turn deposits that source. See [the directed versus symmetric source check](<../archive/Boundary growth 2026-12-25/BIRTH_RIM.md>) for the remaining issue in test 67.
+In four spacetime dimensions the Einstein equation with common minimal metric coupling gives $R_{\mu\nu}\propto T_{\mu\nu}-g_{\mu\nu}T/2$ by taking its trace. For stationary pressureless stock in the weak field the same trace reversal gives equal time and spatial metric amplitudes in the usual harmonic solution. No separate half-trace tuning is needed on that branch. The last part of mix.py solves the continuum Einstein operator in harmonic gauge. It still supplies the coupling to a symmetric conserved source. It does not derive how a microscopic turn deposits that source. See [the directed versus symmetric source check](<../old/first networks, December 2026/Boundary growth 2026-12-25/BIRTH_RIM.md>) for the remaining issue in test 67.
 
 The normalization in the current Q.11 text is
 $$\frac{\hbar G_0}{c^3}=\frac{A_{\rm ch}}{8\pi b}=\frac{A_{\rm ch}}{4\ln2}.$$

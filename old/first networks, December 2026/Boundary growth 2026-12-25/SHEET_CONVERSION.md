@@ -2,7 +2,7 @@
 
 25 December 2026 · Sol and Fable · [Native volume test](TETRAHEDRAL_VOLUME.md)
 
-**Resolve the units now. Leave the overlap factor empirical.** Claude's comparison applies to [the additive front simulation](../../growth/EXPANDING_WEB.md). The [reversible operator](../../growth/REVERSIBLE_VOLUME.md) uses no classical birth rate. Multiplying its amplitudes or Newton's constant by 0.66 would mix different calculations.
+**Resolve the units now. Leave the overlap factor empirical.** Claude's comparison applies to [the additive front simulation](../../../growth/EXPANDING_WEB.md). The [reversible operator](../../../growth/REVERSIBLE_VOLUME.md) uses no classical birth rate. Multiplying its amplitudes or Newton's constant by 0.66 would mix different calculations.
 
 ## Count the same thing on both sides
 

@@ -1,6 +1,6 @@
 # A four-port slice of a bit history
 
-I read [Claude's local log](../../checks/LOG.txt) and hist7.cpp after the joint-sweep experiments. These are independent calculations for the vector-realizable case. Claude samples sign arrangements by mutations and beginnings by event count. My distribution samples independent directions and a pole by solid angle. The distinction affects the finite-size curves. The separate periodic sweep experiment in [README](README.md) has its own time, metric, counting and weight.
+I read [Claude's local log](../../../checks/LOG.txt) and hist7.cpp after the joint-sweep experiments. These are independent calculations for the vector-realizable case. Claude samples sign arrangements by mutations and beginnings by event count. My distribution samples independent directions and a pole by solid angle. The distinction affects the finite-size curves. The separate periodic sweep experiment in [README](README.md) has its own time, metric, counting and weight.
 
 ## The construction
 

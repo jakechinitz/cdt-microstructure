@@ -1,6 +1,6 @@
 # What the paper already gives the growth model
 
-Companion to [the working simulation](EXPANDING_WEB.md) and [the earlier question about reversal](<../archive/Boundary growth 2026-12-25/ONTOLOGY_BRIDGE.md>). Line numbers refer to the current [full paper](<../../01 Current Papers/Full/Entropic Scalar EFT.tex>). This is an independent research note. No manuscript changes.
+Companion to [the working simulation](EXPANDING_WEB.md) and [the earlier question about reversal](<../old/first networks, December 2026/Boundary growth 2026-12-25/ONTOLOGY_BRIDGE.md>). Line numbers refer to the current [full paper](<../../01 Current Papers/Full/Entropic Scalar EFT.tex>). This is an independent research note. No manuscript changes.
 
 ## Finding
 
@@ -72,7 +72,7 @@ The converse is conditional. Evolve the response with this intensity and initial
 
 ## 4. Numerical check on the stored release histories
 
-[Plan](<../archive/Boundary growth 2026-12-25/RELEASE_PLAN.md>) · [Mean simulator](<../archive/Boundary growth 2026-12-25/release_front.py>) · [Output](<../archive/Boundary growth 2026-12-25/release_comparison.csv>) · [History traces](<../archive/Boundary growth 2026-12-25/release_trace.csv>) · [Radiation code](<../archive/Boundary growth 2026-12-25/radiation_front.py>) · [Radiation check](<../archive/Boundary growth 2026-12-25/radiation_check.csv>)
+[Plan](<../old/first networks, December 2026/Boundary growth 2026-12-25/RELEASE_PLAN.md>) · [Mean simulator](<../old/first networks, December 2026/Boundary growth 2026-12-25/release_front.py>) · [Output](<../old/first networks, December 2026/Boundary growth 2026-12-25/release_comparison.csv>) · [History traces](<../old/first networks, December 2026/Boundary growth 2026-12-25/release_trace.csv>) · [Radiation code](<../old/first networks, December 2026/Boundary growth 2026-12-25/radiation_front.py>) · [Radiation check](<../old/first networks, December 2026/Boundary growth 2026-12-25/radiation_check.csv>)
 
 I used the six saved [O.12 release histories at reionization redshift 7.66](<../Retention gate from feedback simulations 2026-10-31/frozen_likelihood/frozen_zre7.66.npy>) and their mean, not a new likelihood fit. The [archive notes](<../Retention gate from feedback simulations 2026-10-31/frozen_likelihood/NOTE.md>) describe the older linear-depletion benchmark. Here I used the current exponential allocation. I held release fixed beyond the last saved point, a=1. Inputs include $\eta_*=0.0298668443935$, initial committed-to-baryon ratio 5.3333 and initial L=0. The units set $8\pi G/3=1$ and initial comoving matter stock to one. Radiation uses the archive's massless-neutrino convention as an illustrative additional test.
 

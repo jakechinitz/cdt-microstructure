@@ -1,6 +1,6 @@
 # Reproducing the reversible volume checks
 
-[Overview](../../growth/REVERSIBLE_VOLUME.md) · [Equations](../../growth/VOLUME_DERIVATION.md) · [Plan](PAIR_OPERATOR_PLAN.md)
+[Overview](../../../growth/REVERSIBLE_VOLUME.md) · [Equations](../../../growth/VOLUME_DERIVATION.md) · [Plan](PAIR_OPERATOR_PLAN.md)
 
 ## Independent calculations
 

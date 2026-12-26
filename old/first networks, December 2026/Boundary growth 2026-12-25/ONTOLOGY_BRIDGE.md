@@ -1,6 +1,6 @@
 # From local renewal to growth
 
-Companion to [the working simulation](../../growth/EXPANDING_WEB.md). References below are to the [full paper](<../../01 Current Papers/Full/Entropic Scalar EFT.tex>), with source lines for navigation.
+Companion to [the working simulation](../../../growth/EXPANDING_WEB.md). References below are to the [full paper](<../../01 Current Papers/Full/Entropic Scalar EFT.tex>), with source lines for navigation.
 
 ## What the paper supplies
 
@@ -16,7 +16,7 @@ $$v_t-v_{t-1}=b\sum_{s=1}^t m_s v_{t-s},\qquad v_t=E[V_t].$$
 
 For example if the increments have at most polynomial growth and some increment is positive, then $1-u=b\sum_{s\ge1}m_su^s$ has exactly one root in $(0,1)$. The left side starts at one and strictly decreases. The right side starts at zero, increases, and has a positive or infinite limit. The generating function of the expected volume is $v_0/[1-u-b\sum m_su^s]$. The root is a simple pole and no other pole has that modulus, since equality in the triangle inequality requires the term u itself to point along the positive real axis. Analyticity inside the unit disk then gives asymptotic exponential growth in the mean. If volume scales as length cubed, $H=-\log(u)/3$.
 
-Thus the precise Poisson law, diamond connectivity, exchange prescription and isolated-sheet coefficients are unnecessary for this particular mean-growth conclusion. They remain relevant to noise, dimension, spatial regularity, wave propagation and the numerical rate. The proof of typical-history growth in [LIVE_PROOF](../../growth/LIVE_PROOF.md) assumes more. Equal treatment of old and new volume would explain why the same b applies once a new region has become physically equivalent to the old. It neither proves that b is positive nor that an insertion persists.
+Thus the precise Poisson law, diamond connectivity, exchange prescription and isolated-sheet coefficients are unnecessary for this particular mean-growth conclusion. They remain relevant to noise, dimension, spatial regularity, wave propagation and the numerical rate. The proof of typical-history growth in [LIVE_PROOF](../../../growth/LIVE_PROOF.md) assumes more. Equal treatment of old and new volume would explain why the same b applies once a new region has become physically equivalent to the old. It neither proves that b is positive nor that an insertion persists.
 
 ## Why the growth-only update cannot simply be the Euclidean transfer
 

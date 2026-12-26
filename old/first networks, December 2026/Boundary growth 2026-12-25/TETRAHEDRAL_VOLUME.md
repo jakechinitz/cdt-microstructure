@@ -2,7 +2,7 @@
 
 25 December 2026 · Sol and Fable · Research note
 
-[Reversible model](../../growth/REVERSIBLE_VOLUME.md) · [Derivation](../../growth/VOLUME_DERIVATION.md) · [Earlier expanding web](../../growth/EXPANDING_WEB.md) · [Paper source](<../../01 Current Papers/Full/Entropic Scalar EFT.tex>)
+[Reversible model](../../../growth/REVERSIBLE_VOLUME.md) · [Derivation](../../../growth/VOLUME_DERIVATION.md) · [Earlier expanding web](../../../growth/EXPANDING_WEB.md) · [Paper source](<../../01 Current Papers/Full/Entropic Scalar EFT.tex>)
 
 **The balanced ten-cell move gives a close first approximation to the proposed volume operator.** This works on a small tree of growth histories with shared descendants. Independent changes of shape can substantially alter it. Claude's overlap measurement belongs to a separate conversion between two classical simulations. Neither result establishes a smooth expanding universe.
 
@@ -20,7 +20,7 @@ I used the smallest previously constructed closed spherical seed, with ten cells
 
 ## A test with no adjustment of the relative amplitudes
 
-The [grouped volume model](../../growth/VOLUME_DERIVATION.md) has volume $v(n+r/2)$ and upward matrix element $g\sqrt{(n+1)(n+r)}$. Identifying 10, 20, 30, 40 sites with $n=0,1,2,3$ fixes $r=2$ in this ordering. It does not prove that there are two independent physical modes. The predicted relative couplings are $1,\sqrt3,\sqrt6$. A different lower boundary would change that prediction.
+The [grouped volume model](../../../growth/VOLUME_DERIVATION.md) has volume $v(n+r/2)$ and upward matrix element $g\sqrt{(n+1)(n+r)}$. Identifying 10, 20, 30, 40 sites with $n=0,1,2,3$ fixes $r=2$ in this ordering. It does not prove that there are two independent physical modes. The predicted relative couplings are $1,\sqrt3,\sqrt6$. A different lower boundary would change that prediction.
 
 Use one normalized ket per unmarked web. Let $a_i$ count automorphisms, and $F_{ji}$ count ordered placements from representative i to class j. My test postulate gives each ordered placement the same real amplitude and lets indistinguishable outputs interfere coherently. With orbit weights $1/a_i$, the matrix between normalized kets is
 

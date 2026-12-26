@@ -1,6 +1,6 @@
 # Can two history sheets in the same family cross?
 
-Independent check of the proposal following test 34 in [Space from bits](../../checks/LOG.txt) · 25 December 2026
+Independent check of the proposal following test 34 in [Space from bits](../../../checks/LOG.txt) · 25 December 2026
 
 **Under the ordered bit insertion rules below, every finite batch gives back the same directed lattice.** The new questions become extra thresholds in the four old lists. Questions in a list remain ordered. A crossing would mean realizing both mixed answers 01 and 10, along with 00 and 11, for two questions in that list. This is impossible. Thresholds in different lists can cross freely.
 

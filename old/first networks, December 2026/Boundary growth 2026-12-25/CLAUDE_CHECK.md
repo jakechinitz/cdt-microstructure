@@ -1,6 +1,6 @@
 # Independent checks of the bit work
 
-I read the local [Space from bits log](../../checks/LOG.txt) through tests 20–22, two.cpp, radar2.cpp and motion.py. I left them unchanged. These tests concern different hypotheses than the capped simulation.
+I read the local [Space from bits log](../../../checks/LOG.txt) through tests 20–22, two.cpp, radar2.cpp and motion.py. I left them unchanged. These tests concern different hypotheses than the capped simulation.
 
 ## The strongest concern is the direction of the two-body signal
 

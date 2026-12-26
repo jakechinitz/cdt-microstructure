@@ -1,6 +1,6 @@
 # From the paper's volume operator back to four-port webs
 
-25 December 2026 · Research note · [Full source](<../../01 Current Papers/Full/Entropic Scalar EFT.tex>) · [Plan](<../archive/Boundary growth 2026-12-25/BACKWARD_PLAN.md>) · [Previous model](VOLUME_DERIVATION.md) · [50-site test](<../archive/Boundary growth 2026-12-25/FIFTY_SITES.md>) · [Local source and junction](<../archive/Boundary growth 2026-12-25/ROOM_AND_VOLUME.md>)
+25 December 2026 · Research note · [Full source](<../../01 Current Papers/Full/Entropic Scalar EFT.tex>) · [Plan](<../old/first networks, December 2026/Boundary growth 2026-12-25/BACKWARD_PLAN.md>) · [Previous model](VOLUME_DERIVATION.md) · [50-site test](<../old/first networks, December 2026/Boundary growth 2026-12-25/FIFTY_SITES.md>) · [Local source and junction](<../old/first networks, December 2026/Boundary growth 2026-12-25/ROOM_AND_VOLUME.md>)
 
 **The geometric mean of adjacent volumes follows from one discretization of N.13.** It needs no identification of two independent physical modes. The same argument requires an inverse-volume correction. That correction matters at the beginning. A normalized resolution can carry the operator on the actual four-port web catalogue. It does not select smooth space.
 
@@ -41,11 +41,11 @@ Starting from just the first packet with D=v=1 and L=0.1 gave the following resu
 
 An initial 640-level run through time 6 hit the upper boundary and failed the analytic control. I restricted the comparison to time 4 and checked 1,280 and 2,560 levels. They agree to the displayed precision. The clock preparation does not establish a physical constrained initial state. For λ=5/2 the seed has positive mean geometric-plus-vacuum energy of 0.5167 in these units. Adding positive dust cannot bring that mean to zero.
 
-[Code](<../archive/Boundary growth 2026-12-25/weyl_back.py>) · [Refinement](<../archive/Boundary growth 2026-12-25/weyl_refine.csv>) · [Time evolution](<../archive/Boundary growth 2026-12-25/weyl_seed.csv>)
+[Code](<../old/first networks, December 2026/Boundary growth 2026-12-25/weyl_back.py>) · [Refinement](<../old/first networks, December 2026/Boundary growth 2026-12-25/weyl_refine.csv>) · [Time evolution](<../old/first networks, December 2026/Boundary growth 2026-12-25/weyl_seed.csv>)
 
 ## 3. A candidate tetrahedral postulate
 
-**Share the collective volume current equally among the legal ordered placements at each parent. Use the same current in reverse.** Assume a common phase on this channel and no exported record that distinguishes routes. The [balanced channel](<../archive/Boundary growth 2026-12-25/TETRAHEDRAL_VOLUME.md>) and these assumptions are additions. The equal-amplitude result that missed the 3% test still stands.
+**Share the collective volume current equally among the legal ordered placements at each parent. Use the same current in reverse.** Assume a common phase on this channel and no exported record that distinguishes routes. The [balanced channel](<../old/first networks, December 2026/Boundary growth 2026-12-25/TETRAHEDRAL_VOLUME.md>) and these assumptions are additions. The equal-amplitude result that missed the 3% test still stands.
 
 Let F count placements. Put $T_{ji}=F_{ji}/\sum_jF_{ji}$. Given the seed reference distribution p, define $W_{ji}=p_iT_{ji}$, $p'_j=\sum_i W_{ji}$ and $q_i=\sqrt{p_i}$. The unique normalized matrix giving this edge current $q'_j B_{ji}q_i=W_{ji}$ is
 $$B_{ji}=W_{ji}/\sqrt{p_i p'_j}.$$
@@ -63,7 +63,7 @@ I checked every saved growth edge, including 2,705,215 distinct 40 → 50 pairs.
 
 The previous coherent-count rule gave 23.46 and 4.01% neck weight at 50. The new resolution matches volume by construction and increases the neck weight. These are weights in a selected shape combination at fixed size.
 
-[Operator](<../archive/Boundary growth 2026-12-25/backward_lift.py>) · [Residuals](<../archive/Boundary growth 2026-12-25/backward_lift.csv>) · [Spatial checks](<../archive/Boundary growth 2026-12-25/backward_space.py>) · [Results](<../archive/Boundary growth 2026-12-25/backward_space.csv>)
+[Operator](<../old/first networks, December 2026/Boundary growth 2026-12-25/backward_lift.py>) · [Residuals](<../old/first networks, December 2026/Boundary growth 2026-12-25/backward_lift.csv>) · [Spatial checks](<../old/first networks, December 2026/Boundary growth 2026-12-25/backward_space.py>) · [Results](<../old/first networks, December 2026/Boundary growth 2026-12-25/backward_space.csv>)
 
 ## 4. Independent swaps
 
@@ -75,8 +75,8 @@ Direct evolution with joins and independent swaps matched the target probabiliti
 
 **Reject this as a literal local one-tick birth.** Only 1.47% of the 30-site weight lies on immediate targets. The mean distance to that set is 2.28 swaps. At 30 sites 99.985% of the weight still has 15 sites touching a point. Extending over the catalogue preserves the desired volume curve while leaving the spatial problem intact.
 
-[Extension and evolution](<../archive/Boundary growth 2026-12-25/backward_swaps.py>) · [Time series](<../archive/Boundary growth 2026-12-25/backward_swaps.csv>) · [Shape audit](<../archive/Boundary growth 2026-12-25/backward_compare.py>) · [Point counting](<../archive/Boundary growth 2026-12-25/backward_measure.py>)
+[Extension and evolution](<../old/first networks, December 2026/Boundary growth 2026-12-25/backward_swaps.py>) · [Time series](<../old/first networks, December 2026/Boundary growth 2026-12-25/backward_swaps.csv>) · [Shape audit](<../old/first networks, December 2026/Boundary growth 2026-12-25/backward_compare.py>) · [Point counting](<../old/first networks, December 2026/Boundary growth 2026-12-25/backward_measure.py>)
 
 ## 5. Decision
 
-Keep the N.13 reduction, inverse-volume correction and normalized join as a conditional implementation. Preserve previous failed counts as controls. No change to C.8, matter renewal, the G calibration or the papers was required. Compatibility with full local constraints, Q.11b history weights, signed shape transport and the supply of new records is unproved. The [local source and junction study](<../archive/Boundary growth 2026-12-25/ROOM_AND_VOLUME.md>) identifies the obstruction at a real copying event.
+Keep the N.13 reduction, inverse-volume correction and normalized join as a conditional implementation. Preserve previous failed counts as controls. No change to C.8, matter renewal, the G calibration or the papers was required. Compatibility with full local constraints, Q.11b history weights, signed shape transport and the supply of new records is unproved. The [local source and junction study](<../old/first networks, December 2026/Boundary growth 2026-12-25/ROOM_AND_VOLUME.md>) identifies the obstruction at a real copying event.
