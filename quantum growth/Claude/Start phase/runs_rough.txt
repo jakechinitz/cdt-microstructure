@@ -1,0 +1,4 @@
+B rough 0.85
+lines 2 S 480 K 481 r 0.85  start 6.26 split 0.537 limit 2e-32 | 0.5: 12.009 split 0.520 | 1.0: 30.715 split 0.508 rate 1.88 | 1.5: 67.104 split 0.503 rate 1.56 | at limit 2e-05 top 2e-06 norm 2e-14
+lines 2 S 480 K 481 r 0.85  start 6.26 split 0.537 limit 2e-32 | 0.5: 10.592 split 0.431 | 1.0: 24.026 split 0.354 rate 1.64 | 1.5: 48.079 split 0.272 rate 1.39 | at limit 4e-09 top 2e-06 norm 3e-14
+lines 3 S 60 K 420 r 0.85  start 6.26 split 0.537 limit 4e-05 | 0.5: 9.951 split 0.436 | 1.0: 20.815 split 0.352 rate 1.48 | 1.5: 37.572 split 0.254 rate 1.18 | at limit 6e-03 top 7e-08 norm 1e-13

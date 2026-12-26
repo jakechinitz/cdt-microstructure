@@ -1,0 +1,12 @@
+SEVEN LINES AT 0.97 FROM A LARGER START. Written 26 Dec 2026, after 17:02, before running.
+STEP 1. SHAPE ALONE. At total V the lines' height differences live on their own exact problem: top strength L(V) = 2V - cost(V). Slope of L = strength per extra unit. Works at any V, no window, cheap. Rule: GPT's nearby ranks.
+ EXPECT cost ~ V^(1/3), so 2 - slope ~ V^(-2/3) (differences cost h each, spread over a width ~ k^(1/3)).
+ CHECK against the window runs (n=4: slope 1.9559 at 280; n=7: 1.9188 at 280, that one with 2-3 percent at the spread limit).
+STEP 2. PREDICT the size V* where slope = 1.94 for 7 lines. Then exact time run at 0.97 from about 1.5 V*, and compare with the old start (V about 119, shrank x0.83).
+ PREDICTION: above V* it grows and keeps rising through wt 3. MARK: factor at wt 3 at least 1.5 and still rising. If it stays flat or shrinks, the rule fails near the edge for the real neighbour count at this size.
+
+STEP 1 RESULT. 4 lines: (2-slope) V^(2/3) = 0.70 at V 50, 140, 280, 750: the 1/3 law holds. 7 lines: 1.24, 1.29 at V 120, 280 (larger V limited by S = 15). 
+CHECK: window slopes were lower by 0.025-0.027 at V = 280. That is the window itself: a linear rise 2V against the window's upper wall costs 3.7 V^(1/3), slope 0.029. So my "1.87 to 1.92" of last time was mostly the window, not the web.
+V* for 7 lines at 0.97: (1.24/0.06)^1.5 = 94, or 13 a line. At 0.99: about 490, 70 a line. In general V* ~ eps^(-3/2).
+So the start at 17 a line was only just above V*, and with S = 6 (7 percent at the limit) probably below it.
+STEP 2, before running: (a) same start, S = 10: PREDICT no longer shrinks to 0.83; near flat or slow growth. (b) start at 41 a line, S = 9: PREDICT grows, factor at wt 3 between 1.8 and 3 (cosh^2 with eps_eff = 0.03 to 0.04), still rising. Mark as above: at least 1.5 and rising.

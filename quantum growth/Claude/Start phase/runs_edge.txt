@@ -1,0 +1,4 @@
+A 0.97
+lines 2 S 700 K 701 r 0.97  start 6.47 split 0.526 limit 0e+00 | 0.5: 34.562 split 0.496 | 1.0: 126.009 split 0.491 rate 2.59 | at limit 5e-25 top 1e-31 norm 2e-14
+lines 3 S 24 K 900 r 0.97  start 6.53 split 0.133 limit 0e+00 | 0.5: 31.117 split 0.065 | 1.0: 108.318 split 0.023 rate 2.49 | at limit 4e-04 top 1e-32 norm -3e-15
+lines 4 S 13 K 800 r 0.97  start 6.57 split 0.129 limit 4e-07 | 0.5: 30.592 split 0.058 | 1.0: 103.509 split 0.017 rate 2.44 | at limit 1e-02 top 2e-32 norm -8e-15

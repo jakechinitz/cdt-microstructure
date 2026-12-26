@@ -1,0 +1,17 @@
+EVEN OR LOPSIDED. Written 26 Dec 2026, after 16:20, before running.
+A. GPT's link rule (Vertex inversion): strength = net new links. Two lines: adding to the lower (c+1), to the higher or level c, c = 1. Units g = 1.5 h.
+ GPT's catch: growth slows a lot at price |q| = 0.99 of the edge, sizes up to about 20.
+ MY ACCOUNT. At large size the pair has the SAME edge 2g as the even web: hops m -> m+1 are all (2c+1)/2 h, so theta(p) = 2g cos p. One line alone has 2 c h = 1.33 g, far below, so lopsided growth is off for |q| > 1.33 g. But unevenness costs -h|m|, and holding m near 0 costs about C V^(1/3), C = 1.02 (h^2 g)^(1/3) up to a factor. Growth gains eps V. So there is a hump: growth waits until V is above about (C/eps)^(3/2). Small far from the edge, tens to hundreds of units at |q| = 0.99 of the edge.
+ PREDICTION. Rate = sqrt(4g^2 - q^2), as the even web, once past the hump: 1.054, 0.735, 0.486 at 0.85, 0.93, 0.97. Split (|k-l|/size) falls with size.
+ MARKS. Rate within 10% at 0.85 and 0.93 after wt 4.5; split at least 3 times below the even-web value 0.5. At 0.97 still delayed.
+B. PRICE BY SPACE (my lead from 16:07, no new rule). Slice space, middle ticks, per unit: one thread; two threads side by side; two far apart; two and three piled on one place. Mark: helps evenness only if a pile takes clearly MORE space per unit than the same number side by side (over 1%). Piled meshes have some impossible pieces; count them and call it rough.
+
+AFTER THE FIRST RUNS. A: ratio at wt 4.5 is 0.89 and 0.89, the mark was 0.90: MISSED by 1 percent. Split 0.02-0.05: passed. Shortfall x size^(1/3): 0.43, 0.44 (0.85) and 0.55, 0.55 (0.93), so it seems to die off as size^(-1/3). I had expected -2/3 and have no derivation of -1/3.
+FORECAST before running: at 0.85, wt 6, ratio = 1 - 0.44/size^(1/3) (about 0.93-0.94). At 0.93, wt 5.3, 1 - 0.55/size^(1/3) (about 0.91). Mark: within 0.015. If the ratio stalls at 0.89 the slowdown is real and GPT's catch stands.
+Also a weaker preference, low/high = 1.02 (c large): is growth still even?
+B: far-apart case hit a flat mesh piece; flat pieces dropped.
+
+RESULTS OF THE FORECAST: 0.85: 0.909 against 0.932, MISSED (0.023). 0.93: 0.907 against 0.913, hit. The ratio still climbs (0.86 0.89 0.91) but slower than size^(-1/3) at 0.85.
+C. GPT'S QUESTION: does the energy of staying follow the strength? Paper, my reading: H_e = 1 - X_e and the flat-count operator of Q.11a have the form sum of strength x (new - old)(new - old)^T, so the resting state costs nothing. That says YES: diagonal = - (sum of all strengths out of the state) + eps V.
+PREDICTION before running. Then unevenness carries no energy, only the speed of adding prefers the low place. Rate still sqrt(4g^2 - q^2) type; split between the first form (0.02-0.07) and the even web (0.50), and NOT heading to 0.
+Runs: link rule, eps from 0.85 and 0.93, wt 2.5, 3.5, 4.5.

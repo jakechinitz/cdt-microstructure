@@ -1,0 +1,5 @@
+# A locality check added after the inventory passed
+
+In a matched pair the exact old routing sends a port to removal if its own stack is no taller, and addition to its neighbour otherwise. A rank far from the end cannot see which top is higher. Test whether a bounded-radius allocation with exactly the same transition strengths exists in the slot model.
+
+If that routing needs height data, also try a local substitute. Let each port spend half the squared coupling on removing its own rank where supported and half on adding opposite at the same rank position where supported. An unavailable direction can return only. The strength for an insertion in a stack k facing l then contains h min(k+1,l)/2 from that side, compared to h(k+1) if k<l previously. Keep h, the axial term, price, starting states and unequal-start times from the last study. Check the cutoff, equal-volume gap, and the early unsupported head start. No new compensation or fitted parameters. This alternative changes which contacts contribute to a move. It tests locality of the incidence decision alone.

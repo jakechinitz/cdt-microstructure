@@ -1,0 +1,9 @@
+{
+  "number": 1680,
+  "pmax": 0.0007972158968988407,
+  "gamma_one": 0.0006036302945384976,
+  "gamma_two": 3.7006995173984856e-07,
+  "max_overlap_stationary": 0.0006083337502883171,
+  "max_overlap_pure": 0.02823501189833007,
+  "energy_identity_residual": 7.632783294297951e-17
+}

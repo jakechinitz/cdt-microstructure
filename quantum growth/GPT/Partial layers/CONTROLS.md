@@ -1,0 +1,5 @@
+# Additional controls after reading Crossing layers
+
+The one-family graph calculation began with zero cosmological term. The controls below are specified before running them. Use its first 2 by 2 face and the full 2 by 2 by 2 box, compare to a 4-site straight strip. Use a positive trial lambda per added event, zero and a stress value, reversing hopping alone and curvature alone. Fix g=1. Lambda is an independent probe with no measured calibration. No Einstein expansion term in the generator. Measure actual excess coarea volume using the piecewise-linear clock at half-ticks, in addition to the event count.
+
+Use the product definition in multi.py at a single site. Distinguish one-event steps and one-family increments. Compare one to two families, and include a hypothetical three-family sector only as sensitivity. Compare baseline costs, additive and exaggerated crossing costs. Test the effect of a same-family pile separately. Unavailable fillings are never silently included in the main graph.

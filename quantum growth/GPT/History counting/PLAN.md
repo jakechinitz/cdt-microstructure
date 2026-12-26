@@ -1,0 +1,3 @@
+# Before and after
+
+Use the current directed four-port web and the counting rules in section 3.3, J.12, and Q.11a,b. Fix the background and both endpoints. Compare the entire history and the final slice separately. Use the original fixed-rank transport as the baseline, with a second explicit order-preserving transport that leaves room before the old strand. Separate geometry, distinguishability, and interference. Inspect the two metric signatures, interior wall pairing, link coverage and induced action. A failed triangulation alone cannot exclude a web. Check whether at least two histories exist with identical physical boundaries and identical weights fixed by symmetry. Quantify any effect on the reduced growth calculation without fitting its target.

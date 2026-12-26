@@ -1,0 +1,3 @@
+# Repeated readable schedules
+
+Smaller independent test. Two-stack shell with 8 extras, both r values. Compare no distinguishing records with m equal time intervals covering τ=1. At the end of each interval a permanently readable occupied-slot set identifies the whole ordered pair. No earlier volume flag. Vary m from 1 to 1024 without changing H. Check for decay of cumulative population transfer at high m and for a possible intermediate maximum. At m=1 the histogram must equal free propagation. Use stack interchange symmetry, compare with a direct smaller matrix, and compare cutoffs 66 and 88. This is a measurement channel test. An energy ledger is required for the record coupling.

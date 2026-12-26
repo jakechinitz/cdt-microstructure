@@ -1,0 +1,16 @@
+LAYERS THAT CONTINUE. Written 26 Dec 2026, after 15:08, before running. (GPT, Partial layers/RESULT.md: every finite patch gives its volume back. True, and true by construction: mirror ends. My 14:42 note B counted events in space-time as if they were space. Corrected.)
+QUESTION. Does a layer that goes on hold extra space for as long as it goes on?
+LAYER CELLS (a,b,c), tick s = a+b+c. A layer runs along its own direction at light speed. Its cross-section at tick s is the set of its cells with that s.
+ 1. THREAD: one cell a tick, (0,0,0) (1,0,0) (1,1,0) (1,1,1) (2,1,1) ... for 13 ticks.
+ 2. RIBBON: all cells with max - min <= 1, (1, 3, 3 cells a tick, average 7/3), 13 ticks.
+ 3. OPENING LAYER: every cell with a,b,c >= 0 up to s = 5 (1, 3, 6, 10, 15, 21 cells a tick), then stopped.
+MEASURE. GPT's slice volume (his volume.py method, written again here), extra space on every cut, in units of one flat event. Also impossible pieces, links, cost.
+MARKS. Healthy webs. 1 and 2: extra space level (within 10 percent over the middle ticks) and about in step with cells a tick. 3: extra space keeps rising while the layer opens.
+If so: a layer with an open future is a lasting gain, and the state to evolve is the cross-section on a slice, one web tick at a time.
+GUESS. 80 percent.
+
+PART 2, written after part 1 passed for threads and ribbons, before running.
+ A. HOLE: the 61-cell wide layer with a one-cell thread left out all the way. A flat web seen as already holding the layer, so this is REMOVING one thread. Mark: healthy, and extra space lower by about one thread, level.
+ B. DOUBLE: a second thread on top of the first (births on the new cells). Mark: healthy, about twice the space.
+ C. COUNT. In a filled web of V places, a thread may start at any place in any of 4 directions, and any place of any layer may stop. So additions = removals = 4V a tick, and GPT's own formula J = g sqrt(additions x removals) goes as V. This is a count, not a fit.
+ D. EXACT STEP with J = g V, both ways, a price q per unit of space. Solve on a chain (V from V0, cutoff raised until it does not matter). Marks: total kept; steady exponential growth; no dependence on cutoff; q flipped in sign gives the same; J level (not growing with V) must FAIL to grow exponentially.

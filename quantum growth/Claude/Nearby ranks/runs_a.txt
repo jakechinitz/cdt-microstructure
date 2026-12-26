@@ -1,0 +1,2 @@
+lines 7 S 6 K 330 r 0.85 A 527.07 start 40.69 split 0.021 limit 9e-02 | 1.0: 48.529 split 0.018 | 2.0: 77.059 split 0.011 rate 0.46 | 2.5: 103.685 split 0.008 rate 0.59 | 3.0: 141.509 split 0.006 rate 0.62 | at limit 1e-01 top 2e-02 norm -1e-14
+lines 7 S 7 K 150 r 0.93 A 216.70 start 16.99 split 0.054 limit 4e-02 | 1.0: 20.060 split 0.045 | 2.0: 29.878 split 0.030 rate 0.40 | 3.0: 46.288 split 0.019 rate 0.44 | at limit 5e-02 top 2e-02 norm -4e-14

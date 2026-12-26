@@ -1,0 +1,12 @@
+WHAT IF EVERY TICK RECORDS THE VOLUME? Written 26 Dec 2026, after 17:19, before running. Small runs only.
+PAPER. H.8: each renewal exports the old register. H.11: coherence lives only if the export does not name the branch. Q.11a shows how to do that for graphs with the SAME cells. Branches with V and V+1 cells export different NUMBERS of registers. Unless empty slots export the same thing, the export counts the cells. Not settled in the paper. So two ends: (A) nothing recorded, (B) V recorded every tick.
+CASE B, even web, worked out first. A record of V wipes the phase p. In one tick of length s, V -> V F(p), p -> G(p), and area is kept: G' = 1/F. With p spread evenly, average ln F = - average ln G' >= 0 (Jensen), zero only if nothing moves.
+ SO: the TYPICAL volume grows every tick, whatever the price. Growth from recording, no branch thrown away.
+ Small s: typical ln V grows by s^2 a tick, mean by 2 s^2, spread^2 by 2 s^2 (g = 1). Rate hardly depends on r. Chance of being larger than at the start -> 1.
+TEST 1 (exact chain, one clean line, V recorded): s = 0.25, 0.5, r = 0.85 and 0.99, start 40. Median growth against the computed average of -ln G'. MARK: within 15 percent, and share expanding rises with ticks.
+TEST 2 (two and three lines, nearby-rank rule, sampled histories): record (i) only the total, (ii) every line. QUESTION: does it still grow, and stay even? EXPECT: grows in both; (ii) more uneven.
+
+TEST 1 PASSED: typical growth per tick 0.0606 vs 0.0610 and 0.2270 vs 0.2278 (r 0.85); 0.0603 vs 0.0606 and 0.2228 vs 0.2235 (r 0.99). Share larger rises to 0.76-0.78. The price hardly matters.
+TEST 2 as written: tick 0.5, start (8,8) and (6,6,6), 5 and 4 ticks, 60 and 24 histories.
+
+TEST 2 RESULT (two lines; the three-line part and the last even case ran out of time, not reported). Typical size after 5 ticks: only total recorded x2.7, every line recorded x2.6, even web with total x3.3. Larger than start: 0.83 0.88 0.90. Unevenness: total recorded steady 0.26; every line recorded rises 0.25 to 0.44.

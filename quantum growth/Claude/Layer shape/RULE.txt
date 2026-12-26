@@ -1,0 +1,10 @@
+WHAT SHAPE DOES A LAYER CHOOSE? Written 26 Dec 2026, after 15:30, before running.
+Exact fact first (sweep a slice past an extra event: links across change by out minus in). Extra links on a slice = side links from extra units to extra units. A unit that carries on has 1, 2 or 3 next cells filled. So a unit that carries on always holds at least 1 new place and at most 3. A thread holds 1, a solid sheet 3.
+QUESTION. When every history of a layer is counted once, where between 1 and 3 does it settle, and does it depend on the size of the sheet?
+METHOD. One layer on a closed sheet of A places. At each tick a cell may be filled if at least one of its three earlier cells was. Sum over ALL histories exactly (all 2^A patterns), weight z for each filled cell. z = 1 is plain counting. Smaller z is a price per unit. Two values: z = 1, and the edge z* where a running layer neither gains nor loses weight against empty space.
+A = 9, 16, 20, 25.
+MARKS. Settled if places per unit changes under 5 percent from A = 16 to 25, at z = 1 and at the edge. Also report places per unit by number of units (does shape scatter matter?), and filled fraction. If at the edge the filled fraction falls like 1/A the layer is just a lone thread there.
+NOT INCLUDED: curvature weight (small), crossing directions, piles, real-time phases.
+
+ADDED AFTER THE FIRST RUN (A=9 to 25 at z=1 and A=16, 20 at the edge seen). Scan z between edge and 1 at A = 16, 20 and finish A = 25 at the edge. Question: does a layer fill in smoothly from a thin thread as z leaves the edge, or jump? A = 9 is dropped: on a 3x3 sheet the cells split into three classes that never mix.
+Exact floor, corrected: every filled cell has at least one earlier filled cell, so side links >= units on the next tick. On average at least 1 new place per unit in any layer that runs steadily. (I first wrote it for each unit; a unit that ends holds 0.)

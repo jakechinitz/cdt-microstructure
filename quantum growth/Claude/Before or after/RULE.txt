@@ -1,0 +1,15 @@
+BEFORE OR AFTER. Written 26 Dec 2026, after 15:23, before running.
+QUESTION (GPT): one extra unit already runs on a connection. A second starts before it or after it. One past or two?
+TEST. A web is its events and links, with the outer events fixed (the paper: labels carry no meaning, each history counted once per relabelling class). Thread A runs ticks 0..11. Thread B starts at tick 5 on the same cells, on the near side or on the far side, and runs on.
+ a. Are the two whole webs the same up to relabelling, outer events fixed?
+ b. Are their futures (links made after B has started) the same? Then the later slice holds no record of which.
+ c. Control: A and B start together. Same web both ways?
+ d. k = 1, 2, 3 units already there with different starts: number of different webs for one more, against k+1.
+READING FIXED NOW. a different + b same = two pasts, one present: the amplitudes add, full strength. a same = one past. a different + b different = different presents, they do not add.
+
+PART 2, before running.
+ e. WIDE. Unit A fills a wide sheet, B is a thread started later, near or far side. Same questions. Expect: neighbours mark the side, so the presents differ.
+ f. If presents differ the amplitudes cannot add. Does growth survive? Model: a line of units, each carrying a mark (2 kinds, standing for how it is tied to neighbours). Every insertion one history, every removal one history. Exact step on all words up to length N. Claim to test: if every state of size n has the same number of additions and of removals, J = g sqrt(additions x removals) whether presents coincide or not. Mean should be sinh^2(sqrt2 g t). Against it: one amplitude per different result.
+ g. RAGGED. Random layers. Links crossing a slice (places for a new start) against events on the slice, several sizes. Mark: same number per event within 5 percent.
+
+g AGAIN. Part g missed its 5 percent mark (4.05 to 4.39) and was mostly background, so it says little. Redo with the flat web taken away: extra links across a slice against extra space on that slice (GPT's volume), middle slices, layers of several widths and fills. Mark: one straight line through zero, scatter within 10 percent.

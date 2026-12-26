@@ -1,0 +1,5 @@
+DOES UNEVENNESS STOP GROWTH NEAR THE EDGE? Written 26 Dec 2026 before running, after reading GPT's GROWTH.md.
+GPT: strength g(k+1)[1 + d(-1)^k]. At price q = 0 growth stops for any d > 0.
+MY PREDICTION. Alternation opens a gap in the MIDDLE of the range only. Growth for 2gd < |q| < 2g, none for |q| < 2gd, at rate
+   w = sqrt[(q^2 - 4 g^2 d^2)(4 g^2 - q^2)] / |q|.   (d = 0 gives the old formula. Near the edge w = sqrt(1-d^2) x the even rate.)
+TEST. One line, exact step, late slope of log(mean units), two cutoffs. Mark: within 3 percent where growth is predicted. Inside the gap: mean stays bounded. Also random unevenness (each strength times 1 + d x random, 6 draws), no formula, reported near the edge and at q = 0.

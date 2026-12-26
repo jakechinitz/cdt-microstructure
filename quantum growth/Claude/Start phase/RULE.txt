@@ -1,0 +1,18 @@
+DOES THE START NEED THE RIGHT PHASES? Written 26 Dec 2026, after 17:03, before running. Small runs only (Jake: no big runs yet).
+GPT (Three dimensional growth, 17:02): growth from a smooth start whose signs alternate, (-1)^V. Open question there: would the history sum give that start?
+POINT. The history sum of Q.11b has positive weights, so the state it prepares is positive everywhere: NOT alternating. In GPT's convention that is the opposite phase.
+CALCULATION for the even web (exact): V'' = 4V - q A, with E = qV - A kept, so
+   V(t)/V0 = 1 + (cosh wt - 1) (4 - q a)/(4 - q^2),  a = A/V at the start, w^2 = 4 - q^2, q = -2r.
+   alternating a = -2: factor 2(2+q)/(4-q^2) = 1/(1+r): GPT's formula.  positive a = +2: factor 1/(1-r): MUCH larger, 12 times at 0.85.
+   4 - q a > 0 for every a from -2 to 2. So any smooth start grows; the phase only sets how fast it sets off.
+WITH NEIGHBOURS (nearby-rank rule) the positive start must pass through the middle, where nothing holds the lines level. It passes in a time of order 1.
+PREDICTION. Positive smooth start: grows with the nearby-rank rule for n = 2, 3, 4 at 0.85, at least half the even-web amount at wt 1.5, late rate positive, split ends below 0.1.
+MARK: as predicted for all three. If it stalls or turns lopsided, the start's phase matters and GPT's worry stands.
+CONTRAST: the old net-link rule from the same start (expected worse: layers).
+
+RESULT 1: positive smooth start at 0.85, wt 1.5, units a line: even 66.2; new rule 59.8, 58.1, 56.6 for 2, 3, 4 lines (0.90 0.88 0.86). Split 0.13 -> 0.03. ALL MARKS PASSED. Old rule, 3 lines: 13.2, split 0.33.
+NEXT, before running (small).
+ A. EDGE. 0.97, positive start, about 6 a line: far below where alternating starts are safe (V* of 13 a line for 7 lines). The positive start first jumps by about 1/(1-r) = 33, far past V*. PREDICT: x at least 10 by wt 1 for 3 and 4 lines (even: 1 + 0.543/0.03 = 19).
+ B. ROUGH positive start: each line on its own, amplitude exp(-k/kappa), same mean, nothing tying neighbours. This is what a history sum gives if it has no smoothing (GPT's R = 0.99). No firm expectation. MARK: does not need smoothing beforehand if it reaches half the even amount at wt 1.5 and split falls below 0.25.
+
+RESULTS. A: x16.6 and x15.8 at wt 1, passed. B: 0.72 and 0.56 of even (passed), split 0.27 and 0.25, still falling (mark 0.25 just missed).

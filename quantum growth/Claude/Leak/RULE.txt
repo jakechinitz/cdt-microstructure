@@ -1,0 +1,15 @@
+HOW MUCH LEAK, AND WHAT KIND. Written 26 Dec 2026, after 17:26, before running. Small runs.
+PAPER H.14: branches with n and m renewals keep a share gamma = Tr rho^(|n-m|+1); one extra: 0.0006. GPT (First export, 17:27) covers empty vs filled: same export needs a common pool of slots, an extra assumption. Not repeated here.
+A. LEAK EVERY TICK. Interference between sizes V and V' is multiplied by gamma^|V-V'| each tick (length s). For one clean line at large size this is a random kick to the phase p with a bell of a special (Cauchy) shape, and the motion of p is a Moebius map, so it solves exactly: p becomes complex, each kick adds i kappa, kappa = -ln gamma.
+ Late typical rate, small ticks: 2 Re sqrt(1 - (r + iD/2)^2), D = kappa/s.  No leak: 2 sqrt(1-r^2). Zero dark energy (r = 1): sqrt(2D), NOT zero.
+ So the rate follows dark energy only if D << 1 - r^2: the leak must be smaller than the dark energy itself.
+ TEST: full density matrix, one line, r = 0.85, 0.97, 1.0, several gamma, against the exact map. MARK: growth of <ln V> within 5 percent.
+B. ONE TAPE. H.14's share depends on n - m, TOTAL renewals = past four-volume N. Record N only. The tag N -> N + V each tick. Its conjugate lambda is conserved, so the outcome is an even mix over lambda of runs with NO leak and price q + lambda.
+ So: a record of total four-volume does not spoil the Einstein relation. It makes the price (dark energy) a constant that differs from branch to branch, as in unimodular gravity.
+ TEST: small line, tag carried explicitly, against the mix. MARK: equal to 1e-10.
+
+B PASSED: equal to 6e-17 (without the record the outcome differs by 0.31, so the test can tell).
+A FIRST TRY FAILED (theory 3.3 against 0.55 at gamma 0.8). MY MISTAKE: for a spread of p the average of 2 sin p is 2 Im<e^{ip}>, not 2 sin of the complex p. The motion of p was right. Correct late rate: 2 Re sqrt(1-(r+iD/2)^2) - D. At r = 1: sqrt(2D) - D/... = Re sqrt(D^2... ) form, for small D: sqrt(2D). For huge D it falls to 0 (constant recording freezes size, as GPT found). Same mark, rerun.
+
+RERUN. Theory against measured ln growth at t = 1.8: 0.85: 0.832/0.825 0.819/0.812 0.732/0.726 0.652/0.651. 0.97: 0.188/0.177 0.185/0.174 0.195/0.187 0.551/0.549. 1.00: 0/-0.013 0.001/-0.012 0.048/0.040 0.526/0.525. Within 1 percent at 0.85. At 0.97 two are 6 percent off (mark 5), and the no-leak case is off by the same, so that is the finite starting size, not the leak. 
+Leak that shifts the late rate by 10 percent: D = 1.0-1.7 x (1-r^2) for r 0.99 to 0.999999.

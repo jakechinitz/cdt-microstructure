@@ -25,6 +25,11 @@ In the order they were done:
 | `Both ways` | Does the rate survive when rows may be removed? | Yes, to leading order. An exact one-size model scrambles |
 | `Averaging` | Can the averaging go? | Not dropped, but replaced by one rule: distance is what long waves measure |
 | `One rule` | Growth with that rule alone | Einstein's value, limit 1 within 0.05 |
+| `One cell at a time` | Can a layer grow cell by cell? | Yes, 61 webs with no impossible piece |
+| `Crossing layers` | Can partial layers cross and stack? | Yes, some after the exact solver. Three directions at one event is not solved |
+| `Continuing layers` | Does a layer that goes on hold its extra space? | Yes, level for as long as it runs |
+
+The quantum growth work that followed is in [`quantum growth`](<../quantum growth/README.md>).
 
 Statements in an early `RULE.txt` may be corrected in a later one. The log says where.
 

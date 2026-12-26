@@ -1,0 +1,52 @@
+lines 7 S 7 K 45 r 0.85 price states 77220: | 2.0: 0.288 split 0.452 | 2.5: 0.421 split 0.398 rate 0.76 | 3.0: 0.532 split 0.378 rate 0.47 | 3.5: 0.623 split 0.370 rate 0.32 | 4.0: 0.725 split 0.336 rate 0.30 | at limit 9e-05 top 2e-22 norm -3e-15
+lines 7 S 9 K 45 r 0.85 price states 225225: | 2.0: 0.288 split 0.452 | 2.5: 0.421 split 0.398 rate 0.76 | 3.0: 0.532 split 0.378 rate 0.47 | 3.5: 0.623 split 0.370 rate 0.32 | 4.0: 0.725 split 0.336 rate 0.30 | at limit 4e-06 top 1e-21 norm -1e-14
+lines 7 S 7 K 60 r 0.85 price states 102960: | 0.5: 0.670 split 0.453 | 1.0: 0.749 split 0.481 rate 0.22 | 1.5: 1.205 split 0.294 rate 0.95 | 2.0: 1.410 split 0.355 rate 0.31 | at limit 1e-03 top 5e-66 norm 1e-15
+lines 7 S 7 K 80 r 0.85 price states 137280: | 0.5: 1.321 split 0.342 | 1.0: 1.565 split 0.365 rate 0.34 | 1.5: 2.029 split 0.325 rate 0.52 | at limit 9e-03 top 1e-122 norm 4e-15
+lines 7 S 7 K 130 r 0.85 price states 223080: | 0.5: 2.660 split 0.300 | 1.0: 3.249 split 0.280 rate 0.40 | 1.5: 3.573 split 0.309 rate 0.19 | at limit 2e-01 top 3e-174 norm -4e-15
+lines 7 S 7 K 200 r 0.85 price states 343200: | 0.5: 5.461 split 0.247 | 1.0: 6.345 split 0.182 rate 0.30 | 1.5: 6.599 split 0.191 rate 0.08 | at limit 4e-01 top 3e-214 norm 3e-15
+lines 7 S 9 K 30 r 0.85 move states 150150: | 2.0: 0.302 split 0.493 | 2.5: 0.471 split 0.444 rate 0.89 | 3.0: 0.661 split 0.411 rate 0.68 | at limit 5e-04 top 5e-20 norm 2e-16
+lines 7 S 8 K 170 r 0.85 price states 510510: [top of A 221.53 of 2gV 168, 387 steps] start 17.00 split 0.057 limit 2e-02 | 1.0: 19.029 split 0.051 | 2.0: 24.563 split 0.041 rate 0.26 | 3.0: 28.202 split 0.036 rate 0.14 | 4.0: 25.741 split 0.041 rate -0.09 | at limit 6e-02 top 4e-28 norm -2e-15
+lines 7 S 10 K 70 r 0.85 price states 560560: [top of A 221.93 of 2gV 168, 551 steps] start 17.00 split 0.062 limit 3e-03 | 1.0: 19.080 split 0.056 | 2.0: 25.158 split 0.043 rate 0.28 | at limit 1e-02 top 1e-12 norm -2e-14
+lines 7 S 10 K 90 r 0.85 move states 720720: [top of A 221.93 of 2gV 168, 551 steps] start 17.00 split 0.062 limit 3e-03 | 1.0: 18.845 split 0.068 | 2.0: 25.028 split 0.054 rate 0.28 | at limit 4e-02 top 1e-21 norm -4e-15
+lines 2 S 60 K 500 r 0.85 price states 30500: [top of A 230.21 of 2gV 168, 353 steps] start 59.48 split 0.031 limit 6e-20 | 1.0: 75.951 split 0.027 | 2.0: 140.383 split 0.017 rate 0.61 | 3.0: 282.664 split 0.017 rate 0.70 | 4.0: 341.870 split 0.033 rate 0.19 | at limit 2e-03 top 1e-01 norm 3e-14
+lines 3 S 24 K 400 r 0.85 price states 130000: [top of A 227.99 of 2gV 168, 354 steps] start 39.65 split 0.039 limit 1e-07 | 1.0: 49.057 split 0.033 | 2.0: 84.722 split 0.022 rate 0.55 | 3.0: 171.633 split 0.014 rate 0.71 | 4.0: 271.448 split 0.013 rate 0.46 | at limit 6e-03 top 2e-01 norm 7e-15
+lines 2 S 399 K 400 r 0.85 price states 160000: [top of A 233.52 of 2gV 168, 1500 steps] start 59.43 split 0.111 limit 0e+00 | 1.0: 79.602 split 0.117 | 2.0: 160.241 split 0.130 rate 0.70 | 3.0: 320.242 split 0.201 rate 0.69 | at limit 5e-04 top 1e-01 norm 2e-14
+7 8 28 94.23 7.49 0.109 3e-03
+7 8 56 146.22 11.39 0.079 9e-03
+7 8 84 198.85 15.31 0.063 2e-02
+7 8 112 251.84 19.25 0.052 2e-02
+7 8 168 358.42 27.14 0.038 2e-02
+7 8 224 465.46 35.05 0.030 3e-02
+7 8 280 572.77 42.98 0.025 3e-02
+7 11 56 146.32 11.39 0.082 2e-04
+7 11 84 199.17 15.31 0.067 7e-04
+7 11 112 252.50 19.25 0.057 2e-03
+7 11 168 359.96 27.14 0.044 4e-03
+7 11 224 468.07 35.05 0.036 6e-03
+7 11 280 576.55 42.97 0.030 7e-03
+2 50 28 99.40 26.20 0.053 2e-22
+2 50 56 152.93 39.85 0.040 2e-18
+2 50 84 206.96 53.58 0.033 2e-16
+2 50 112 261.30 67.35 0.028 4e-15
+2 50 168 370.54 94.97 0.022 2e-13
+2 50 224 480.28 122.65 0.019 4e-12
+2 50 280 590.33 150.38 0.016 3e-11
+2 50 560 1143.09 289.36 0.011 4e-09
+lines 7 S 6 K 90 r 0.85 price states 83160: [top of A 219.61 of 2gV 168, 384 steps] start 17.00 split 0.048 limit 6e-02 | 1.0: 18.702 split 0.044 | 2.0: 23.129 split 0.035 rate 0.21 | 2.5: 25.267 split 0.033 rate 0.18 | 3.0: 26.352 split 0.032 rate 0.08 | at limit 7e-02 top 1e-13 norm 6e-15
+lines 7 S 8 K 75 r 0.85 price states 225225: [top of A 221.53 of 2gV 168, 387 steps] start 17.00 split 0.057 limit 2e-02 | 1.0: 19.029 split 0.051 | 2.0: 24.563 split 0.041 rate 0.26 | 2.5: 27.108 split 0.037 rate 0.20 | 3.0: 28.202 split 0.036 rate 0.08 | at limit 4e-02 top 8e-08 norm 1e-14
+lines 7 S 10 K 62 r 0.85 price states 496496: [top of A 221.93 of 2gV 168, 551 steps] start 17.00 split 0.062 limit 3e-03 | 1.0: 19.080 split 0.056 | 2.0: 25.158 split 0.043 rate 0.28 | 2.5: 27.594 split 0.042 rate 0.18 | 3.0: 28.623 split 0.041 rate 0.07 | at limit 2e-02 top 3e-04 norm -3e-15
+lines 7 S 12 K 52 r 0.85 price states 965328: [top of A 221.99 of 2gV 168, 641 steps] start 17.00 split 0.063 limit 3e-04 | 1.0: 19.048 split 0.058 | 2.0: 25.187 split 0.046 rate 0.28 | 2.5: 27.877 split 0.044 rate 0.20 | 3.0: 28.569 split 0.046 rate 0.05 | at limit 1e-02 top 8e-03 norm -8e-15
+lines 2 S 40 K 330 r 0.85 price states 13530: [top of A 59.70 of 2gV 48, 178 steps] start 15.99 split 0.076 limit 0e+00 | 1.0: 20.834 split 0.065 | 2.0: 39.834 split 0.039 rate 0.65 | 3.0: 88.876 split 0.023 rate 0.80 | 4.0: 163.767 split 0.025 rate 0.61 | at limit 1e-03 top 9e-02 norm -1e-14
+lines 3 S 24 K 250 r 0.85 price states 81250: [top of A 92.24 of 2gV 72, 265 steps] start 16.48 split 0.070 limit 2e-11 | 1.0: 20.406 split 0.061 | 2.0: 35.510 split 0.039 rate 0.55 | 3.0: 72.639 split 0.024 rate 0.72 | 4.0: 134.055 split 0.019 rate 0.61 | at limit 4e-03 top 1e-01 norm 2e-14
+lines 4 S 16 K 170 r 0.85 price states 164730: [top of A 123.09 of 2gV 96, 363 steps] start 16.51 split 0.067 limit 1e-06 | 1.0: 19.757 split 0.059 | 2.0: 32.217 split 0.039 rate 0.49 | 3.0: 61.088 split 0.025 rate 0.64 | 4.0: 103.211 split 0.020 rate 0.52 | at limit 1e-02 top 1e-01 norm 1e-14
+lines 5 S 11 K 100 r 0.85 price states 136500: [top of A 155.94 of 2gV 120, 409 steps] start 16.73 split 0.065 limit 8e-04 | 1.0: 19.542 split 0.056 | 2.0: 29.892 split 0.039 rate 0.43 | 3.0: 51.755 split 0.024 rate 0.55 | 4.0: 70.471 split 0.022 rate 0.31 | at limit 3e-02 top 2e-01 norm 7e-15
+lines 6 S 9 K 70 r 0.85 price states 140140: [top of A 188.77 of 2gV 144, 393 steps] start 16.88 split 0.061 limit 6e-03 | 1.0: 19.287 split 0.053 | 2.0: 27.039 split 0.041 rate 0.34 | 3.0: 37.176 split 0.029 rate 0.32 | 4.0: 39.551 split 0.029 rate 0.06 | at limit 3e-02 top 5e-02 norm 2e-15
+lines 7 S 8 K 150 r 0.85 price states 450450: [top of A 542.08 of 2gV 504, 582 steps] start 40.71 split 0.026 limit 3e-02 | 1.0: 46.218 split 0.023 | 2.0: 60.229 split 0.018 rate 0.26 | 3.0: 65.428 split 0.017 rate 0.08 | at limit 4e-02 top 1e-09 norm 4e-15
+lines 7 S 6 K 170 r 0.85 price states 157080: [top of A 534.63 of 2gV 504, 602 steps] start 40.72 split 0.021 limit 7e-02 | 1.0: 45.125 split 0.019 | 2.0: 56.617 split 0.015 rate 0.23 | 3.0: 63.612 split 0.013 rate 0.12 | at limit 7e-02 top 3e-19 norm -2e-14
+lines 7 S 6 K 110 r 0.85 price states 101640: [top of A 324.22 of 2gV 280, 473 steps] start 24.89 split 0.034 limit 7e-02 | 1.0: 27.475 split 0.031 | 2.0: 34.068 split 0.025 rate 0.22 | 3.0: 38.280 split 0.022 rate 0.12 | at limit 7e-02 top 1e-14 norm -1e-14
+lines 3 S 24 K 260 r 0.42  start 18.43 split 0.065 limit 8e-11 | 1.0: 23.525 split 0.045 | 2.0: 36.764 split 0.025 rate 0.45 | 3.0: 34.893 split 0.032 rate -0.05 | 4.0: 22.272 split 0.053 rate -0.45 | at limit 3e-04 top 2e-24 norm 3e-15
+lines 3 S 24 K 260 r 0.60  start 18.43 split 0.065 limit 8e-11 | 1.0: 23.089 split 0.051 | 2.0: 39.304 split 0.032 rate 0.53 | 3.0: 69.562 split 0.019 rate 0.57 | 4.0: 102.051 split 0.012 rate 0.38 | at limit 4e-04 top 5e-12 norm -8e-15
+lines 5 S 10 K 100 r 0.75  start 18.69 split 0.059 limit 3e-03 | 1.0: 21.985 split 0.050 | 2.0: 31.223 split 0.035 rate 0.35 | 3.0: 34.128 split 0.036 rate 0.09 | 4.0: 27.104 split 0.050 rate -0.23 | at limit 3e-02 top 5e-10 norm -1e-14
+lines 4 S 16 K 170 r 0.62  start 18.46 split 0.063 limit 3e-06 | 1.0: 22.398 split 0.050 | 2.0: 32.432 split 0.033 rate 0.37 | 3.0: 31.525 split 0.049 rate -0.03 | 4.0: 22.629 split 0.077 rate -0.33 | at limit 4e-03 top 9e-19 norm 2e-15
+lines 4 S 16 K 200 r 0.78  start 18.46 split 0.063 limit 3e-06 | 1.0: 22.185 split 0.055 | 2.0: 35.869 split 0.036 rate 0.48 | 3.0: 65.094 split 0.021 rate 0.60 | 4.0: 115.423 split 0.014 rate 0.57 | at limit 2e-03 top 2e-02 norm 2e-14
+lines 7 S 8 K 95 r 0.95  start 24.88 split 0.041 limit 2e-02 | 1.0: 27.218 split 0.039 | 2.0: 35.218 split 0.029 rate 0.26 | 3.0: 44.923 split 0.023 rate 0.24 | 4.0: 48.302 split 0.022 rate 0.07 | at limit 4e-02 top 5e-02 norm 6e-14
