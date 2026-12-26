@@ -1,0 +1,7 @@
+old max absolute directional residual 9.035365048741065e-09
+split max absolute directional residual 3.022027073029676e-08
+copy max absolute directional residual 2.4683958580832648e-08
+h, max lapse error, spatial S, max angle 0.5 87.06236948324243 4.113604803346914 3.141592653589793
+h, max lapse error, spatial S, max angle 0.25 348.2494779329696 2.056802401673457 3.141592653589793
+h, max lapse error, spatial S, max angle 0.125 1392.9979117318778 1.0284012008367285 3.141592653589793
+h, max lapse error, spatial S, max angle 0.0625 5571.991646927512 0.5142006004183642 3.141592653589793
