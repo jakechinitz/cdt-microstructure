@@ -1,0 +1,50 @@
+L 12 -> 24 births 12 between ticks 4 and 14, rate h 0.0693, events 1104385, healed 1s
+weight kept 1.000000
+   k 0.393 -> 0.196 total 0.79765 | same wave 0.8045 | lost 0.1955 power grows as width^-0.33
+   k 0.453 -> 0.227 total 0.71995 | same wave 0.7666 | lost 0.2334 power grows as width^-0.47
+   k 0.785 -> 0.393 total 0.56952 | same wave 0.4436 | lost 0.3313 power grows as width^-0.81
+L 12 -> 24 births 12 between ticks 0 and 18, rate h 0.0385, events 1116105, healed 1s
+weight kept 1.000000
+   k 0.393 -> 0.196 total 0.78512 | same wave 0.8261 | lost 0.1739 power grows as width^-0.35
+   k 0.453 -> 0.227 total 0.69971 | same wave 0.7810 | lost 0.2190 power grows as width^-0.52
+   k 0.785 -> 0.393 total 0.56148 | same wave 0.4700 | lost 0.2717 power grows as width^-0.83
+L 16 -> 32 births 16 between ticks 2 and 78, rate h 0.0091, events 3952625, healed 2s
+weight kept 1.000000
+   k 0.295 -> 0.147 total 0.83220 | same wave 0.9081 | lost 0.0919 power grows as width^-0.27
+   k 0.340 -> 0.170 total 0.80718 | same wave 0.8323 | lost 0.1677 power grows as width^-0.31
+   k 0.589 -> 0.295 total 0.59399 | same wave 0.6977 | lost 0.2170 power grows as width^-0.75
+L 16 -> 32 births 16 between ticks 2 and 15, rate h 0.0533, events 2778621, healed 2s
+weight kept 1.000000
+   k 0.295 -> 0.147 total 0.84855 | same wave 0.9169 | lost 0.0831 power grows as width^-0.24
+   k 0.340 -> 0.170 total 0.76913 | same wave 0.8475 | lost 0.1525 power grows as width^-0.38
+   k 0.589 -> 0.295 total 0.62098 | same wave 0.7226 | lost 0.2279 power grows as width^-0.69
+L 20 -> 40 births 20 between ticks 6 and 59, rate h 0.0131, events 10374297, healed 8s
+weight kept 1.000000
+   k 0.236 -> 0.118 total 0.88231 | same wave 0.9292 | lost 0.0708 power grows as width^-0.18
+   k 0.272 -> 0.136 total 0.87443 | same wave 0.8324 | lost 0.1676 power grows as width^-0.19
+   k 0.471 -> 0.236 total 0.68674 | same wave 0.7947 | lost 0.1491 power grows as width^-0.54
+L 12 -> 24 births 12 between ticks 4 and 14, rate h 0.0693, events 1104385, healed 1s
+weight kept 1.327077
+   k 0.393 -> 0.196 total 1.00000 | same wave 0.7843 | lost 0.2157 power grows as width^0.00
+   k 0.453 -> 0.227 total 1.00000 | same wave 0.7535 | lost 0.2465 power grows as width^0.00
+   k 0.785 -> 0.393 total 1.00000 | same wave 0.4025 | lost 0.3708 power grows as width^0.00
+L 12 -> 24 births 12 between ticks 0 and 18, rate h 0.0385, events 1116105, healed 1s
+weight kept 1.341275
+   k 0.393 -> 0.196 total 1.00000 | same wave 0.8203 | lost 0.1797 power grows as width^0.00
+   k 0.453 -> 0.227 total 1.00000 | same wave 0.7663 | lost 0.2337 power grows as width^0.00
+   k 0.785 -> 0.393 total 1.00000 | same wave 0.4447 | lost 0.2996 power grows as width^0.00
+L 16 -> 32 births 16 between ticks 2 and 78, rate h 0.0091, events 3952625, healed 3s
+weight kept 1.223564
+   k 0.295 -> 0.147 total 1.00001 | same wave 0.8967 | lost 0.1033 power grows as width^0.00
+   k 0.340 -> 0.170 total 1.00001 | same wave 0.8222 | lost 0.1778 power grows as width^0.00
+   k 0.589 -> 0.295 total 1.00001 | same wave 0.6867 | lost 0.2246 power grows as width^0.00
+L 16 -> 32 births 16 between ticks 2 and 15, rate h 0.0533, events 2778621, healed 2s
+weight kept 1.197184
+   k 0.295 -> 0.147 total 1.00000 | same wave 0.9140 | lost 0.0860 power grows as width^0.00
+   k 0.340 -> 0.170 total 1.00000 | same wave 0.8160 | lost 0.1840 power grows as width^0.00
+   k 0.589 -> 0.295 total 1.00000 | same wave 0.7304 | lost 0.2275 power grows as width^0.00
+L 20 -> 40 births 20 between ticks 6 and 59, rate h 0.0131, events 10374297, healed 8s
+weight kept 1.145914
+   k 0.236 -> 0.118 total 1.00001 | same wave 0.9299 | lost 0.0701 power grows as width^0.00
+   k 0.272 -> 0.136 total 1.00001 | same wave 0.8304 | lost 0.1696 power grows as width^0.00
+   k 0.471 -> 0.236 total 1.00001 | same wave 0.8061 | lost 0.1592 power grows as width^0.00

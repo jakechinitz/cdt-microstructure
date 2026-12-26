@@ -1,0 +1,3 @@
+# Fixed prediction before 50 sites
+
+Use the same ten-site seed, crossing swap, balanced channel, ordered coherent counts, orbit normalization and forward-generated kets as TETRAHEDRAL_VOLUME.md. No changes in response to the data. For 40 to 50 the ratio to the first strength must be sqrt(10), or absolute squared norm 4,800. The earlier description of agreement within 3 percent survives only if relative error stays within 3 percent. Report the adjoint return defect on the reachable subgraph and count shared descendants. No claims of spatial smoothness follow from radial agreement. Treat a zero-action condition on a proposed homogeneous ket as an extra assumption and check which ket it uses.

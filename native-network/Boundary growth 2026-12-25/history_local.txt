@@ -1,0 +1,7 @@
+one nonplanar None
+False False nonproduct full impossible
+False False fork impossible
+False False chain [(0,), (0, 1, 3), (0, 1, 3), (0, 1, 3), (3,), (0, 1, 3), (0, 1, 3), (0, 1, 3)]
+True True nonproduct full impossible
+True True fork impossible
+True True chain [(0, 1, 3), (0, 1, 3), (0,), (0, 1, 3), (0, 1, 3), (0, 1, 3), (3,), (0, 1, 3)]

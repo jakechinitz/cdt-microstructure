@@ -1,0 +1,45 @@
+A seed 0 cells 442 lumps 1 | start: lump links 4 disturbed 0.09 within 4 82 walk 3.25
+   after   10 swaps: bend  -26 | lump links  14 disturbed 0.24 within 4 steps  84.7 walk dimension 3.40  (3s)
+   after   30 swaps: bend  -80 | lump links  22 disturbed 0.54 within 4 steps  90.1 walk dimension 3.49  (4s)
+   after  100 swaps: bend -300 | lump links  22 disturbed 1.00 within 4 steps 112.2 walk dimension 3.83  (5s)
+   after  300 swaps: bend -334 | lump links  22 disturbed 1.00 within 4 steps 116.5 walk dimension 3.89  (33s)
+B seed 0 cells 442 lumps 1 | start: lump links 4 disturbed 0.09 within 4 82 walk 3.25
+   after   10 swaps: bend    0 | lump links   8 disturbed 0.09 within 4 steps  82.4 walk dimension 3.25  (9s)
+   after   30 swaps: bend    0 | lump links   8 disturbed 0.09 within 4 steps  82.4 walk dimension 3.24  (20s)
+   after   59 swaps: bend    0 | lump links   6 disturbed 0.09 within 4 steps  82.3 walk dimension 3.30  (37s)
+   stopped: no more accepted swaps found
+B seed 1 cells 442 lumps 1 | start: lump links 4 disturbed 0.09 within 4 82 walk 3.26
+   after   10 swaps: bend    0 | lump links   8 disturbed 0.09 within 4 steps  82.4 walk dimension 3.34  (44s)
+   after   30 swaps: bend    0 | lump links   4 disturbed 0.09 within 4 steps  82.4 walk dimension 3.34  (55s)
+   after   66 swaps: bend    0 | lump links   8 disturbed 0.09 within 4 steps  82.4 walk dimension 3.31  (72s)
+   stopped: no more accepted swaps found
+C seed 0 cells 442 lumps 1 | start: lump links 4 disturbed 0.09 within 4 82 walk 3.25
+   after   10 swaps: bend  -12 | lump links  14 disturbed 0.15 within 4 steps  83.4 walk dimension 3.38  (4s)
+   after   30 swaps: bend  -64 | lump links  22 disturbed 0.47 within 4 steps  89.0 walk dimension 3.48  (6s)
+   after  100 swaps: bend -270 | lump links  22 disturbed 0.99 within 4 steps 109.2 walk dimension 3.76  (8s)
+   after  300 swaps: bend -316 | lump links  24 disturbed 1.00 within 4 steps 113.8 walk dimension 3.85  (40s)
+D seed 0 cells 442 lumps 1 | start: lump links 4 disturbed 0.09 within 4 82 walk 3.25
+   after    3 swaps: bend    4 | lump links   2 disturbed 0.07 within 4 steps  82.0 walk dimension 3.19  (20s)
+   stopped: no more accepted swaps found
+D seed 1 cells 442 lumps 1 | start: lump links 4 disturbed 0.09 within 4 82 walk 3.26
+   after    5 swaps: bend    4 | lump links  10 disturbed 0.07 within 4 steps  82.0 walk dimension 3.30  (38s)
+   stopped: no more accepted swaps found
+theta 0.27: | 10 swaps bend -24 links 10 disturbed 0.25 in4 85 walk 3.4 | 30 swaps bend -64 links 12 disturbed 0.57 in4 90 walk 3.4 | 100 swaps bend -234 links 12 disturbed 0.94 in4 107 walk 3.7 | 173 swaps bend -322 links 14 disturbed 1.00 in4 114 walk 3.8 [few accepted, 13M tries]
+theta 0.60: | 9 swaps bend -8 links 10 disturbed 0.13 in4 83 walk 3.4 [few accepted, 5M tries]
+theta 1.00: | 3 swaps bend 4 links 2 disturbed 0.07 in4 82 walk 3.2 [few accepted, 5M tries]
+theta 0.80: | 3 swaps bend 4 links 2 disturbed 0.07 in4 82 walk 3.2 [few accepted, 5M tries]
+theta 1.30: | 3 swaps bend 4 links 2 disturbed 0.07 in4 82 walk 3.2 [few accepted, 5M tries]
+theta 1.70: | 1 swaps bend 4 links 2 disturbed 0.07 in4 82 walk 3.2 [few accepted, 5M tries]
+theta 2.50: | 1 swaps bend 4 links 2 disturbed 0.07 in4 82 walk 3.2 [few accepted, 5M tries]
+theta 0.35: | 10 swaps bend -12 links 16 disturbed 0.16 in4 83 walk 3.4 | 30 swaps bend -68 links 16 disturbed 0.55 in4 89 walk 3.5 | 100 swaps bend -234 links 24 disturbed 0.97 in4 107 walk 3.7 | 250 swaps bend -306 links 24 disturbed 1.00 in4 114 walk 3.8 [few accepted, 23M tries]
+theta 0.45: | 10 swaps bend -12 links 12 disturbed 0.15 in4 83 walk 3.4 | 30 swaps bend -42 links 12 disturbed 0.40 in4 86 walk 3.4 | 100 swaps bend -206 links 14 disturbed 0.90 in4 101 walk 3.6 | 238 swaps bend -302 links 14 disturbed 1.00 in4 111 walk 3.8 [few accepted, 23M tries]
+theta 0.55: | 10 swaps bend -8 links 8 disturbed 0.14 in4 83 walk 3.4 | 30 swaps bend -18 links 18 disturbed 0.19 in4 84 walk 3.4 | 100 swaps bend -210 links 18 disturbed 0.97 in4 104 walk 3.7 | 300 swaps bend -258 links 24 disturbed 0.99 in4 110 walk 3.8 | 442 swaps bend -294 links 26 disturbed 1.00 in4 111 walk 3.8 [few accepted, 39M tries]
+theta 0.40: | 10 swaps bend 0 links 12 disturbed 0.09 in4 82 walk 3.3 | 30 swaps bend -48 links 26 disturbed 0.38 in4 87 walk 3.5 | 100 swaps bend -242 links 28 disturbed 0.95 in4 105 walk 3.7 | 272 swaps bend -316 links 28 disturbed 1.00 in4 113 walk 3.8 [few accepted, 26M tries]
+theta 0.50: | 10 swaps bend 2 links 4 disturbed 0.08 in4 82 walk 3.3 | 30 swaps bend -48 links 16 disturbed 0.45 in4 88 walk 3.4 | 100 swaps bend -162 links 24 disturbed 0.87 in4 99 walk 3.6 | 277 swaps bend -274 links 24 disturbed 0.99 in4 110 walk 3.8 [few accepted, 30M tries]
+theta 0.45: | 10 swaps bend 2 links 4 disturbed 0.08 in4 82 walk 3.3 | 30 swaps bend -44 links 18 disturbed 0.44 in4 87 walk 3.4 | 100 swaps bend -224 links 24 disturbed 0.95 in4 105 walk 3.7 | 285 swaps bend -304 links 26 disturbed 1.00 in4 113 walk 3.8 [few accepted, 27M tries]
+theta 0.60: | 10 swaps bend -6 links 8 disturbed 0.12 in4 83 walk 3.4 | 30 swaps bend 2 links 14 disturbed 0.08 in4 82 walk 3.2 | 46 swaps bend 2 links 20 disturbed 0.08 in4 82 walk 3.2 [few accepted, 29M tries]
+theta 0.70: | 8 swaps bend 0 links 8 disturbed 0.09 in4 82 walk 3.3 [few accepted, 12M tries]
+theta 0.80: | 7 swaps bend 4 links 6 disturbed 0.07 in4 82 walk 3.2 [few accepted, 12M tries]
+theta 0.65: | 10 swaps bend 2 links 12 disturbed 0.08 in4 82 walk 3.2 | 28 swaps bend -8 links 16 disturbed 0.14 in4 83 walk 3.4 [few accepted, 16M tries]
+theta 0.60: | 10 swaps bend -2 links 8 disturbed 0.10 in4 82 walk 3.3 | 19 swaps bend 4 links 2 disturbed 0.07 in4 82 walk 3.2 [few accepted, 15M tries]
+theta 0.75: | 10 swaps bend 2 links 12 disturbed 0.08 in4 82 walk 3.2 | 24 swaps bend 2 links 24 disturbed 0.08 in4 82 walk 3.2 [few accepted, 16M tries]

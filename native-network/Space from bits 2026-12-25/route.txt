@@ -1,0 +1,3 @@
+detours 0: along-along -12.000, all other parts 0.0e+00 (needed -12 and 0)
+detours 1: along-along -12.000, all other parts 5.0e-17 (needed -12 and 0)
+detours 3: along-along -12.000, all other parts 2.9e-16 (needed -12 and 0)
