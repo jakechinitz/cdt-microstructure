@@ -1,0 +1,37 @@
+### neigh2.py
+1. real time, H=1. starting sizes 1.3 and 0.7
+     stopped at step 23 residual 4615072.445386832
+  planes 8 step 0.05  reached 1.20  equations on the smooth solution off by 1.4e+00
+     time 0.00  size ratio 1.8571 (smooth 1.8571)   rate difference small minus large 0.6890 (smooth 0.6890)
+     time 0.50  size ratio 1.5775 (smooth 1.5772)   rate difference small minus large 0.1120 (smooth 0.1066)
+     time 1.00  size ratio 1.5282 (smooth 1.5323)   rate difference small minus large 0.0193 (smooth 0.0222)
+  planes 16 step 0.025  reached 1.53  equations on the smooth solution off by 3.3e-01
+     time 0.00  size ratio 1.8571 (smooth 1.8571)   rate difference small minus large 0.7286 (smooth 0.7286)
+     time 0.50  size ratio 1.5772 (smooth 1.5772)   rate difference small minus large 0.1124 (smooth 0.1110)
+     time 1.00  size ratio 1.5308 (smooth 1.5323)   rate difference small minus large 0.0267 (smooth 0.0230)
+     time 1.45  size ratio 1.5178 (smooth 1.5234)   rate difference small minus large 0.0139 (smooth 0.0059)
+  planes 32 step 0.0125  reached 1.51  equations on the smooth solution off by 7.9e-02
+     time 0.00  size ratio 1.8571 (smooth 1.8571)   rate difference small minus large 0.7500 (smooth 0.7500)
+     time 0.50  size ratio 1.5772 (smooth 1.5772)   rate difference small minus large 0.1136 (smooth 0.1133)
+     time 1.00  size ratio 1.5320 (smooth 1.5323)   rate difference small minus large 0.0244 (smooth 0.0235)
+     time 1.45  size ratio 1.5219 (smooth 1.5234)   rate difference small minus large 0.0085 (smooth 0.0060)
+  planes 64 step 0.00625  reached 1.51  equations on the smooth solution off by 2.0e-02
+     time 0.00  size ratio 1.8571 (smooth 1.8571)   rate difference small minus large 0.7611 (smooth 0.7611)
+     time 0.50  size ratio 1.5772 (smooth 1.5772)   rate difference small minus large 0.1145 (smooth 0.1144)
+     time 1.00  size ratio 1.5322 (smooth 1.5323)   rate difference small minus large 0.0239 (smooth 0.0237)
+     time 1.45  size ratio 1.5230 (smooth 1.5234)   rate difference small minus large 0.0067 (smooth 0.0060)
+### neigh3.py
+1b. jagged start: every other plane larger by 1 part in 1000, even space, H=1, time 1
+   planes 8 start 1e-03: jaggedness at time 0.25 0.5 0.75 1:  ['7.0e-04', '5.0e-04', '1.2e-03', '5.5e-03'] reached 1.05
+   planes 8 start 1e-06: jaggedness at time 0.25 0.5 0.75 1:  ['7.1e-07', '5.1e-07', '1.1e-06', '4.0e-06'] reached 1.05
+   planes 16 start 1e-03: jaggedness at time 0.25 0.5 0.75 1:  ['2.5e-04', '3.7e-04', '4.3e-04', '5.3e-04'] reached 1.03
+   planes 16 start 1e-06: jaggedness at time 0.25 0.5 0.75 1:  ['2.7e-07', '3.9e-07', '4.6e-07', '5.5e-07'] reached 1.03
+   planes 32 start 1e-03: jaggedness at time 0.25 0.5 0.75 1:  ['2.4e-04', '3.5e-04', '4.1e-04', '4.4e-04'] reached 1.01
+   planes 32 start 1e-06: jaggedness at time 0.25 0.5 0.75 1:  ['2.7e-07', '3.9e-07', '4.6e-07', '4.9e-07'] reached 1.01
+2. the weight, imaginary time. each event gets its own size 1+phi, all lengths follow. gain in S per event / (smallest triangle * phi^2)
+   neighbours alternate along one link    25.456   ln weight at N channels: 2.808 * N * phi^2
+   alternate along every link             52.797   ln weight at N channels: 5.824 * N * phi^2
+   alternate in space only                33.941   ln weight at N channels: 3.744 * N * phi^2
+   smooth wave 0.2                        0.317   ln weight at N channels: 0.035 * N * phi^2
+   smooth wave 0.1                        0.079   ln weight at N channels: 0.009 * N * phi^2
+   20,000 random patterns: smallest 0.554 largest 52.77 mean 33.99  (positive = unequal sizes are favoured)  mean ln weight 3.75 * N * phi^2
