@@ -190,7 +190,7 @@ The question was how much the jitter shifts the strength of gravity between one 
 
 **What speaks for re-linking.** In the paper, flat scaffolding carries no weight. So in flat space every way of linking weighs the same, and slips are free. The paper's sum over histories (Q.11b) already runs over different ways of linking. This is an argument. It does not prove that the re-linked web stays three-dimensional.
 
-**The strength of gravity.** It cannot be read from a fixed web. The companion paper's registered runs, where cells do re-link under the paper's weight, give a large-scale strength of 1.064 times the bare one, with an error of 0.089. So the two agree within the error. (An earlier version of this note quoted an old pilot value, 1.498. That is superseded.)
+**The strength of gravity.** It cannot be read from a fixed web. The companion paper's registered runs, where cells do re-link at one chosen setting, give a large-scale strength of 1.064 times the bare one, with an error of 0.089. So the two agree within the error. (An earlier version of this note quoted an old pilot value, 1.498. That is superseded.)
 
 **Limits.** Smallest fluctuations only, imaginary time, the wrong-signed direction taken by its absolute value.
 
@@ -210,7 +210,7 @@ By direct search (`slip.py`, `slip2.py`):
 ## Are we sure about de Sitter?
 
 - **Sure, as mathematics:** if space is even, flat and three-dimensional, and the vacuum density is constant and positive, the paper's angle rule gives de Sitter expansion. GPT's `GROWTH_ANGLES.md` works this out, and the key step was checked by hand here.
-- **Partly supported:** that cells free to re-link keep such a space. The registered runs show it at the sizes tried (next section). Larger sizes are open. Also open are why it expands and does not shrink, how fast new cells really appear, and the step to real time.
+- **Partly supported, for one chosen setting:** that cells free to re-link keep such a space. The registered runs show it at the sizes tried (next section). Larger sizes are open. Also open are why it expands and does not shrink, how fast new cells really appear, and the step to real time.
 - **The growing-web simulation** has its rules put in by hand. The derivation does not produce those rules.
 
 ## Two neighbouring regions of different size
@@ -222,7 +222,13 @@ From the angle sum alone (`neigh.py`, `neigh2.py`, `neigh3.py`), with every bloc
 - **The weight alone prefers bumps.** In imaginary time every pattern of unequal sizes is favoured, 20,000 out of 20,000. The pull grows with the number of channels per loop. This is a known trouble of Einstein's action.
 - **So only the number of ways to build a web can keep it smooth.** That cannot be read from the angles. It has to be counted, and that is what the CDT-type runs do.
 
-**What those runs already show.** Cells re-link there under the paper's own weight. Shapes like de Sitter space are steady at 16,000, 32,000 and 64,000 cells, and the sign of the bad phase does not grow up to 128,000. Two things are not settled: whether the result depends on the start, and what happens at larger sizes.
+**What those runs already show.** Cells re-link there under the paper's angle rule, with one setting chosen by hand (see the next section). Shapes like de Sitter space are steady at 16,000, 32,000 and 64,000 cells, and the sign of the bad phase does not grow up to 128,000. Two things are not settled: whether the result depends on the start, and what happens at larger sizes.
+
+## The setting of the CDT runs is a choice
+
+The runs use Delta = 0.326. That number is not fixed by the theory. It follows from giving the side faces of the CDT bricks three channels, the first odd number above one that lets the channels of a tetrahedron pair up. The theory's own web has loops of six, and there the pairing works for any number. So the runs test that choice. They do not test the theory as such.
+
+The angle rule and the strength of gravity it gives do not depend on this. What is missing for a full simulation is the shape of a cell in time: how long one tick is compared with one link, or a reason why it does not matter.
 
 ## Adding cells to expanding space
 

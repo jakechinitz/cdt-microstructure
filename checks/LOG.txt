@@ -803,3 +803,12 @@ CHECK OF GPT's "Cell additions" (21:14). Rerun: flat opening at 448, 896, 1792 l
  WHAT THE CELLS DO THERE. The wiring is real and correct, but it only tells the equations which layers are new. That mask is always simply the last eighth of the layers. The equations never see a cell or a link. So the strip runs show: if a smooth strip of SPACE is put in, expanding space settles again. They do not show that adding CELLS does it.
  The one test at cell level is the 1 -> 15 ball, and it FAILS: vacuum balance off by 348, four times worse for each halving of the cell size, cells squashed within 0.03 time units. With starting motion that restores the balance, it still fails sooner (0.011 to 0.015).
  OPEN: a way for single additions to open into a strip.
+
+CORRECTION, 25 December 21:25, after Jake. THE SETTING 0.326 IS NOT PRESCRIBED BY THE THEORY.
+ I wrote several times today that the CDT runs use "the paper's own weight" and that nothing was left to derive before a full simulation. Wrong.
+ Where 0.326 comes from: CDT bricks have two edge lengths. Their ratio (alpha) sets Delta. alpha = 7 came from giving side triangles 3 channels, the first odd number above 1 that lets a tetrahedron's channels pair up. Q.11b itself calls this a choice of "a Euclidean regulator branch".
+ The pairing argument needs tetrahedral side faces. The theory's own web has loops of six. There the count is 2 + 6k, even for every k, so no number is singled out (GPT, NATIVE_WEIGHTS.md section 3, 24 December).
+ Other values follow the same line: 1 channel gives Delta 0, 3 gives 0.326, 5 gives 0.585, 7 gives 0.835.
+ What stands: the angle rule, G0 = A_ch/(4 ln 2), and everything today that did not use the runs.
+ What changes: the runs (shapes at 16k to 64k, R = 1.064 +- 0.089, the split at 260k) test the choice of 3 channels. They do not test the theory as such.
+ STILL TO DERIVE before a full simulation: the shape of a cell in time (how long a tick is against a link), or a reason why it does not matter.
