@@ -1,0 +1,7 @@
+HOW FAST MUST THE BUMPS SHRINK? Written 26 Dec 2026 before running.
+RULE2 RESULT: not cured. Added units / even at the same time (wt 3, d 0.3): 0.39, 0.44, 0.51 for 1, 2, 3 lines, and still dropping.
+REASON TO EXPECT SHRINKING. Strength at size k is a SUM over k+1 insertion places. If each place has its own independent scatter d, the sum has relative scatter d/sqrt(k+1).
+PREDICTION. Scatter d/(k+1)^b. Bumps met per doubling of size: k of them, each sending back a share ~ scatter^2. Total ~ k^(1-2b).
+ b < 1/2: grows, so growth always stops in the end. b = 1/2: the same loss at every doubling, so growth stays exponential at a lower rate if the loss is small, and stops if it is large. b > 1/2: loss dies away, full rate comes back.
+ Slower waves are sent back more easily: loss ~ d^2 / (4 - q^2) in units of g. So b = 1/2 should be worse close to the edge.
+TEST. One line. b = 0, 0.3, 0.5, 0.8; d = 0.3; q = -1.7 and -1.95; 12 draws. Also b = 1/2 with d 0.15 and 0.6. Report added / even at wt 2, 3, 4, 5 and the late rate as a share of the even rate.

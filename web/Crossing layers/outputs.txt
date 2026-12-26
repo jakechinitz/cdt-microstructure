@@ -1,0 +1,25 @@
+one layer 2x2x2 (check) | new events 8 | impossible imag 0 real 0 of 6240 | not joined 0 | in 4 out 4 | cost 0.17  1s
+a. two families crossing | new events 20 | impossible imag 68 real 44 of 8028 | not joined 0 | in 4 out 4 | cost nan  1s
+a. two families, crossing through the middle | new events 20 | impossible imag 48 real 30 of 8008 | not joined 0 | in 4 out 4 | cost nan  2s
+b. same family, doubled on the same place | new events 16 | impossible imag 36 real 0 of 6432 | not joined 0 | in 4 out 4 | cost nan  2s
+b. same family, next layer | new events 16 | impossible imag 0 real 0 of 7896 | not joined 0 | in 4 out 4 | cost 0.62  3s
+c. same family, gap of one | new events 16 | impossible imag 0 real 0 of 12810 | not joined 0 | in 4 out 4 | cost 0.62  4s
+d. three families at one event | new events 7 | impossible imag 126 real 60 of 1320 | not joined 0 | in 4 out 4 | cost nan  4s
+d. three families, 2x2x2 each | new events 38 | impossible imag 270 real 204 of 7116 | not joined 0 | in 4 out 4 | cost nan  5s
+two families at one event: impossible 28 / 24 | region 320 candidates 193257 INFEASIBLE  12s
+two families at one event: impossible 28 / 24 | region 688 candidates 397707 OPTIMAL | AFTER impossible 0 / 0, bad walls 0, not joined 0, volume change 0.0e+00, cost 1.98  50s
+same place twice: impossible 12 / 0 | region 228 candidates 74203 OPTIMAL | AFTER impossible 0 / 0, bad walls 0, not joined 0, volume change 0.0e+00, cost 6.15  56s
+three families at one event: impossible 126 / 60 | region 978 candidates 604555 an outer wall has no possible piece  78s
+two families 2x2x2 crossing: impossible 68 / 44 | region 1172 candidates 1067172 OPTIMAL | AFTER impossible 0 / 0, bad walls 0, not joined 0, volume change 0.0e+00, cost 5.49  97s
+two families through the middle: impossible 48 / 30 | region 710 candidates 684757 OPTIMAL | AFTER impossible 0 / 0, bad walls 0, not joined 0, volume change 0.0e+00, cost 4.70  153s
+three families at one event: impossible 126 / 60 | region 1212 candidates 805610 an outer wall has no possible piece  29s
+seed 1 webs 42 | most links in 4 out 4 | outputs not joined in 0 webs
+   at most 1 family at one event: 36 webs, clean at once 30, worst impossible 12, cost of clean ones 0.52 to 2.21
+/tmp/cross/mix.py:16: RuntimeWarning: All-NaN slice encountered
+  if len(q): print('   at most %d famil%s at one event: %d webs, clean at once %d, worst impossible %d, cost of clean ones %.2f to %.2f'%(k,'y' if k==1 else 'ies',len(q),((q[:,2]+q[:,3]+q[:,4])==0).sum(),q[:,2].max(),np.nanmin(q[:,7]),np.nanmax(q[:,7])))
+   at most 2 families at one event: 6 webs, clean at once 0, worst impossible 55, cost of clean ones nan to nan
+seed 2 webs 35 | most links in 4 out 4 | outputs not joined in 0 webs
+   at most 1 family at one event: 31 webs, clean at once 21, worst impossible 27, cost of clean ones 0.45 to 2.81
+/tmp/cross/mix.py:16: RuntimeWarning: All-NaN slice encountered
+  if len(q): print('   at most %d famil%s at one event: %d webs, clean at once %d, worst impossible %d, cost of clean ones %.2f to %.2f'%(k,'y' if k==1 else 'ies',len(q),((q[:,2]+q[:,3]+q[:,4])==0).sum(),q[:,2].max(),np.nanmin(q[:,7]),np.nanmax(q[:,7])))
+   at most 2 families at one event: 4 webs, clean at once 0, worst impossible 42, cost of clean ones nan to nan

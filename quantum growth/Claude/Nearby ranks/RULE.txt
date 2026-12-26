@@ -1,0 +1,18 @@
+DOES GPT'S NEARBY-RANK RULE AVOID THE LAYER THROWBACK? Written 26 Dec 2026, after 16:45, before running. (GPT, Port returns, 16:40.)
+OLD: strength to add to line i = (k+1) h (1 + number of higher neighbours). One neighbour passing you changes it by a share that does not shrink with size.
+NEW: h [ (k+1) + 1/2 sum over neighbours of min(k+1, k_j) ]. One neighbour changes it by h/2 in about g(k+1): a share that dies like 1/size. Price form, same scale g = 1.
+PREDICTION. The repeat-by-layer pattern fades with size, so the throwback fades too.
+ 1. 7 lines from rest at 0.85: still rising at wt 3; factor well above the old 1.7, and LARGER for the bigger start (old: 1.6 at every size).
+ 2. Old STOP cases now GO: n=4 at 0.62, n=3 at 0.42.
+ 3. Still even: split falling, at most about like the old rule times 2.
+MARKS. 7 lines: factor at wt 3 at least 3 from the start at 41 a line, and bigger than from 17 a line. Both old stop cases still rising at wt 4. Split falling in all. Any one failing is reported as a failure.
+CHECK. Strengths against a direct count; small case against a separate exact program.
+
+FIRST RUNS: n=3 at 0.42 x11, n=4 at 0.62 x8, still rising (old: turned round). 7 lines at 0.85: at least x3.6 at wt 3 (10 percent already at my top limit, so a low estimate); old x1.7. Next, as planned: bigger start (41 a line), more room, and 0.93, 0.97. Old rule at 0.93 for comparison. Added: does the late rate stay the same share of sqrt(4g^2-q^2) towards the edge?
+
+RESULTS: 7 lines at 0.85: x4.1 from 17 a line, x3.5 from 41 (S = 6, 10 percent at the spread limit). Both past x3, but "bigger start gives a bigger factor" FAILED. 0.93: x2.7 and rising (old rule x2.0). 0.97 from 17 a line: SHRINKS, x0.83.
+MINIMUM SIZE, written before running. Growth from rest needs slope(V) > |q|, slope = extra strength per extra unit. Measure slope(V) for 4 lines (S = 16, cheap), find where it passes 1.94, then let 4 lines go at 0.97 from well below and well above that size. PREDICTION: below shrinks, above grows. (For the old rule I tried a minimum size at 0.85 and it was wrong, so this could fail too.)
+
+MEASURED: 4 lines, slope passes 1.94 at V = 160 (40 a line). (2-slope) goes roughly as V^(-0.5 to -2/3), so minimum size grows like 1/eps to a power of 1.5-2. Runs: V0 = 40 (W 20) and V0 = 290 (W 50), S 14, 0.97, wt 1, 2, 3.
+
+0.97, 4 lines: started at 14, 41, 83 a line: x2.0 x1.7 x2.0 at wt 3, all flattening, 3-5 percent at the top limit. "Below shrinks" FAILED. Redo with double room, to tell limit from web. No new prediction: read whether they still rise at wt 3 and 4.

@@ -1,0 +1,11 @@
+IS THE STRENGTH SMOOTH? Written 26 Dec 2026, after 15:49, before running.
+SETUP. Same exact sum over all histories of one layer (each counted once, weight z per unit). Pick one tick. A move adds or removes one unit on that tick, if the ticks before and after still fit. Sort histories by n, the units on that tick.
+ J(n) = number of moves from n to n+1 / sqrt(weight n x weight n+1). Exact, nothing fitted.
+ a = ways to add, r = ways to remove, counted for each single history. Scatter = spread / mean of a and of r among histories of the same n.
+ Zigzag: d(n) = |J(n+1) - 2J(n) + J(n-1)| / (4 J(n)). For GPT's alternation this is about d.
+MARKS.
+ 1. Zigzag under 1 percent for sizes the layer really visits (within 2 spreads of its mean), once n is 4 or more, and smaller for bigger sheets.
+ 2. Scatter of a and r falls as the sheet grows at the same filled fraction, about like 1/sqrt(A). If it stays level, shapes do not average out and this route is in trouble.
+SHEETS A = 12 (3x4), 16, 20, 24 at z = 1, 0.25 and the edge.
+CHECK. Brute force on A = 9 for the counts.
+LIMIT. A sheet of fixed size fills up, so this cannot show growth itself.

@@ -1,0 +1,3 @@
+# Export diagnostic
+
+Use the same filtered initial state, the same unmeasured directional components and the same propagation as branches.py. At 0, 0.5 and 1 compare the optimal discrimination of the two normalized nonzero sign components by volume and by full configuration with equal priors. A diagonal copy cannot distinguish conjugates at time zero. Also test copying just one binary size flag (V>98) at half time and tracing it out. Compare the later unconditioned histogram with the untouched calculation. No timing or record law is inferred. Use both r values, caps 360 and 498. Report zero-sector weight and edge mass.

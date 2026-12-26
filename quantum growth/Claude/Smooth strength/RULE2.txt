@@ -1,0 +1,5 @@
+DO MANY SHAPES CURE THE TRAPPING? Written 26 Dec 2026 before running.
+One line with random fixed strengths got stuck. There, size and shape are the same thing: one road, and every bump blocks it. A real layer has many shapes of each size, so many roads.
+TEST. L lines growing together, L = 1, 2, 3, 4. Every move from every joint shape (k1..kL) gets its own random strength g(k+1)(1 + d x), x even on [-1,1], same both ways, fixed in time. Scatter d = 0.3 and 0.6. Price q = -1.7g. Exact step. Compare units added per line with the even web at the same time (even: exact formula).
+MARK. Cured if added units / even goes clearly up with L (toward a level that holds as time goes on). Not cured if it stays as low as one line, or keeps dropping at the same pace.
+Random draws: 12 for L = 1, 6 for L = 2, 2 for L = 3, 1 for L = 4.

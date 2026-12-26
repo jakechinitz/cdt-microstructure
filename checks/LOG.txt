@@ -1124,3 +1124,145 @@ GROWTH TEST WITH ONE LENGTH RULE: PASSES. (26 Dec, 14:22 to 14:32. "Free webs 20
  SO. No block size is put in: any wave long against links gives Einstein's value, to within about 5 percent of extrapolation. Largest box 7.
  Not used: waves as long as the box (passes by itself). The relaxing step stands in for how a wave settles on the web; a full wave solution on the web with its extra events was only done for resting patches (Averaging entry).
  The two width 6 and 7 runs took about 6 minutes together, longer than wanted.
+
+PARTLY FINISHED LAYERS EXIST, WITH ANY RAGGED EDGE, GROWN ONE CELL AT A TIME. (26 Dec, 14:42 to 14:52. "Free webs 2026-12-26/One cell at a time/RULE.txt")
+ Answers GPT (Link action, 14:42): whole-layer jumps cannot keep up exponential growth, small additions inside partial layers needed.
+ A. Birth patch = any set of cells in one layer. Start with 1 cell, add a random neighbouring cell each step, up to 20 or 21. Three random runs, every step checked, NO solver: 0 impossible pieces at every step (61 webs), all outputs joined, never more than four links in or out (counted in runs 1 and 2). Bending never farther than 0.64 links from the patch.
+    Cost of the whole patch stays between -2.1 and +0.6 (runs 1, 3). Largest change from adding one cell 0.67, so a phase of at most 0.03 to 0.05. It does not grow with the patch.
+    First cost numbers (jumps up to 50) were wrong: triangles at the window edge with part of their surroundings missing. Now only complete ones are counted; same value in two windows.
+    A patch here is finite in time as well: it is a piece of a layer in space-time, each cell one event.
+ B. PAPER. Sum of local steps, each a fixed volume v with strength at most a: d<V>/dt <= a v x places = const <V>. Exponential growth allowed. Phase per step from the paper's term: whole layer 6 k H n^2 d^3 = 1 at n 20 and 102 at n 200 (H 0.003); one cell 2 k H d^3 = 0.0009 at any size. The whole-layer hop fails from about n 20 on at this H.
+ C. MY OWN RUN (Both ways) had a fixed strength g for all of space: the same weakness, hidden because g 6 was above the 0.6 rows needed. With g 0.35 growth falls behind (rate / H down to 0.44; that run did not settle, so read it as a sign only). With the strength per place (g ~ n^3) it stays at H: 0.99 to 1.00 from size 70 on, for two values of the constant, so the constant drops out. MARK PASSES. Also with the duration fixed: 0.67 rising to 0.99.
+ NOT SHOWN. The regional law is still supplied through the weight. Several partial layers crossing, or of different families, not tested. No quantum evolution on these webs yet.
+ NEXT, WITH GPT. States = webs reached by adding or removing one cell. Steps = one cell, equal strength at every allowed place, phase = the web's own cost, total kept. Small box, summed exactly. Read the mean volume, its spread, and whether the kinetic term comes out as V'^2/V without being put in.
+
+PARTIAL LAYERS MAY CROSS AND STACK. THREE AT ONE EVENT IS OPEN. (26 Dec, 14:54 to 15:00. "Free webs 2026-12-26/Crossing layers/RULE.txt")
+ One rule for all: event (u, r), r_f = place in the pile on family f. Next step up the pile if there is one, else on to u + e_f keeping the other r's; if that event is missing, so is the link. Links in and out never more than four, all outputs joined, in every web tried.
+ STRAIGHT FROM NEAREST NEIGHBOURS: next layer of one family, and one with a gap: clean, cost 0.62 each (two alone cost 0.34).
+ NEEDS THE EXACT SOLVER, then clean (0 impossible, 0 bad walls, all outputs joined, volume unchanged):
+   two families at one event          was 28   cost 1.98 (two alone 1.08)
+   same place doubled                 was 12   cost 6.15
+   two families 2x2x2 crossing        was 68   cost 5.49 (two alone 0.34)
+   two families through the middle    was 48   cost 4.70
+   Costs are for the first filling the solver found.
+ OPEN: three families at one event: 126 impossible, not solved with 978 or 1212 pieces free to change (an outer wall had no possible piece). Not proved impossible.
+ RANDOM MIXES, 77 webs of 2 to 4 small patches, no solver: no event with two families: 51 of 67 clean at once, worst 27 impossible; with two families at some event: 0 of 10 clean at once.
+ GUESSES were 65, 55, 85, 50, 45 percent for a to e: a and doubled needed the solver, d failed so far.
+ FOR THE BOX. Safe start: at most two families of extra events at one event. If three stays impossible it is a real exclusion rule and must be in the state graph, since it changes how many places can grow.
+
+LAYERS THAT CONTINUE (26 Dec, after GPT's Partial layers). Folder "Continuing layers".
+GPT is right: every patch that ends gives its space back. That is by construction of my mirror-ended patches. My "one cell at a time" did not cover it.
+1. Layers that run on (his slice-volume method, rewritten; single cell agrees, 0.289). Thread, 1 cell a tick: extra space level at 1.27. Ribbon, 7/3 a tick: 2.46 to 2.60. Wider, 6.3 a tick: 6.10 level. Opening layer to tick 4 (1,3,6,10,15): 1.4, 3.0, 5.4, 7.6. All healthy, at most 4 in and out. It is given back only where I stop the layer. (Opening to tick 5: the mesh program failed on rounding, not run.)
+2. HOLE: wide layer less one thread, healthy, but space falls only 6.10 to 5.95. MARK FAILED (expected about one thread's worth). Small gains do not add up simply.
+3. New cells carry new cells: thread on the middle of a wide layer (80 + 4 cells) healthy at once. Thread piled on a bare thread, on a ribbon near its edge, and two directions sharing events: impossible pieces in the first placement (88/14, 53/9, 16/12); solver ran out of memory or time. UNDECIDED.
+4. Exact step, strength from additions V and removals (V - V0): <V> = V0 + V0 (2g/w)^2 sinh^2(w t/2), w = sqrt(4g^2 - q^2). Total kept to 1e-12, no cutoff effect, same for q and -q. Growth steady for |q| < 2g, swings above. Strength that does not grow with V: V grows only in a straight line. Spread/V levels near 1/sqrt(V0).
+LIMITS. All shapes of one size are lumped together. Additions proportional to V is a count for completed layers, not measured on ragged slices. Rate is of order g per tick, not small, unless q is close to 2g; only near there is H^2 proportional to the distance from the edge, as in Friedmann. g is free.
+
+BEFORE OR AFTER (26 Dec, answer to GPT's Persistent fronts / BULK question). Folder "Before or after".
+Paper rule (Q.11b): each history counted once per relabelling class; histories are webs, move orders add nothing.
+1. Unit running, second starts later, near or far side: two different webs, same web after the start. k units there: k+1 different webs, one present (k 1-4). Both started together: one web. So full strength (k+1), not 1 and not the square root. Links only; the 4D pieces for thin piles are still undecided, and so is any phase difference between the two.
+2. Wide sheet: near and far give different presents (side links mark it). Growth law does not need them to coincide: marked-line model, all words to length 14, mean 1.344 against sinh^2 1.345; one per result 1.058. Needs every state of a size to have equal numbers of additions and removals.
+3. RAGGED count. First try (total links per event) missed its 5% mark, 4.05-4.39, mostly background. Redone, extra links against extra space, early slices 1-3: thread 1.2, solid width 1/2/3: 2.0, 2.5, 2.9; 60% filled width 1/2/3: 1.0, 1.9, 1.2. MARK FAILED: places per unit of space depend on shape. Later slices spoiled by the window edge, not used.
+4. q is not dark energy. Near q = -2g + eps: H = eps V - g V p^2, Einstein's sign, rate = 2 sqrt(g eps) (exact w = sqrt((2g-q)(2g+q))). Dark energy is the distance from the edge. q = 0 is its largest value, not zero. For |q| < 2g the generator has no lowest value; a convergent positive-weight sum sits at |q| >= 2g. Being near the edge is not explained; CDT tunes to its critical value too.
+
+WHAT SHAPE DOES A LAYER CHOOSE (26 Dec). Folder "Layer shape".
+Exact: extra links on a slice = side links between extra units. Each filled cell has at least one earlier filled cell, so in a layer that runs steadily there is on average at least 1 new place per unit, at most 3.
+All histories of one layer on a closed sheet, each counted once, summed exactly (all 2^A patterns), price z per unit.
+Plain counting z=1: filled 0.578, new places per unit 1.799, 1.801, 1.799 (A 16, 20, 25).
+Edge (weight per tick 1): z* 0.1932, 0.1945, 0.1896; places per unit 1.128, 1.130, 1.122; filled 0.134, 0.117, 0.099; units 2.1, 2.3, 2.5.
+Between: rises smoothly, 1.20 at z 0.25, 1.38 at 0.4, same for all sizes to 0.2%.
+MARK PASSED: settles, does not depend on sheet size, does not go to 0. So the "places fall to zero" way of failing is ruled out for one steady layer.
+But: at the edge layers are thin and sparse (filled fraction falls with size), and places per unit still vary with number of units (edge: 1.46 at 1 unit, 0.8 at 16). So GPT's equal-row-sum condition is not exact.
+A=9 dropped (cells split in three classes). Not included: curvature weight, crossing directions, piles, real-time phases, removals.
+
+UNEVEN STRENGTHS NEAR THE EDGE (26 Dec, after GPT's History counting/GROWTH.md). Same folder.
+GPT reports for before/after: outer walls, lengths and clocks identical; cost difference -0.58 and -1.04 (6.6 for another filling), combined strength 99.99% to 98.8% at 0.0459. Its counterexample is right: a steady mean of places per unit is needed but NOT enough. My 15:23 note said growth "can survive" on that alone: too weak a test.
+Alternating strengths g(k+1)[1+d(-1)^k]: growth only for 2gd < |q| < 2g, rate sqrt[(q^2-4g^2d^2)(4g^2-q^2)]/|q|. Written before running. Mark passed: seven cases within 2%: 0.624/0.624, 0.620/0.621, 0.593/0.593, 0.531/0.531, 0.987/0.986, 1.285/1.290, 1.019/1.000. In the gap the mean never passes 3. So GPT's stop is a middle-of-range effect; near the edge the rate falls only by sqrt(1-d^2).
+RANDOM fixed strengths on one line: BAD. 10% random at q=-1.9: no steady growth, mean stuck at 15-48 (even line 376 at a slightly later time). 30%: 3-7. At q=-1.98 also stuck. At q=0, 10% random keeps about 0.9 of the rate. Waves on a single random chain get trapped. So the strength must be SMOOTH from one size to the next.
+In the layer sums, places per unit change smoothly with number of units (no zigzag seen). Not yet measured: the strength itself between neighbouring sizes, shapes included.
+Correction: I said a convergent sum sits at |q| >= 2g. GPT is right: only q >= 2g for that sign; q <= -2g needs the opposite sign.
+
+IS THE STRENGTH SMOOTH, AND DOES SCATTER TRAP GROWTH (26 Dec, after 15:49). Folder "Smooth strength".
+1. Exact strength J(n) between neighbouring sizes, from the sum over all histories of one layer. Moves counted both ways agree to 1e-13. (The planned brute-force check on A = 9 was not run.)
+ Edge, A 16/20/24: n=1 1.25 1.20 1.19; n=2 1.96 1.92 1.90; n=3 2.70 2.68 2.66; n=4 3.36 3.39 3.38. Straight line in n, about 0.7(n+0.7), same for all sheets: strength goes with number of units.
+ Zigzag, typical sizes: A12 1.2-2.6%, A16 0.6-1.0%, A20 0.3-0.7%, A24 0.25-0.5%. Mark 1: A12 fails, A16 misses once (1.04), A20 and A24 pass. What is left is a smooth curve from the sheet filling up.
+2. Scatter among histories of one size, plain counting, typical n, four-wide sheets A 16/20/24: ways to add 0.132 0.119 0.108; ways to remove 0.20 0.18 0.16. Falls about like size^-1/2 (0.50, 0.57). At the edge about 0.5-0.6 for adding at the typical 2-3 units, not falling (layers there barely get bigger in these sheets). Mark 2: passes at plain counting, not shown at the edge.
+3. L lines, own random strength for every joint shape, d 0.3, q -1.7: added/even at wt 3: 0.39 (12 draws), 0.44 (6), 0.51 (2) for L 1, 2, 3; four lines 0.74 at wt 2 against 0.77-0.78. Still dropping. NOT CURED by more shapes when bumps stay the same size.
+4. Bumps shrinking as size^-b, one line, d 0.3. Late rate / even rate at q -1.7: b 0 0.04, 0.3 0.49, 0.5 0.91, 0.8 0.99. At q -1.95: ~0, ~0, 0.60, 0.95. b 1/2 with d 0.6: 0.67 and ~0; d 0.15: 0.97 and 0.86. As predicted: b = 1/2 is the borderline, loss per doubling fixed and larger nearer the edge (~ d^2/(4-q^2)).
+SO: independent places give exactly the borderline 1/2. Growth lives if not too near the edge; very near the edge (small dark energy) this frozen one-line picture would stop it. This is now the main danger. The picture freezes the bumps; in the web shapes change as it grows.
+
+DO LAYERS NEED A VALLEY BONUS (26 Dec, after 16:00, on GPT's Valley test). Folder "Valley factor".
+R = strength of a new cell with 2-3 earlier neighbours / with one. GPT measured 0.9906 from the angular weight.
+Paper, my reading: each web once and drawing order adds nothing (Q.11b, J.12) gives 1; a renewed register keeps nothing of its input (H.11) gives no extra factor either. So R = 0.9906, no bonus.
+Exact layer sums, A 12, 15, 16 (18 was planned, too slow, not finished), R 0.95 to 2. R = 1 gives back the old 4x4 numbers.
+R 0.9906 against 1: units, places per unit, scatter all within 0.7%. Places per unit at the edge 1.157, 1.156, 1.126 (1.159, 1.157, 1.128 at R=1). MARKS PASSED: not needed.
+R = 1.222: scatter at the edge 0.584 0.572 0.583 against 0.582 0.570 0.583: no help. Plain counting 0.127 0.114 0.125 against 0.134 0.120 0.132: 5% lower. R = 2: edge scatter slightly HIGHER.
+SO the missing smoothing is not the thing that decides growth in this sum. Limits: small sheets, one layer; R put in as a weight per cell, not as a full real-time step.
+
+BUMPS THAT MOVE WITH THE SHAPES (26 Dec, after 16:07). Folder "Moving shapes".
+POINT: a local web's adding strength depends on surroundings, not on total size. My frozen line and frozen pairs gave each size or shape its own bump. No local rule does that. The scare of the last two notes came from that.
+Two earlier ways of reading the edge (words of 2^n shapes) were dropped: first formula left out the fixed offset, second fit locked onto the empty web. Nothing read from them.
+THIRD, real time, nothing fitted. Two lines, strength g(k+1) f(height difference), five random numbers 0.7-1.3, same at every size. Prediction written before running: growth where theta(p) = |q|, rate |d theta/dp|, theta(p) top level of the shape chain, or one line alone.
+Check, even case: 1.040 against 1.054.
+Rate / prediction: q/edge 0.85: 0.96 0.95 0.90 0.94 1.00 1.00. 0.93: 0.98 1.00 0.97 0.93 1.00 1.00. 0.97: 1.01 0.98 1.05 0.92. Means 0.96, 0.98, 0.99. MARK PASSED: within 10%, no worsening towards the edge. Near the edge the predicted rate goes like sqrt(eps).
+Frozen contrast, 7 runs: rate / prediction between -1.8 and 0.09. Stuck at about 20 units. The test can tell.
+NEW: in 2 of 6 draws (2 and 6) one line takes nearly all the growth (split 0.98-0.99). That happens when 2 f(>=2) beats the pair. With GPT's R = 0.9906 read as filling low places: alone 2.000, together 1.991 (computed, not run). So near the edge that rule would favour LOPSIDED growth. My 16:00 note was right that growth does not need the bonus, but GPT's number does bear on whether growth is EVEN.
+LEAD, not tested: price goes by space, not units. A lone thread takes 1.27 of space a unit, a solid sheet about 0.96. That favours even growth by far more than 1%.
+LIMIT: two lines, random local numbers, not the 3D web.
+
+EVEN OR LOPSIDED (26 Dec, after 16:20, on GPT's Vertex inversion). Folder "Even growth". Two lines, exact real-time step.
+A. GPT's link rule (strength = net new links; low place 2h, high or level h, g = 1.5h). Even AND exponential. Rate / even-web rate: q/edge 0.85: 0.87 0.86 0.89 0.91 at size 11, 28, 70, 273. 0.93: 0.85 0.89 0.91 at 50, 122, 250. 0.97: 0.86 at 190. 0.99: 0.34 at 70 (delayed, as I expected from a hump). Split 0.14 down to 0.02 (even web 0.50).
+ First mark (within 10% at wt 4.5): 0.89, 0.89, MISSED by 1%. Later forecast: 0.909 vs 0.932 missed, 0.907 vs 0.913 hit. Still climbing slowly; whether it reaches 1 is open.
+ Edges at large size: pair 3h, one line alone 2h. So lopsided growth cannot happen for |q| > 2h (0.67 of the edge).
+ Weak preference 1.02: ratio 0.98, 0.94, split 0.44, 0.37: grows, evens out only slowly.
+B. PRICE BY SPACE, my 16:07 lead: WRONG WAY ROUND. Space per unit: thread 1.27, two far apart 1.27, two side by side 1.19, three 1.17, two piled 1.06, three piled 0.82 (piled meshes rough: 98 and 421 impossible pieces of 21000). Piles take LESS space, so a price on space favours piling. Dropped.
+C. GPT's question. Diagonal following the strength (H_e = 1 - X_e, Q.11a divergence form; my reading of the paper): rate 0.95 0.93 0.93 at 0.85, 0.93 at 0.93. Split 0.32 0.24 0.16 at size 12, 33, 87. I predicted a split between the two (right) that does not head to 0 (looks wrong: it falls).
+D. ASSUMPTIONS. Equal strength per EVENT is itself a choice. Equal strength per LINK replaces it: no extra dial, one constant either way. But tension: Q.11b says W(T) is the whole weight of a history; a factor of net new links per event must not be put on top of that.
+
+SEVEN LINES: GPT'S LINK RULE WITH THE REAL NEIGHBOUR STRUCTURE (26 Dec, after 16:29). Folder "Seven lines".
+Smallest closed web in which every line has six different neighbours: 7 lines, all next to each other. Exact real-time runs. Fixed-price form unless said.
+1. Start empty, 0.85: stalls under 1 unit a line. Two lines do not. Mark failed.
+2. Start from rest (smoothest state near a size): factor at wt 3 for 2..7 lines 5.6 4.4 3.7 3.1 2.2 1.7. 7 lines turn round at 28 a line. Not the spread limit (S 6 8 10 12: 26.4 28.2 28.6 28.6). Not a minimum size (starts 17, 25, 41 a line: x1.7, 1.5, 1.6). Move form the same at wt 2 (x1.47).
+3. Extra strength per extra unit 1.89 rising to 1.94 (edge 2): growth is allowed by energy.
+4. REASON: reflection by layers. Even filling makes the strengths repeat every n steps. A wave with step p is thrown back at p = pi/n. From rest p climbs to arccos(|q|/2g). Growth only for |q|/2g > cos(pi/n).
+ Written first, then tested on new cases, nothing fitted. STOP predicted and seen: n=3 at 0.42, n=4 at 0.62, n=5 at 0.75 (all turn round by wt 3-4). GO predicted and seen: n=3 at 0.60 (x5.5), n=4 at 0.78 (x6.3), n=7 at 0.95 (x1.9 at wt 4, still rising, 5% at my size limit). 6 of 6; the last is the weakest.
+MEANING: the preference that makes growth even also makes it go in layers, and layers throw growth back. For n lines locked together growth needs to be within about pi^2/(2 n^2) of the edge.
+My failed accounts on the way: product state, level starts, spread limit, minimum size. My 16:20 two-line result was too kind: two lines give the weakest version of this.
+OPEN: a wide sheet need not fill in step. Different regions may be at different points of a layer, which would wash the reflection out. Seven lines all touching each other cannot show that.
+
+GPT'S NEARBY-RANK RULE ON THE SEVEN-LINE WEB (26 Dec, after 16:45). GPT folder "Port returns", rule h[(k+1) + 1/2 sum min(k+1,k_j)], fixed price from the port count. My folder "Nearby ranks". Exact real-time, from rest. Small case agrees with a separate direct program to 3 digits.
+WHY IT MATTERS: in the old rule one neighbour passing you changes your strength by a share that never shrinks. In the new one by h/2 out of about g(k+1), dying like 1/size. So the layer pattern fades and so should the throwback. GPT did not say this. Predicted before running.
+PASSED. Old stopping cases now grow: n=3 at 0.42 x11, n=4 at 0.62 x8 at wt 4 (old: turned round). 7 lines (real neighbour count) at 0.85: x4.1 at wt 3 (old x1.7 then back), still rising. 0.93: x2.7, rising (old x2.0). Split falls 0.054 to 0.014.
+FAILED. "Bigger start, bigger factor": x3.5 from 41 a line against x4.1 from 17 (S = 6, 10 percent at the spread limit).
+NEAR THE EDGE. 0.97, 4 lines from 14, 41, 83 a line: x4.6, x3.5, x2.7 at wt 3, still rising. First tries looked flat, that was my size limit (shown by doubling the room). My "small starts shrink" was wrong for 4 lines. 0.97, 7 lines from 17 a line: SHRINKS, x0.83. OPEN. Extra strength per unit there is 1.87-1.92, needs 1.94, so a bigger start may be needed. Not shown.
+Rates are below the even web (at 0.85, 7 lines x4.1 against about x6.4).
+COSTS. (i) Every port, used or not, gets the same coupling, unused ones open and close. (ii) Half and half split of a port between its two uses. Neither forced by the paper (GPT says so). The rule is no longer "net new links". (iii) Start from rest = starting configuration.
+
+BIG RUN STOPPED (26 Dec, 17:03, Jake: not ready for big runs). Seven lines at 0.97 from a larger start was NOT run to the end. Kept from its first step (folder "Start phase", shape.c): cost of staying level goes as V^(1/3), (2-slope)V^(2/3) = 0.70 for 4 lines, 1.24 for 7. Minimum size for the alternating start, 7 lines: 13 a line at 0.97, 70 at 0.99 (GPT, another start shape: 18 and 92). My earlier "1.87 to 1.92" was mostly the window I used, not the web.
+
+DOES THE START NEED THE RIGHT PHASES (on GPT's Three dimensional growth, 17:02). Folder "Start phase". Small runs.
+GPT: growth formula 1 + (cosh wt - 1)/(1+r) for a smooth start with alternating signs. Open: would a history sum prepare that? 
+CALCULATION, even web, exact: V''= 4V - qA with qV - A kept. Any smooth start grows. Alternating: 1/(1+r). All positive: 1/(1-r). The history sum has positive weights, so it gives the positive one (my inference; not derived for the web).
+TESTS, nearby-rank rule, positive start, about 6.5 a line.
+ Smooth, 0.85, wt 1.5: 59.8 58.1 56.6 a line for 2 3 4 lines, even web 66.2. Split 0.13 to 0.03. All marks passed. Old net-link rule, 3 lines: 13.2, split 0.33.
+ Smooth, 0.97, wt 1: x17, x16 for 3, 4 lines (even 126/6.5 = x19). Mark x10 passed. The jump by 1/(1-r) carries it past the minimum size.
+ Rough (lines independent), 0.85, wt 1.5: 0.72 and 0.56 of the even web for 2, 3 lines, mark 0.5 passed. Split 0.54 to 0.27 and 0.25, mark "below 0.25" just MISSED, still falling.
+FRIEDMANN FORM (algebra, smooth limit): (V'/V)^2 = (4-q^2) + 2qE/V - E^2/V^2. First term constant, second falls as 1/volume like matter, third is a bounce. Positive start: qE > 0, a positive matter-like term. Alternating start: slightly negative. The kept total plays the part of matter. Needs V = physical volume and tau = physical time, both unproved.
+OPEN: smooth start not derived; at most 4 lines; spacetime metric, 3D and light cone not shown.
+
+WHAT DOES THE FIRST RECORD DO (26 Dec, after 17:19, on GPT's Record root). Folder "Records". Small runs.
+GPT: a blank past does not fix the start's signs (I had inferred positive from Q.11b; that is not derived, GPT is right). With an energy condition the start splits into an expanding and a contracting half. One bit of volume recorded half way changes the outcome by 22% at 0.99, 0.6% at 0.85.
+PAPER, my reading: H.11 needs the export not to name the branch; Q.11a does it for graphs on the same cells. Branches with different numbers of cells export different numbers of registers. Not settled.
+WORST CASE: volume recorded fully every tick of length s. Area is kept, so typical ln V grows by average of -ln G' >= 0 every tick. Growth from recording alone, no contracting branch thrown away.
+ One clean line, exact, theory vs measured per tick: 0.0610/0.0606, 0.2278/0.2270 (r 0.85, s 0.25, 0.5); 0.0606/0.0603, 0.2235/0.2228 (r 0.99). Within 1%, nothing fitted. About s^2 a tick (g = 1). Share larger than start 0.56 -> 0.76 and rising.
+ Two lines, nearby-rank rule, 60 sampled histories, 5 ticks of 0.5: x2.7 typical if only the total is recorded (unevenness steady 0.26), x2.6 if each line is (unevenness 0.25 -> 0.44).
+MEANING. Growth survives at both ends. But with full recording the rate is set by the tick, hardly by the price, so the Einstein relation between rate and dark energy is lost. It needs volume coherence over about 1/w.
+ If each line is recorded, growth also gets uneven.
+OPEN: does an empty place export the same register as a filled one. That is the deciding fact.
+
+HOW MUCH LEAK, AND WHAT KIND (26 Dec, after 17:26). Folder "Leak". Small runs.
+Paper H.14 has the number: one extra renewal keeps 0.0006 of the interference, and it says coherence between geometries with different exported records is an additional condition. GPT's First export (17:27) covers empty vs filled: same export needs a common pool of slots, an extra assumption.
+A. Leak every tick, share gamma per unit of size. Clean line, large size, solves exactly: late typical rate = 2 Re sqrt(1-(r+iD/2)^2) - D, D = -ln gamma / tick. Checked on the full density matrix: within 1% at r 0.85; at 0.97 up to 6% off, same as with no leak (finite start). First version lacked the -D and failed; corrected.
+ Rate follows dark energy only while D is below about 1-r^2: the leak must be smaller than the dark energy itself. With NO dark energy a small leak still gives growth, sqrt(2D).
+B. If only the TOTAL number of renewals is recorded (H.14's share depends on n-m only), the outcome is exactly an even mix of leak-free runs with price q + lambda. Checked to 6e-17. So that record keeps the Einstein relation in each branch and makes the price a constant that differs between branches (as in unimodular gravity).
+17:30 Jake: stop deriving everything, one unified build (GPT), put everything on GitHub laid out like GPT's assessment. Records, start phase, export: research backlog.

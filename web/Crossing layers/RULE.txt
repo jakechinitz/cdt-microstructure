@@ -1,0 +1,19 @@
+PARTIAL LAYERS THAT CROSS. Written 26 Dec 2026, after 14:54, before running.
+RULE. Each place u has h_f(u) extra events on family f (0, 1, 2..). Events are (u, r) with r_f up to h_f. Link f: next step up the pile if there is one, else on to u + e_f, keeping the other r's. If the place reached has no such event the link is simply missing (mirror ends). Nothing new, the single-layer rule used in every family at once.
+CASES. a. two ragged layers of different families that cross. b. two layers of one family, stacked next to each other. c. two of one family with a gap. d. three families through one point. e. random mix: patches of 1 to 6 cells, random family and place, in a small region.
+MARK: 0 impossible pieces (imaginary and real), all outputs joined, at most four in and four out. Solver only if a case fails. READ also the cost beyond the sum of the parts.
+GUESS. a 65, b 55, c 85, d 50, e 45 percent of webs clean at once.
+
+PARTIAL LAYERS MAY CROSS AND STACK. THREE AT ONE EVENT IS OPEN. (26 Dec, 14:54 to 15:00. "Free webs 2026-12-26/Crossing layers/RULE.txt")
+ One rule for all: event (u, r), r_f = place in the pile on family f. Next step up the pile if there is one, else on to u + e_f keeping the other r's; if that event is missing, so is the link. Links in and out never more than four, all outputs joined, in every web tried.
+ STRAIGHT FROM NEAREST NEIGHBOURS: next layer of one family, and one with a gap: clean, cost 0.62 each (two alone cost 0.34).
+ NEEDS THE EXACT SOLVER, then clean (0 impossible, 0 bad walls, all outputs joined, volume unchanged):
+   two families at one event          was 28   cost 1.98 (two alone 1.08)
+   same place doubled                 was 12   cost 6.15
+   two families 2x2x2 crossing        was 68   cost 5.49 (two alone 0.34)
+   two families through the middle    was 48   cost 4.70
+   Costs are for the first filling the solver found.
+ OPEN: three families at one event: 126 impossible, not solved with 978 or 1212 pieces free to change (an outer wall had no possible piece). Not proved impossible.
+ RANDOM MIXES, 77 webs of 2 to 4 small patches, no solver: no event with two families: 51 of 67 clean at once, worst 27 impossible; with two families at some event: 0 of 10 clean at once.
+ GUESSES were 65, 55, 85, 50, 45 percent for a to e: a and doubled needed the solver, d failed so far.
+ FOR THE BOX. Safe start: at most two families of extra events at one event. If three stays impossible it is a real exclusion rule and must be in the state graph, since it changes how many places can grow.

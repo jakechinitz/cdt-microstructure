@@ -1,0 +1,41 @@
+THE REAL NEIGHBOUR STRUCTURE. Written 26 Dec 2026, after 16:29, before running. GPT is on the resting energy (Return phase), so I leave that and run both forms.
+A line of one direction has 6 neighbours in the web (3 forward, 3 back, places a,b,c +-1). Smallest closed web with all six different: 7 lines, a + 2b + 3c mod 7. There every line is next to every other.
+RULE (GPT): strength to add to line i = (k_i + 1) h (1 + number of neighbours that are higher), h = g/4. Price form: rest q V. Move form: rest = -(all strengths out) + eps V.
+EXACT for 2, 3, 4 and 7 lines all next to each other (z = 1, 2, 3, 6), using that all lines are alike. 7 lines only reach small sizes (about 8 units a line).
+LARGE SIZES for z = 6: each line gets its own full wave over k, the neighbours act through their averages (product state). Checked against the exact runs first.
+QUESTIONS. 1. Does more neighbours help or hurt the rate and evenness, at the same units per line? 2. Rate at large size for z = 6.
+PREDICTION. At large size all lines together have edge 2g, so rate -> sqrt(4g^2-q^2). One line alone: 2h = g/2, a quarter of that, so lopsided growth is off in the price form for |q| > g/2. Evenness better with more neighbours.
+MARKS. Product state within 10% of exact in units added and split at z = 6, else it is not used. Then rate / even at least 0.85 at 0.85 and 0.93 of the edge and split falling with size.
+Split = average |k_i - k_j| / average (k_i + k_j).
+
+PRODUCT STATE REJECTED: units within 11 percent at z = 6 but split 0.75 against exact 0.45. Its large-size runs (which stall) are not used.
+REPLACED BY (written before running): exact again, 7 lines, keeping every state with highest - lowest <= S. S = 9 and a smaller S to see the effect, and how much weight touches the limit. Start empty. Same marks: rate / even at least 0.85, split falling with size. Also 2 and 4 lines the same way for comparison.
+
+SURPRISE: 7 lines, price form, 0.85, start empty: exact growth STALLS at 0.3-0.7 units a line (rate falling to 0.30). Two lines do not stall. Marks as written: FAILED from an empty start.
+ACCOUNT, written before the next run: the strengths out of a level state fall short of 2gV by a fixed amount, about gB + hR = 7 + 5.25 = 12 g, plus the cost of staying level. The gain is 0.30 V at 0.85, 0.14 V at 0.93. So a minimum size: total V of about 40 (6 a line) at 0.85, about 90 (13 a line) at 0.93.
+TEST. Start all 7 lines level at k0 = 1, 2, 4, 8 extra units. Compare units gained with the even web from the same start: gain = (2 k0 + 1) x (4 g^2/w^2) sinh^2(wt/2) (exact for independent lines).
+PREDICTION: gained / even stays small for k0 = 1, rises with k0, and for k0 = 8 the late rate is close to the even one. If k0 = 8 also stalls, GPT's rule with a fixed price does not grow space in the real neighbour structure.
+Also the move form from an empty start.
+
+LEVEL STARTS: PREDICTION FAILED. k0 = 8 shrinks (gained -1.4 a line, even web +41), and 0.2-0.4 of the weight reaches the spread limit, so later times are not reliable. A state of one exact height has no settled shape: each line is as rough as can be in its motion.
+NEXT, written before running. START AT REST: the smoothest state near a given size = top state of the adding/removing part A inside a window of total size V0 +- 40, with the sign that makes the kinetic term Einstein's. Then let go.
+PREDICTION. A fixed cost for staying level only shifts the energy, so growth from rest is as in the even web: V(t) = V0 cosh^2(wt/2), nearly. At wt 1, 2, 3: 1.27, 2.38, 5.5 times.
+TEST. 7 lines, V0 = 12 a line, 0.85 and 0.93, link rule price form, link rule move form, and even strengths run through the same code (check).
+MARKS. Growth factor at wt 2 within 10 percent of the even web run the same way; split not rising; under 1 percent at the spread limit. If it fails, GPT's rule does not give growth here.
+
+FROM REST: 7 lines, 0.85: size x1.48 at wt 2 (S = 10), even web x2.69, 2 lines x2.36, 3 lines x2.14. MARK FAILED. Later it turns round at 28 a line with S = 8, but 6 percent touches the limit there, so that part is not trusted.
+DECIDING NUMBER, written before running: slope(V) = extra strength per extra unit = change of (top of A) with window centre. Growth needs slope > |q|. The even web has 2 at every size. GPT's rule must reach 2 at large size; question is how fast. If slope is s at a size, growth there acts as if the edge were s.
+Windows +-28 at V0 = 28..., steps of 7 or 14 a line. S = 8, 10, 12 to see the limit effect. Compare with fit 2 - const x V^(-2/3) (from the V^(1/3) cost).
+
+SLOPE: 7 lines 1.89 1.91 1.92 1.93 1.94 at V 70 98 140 196 252 (S = 11, limit under 1 percent), 2 lines 1.91 to 1.97. Rising towards 2, above the price 1.7. So growth is allowed. With slope about 1.91 growth from rest should be cosh^2 at rate 2 sqrt(0.21) = 0.92: x1.23 at wt 1, x1.95 at wt 2, x3.9 at wt 3, if no energy leaks into shape. LAST CHECK, before running: S = 8, 10, 12 at wt 1, 2, 2.5, 3. If size at wt 3 rises clearly with S the turn-round is the limit, not the web.
+
+TURN-ROUND IS REAL: size at wt 3 = 26.4, 28.2, 28.6, 28.6 for S = 6, 8, 10, 12. My guess that it was the limit is wrong.
+SEPARATE neighbours from size: 2 to 6 lines, same window shape per line (V0 = 12 n, W = 40 n/7), 0.85, wt 1, 2, 3, 4. If fewer lines from the same start grow on, more neighbours is what stops it.
+
+NEIGHBOURS: growth factor at wt 3 from the same start: 5.6 4.4 3.7 3.1 2.2 1.7 for 2..7 lines (5 and 6 may be a little low, near the top limit). So more neighbours is what weakens it.
+LAST RUN, before running: 7 lines from rest at about 3 times the size (window centre 36 a line), S = 8, 0.85, wt 1, 2, 3. If the factor at wt 3 is clearly above 1.7 and still rising at wt 3, there is a minimum size and larger webs grow. If not, the fixed-price rule fails for the real neighbour structure at this price.
+
+LAST RUN: factor at wt 3 about 1.6 from 17, 25 and 41 a line. NO minimum size. That account is wrong.
+NEW ACCOUNT: REFLECTION BY LAYERS. The rule keeps heights level, so n lines fill layer by layer: n steps, then the pattern of strengths repeats. A wave with step p is thrown back when p reaches pi/n. From rest p climbs to arccos(|q|/2g). So growth goes on only if |q|/2g > cos(pi/n): n=3 0.50, 4 0.71, 5 0.81, 6 0.87, 7 0.90. At 0.85 that gives go for n <= 5, stop for 6 and 7: what was seen (after the fact).
+TEST ON NEW CASES, written before running, nothing fitted. STOP: n=3 at 0.42; n=4 at 0.62; n=5 at 0.75. GO: n=3 at 0.60; n=4 at 0.78; n=7 at 0.95.
+Go = still rising at wt 4 and at least x3 (n=7 at 0.95: still rising at wt 4). Stop = turns round or flat, under x3, by wt 4. 6 cases, all must come out right.

@@ -1,0 +1,5 @@
+# One-cell evolution test
+
+Use the mirror-ended single family in Claude's One cell at a time. Enumerate every subset of the eight marked places in a 2 by 2 by 2 box, including disconnected shapes. Check both signatures, ports and arrow coverage and compare a sample in wider windows. Empty means the unchanged background. Use the actual interior sum of area times angle deficit. Record exclusions.
+
+Use one real reversible matrix element per legal single flip. Test a diagonal action per unit evolution parameter against zero action and a strong control. Report unitarity, mean and spread starting empty, crowded and seeded. Compare with the fully connected hypercube prediction and a front-only restriction. Check whether uniform count sectors close, and whether the projected hopping grows linearly with volume as required for an inverse-volume kinetic term. Distinguish event count from actual spatial volume, and Hamiltonian evolution from intrinsic time. No target expansion rate in the evolution.

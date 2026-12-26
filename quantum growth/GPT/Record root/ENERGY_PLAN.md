@@ -1,0 +1,7 @@
+# Conditional constraint test
+
+Added after the first excitation scan, before the filter experiments. Test a separate hypothesis. The root has little total generator mismatch per unit in RMS, with the same zero of H as the growth calculation. The unconditioned initial state lies on an exact volume shell, so there is no relative phase between shells yet. Compare an even spectral filter with forward/backward prepared states and the unfiltered shell. The filter contains H and its width only. No desired rate, prescribed sign or explicit wave number.
+
+From the earlier large-density calculation I predict that if height differences, relative width and relative shift differences vanish and RMS energy per unit vanishes, the state splits between opposite phases with cos(p)=-r. A time-reversal-invariant input gives equal branch weights. The predicted mean volume ratio at time t is cosh(2 sqrt(1-r²) t), with relative spread tanh(2 sqrt(1-r²) t), unless an additional branch condition is supplied. At large volume this makes the mean a misleading single-universe diagnostic.
+
+Use r=0.85 where the phase difference is easily resolved. Repeat near 0.99 as a stress test. Filter width (initial volume)^(1/3) in units g=1. Check convergence and vary the cutoff. This is a constraint-based prior, not a consequence of no previous records. Check the direction of the current after filtering. If the filter makes two branches, do not call their mean a selected expansion.

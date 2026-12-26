@@ -1,0 +1,23 @@
+BUMPS THAT MOVE WITH THE SHAPES. Written 26 Dec 2026, after 16:07, before running.
+POINT. In a local web the strength of adding a unit depends on its surroundings, not on the total size. My frozen line gave every SIZE its own bump. A local rule cannot do that.
+MODEL. A web is a row of units of 2 kinds. A new unit of either kind may go in any gap. Strength F(left kind, new kind, right kind): local, the same everywhere, same for the reverse. Every arrangement is its own state (2^n of size n). All shapes kept exactly.
+ even: F = 1 (check)       loc: F = 1 + d x, x random on [-1,1], d = 0.3, 0.6 (8 draws)
+ places: a thin unit opens 1 place and a full unit 3; full = two parents, factor R = 0.9906 (GPT)
+ frozen: one line, own bump for every size (the old test), d = 0.3 (8 draws)
+READING THE EDGE. Solve A psi = theta V psi with all sizes up to N. The edge is theta at N -> infinity. If growth obeys rate = 2 sqrt(kappa eps), eps = distance from the edge, then
+    theta(N) = edge - kappa (2.405/(N+c))^2 . Even web: kappa = edge/2 exactly.
+ Trapping would show as theta(N) that stops following 1/N^2 (it settles on local bumps and jumps).
+MARKS. 1. even: kappa/(edge/2) = 1 within 3%. 2. loc and places: a fit on N = 7..13 predicts theta at N = 17 to 10% of its remaining distance from the edge, and kappa stays above half the even value. 3. frozen must FAIL this (else the test is blind).
+Also: scatter of total adding strength at one size (is there as much unevenness as before?), and the next levels (shape changes): how far below the top, times N^2.
+LIMIT. A row, not a three-dimensional web. N up to 17.
+
+CORRECTION before reading any model. First run failed mark 1 (even: 9.3, should be 1). The web is right (equals the exact chain to 1e-12), my formula was not: size must be counted from a fixed offset, V = n + v (v = 1/2 for the even web, from J(n)+J(n-1) = 2 sqrt2 (n+1/2)). An offset only shifts the total energy by a constant. For other rules v is not known, so it is fitted too, on N = 6..13 only. Prediction at N = 17 stays a test. First table thrown away. Marks unchanged. Added: a line with 1/sqrt(size) bumps, to see whether the test can tell.
+
+SECOND METHOD DROPPED. With v free the fit falls onto the empty web (even line: 4.56 instead of 2). Both tables thrown away, nothing read from them.
+
+THIRD METHOD, written before running. Real time, nothing fitted.
+MODEL. Two neighbouring lines, k and l units. Strength to add to a line = g(k+1) f(m), m = its height minus its neighbour's, five classes: m <= -2, -1, 0, 1, >= 2. The five numbers are random in [1-d, 1+d], d = 0.3, the SAME at every size (a local rule). Reverse the same. Every pair (k,l) kept.
+PREDICTION. At large size the shape m moves on its own small chain while the size carries a wave p: hop m -> m+1 = (f(m) e^{ip} + f(-m-1) e^{-ip})/2. Let theta(p) be its top level. Or one line runs ahead alone: theta(p) = 2 f(>=2) cos p. Edge = largest theta. Growth where theta(p) = |q|, at rate |d theta/dp|, the fastest of the channels. Near the edge this goes like sqrt(eps).
+TEST. |q| = 0.85, 0.93, 0.97 of the edge. Draws: seeds 1-6. Late rate from the exact step against the prediction.
+CONTRAST. Same lines, but every pair (k,l) has its own random number (frozen).
+MARKS. Local rule: rate within 10% of prediction, no worsening towards the edge. Frozen: falls well below. If the local rule also falls away towards the edge, the route fails.

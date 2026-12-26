@@ -1,0 +1,7 @@
+DO LAYERS NEED A VALLEY BONUS? Written 26 Dec 2026, after 16:00, before running.
+GPT's R = strength of a new cell with two earlier neighbours / with one. Measured by GPT from the angular weight: 0.9906. Its illustration needed 1.222.
+WHAT THE PAPER GIVES. (1) Q.11b, J.12: each web once, drawing order adds nothing. A cell with two parents holds both links, so it is ONE web: factor 1. (2) H.11: a renewed register keeps nothing of its input, and renewal keeps the total, so the number of parents gives no extra factor: 1. So R = 1 x 0.9906, unless a new rule is added. (My reading.)
+TEST. Exact sum over all histories of one layer, weight z per cell, times R if the cell has 2 or 3 parents. R = 0.95, 0.9906, 1, 1.0095, 1.222, 2. Sheets 3x4, 3x5, 4x4, 3x6. At the edge (weight per tick 1) and at z = 1.
+READ: units, places per unit, scatter of total adding strength among histories of the same size at the typical size.
+MARKS. Not needed if at R = 0.9906 places per unit stays at 1 or more, the same on all sheets within 5 percent, and all numbers are within 2 percent of R = 1. Helps if a bigger R clearly lowers the scatter.
+CHECK. R = 1 must give back the earlier numbers (4x4: edge 0.1932, 1.128 places).
