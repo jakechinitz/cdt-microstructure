@@ -1,0 +1,54 @@
+3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)] 1.13.3 2.4.6 1.3.0
+patch_exact
+lift: all 15 direction polynomials pass
+r -1/6 nonzero stencil terms 635 den 192 optical rank 5 residual count 0
+r 0 nonzero stencil terms 302 den 48 optical rank 4 residual count 0
+r 1/10 nonzero stencil terms 635 den 17472 optical rank 5 residual count 0
+r 1/5 nonzero stencil terms 635 den 4032 optical rank 5 residual count 0
+r 1/4 nonzero stencil terms 635 den 2688 optical rank 5 residual count 0
+r 1/3 nonzero stencil terms 635 den 1680 optical rank 5 residual count 0
+r 1 nonzero stencil terms 635 den 480 optical rank 5 residual count 0
+All exact checks passed.
+patch_continue
+degree 3 individual entries with a simple pole 16
+assembled denominators {16*r + 4, 4*r + 1, 8*r + 2, 4}
+cleared degree bound 4
+r=0 terms 302 optical rank 4 identically zero residuals 1000
+r=1 terms 635 optical rank 5 identically zero residuals 1000
+r=2 terms 635 optical rank 5 identically zero residuals 1000
+r=3 terms 635 optical rank 5 identically zero residuals 1000
+r=4 terms 635 optical rank 5 identically zero residuals 1000
+r=-1/6 terms 635 optical rank 5 identically zero residuals 1000
+r=-1/3 terms 577 optical rank 5 identically zero residuals 1000
+second basis -1/3 terms 635 optical rank 5 identically zero residuals 1000
+second basis -1/6 terms 635 optical rank 5 identically zero residuals 1000
+patch_angles
+normalized shear Hessian per block -2
+counts Counter({4: 120, 6: 80}) flat residual 4.176194859519056e-53
+shear: nonflat 40 largest angle 0.020100587109462408
+0.01 -2.0000416684167655571 4.1668e-5
+0.001 -2.0000004166668416668 4.1667e-7
+0.0001 -2.0000000041666666842 4.1667e-9
+1e-8 -2.0000000000000000417 4.1667e-17
+paired_square
+Matrix([[2517, 4616, 5956, 5496, 1614, 277, 27], [7128, 7360, 4834, 2999, 3150, 2081, 6545], [3262, 6281, 5570, 6841, 7134, 9642, 2018], [117, 2797, 1890, 9717, 7982, 5490, 9456], [3343, 7832, 4917, 4309, 9736, 3394, 9222], [353, 7567, 6188, 6382, 9853, 5333, 304], [6947, 9794, 9658, 5489, 8675, 4064, 1456]])
+Gram det mod p 6087 certificate det mod p 9218
+patch_bridge
+d(4 area squared)/d(metric) determinant 1024*r*(3*r + 1)**2*(4*r + 1)**2 Euclidean -128/27
+Lorentzian rank 8
+size of union, 4 area squared, multiplicities Counter({(3, 1): 24, (2, 2/3): 12, (4, 1): 8, (4, 4/3): 6})
+nonempty same-parity bundles through 26 (sorted) 3195
+channel_check
+C/A_ch 100   t | smooth, frozen exact area, nearest even, independent, shared, variance correction
+0.01 -2.0000416684168 2.000075003646 1.9817164416311 -1.9936308152203 -1.9938249806609 0.0064153166645645
+0.0001 -2.0000000041667 2.0000000075 1.9816421338714 -1.9929725829345 -1.9999120124328 0.0070274216233539
+0.000001 -2.0000000000004 2.0000000000007 1.9816421264409 -1.9929724461997 -1.9999991174843 0.0070275538007891
+0.00000001 -2.0 2.0 1.9816421264402 -1.992972446186 -1.9999999911746 0.0070275538140068
+t=.01, ratios of direct weights in log units to continuous, excluding volume
+100 -0.990837577499 0.996794640183 0.996891720881
+1000 1.07724823455 0.999576427877 0.999847475644
+10000 1.00900487269 0.999949803348 0.999982565176
+100000 0.995286917126 0.999993844562 0.999996649756
+1000000 1.00014709228 0.999999711956 0.999999744531
+angle_stencil.csv matches
+patch_hinges.csv matches

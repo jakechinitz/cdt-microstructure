@@ -1,0 +1,3 @@
+Uniform signed area Jacobian at ten non-null hinges 1024/243
+-1/3 absolute simplex Jacobians on alternate subdivision Counter({772096/9: 12, 501760/9: 12})
+-1/6 absolute simplex Jacobians on alternate subdivision Counter({2667392/27: 12, 558208/9: 12})
