@@ -1,0 +1,127 @@
+{
+  "families": {
+    "periodic": {
+      "vertices": 256,
+      "tetrahedra": 1536,
+      "stars": {
+        "24": 256
+      },
+      "degrees": {
+        "next6": 1024,
+        "opp4": 768
+      },
+      "full_group_order": 1,
+      "invariant_steps": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "bad_edge_loops": 0
+    },
+    "web_4_1": {
+      "vertices": 16,
+      "tetrahedra": 64,
+      "stars": {
+        "16": 16
+      },
+      "degrees": {
+        "next4": 64,
+        "opp8": 16
+      },
+      "full_group_order": 12,
+      "invariant_steps": [],
+      "bad_edge_loops": 64
+    },
+    "web_4_2": {
+      "vertices": 16,
+      "tetrahedra": 68,
+      "stars": {
+        "16": 8,
+        "18": 8
+      },
+      "degrees": {
+        "next4": 56,
+        "next6": 8,
+        "opp4": 4,
+        "opp6": 4,
+        "opp8": 12
+      },
+      "full_group_order": 12,
+      "invariant_steps": [],
+      "bad_edge_loops": 60
+    },
+    "web_5_1": {
+      "vertices": 20,
+      "tetrahedra": 90,
+      "stars": {
+        "18": 20
+      },
+      "degrees": {
+        "next4": 60,
+        "next6": 20,
+        "opp4": 10,
+        "opp6": 10,
+        "opp8": 10
+      },
+      "full_group_order": 12,
+      "invariant_steps": [],
+      "bad_edge_loops": 70
+    }
+  },
+  "ending": {
+    "original": 384,
+    "filled": 408,
+    "boundary_walls": 384,
+    "interior_walls": 828,
+    "new_event": [
+      1,
+      4
+    ],
+    "three_receivers": [
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        4
+      ]
+    ],
+    "excess_after_birth": 3,
+    "excess_after_receivers": 0,
+    "delayed_arrows_from_origin": 3,
+    "primitive_outputs_at_origin": 1,
+    "consecutive_at_origin": 4,
+    "short_walls": 66,
+    "folds": 0,
+    "geometrically_checked": 408,
+    "edges": 559,
+    "no_3d_projection": 54,
+    "graph_only_twin": [
+      {
+        "channels": 256,
+        "received": {
+          "4": 63,
+          "2": 2
+        }
+      },
+      {
+        "channels": 260,
+        "received": {
+          "5": 4,
+          "4": 60
+        }
+      }
+    ],
+    "slot_rule": {
+      "height_pairs": 729,
+      "merging": 513,
+      "injective": 216
+    }
+  }
+}

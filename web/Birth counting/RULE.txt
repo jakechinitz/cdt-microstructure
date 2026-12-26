@@ -1,0 +1,20 @@
+WHAT DOES THE MOST COMMON HISTORY OF BIRTHS LOOK LIKE? Written 26 Dec 2026, after 11:01, before running. Under a minute.
+SET-UP. Flat space, births only, sheets never stop. At each tick a fraction b of the events gives birth. Nothing sets b. Number of ways: per event h(b) = -b ln b - (1-b) ln(1-b).
+ Growth: H = C b^(1/3) per tick (tests 40, 50; C about 0.47 to 0.6). Events per tick N grows as exp(3 H t). Mean field: one b per tick, no memory of unfinished sheets.
+ Weight: smooth growth adds 3 k H^2 per unit of 4-volume to ln W (k = 0.0459, space per time in links). Tiny next to h unless H is small.
+THREE WAYS TO ASK
+ A total volume and duration fixed (my plan as stated).
+ B the present fixed: size now and duration fixed, all pasts counted (the paper's fourth commitment: a recorded present, many compatible pasts).
+ C a price per unit of volume, long duration, nothing else fixed.
+ON PAPER FIRST
+ Let w be the ln(number of ways) that one event is worth to the future. The best b at each tick maximises h(b) - price + exp(3H) w.
+ C: if the price is above ln 2, w falls without end and births stop, except at the very end. If below, w grows without end and every event gives birth. No steady middle.
+ A: a birth costs all the room it makes later, so births should pile up at the END. Not de Sitter.
+ B: N (h - 3 b h') = constant. As N grows, h = 3 b h', which fixes b = 0.351. So steady exponential growth, with a rate of order one per tick.
+MARK. De Sitter-like = H constant to 10% over the middle 60% of the history.
+
+RESULT (11:03). NONE of the three is de Sitter-like by the mark.
+ A: no births for most of the time, then a burst at the end (H about 0.4 per tick). As expected on paper.
+ B: MY PREDICTION WAS WRONG. Growth at H 0.30 to 0.36 (C 0.47; predicted 0.33) comes FIRST, then births all but stop. Waiting costs nothing at the start or the end, and a few late births in a big space count for more. Steady only if the duration happens to fit.
+ C: all or nothing. Price 0.69: every event gives birth until just before the end. Price 0.70: none do until just before the end. Edge at ln 2 = 0.693.
+ WEIGHT AGAINST COUNTING, per event and tick: counting wins for H above about 0.01 to 0.03 per tick, the theory's weight wins below (60 times at H = 0.0001).

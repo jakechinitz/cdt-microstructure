@@ -1,0 +1,16 @@
+even stretch n 3 size 0.020 slowness 3 ticks: web 0.07969 known 0.08937 ratio 0.892 bad 0
+even stretch n 3 size 0.020 slowness 6 ticks: web 0.04354 known 0.04469 ratio 0.974 bad 0
+even stretch n 3 size 0.020 slowness 12 ticks: web 0.02267 known 0.02234 ratio 1.014 bad 0
+even stretch n 5 size 0.020 slowness 6 ticks: web 0.20158 known 0.20688 ratio 0.974 bad 0
+even stretch n 3 size 0.200 slowness 12 ticks: web 2.43698 known 2.45086 ratio 0.994 bad 0
+n 3 e 0.02 space+ticks: one birth 0.0143 (moved 0.0143) cross 0.02223 known 0.02232 ratio 0.996 bad 0 | by gap/e^2: 32.60 29.16 20.57 11.31 4.57 1.26 0.17 0.00 0.00 0.00 0.00
+n 3 e 0.20 space+ticks: one birth 1.4680 (moved 1.4680) cross 2.33194 known 2.36467 ratio 0.986 bad 0 | by gap/e^2: 33.95 30.32 21.29 11.66 4.76 1.42 0.34 0.17 0.17 0.17 0.17
+n 3 e 0.50 space+ticks: one birth 9.6488 (moved 9.6488) cross 17.00196 known 16.16476 ratio 1.052 bad 0 | by gap/e^2: 38.57 34.42 23.67 12.92 5.46 2.06 0.99 0.80 0.80 0.80 0.80
+n 3 e 0.80 space+ticks: one birth 26.4621 (moved 26.4621) cross 593.96903 known 44.92879 ratio 13.220 bad 1824 | by gap/e^2: 650.88 513.38 411.09 81.96 48.95 2.83 1.86 1.66 1.64 1.66 1.66
+n 3 e 1.00 space+ticks: one birth 44.1732 (moved 44.1732) cross 3950.07556 known 73.89603 ratio 53.455 bad 12528 | by gap/e^2: 1691.51 1493.08 1079.56 714.77 355.23 282.32 238.33 205.31 267.34 238.11 205.31
+n 5 e 0.02 space+ticks: one birth 0.0226 (moved 0.0226) cross 0.03895 known 0.03710 ratio 1.050 bad 0 | by gap/e^2: 68.84 25.11 22.33 23.45 22.23 10.95 1.93 5.82 -0.39 0.10 0.25 0.10 -0.15 -0.15 0.10 -0.14 0.10
+n 4 e 0.02 space+ticks: one birth 0.0186 (moved 0.0186) cross 0.02957 known 0.02971 ratio 0.996 bad 0 | by gap/e^2: 45.36 29.98 20.87 18.17 13.10 4.00 1.18 0.85 0.20 -0.15 0.05 0.05 0.05 -0.15
+n 4 e 0.50 space+ticks: one birth 12.3760 (moved 12.3760) cross 21.50055 known 20.78326 ratio 1.035 bad 0 | by gap/e^2: 53.21 31.07 23.60 20.02 15.72 2.23 3.17 2.81 1.94 -1.99 2.03 2.03 1.77 -1.99
+n 4 e 1.00 space+ticks: one birth 55.3734 (moved 55.3734) cross 4661.02490 known 92.37004 ratio 50.460 bad 11112 | by gap/e^2: 3673.65 857.51 723.17 522.22 1248.65 90.87 196.82 190.86 413.22 64.90 184.29 184.29 413.02 64.90
+n 3 e 0.02 space only: one birth 0.0087 (moved 0.0087) cross 0.02251 known 0.02232 ratio 1.009 bad 0 | by gap/e^2: 32.83 29.38 20.75 11.43 4.65 1.32 0.23 0.06 0.06 0.06 0.06
+n 3 e 1.00 space only: one birth 29.3593 (moved 29.3593) cross 6676.28935 known 73.89603 ratio 90.347 bad 18480 | by gap/e^2: 1948.16 1797.71 1410.09 1098.71 769.25 700.30 655.08 645.57 665.80 652.28 645.57

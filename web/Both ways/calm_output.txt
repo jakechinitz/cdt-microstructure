@@ -1,0 +1,10 @@
+sizes 52.5, 60, 70, 85, 100, 120, 140, 160, 180
+at rest H 0.0030 g 6 | time 409 (Einstein 462) energy 5.07 left 1e-13 | rate / H [1.8, 1.51, 1.3, 1.18, 1.11, 1.07, 1.04, 1.03, 1.02] | net births a link -0.59 to 2.79  4s
+before: triple H 0.0030 g 6 | time 393 (Einstein 462) energy 5.17 left 7e-09 | rate / H [2.53, 1.3, 1.3, 1.16, 1.1, 1.06, 1.04, 1.03, 1.02] | net births a link -1.55 to 0.90  7s
+at rest H 0.0030 g 20 | time 236 (Einstein 462) energy 6.47 left 2e-10 | rate / H [3.14, 4.84, 2.93, 2.52, 2.14, 1.75, 1.51, 1.37, 1.27] | net births a link -4.95 to 16.34  11s
+at rest H 0.0040 g 6 | time 282 (Einstein 347) energy 2.57 left 4e-13 | rate / H [1.87, 1.81, 1.6, 1.34, 1.22, 1.14, 1.09, 1.06, 1.05] | net births a link -1.01 to 5.03  16s
+sizes 52.5, 60, 70, 85, 100, 120, 140, 160, 180
+at rest H 0.0030 g 6 | time 475 (Einstein 462) energy 0.00 left 2e-13 | rate / H [1.13, 1.01, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0] | net births a link -0.32 to 1.56  1s
+before: triple H 0.0030 g 6 | time 442 (Einstein 462) energy 0.00 left 1e-13 | rate / H [2.48, 1.13, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0] | net births a link -2.37 to 1.04  2s
+at rest H 0.0030 g 20 | time 473 (Einstein 462) energy 0.00 left 8e-14 | rate / H [1.11, 1.02, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0] | net births a link -0.90 to 2.49  4s
+at rest H 0.0040 g 6 | time 360 (Einstein 347) energy 0.00 left 9e-14 | rate / H [1.14, 1.01, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0] | net births a link -0.42 to 2.28  5s

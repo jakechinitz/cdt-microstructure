@@ -1,0 +1,11 @@
+{
+  "n": 24,
+  "patches": 13824,
+  "max_volume_change": 0.005224345127733954,
+  "max_energy_delta": 0.0004561314908663895,
+  "rms_delta": 0.00015483615404311872,
+  "max_old_angle": 0.02828375441306008,
+  "max_new_angle": 0.02279405748841512,
+  "within_total_screen": 13824,
+  "min_new_diagonal": 6560
+}

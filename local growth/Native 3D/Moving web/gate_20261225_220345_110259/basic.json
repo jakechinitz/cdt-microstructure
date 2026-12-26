@@ -1,0 +1,132 @@
+[
+  {
+    "name": "ports_4",
+    "ok": true,
+    "group": "geometry"
+  },
+  {
+    "name": "ports_8",
+    "ok": true,
+    "group": "geometry"
+  },
+  {
+    "name": "ports_12",
+    "ok": true,
+    "group": "geometry"
+  },
+  {
+    "name": "bad_port_refused",
+    "ok": true,
+    "group": "geometry"
+  },
+  {
+    "name": "oblique",
+    "ok": true,
+    "group": "geometry"
+  },
+  {
+    "name": "negative_edge_refused",
+    "ok": true,
+    "group": "geometry"
+  },
+  {
+    "name": "coordinate_and_transpose",
+    "ok": true,
+    "group": "geometry"
+  },
+  {
+    "name": "analytic_0.0",
+    "ok": true,
+    "group": "control"
+  },
+  {
+    "name": "analytic_-0.5",
+    "ok": true,
+    "group": "control"
+  },
+  {
+    "name": "analytic_1.0",
+    "ok": true,
+    "group": "control"
+  },
+  {
+    "name": "polarization_0",
+    "ok": true,
+    "group": "control"
+  },
+  {
+    "name": "polarization_1",
+    "ok": true,
+    "group": "control"
+  },
+  {
+    "name": "scalar_variation",
+    "ok": true,
+    "group": "control"
+  },
+  {
+    "name": "reversal",
+    "ok": true,
+    "group": "control"
+  },
+  {
+    "name": "damaged_rate_detected",
+    "ok": true,
+    "group": "control"
+  },
+  {
+    "name": "convergence_0",
+    "ok": true,
+    "group": "control"
+  },
+  {
+    "name": "time_0",
+    "ok": true,
+    "group": "control"
+  },
+  {
+    "name": "convergence_1",
+    "ok": true,
+    "group": "control"
+  },
+  {
+    "name": "time_1",
+    "ok": true,
+    "group": "control"
+  },
+  {
+    "name": "initial_rhs",
+    "ok": true,
+    "group": "frame"
+  },
+  {
+    "name": "reverse",
+    "ok": true,
+    "group": "frame"
+  },
+  {
+    "name": "rate-1.0",
+    "ok": true,
+    "group": "frame"
+  },
+  {
+    "name": "rate0.0",
+    "ok": true,
+    "group": "frame"
+  },
+  {
+    "name": "rate0.5",
+    "ok": true,
+    "group": "frame"
+  },
+  {
+    "name": "rate1.0",
+    "ok": true,
+    "group": "frame"
+  },
+  {
+    "name": "rate1.3",
+    "ok": true,
+    "group": "frame"
+  }
+]

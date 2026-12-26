@@ -1,0 +1,20 @@
+CAN THE SMOOTHING BE LOCAL? Written 26 Dec 2026, after 12:07, before running.
+SHORTCUT (paper). The edges of a birth are 2-d sheets in 4-d. Two of them meet at points. Averaged over n^3 spots and summed over gaps the number of meetings goes like n^2 n^2/n^3 = n. So for box n well above block m the cross term is a straight line in n, and slope / (6 dL^3) is the answer for an endless box with a block of fixed size m.
+Already there from the last entry: m = 2, n 3 to 6: 56.14 69.57 83.02 96.49, steps 13.43 13.45 13.47: a straight line. Ratio 0.728 (I had said "heading to 0.75").
+PREDICTION (paper). An edge smeared over m links has strain about 1/m. The Einstein part of a meeting does not depend on m. The first correction carries one more strain, so ratio = 1 - c/m.
+TEST. m = 3, 4, 5 with n = m+1, m+2 (and one more for m = 3). MARK: a fit A - c/m gives A within 0.05 of 1. FAIL if the ratio levels off below 0.95.
+GUESS. 80% pass.
+PART 2, written before running. DOES A BIRTH BRING ITS OWN TIME SPREAD? A birth from one event reaches a link after r1+r2+r3 ticks, each r even over 0..n-1. Spread (standard deviation) n/2 ticks = n/6 links. The stand-in in the wave sum was an exponential of width w. Matching the largest force between two births (steepest slope of the overlap of their growth pulses: 0.5/w^2 against 0.121/s^2 for a bell shape of spread s) gives w = 2.03 s = 0.34 n. Nothing left to choose. Last entry needed: 6 at 50, 20 at 90, 40 at 110 (20 failed).
+TEST with all4 (uneven now), w = 0.34 x middle size, births under way at the ends = steady number: middle sizes 50, 90, 110, 140, and at 110 two other values of lambda with the same u0. MARK 10%, cancelling below 10. CONTROL: at 140, w = 24 (half) should do worse.
+GUESS 70%.
+
+THE SMOOTHING CAN BE LOCAL. AND A BIRTH BRINGS ITS OWN TIME SPREAD. (26 Dec, 12:07 to 12:19. "Free webs 2026-12-26/Local blocks/RULE.txt")
+ 1. FIXED BLOCK, ENDLESS BOX (slope of the cross term in box width; straight line checked for m 2 (3 steps) and m 3 (2 steps); m 4 and 5 rest on one step, n = m+1 to m+2).
+    m 2, 3, 4, 5: 0.729, 0.785, 0.826, 0.855 of Einstein. Replaces 0.75, 0.78, 0.82.
+    Fit A - c/m: A = 0.931 on all four (OUTSIDE the 0.05 mark), 0.959 on m 3 to 5 (inside). The points bend, so plain 1/m is not enough. With the next term, m 3 to 5 give A = 0.999 and foretell m 2 = 0.726 (true 0.729). Three points and three numbers: the m 2 check is the only real test of that fit.
+    So the short-fall goes like 0.8/m: 1 percent at a block of about 80 cells, 0.1 percent at about 800. No tie to the size of the box.
+ 2. WIDTH IN THE WAVE SUM. Taken from the birth itself (spread n/6 links, matched: w = 0.34 n, nothing chosen). Middle sizes 90, 110, 140 at H 0.006, and 110 at 0.0045 and 0.0075: complex misses 2.5, 1.9, 1.1, 3.3, 3.0 percent. PASS, and improving with size. Size 50: 16.7 percent, FAIL (few radians per birth, blurred; w is most of the run). Control: half the width at 140: 18.8 percent off, as foretold.
+    So the width growing with size was the light crossing time of a birth, not a wide blur of the weight. Last entry's "weakest link" is removed for the expansion.
+ POSTULATE NOW. The weight reads the shape averaged over a block of cells, block large against a cell and small against anything observed. The size of the block drops out.
+ LIMITS. Part 2 still treats space as one size with an exponential stand-in for the spread. Parts 1 and 2 were not run as one. Waves and lumps not tested. Lambda put in.
+ NEXT. Gravitational waves on the same web with the same rule: right speed, same strength as the expansion, same in all directions?

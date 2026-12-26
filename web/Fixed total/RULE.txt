@@ -1,0 +1,24 @@
+KEEPING THE TOTAL FIXED AT EVERY TICK. Written 26 Dec 2026, after 13:03, before running. (GPT's folders read first, nothing there touched.)
+PROBLEM (last entry). Unseen ways give a real factor z per event, so e^(sigma x volume) in the sum.
+TEST 1, DOES A NORM-KEEPING STEP REMOVE IT AND LEAVE THE EXPANSION ALONE? One size L. True step A = exp(-i dt Hop), Hop from S = -3k L L'^2 - lambda L^3 (norm-keeping by itself). With the ways: K = D A D, D = exp(sigma L^3 dt/2), sigma = s x lambda. Three rules:
+   raw K ; LOCAL (each event's options divided by their own number, using the events present before the step: K D^-2) ; GLOBAL (nearest norm-keeping step to K, polar part).
+ Start: a wave packet on Einstein's solution, L = 45, H = 0.006. MARK: mean size after 60 links within 2 percent of the s = 0 run, total kept to 1 percent. s = 0.3, 1, 3, 10.
+ GUESS. raw fails. LOCAL: total not kept once space grows (45 percent it passes). GLOBAL: total kept, but expansion right? 50 percent.
+TEST 2, WHAT PHASE IS LEFT PER EVENT? Real factor gone, the small slides still cost: phase k <S> per event. From random full webs (6^4, possible pieces only). MARK: harmless only if below the volume price 5e-6 (H 0.006). GUESS: far above, 90 percent.
+TEST 3. Same webs, but the weight reads the shape averaged over m^4 blocks (this morning's postulate), m = 1, 2, 3. On paper cost per event falls like 1/m^6 (block mean wobbles as 1/m^2, bends over m links). MARK: falls at least as 1/m^4.
+
+A NORM-KEEPING TICK REMOVES THE COUNTING FACTOR AND LEAVES THE EXPANSION ALONE. A PRICE PER EVENT IS LEFT, AND BLOCKS MUST BE HUGE TO REMOVE IT. (26 Dec, 13:03 to 13:10. "Free webs 2026-12-26/Fixed total/RULE.txt")
+ TEST 1. One size L, wave packet on Einstein's solution, H 0.006. Baseline (no ways): 63.66 against 64.50 after 60 links (grid 0.1; 61.45 at grid 0.2, so the rest is grid and packet width).
+   raw count: destroyed once the factor per volume is 0.3 of the volume price (size runs to the edge, +76 percent). At 0.1: +5 percent.
+   LOCAL (options divided by their number event by event): total not kept, drifts in step with the factor (+3.8 percent at 40 times the price). FAILS for the true factor, 10^5 times and more.
+   GLOBAL (nearest norm-keeping step): total 1.0000, size unchanged to 0.02 percent up to 40 times the price. PASS. At 80 times the numbers run out of digits, not read. True factor not reached.
+   LIMIT: "nearest norm-keeping step" is taken for all of space at once. That it can be built from steps of single events is not shown.
+ TEST 2. Small slides cost S = -0.46 and -0.57 per event in full random webs (19 percent of links moved, 1 percent of places with a bad piece, those pieces left out). Phase 0.02 to 0.04 per event against a price of 5e-6 at H 0.006. FAIL, as guessed. This is the usual vacuum energy problem.
+ TEST 3. Weight on the shape averaged over m^4 blocks: cost per event 1.8e-2, 2.7e-3, 6.8e-4, 2.2e-4 for m 2 to 5; falls like 1/m^4.7 to 1/m^5.0, on the way to 1/m^6 expected on paper. PASS (at least 1/m^4). Box 6 only, so m 5 is nearly the box.
+   CONSEQUENCE: "the size of the block drops out" (Local blocks entry) is true for Einstein's growth term, NOT for this left-over price. For our universe the left-over would match the seen dark energy only at blocks of about 10^20 to 10^24 cells, 10^-15 to 10^-11 m (long extrapolation from m 5, power 5 to 6). Smaller blocks need something else to cancel it.
+ FROM GPT (13:05, read only).
+   (a) Birth sum audit: agrees that gentle births must give 6 L dL^2 (short proof), so that test says little about whole births. Finds no rule in the paper for averaging lengths over histories: my postulate is extra. Agreed.
+   (b) Pulse note on ALL TOGETHER: 0.34 n holds for the largest force, but the true delay of a birth is longer on average (n/2 links), and my runs are short: at size 110, 17.5 of the 20 births' worth of growth must come from births started BEFORE the run. So that run shows that Einstein's rate is kept, not that it is chosen from scratch. ACCEPTED. Needs a long lead-in with the true delay.
+   (c) Family transport: with four outputs and no merging inputs, sheets cannot end. My slides have events with 5 inputs. Independent signals cannot merge five into four without being stored. This bears on the norm-keeping step.
+   (d) Now testing norm-keeping steps with storage: any signal that is amplified rules out such a step.
+ NEXT. Redo ALL TOGETHER with the true delay and a long lead-in, now with a norm-keeping step. Then local norm-keeping steps.

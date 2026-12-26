@@ -1,0 +1,22 @@
+flat ok 1
+19s tries per link-kind 0.11 | links moved 0.1568 of all | refused 0.484
+38s tries per link-kind 0.20 | links moved 0.1786 of all | refused 0.392
+56s tries per link-kind 0.27 | links moved 0.1863 of all | refused 0.242
+75s tries per link-kind 0.34 | links moved 0.1887 of all | refused 0.197
+94s tries per link-kind 0.41 | links moved 0.1939 of all | refused 0.160
+113s tries per link-kind 0.48 | links moved 0.1977 of all | refused 0.127
+131s tries per link-kind 0.54 | links moved 0.1997 of all | refused 0.106
+150s tries per link-kind 0.60 | links moved 0.2016 of all | refused 0.105
+final: links moved 0.2016, events with an impossible piece 14 of 1296, neighbour in the layer moved alike 0.0581 against chance 0.0672
+events reached in r links, over flat: 2: 1.156  4: 1.593  6: 2.104  8: 2.546  10: 2.755  
+flat ok 1
+19s tries per link-kind 0.12 | links moved 0.1545 of all | refused 0.513
+38s tries per link-kind 0.19 | links moved 0.1786 of all | refused 0.339
+56s tries per link-kind 0.26 | links moved 0.1844 of all | refused 0.239
+75s tries per link-kind 0.33 | links moved 0.1923 of all | refused 0.192
+94s tries per link-kind 0.38 | links moved 0.2078 of all | refused 0.109
+113s tries per link-kind 0.42 | links moved 0.2232 of all | refused 0.083
+131s tries per link-kind 0.47 | links moved 0.2330 of all | refused 0.083
+150s tries per link-kind 0.52 | links moved 0.2396 of all | refused 0.087
+final: links moved 0.2396, events with an impossible piece 12 of 1296, neighbour in the layer moved alike 0.0679 against chance 0.0799
+events reached in r links, over flat: 2: 1.133  4: 1.719  6: 2.240  8: 2.785  10: 2.993  

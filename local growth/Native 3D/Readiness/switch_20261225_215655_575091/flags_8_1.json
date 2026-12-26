@@ -1,0 +1,27 @@
+{
+  "cells": 73728,
+  "active": 96,
+  "links_changed": 102,
+  "outside_unchanged": true,
+  "reverse": true,
+  "old_counts": {
+    "4": 55296,
+    "6": 24576,
+    "8": 3072,
+    "12": 4096
+  },
+  "new_counts": {
+    "4": 55296,
+    "6": 24576,
+    "8": 3064,
+    "10": 16,
+    "12": 4088
+  },
+  "distinct": true,
+  "changed_graph_modes": [
+    2555904,
+    2555840,
+    17498112,
+    17496192
+  ]
+}

@@ -1,0 +1,42 @@
+[
+ {
+  "stage": 0,
+  "depth": 6,
+  "old": 26,
+  "new": 25,
+  "max_error": 3.1086244689504383e-15,
+  "relative": 3.320628431928679e-16,
+  "max_gain": 1.0,
+  "worst_absolute_sum": 1.7672798373061793
+ },
+ {
+  "stage": 1,
+  "depth": 7,
+  "old": 26,
+  "new": 26,
+  "max_error": 8.162359677044151e-12,
+  "relative": 8.627909959094919e-14,
+  "max_gain": 21.975747749895223,
+  "worst_absolute_sum": 111.24703457183612
+ },
+ {
+  "stage": 2,
+  "depth": 8,
+  "old": 26,
+  "new": 27,
+  "max_error": 1.4654943925052066e-14,
+  "relative": 9.254244076321738e-16,
+  "max_gain": 1.8172370467242822,
+  "worst_absolute_sum": 5.6064728896185825
+ },
+ {
+  "stage": 3,
+  "depth": 12,
+  "old": 26,
+  "new": 31,
+  "max_error": 5.773159728050814e-15,
+  "relative": 4.91991564626519e-16,
+  "max_gain": 1.2561848363161692,
+  "worst_absolute_sum": 3.187652247333469
+ }
+]

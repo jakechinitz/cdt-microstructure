@@ -1,0 +1,18 @@
+FREE WEBS: ONE SMALL REVERSIBLE MOVE. Written 26 Dec 2026, after 10:33, before running. Runs of a minute or two.
+STATE. The regular web, plus a number h of extra events on every link (0, 1, 2, ...). Nothing else. MOVE: add or take away one extra event on one link.
+ A birth = a patch of extra events that spreads forever along a sheet. A reverse birth = where a patch stops. Both are inside this set, and so are all rough patterns in between.
+FILLING. GPT's collision filling with one change: the cut of each old cube uses the largest h on that side (for births that is the same). A copy that has no partner next door is joined to the highest one that is there (so no output is left hanging; some events then get more than four inputs). MY choice.
+LENGTHS. "Fewest links". CLOCK. Longest path.
+STEP 1 MARKS, for arbitrary h (one event, small patches, random patterns at 5%, 20%, 50%):
+ a every wall between two pieces; b no piece turned inside out; c every piece real in both times; d landing place unique.
+STEP 2. Price ln W of one extra event, and of flat patches m x m (x m) long, against what births gave. This says what the free sum will like.
+STEP 3 (only if 1 passes). The free run at fixed number of events, from an empty and from a crowded start.
+
+RESULT STEP 1. a, b: PASS for every pattern tried (walls paired, nothing inside out, order right), including random 5% and 20%. c, d: PASS for small patterns; at random 5% (95 extra events) 29 pieces are not real and 2 pairs are not unique. So some crowded patterns are not real shapes. Rule taken: a web with an unreal piece does not count (weight 0).
+ Price (sum area x angle): one event -1.03, two on one link -0.17, two links of one event -0.03, patch of 8 -1.82. In ln W: -0.05 for one event.
+ADDED before running: PAIRS. All pairs of extra events within one old cube's reach (offset in {-1,0,1} on each axis, same or different family, up to swaps of families). For each: real or not, and the binding = price(pair) - 2 x price(one). Read off: does the weight or the reality rule push extra events into sheets (same family, side by side in the sheet)?
+
+A FIRST PAIR TABLE WAS WRONG (window cut off a layer: one extra event bends space three layers before itself). Redone. Pairs that cannot influence each other now bind exactly 0.
+RESULT PAIRS (10:38). All 44 kinds of close pair are real. Strongest binding +2.02 (two links of one event) and +1.89 (two on one link), weakest -0.46. In ln W at most 0.09.
+CROWDS: real at 1 to 4% extra events in 6 of 6 tries, 1 of 2 tries has unreal pieces at 8%.
+STEP 3 NOT RUN. The numbers decide it: see LOG.

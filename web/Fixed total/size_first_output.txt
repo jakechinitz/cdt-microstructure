@@ -1,0 +1,7 @@
+Einstein size 64.50 | no ways: mean size 61.45 spread 2.54 ln total 7.8e-16
+ways factor  0.03 x volume price | raw: size 62.39 (+1.5%) ln total +1.41 | local: size 61.45 (+0.0%) ln total +0.01 | global: size 61.45 (-0.0%) ln total +0.00
+ways factor  0.10 x volume price | raw: size 64.63 (+5.2%) ln total +4.98 | local: size 61.46 (+0.0%) ln total +0.02 | global: size 61.45 (-0.0%) ln total -0.00
+ways factor  0.30 x volume price | raw: size 108.40 (+76.4%) ln total +33.00 | local: size 61.48 (+0.0%) ln total +0.05 | global: size 61.45 (-0.0%) ln total -0.00
+ways factor  1.00 x volume price | raw: size 109.57 (+78.3%) ln total +296.22 | local: size 61.55 (+0.2%) ln total +0.18 | global: size 61.45 (-0.0%) ln total -0.00
+ways factor  3.00 x volume price | raw: size 109.65 (+78.4%) ln total +1078.00 | local: size 61.74 (+0.5%) ln total +0.53 | global: size 61.45 (-0.0%) ln total -0.00
+ways factor 10.00 x volume price | raw: size 109.72 (+78.6%) ln total +3818.93 | local: size 62.39 (+1.5%) ln total +1.79 | global: size 61.45 (-0.0%) ln total -0.00

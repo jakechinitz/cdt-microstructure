@@ -1,0 +1,27 @@
+CAN THE AVERAGING POSTULATE GO? Written 26 Dec 2026, after 14:07, before running.
+ARGUMENT (paper). Let S be what is left after summing everything unseen, for a large space growing evenly at rate H = L'/L. If S is local (adds up place by place over short range) and every place is alike, S = int L^3 f(H) dt (+ terms with H', which by parts are of the same kind or higher). f(H) = c0 + c1 H + c2 H^2 + ... The c1 term is L^2 L' = (L^3)'/3, an end term, no effect. So S = int (c0 L^3 + c2 L L'^2) dt for slow growth: Einstein's form for an expanding space, for ANY local weight. No averaging needed.
+ What it does not give: c2. De Sitter needs c2 and c0 of the same relative sign as Einstein's. If c2 is not the bare value, gravity is just stronger or weaker than the starting number (as in CDT, where the bare strength is not the measured one).
+ What it needs: locality (the weight is a sum over triangles: yes), all places alike, no crumpling, slow growth. CDT needs the same.
+TEST. Raw whole births (no averaging), exact average over landing spots, all gaps. Cross term of two births = 6 c n + const for big n (c = c2 over Einstein's bare value). Known 11.46 (n 3), 10.4 (n 4). New: n 5, 6 (7 if quick). READ the slope. MARK: positive slope from 4 to 5 and 5 to 6: postulate can go for de Sitter. Zero or negative: raw births alone do not do it, then what else is summed (fillings, slides) decides.
+GUESS. Positive: 40 percent.
+RESULT so far: raw cross term 11.44, 10.57, 7.63 at n 3, 4, 5. Slopes -0.87, -2.94. FAILS the mark. Raw births alone do not give Einstein's term with the right sign. Dropping the averaging outright does not work.
+SECOND IDEA, written before running. ONE LENGTH RULE INSTEAD OF TWO. So far: (i) distance = fewest links, (ii) average over blocks. Proposal: DISTANCE IS WHAT LONG WAVES MEASURE. The web already passes signals along its links; nothing new is needed to define it. CDT also has one length rule (all links of a kind equally long). So the count would be level.
+ TO CHECK: do long waves on a web with whole births see exactly the averaged shape? Signals on the links as a network, even pull K across the web, patches of m^3 extra rows that end (mirror). Averaged shape says: along the added rows the response drops by the share of added rows e, across them it rises by e. Ratio = (seen by waves)/(averaged).
+ MARK: ratio goes to 1 as patches grow (within 10 percent at the largest, or on a clear line to 1), both along and across. Small patches should count LESS (waves go round them, as fewest links do). FAIL if it settles elsewhere.
+ GUESS 75 percent.
+
+THE AVERAGING POSTULATE: CANNOT JUST BE DROPPED, BUT CAN BE FOLDED INTO THE LENGTH RULE. (26 Dec, 14:07 to 14:20. "Free webs 2026-12-26/Averaging/RULE.txt")
+ 1. RAW WHOLE BIRTHS (no averaging), exact over landing spots of the original web, all gaps, no bad pieces. Cross term at width 3, 4, 5, 6: 11.44, 10.57, 7.63, 1.44. Steps -0.87, -2.94, -6.19. Einstein needs it to rise with width (bare value 55, 74, 92, 111). MARK FAILS. Not a straight line yet either, so the big-box value is not known and my straight-line argument is not borne out at these sizes. One fixed filling only.
+    So simply dropping the averaging does not work with "fewest links".
+ 2. ARGUMENT ON FORM (paper). Any local weight, all places alike, slow even growth: S = int (c0 L^3 + c2 L L'^2) dt. Einstein's FORM needs no averaging. The sign and size of c2 are not given by this, and for raw births the term is still positive at width 6 (1.44) but falling, so it is heading for the wrong sign. Not measured beyond 6. CDT is in the same position: it finds the sign by running the sum.
+ 3. ONE RULE FOR TWO. "Distance = fewest links" and "average over blocks" replaced by DISTANCE IS WHAT LONG WAVES MEASURE. Checked: pull a long wave across a web with whole patches (births that end; half-slides). Response seen / response of the averaged shape:
+      patch            2     4     8     16    limit (fit)
+      births, along   0.62  0.69  0.77  0.85   0.97
+      births, across  0.23  0.52  0.73  0.86   1.02
+      slides, shear   0.94  0.97  0.99  1.00   1.01
+      slides, parts that should vanish  -0.21/0.63  -0.16/0.46  -0.10/0.31  -0.07/0.19   0.00/0.01
+    MARK PASSES (clear line to 1). Long waves see the averaged shape by themselves. Small patches count less, as they should: waves go round them.
+    The limits come from fits with 1/m and ln(m)/m; largest patch 16.
+ COUNT. CDT has one length rule (all links of a kind equally long). We had two, now one. Level on that line. It is still a choice of rule, not derived from the rest: what is shown is that the averaging is not an extra.
+ WHAT IT DOES NOT FIX. Left-over vacuum price. One size for all space, leading order. "Long" must mean long against links; the value drops out of the growth term (Local blocks), not out of the vacuum price.
+ NEXT. Run the growth test with this single rule and nothing else: whole births, shape as long waves see it, Regge weight. Einstein's value should come out with no block size put in.

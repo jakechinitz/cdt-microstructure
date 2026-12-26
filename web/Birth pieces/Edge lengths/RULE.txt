@@ -1,0 +1,15 @@
+EDGE LENGTHS OF A BIRTH FROM THE THEORY'S OWN WEIGHT. Written 26 December 2026, about 09:35, before running.
+QUESTION. Lengths away from a birth are fixed by the regular web. Near it some joined pairs have no complete path of one-tick steps, so the web gives no length. Choose those by asking ln W not to change when they are varied (stationary).
+ALREADY KNOWN BEFORE THIS RUN. Mine (UP filling): an example picked only for being real gave ln W +0.57 (4 wide), +0.58 (5 wide). GPT (its filling, four links out kept): its length rule -11.09, its control -2.86. So the answer depends on lengths.
+YARDSTICK worked out now, before running. Smooth space growing from width L0 to L1 in imaginary time T has sum(area x missing angle) = 3 x integral of L L'^2 dt. With L = 1.4548 n (link units) and T = 3 to 4 links this is about 12 for 4 -> 5 and for 5 -> 6: ln W about +0.55 at strength 0.0459. My example was 12.3 and 12.6. GPT's are -241 and -62: far from any smooth growth.
+MARKS
+ L1 a stationary set of lengths exists, every piece real in imaginary time; gradient below 1e-8.
+ L2 it is unique: same ln W to 1e-6 from 5 different starts.
+ L3 ln W agrees within 10% between boxes 4 and 5.
+ L4 every piece is also real in real time with the same space parts.
+ L5 both fillings (mine and GPT's) give the same ln W within 10%.
+ L6 it lies within 25% of the smooth yardstick.
+GUESS. L1 60%, L2 40%, L4 60%, L6 50%.
+
+RESULT (26 Dec, 09:55): L1 FAIL. No stationary set in 94 independent starts (box 4, GPT's filling, four-family symmetry used, 200 unknowns); smallest leftover force 0.07. L2 to L6 fall with it. Not a proof. The search ran too long (Jake).
+ADDED 10:00, before running (short). COST AGAINST WIDTH. Smooth Einstein growth from n to n+1 has sum(area x angle) = 3 x integral L L'^2, about +12 whatever n is (one more link of width in a time that grows like the width). A cost growing like n^2 (the area of the birth's front) would be a roughness price for every birth, which smooth Einstein growth does not have. MARK: Einstein-like if the n^2 part is small against 12 at n = 6. Test GPT's rule, its control, and my example lengths.

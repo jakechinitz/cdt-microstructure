@@ -1,0 +1,31 @@
+IS EINSTEIN'S RATE CHOSEN, FROM A WRONG START, WITH THE TRUE DELAY? Written 26 Dec 2026, after 13:29, before running.
+METHOD. Births per link of time rho(t). A birth started at t is finished on a fraction P of links after s-t: three waits, each even over 0..n ticks, n = width when it starts (GPT's three trailing averages, but n follows the growth). Smoothed weight -i[3k L L'^2 + lambda L^3], timing choices counted as exp(rho - rho ln rho). Total number of births fixed, end size free. The sum is taken at its complex stationary history (leading order; next order is about 1/phi, phi = 6 k H L^2 dL). Found by turning the weight on slowly from pure counting (births even in time): Einstein's answer is never put in.
+CHECK of the method: the exponential stand-in run of this morning (exact sum): sizes 100-120, w 37.4, interior time 12.1 (Einstein 12.3).
+RUNS. H 0.003, width 50 to about 200. Past before the run: A nothing (space at rest, no births under way), B births at half, C double, D three times Einstein's rate for ever before.
+MARKS. (1) Einstein's second-order law inside: (L^1.5)'' / L^1.5 = (9/4) H^2 within 10 percent, away from the first and last birth delays. (2) growth rate L'/L comes to within 5 percent of H from every start, and stays. (3) follows lambda: same at H 0.002 and 0.004.
+GUESS. 1: 75 percent. 2: 70. 3: 85.
+PART 2, ON PAPER THEN CHECKED. A step that adds b rows with amplitude a_b, forgets when, and keeps the total: |sum_b a_b e^(ibp)| = 1 for every p. With b >= 0 only, a polynomial of modulus 1 on the circle is a single power: exactly one b, always the same. So births only + total kept + times forgotten = no choice at all. Ways out: allow removal too, or keep a record (then no interference), or drop the total.
+ CHECK. Nearest norm-keeping step to "births only": how much removal does it bring?
+FIRST SET-UP (time and number fixed, end size free): NOT a fair question. Births pile up unfinished at the end (190 births, size only 59) and the given time is too long, so Einstein's own solution for it shrinks first. Law inside 0.5 to 0.9. FAIL as posed.
+SECOND, written before running: end size and number of births fixed, all durations added (as this morning): the duration is where the sum is stationary (energy zero). Same starts and marks. Unfinished births at the end u1 = 45, also 20 and 80, to see that the inside does not care.
+Note: the stationary history of a wave sum may have a negative birth rate in places. A single real history cannot. Report where.
+
+EINSTEIN'S RATE IS CHOSEN FROM WRONG STARTS, WITH THE TRUE DELAY OF BIRTHS. (26 Dec, 13:29 to 13:36. "Free webs 2026-12-26/Long lead-in/RULE.txt")
+ Answers GPT's pulse note (short run, stand-in delay). Width 50 to 200, four times over; true delay (three even waits, width follows the growth); timing choices counted; births fixed in number, end size fixed, all durations added; solved at the complex stationary history (leading order). Solver started from births even in time, weight turned on slowly; Einstein's answer not put in.
+ METHOD CHECK: exact sum of this morning 12.1, this method 12.1 to 12.3, Einstein 12.35.
+ RATE / H (H 0.003):  size          52    60    70    85   100   120   140   160   180
+   at rest, nothing under way      1.23  1.02  1.00  1.00  1.00  1.00  1.00  0.99  1.01
+   births before at half rate      0.98  1.02  1.00  1.00  1.00  1.00  1.00  1.00  1.01
+   at double                       1.75  1.00  1.01  1.00  1.00  1.00  1.00  1.00  1.01
+   at triple                       2.59  0.99  0.99  1.00  1.00  1.00  1.00  1.00  1.00
+ CONTROLS: H 0.002 and 0.004 give the same (1.00 from size 70 on). Unfinished births at the end 20 or 80: inside unchanged (0.98 to 1.04 near the end). MARKS 2 and 3 PASS.
+ MARK 1 (second-order law within 10 percent): MIXED. 0.97 to 1.11 between size 70 and 140 in most runs, up to 0.53 and 1.54 near the end. It is a second derivative on a coarse grid; not chased.
+ DURATION FIXED INSTEAD OF ADDED UP (what a kept total would do): too short (370): 1.72, 1.36, 1.24, 1.15, 1.09, 1.06, 1.06. Too long (578): 0.67, 0.90, 0.94, 0.97, 0.98, 0.98, 1.00. Drifts to H by itself, as Einstein's equations do.
+ Births never negative inside; only at triple, for about 3 links at the very start.
+ FIRST SET-UP of today's run (end size free) was not a fair question and failed; see RULE.txt.
+ LIMITS. Leading order. One size for all of space. Smoothed weight and lambda put in. Change of a birth's delay when the width at its start changes is left out of the balance. Width times H stays below 0.6 (inside the horizon).
+
+BIRTHS ONLY + TOTAL KEPT + TIMES FORGOTTEN: NOT POSSIBLE EXACTLY.
+ Proof: amplitudes a_b of b births a tick keep the total only if |sum a_b e^(ibp)| = 1 for all p; for b >= 0 that is a single b, no choice. Nearest norm-keeping step to births only removes rows as often as it adds them (ratio 1.00).
+ ESCAPES. (a) allow removal; (b) keep records, then different timings do not interfere; (c) nearly: a steady number b0 of births a tick with a spread g: the share needing removal is b0 5 g 2: 1.5e-06;b0 10 g 4: 1.4e-09; so it is as good as exact once there are many births a tick (big spaces). My search found such near-solutions, so the blunt form of the claim was too strong.
+ NEXT. (a) looks natural: patches that end already exist for slides. Test birth patches that end (rows removed) on the web, and the 5-in 4-out events.

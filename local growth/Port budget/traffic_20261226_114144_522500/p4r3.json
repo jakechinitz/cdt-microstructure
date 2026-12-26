@@ -1,0 +1,65 @@
+{
+ "n": 9,
+ "p": 4,
+ "radius": 3,
+ "sites": 39366,
+ "degree": 70,
+ "max_hops": 29,
+ "mean_hops": 12.996825396825397,
+ "nonlocal_fraction": 0.9492063492063492,
+ "nonlocal_squared": 0.5271675567509171,
+ "unicast": 574,
+ "multicast": 112,
+ "depth_schedule": 154,
+ "layers": [
+  1,
+  3,
+  5,
+  6,
+  5,
+  9,
+  5,
+  8,
+  5,
+  7,
+  5,
+  7,
+  5,
+  7,
+  5,
+  7,
+  5,
+  7,
+  5,
+  7,
+  5,
+  6,
+  3,
+  6,
+  5,
+  6,
+  4,
+  3,
+  2
+ ],
+ "cuts": [
+  {
+   "shift": 0,
+   "rank": 10206,
+   "channels": 2106,
+   "rounds": 5
+  },
+  {
+   "shift": 1,
+   "rank": 10206,
+   "channels": 2106,
+   "rounds": 5
+  },
+  {
+   "shift": 2,
+   "rank": 10206,
+   "channels": 2106,
+   "rounds": 5
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+GROWTH TEST WITH ONE LENGTH RULE. Written 26 Dec 2026, after 14:22, before running.
+RULE. Distance is what long waves measure. Weight: Regge's, on those distances. Births: whole. Nothing else.
+TOO EASY, NOT COUNTED: waves as long as the box. Then only the mean size matters and 6 n dL^3 comes out whatever the web does.
+TEST. The shape as seen by smooth wave packets of width s (links): steps of whole births, blurred by a bell shape of width s, then relaxed the way a wave settles (harmonic: smallest total misfit over all links). Cross term of two whole births, all landing spots, all gaps, over Einstein's 6 n dL^3.
+ a. FRACTION FIXED: s about n/4, n = 3 to 7. MARK: ratio climbs toward 1 with n; fit A - c/n (and with 1/n^2) gives A within 0.05 of 1.
+ b. SHAPE OF THE BLUR: compare with the flat blocks of this morning at equal width. MARK: same limit.
+ c. With and without the relaxing step. MARK: same limit.
+ d. No impossible pieces in any case used.
+GUESS. a 75, b 85, c 80 percent.
+
+GROWTH TEST WITH ONE LENGTH RULE: PASSES. (26 Dec, 14:22 to 14:32. "Free webs 2026-12-26/One rule/RULE.txt")
+ Whole births, shape as smooth wave packets see it, Regge weight. All landing spots, all gaps, no impossible pieces. Over Einstein's 6 n dL^3:
+   waves a fixed fraction of space (width s about n/4):   n 3 to 7
+     plain blur       1.005 0.985 0.978 0.984 0.979   limit 0.96 (1/n), 1.01 (with 1/n^2)
+     relaxed          0.902 0.916 0.930 0.945         limit 0.98 (1/n), 1.05 (with 1/n^2)
+   Marks a, c pass: limits within 0.05 of 1 either way. Plain blur is flat at 0.98 rather than visibly climbing.
+   endless box, waves of fixed width 0.71, 1.00, 1.22 links: 0.756, 0.804, 0.849. Same curve as this morning's square blocks at equal width (0.73 at 0.5, 0.785 at 0.82, 0.826 at 1.12). Mark b passes: only the width of the blur matters, not its shape. Limits 0.96 and 0.95 from 1/width fits (short range, rough).
+ SO. No block size is put in: any wave long against links gives Einstein's value, to within about 5 percent of extrapolation. Largest box 7.
+ Not used: waves as long as the box (passes by itself). The relaxing step stands in for how a wave settles on the web; a full wave solution on the web with its extra events was only done for resting patches (Averaging entry).
+ The two width 6 and 7 runs took about 6 minutes together, longer than wanted.

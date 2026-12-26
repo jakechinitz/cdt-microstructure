@@ -1,0 +1,9 @@
+{
+  "n": 24,
+  "count": 82944,
+  "closest_delta": -3.6218080678436593,
+  "subdivision_delta": -8.881804525791986e-14,
+  "worst_delta": -3.6778710435966193,
+  "min_abs_delta_per_new_volume": 41.3220354374588,
+  "eligible": 0
+}

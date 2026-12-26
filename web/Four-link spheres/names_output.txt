@@ -1,0 +1,4 @@
+flat box    {('next-colour', 6): (1024, 'names kept'), ('opposite-colour', 4): (768, 'names kept')}
+web_4_1.txt {('next-colour', 4): (64, 'names mixed'), ('opposite-colour', 8): (16, 'names kept')}
+web_4_2.txt {('next-colour', 4): (56, 'names mixed'), ('next-colour', 6): (8, 'names kept'), ('opposite-colour', 4): (4, 'names kept'), ('opposite-colour', 6): (4, 'names mixed'), ('opposite-colour', 8): (12, 'names kept')}
+web_5_1.txt {('next-colour', 4): (60, 'names mixed'), ('next-colour', 6): (20, 'names kept'), ('opposite-colour', 4): (10, 'names kept'), ('opposite-colour', 6): (10, 'names mixed'), ('opposite-colour', 8): (10, 'names kept')}

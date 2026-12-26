@@ -1,0 +1,3 @@
+# Held-out measurements
+
+The width-45, seed-1207 threshold pilot was used to select the transfer. It is close to the 5% limits. Freeze the 29th-degree 0.25 stop angle order-three response in sweep_20261226_133611_828860/c0.json, centered child contrast ramp and steps 84,150,153,157,10. Test the 0.055 L packet under spreading seeds 1207 and both layouts 1208, without changing the filter in response. Test the short diagonal (1,−1,0) for both 1208 rules. Use the same 5% criteria. Record excess short-wave energy alongside the total. Verify a circuit implementation independently, including its inverse, channel storage and communication.

@@ -1,0 +1,20 @@
+FREE WEB ON A ROUND SPACE. Written 26 Dec 2026, after 10:40, before any run. Runs of a minute or two.
+WHY. (1) Webs on a fixed base web: solved exactly with the weight off. Every spot is independent, so space keeps one size. Ruled out as a test. (2) CDT (arXiv 1604.08786): wrapped-around space gives a flat profile; the hump needs spherical space.
+SET-UP. Space = 3-sphere. Any 4-coloured triangulated sphere makes a web: corner of colour c lives at ticks c, c+4, c+8 ...; pieces = five successive ticks. Start: the sphere with 30 corners and 120 cells.
+MOVES. Two kinds of re-linking (as before) and ADD / REMOVE ONE EVENT on a link that spans 2 to 4 ticks. No base web, no birth rate, no preferred size.
+WEIGHT. ln W = strength x sum(area x missing angle), strength 0.0459 (and 0.0768 as a check). Each web once. Total 4-volume held near a target. Ticks wrap around in time (T of them).
+MY CHOICES, not from the paper: links span at most 4 ticks; same-tick links allowed (length^2 8/3); lengths by ticks spanned (the fewest-links rule needs families, which a free web does not have).
+MARKS
+ 0 ENGINE: tracked = recomputed weight and volume to 1e-6; walls paired; add then remove gives back the same web.
+ 1 HUMP: at a fixed volume the average profile (centred) is a hump on a thin stalk, not flat and not one spike.
+ 2 SHAPE: hump fits cos^3 better than a Gaussian or a flat line.
+ 3 SCALING: hump width grows about as volume^(1/4).
+ 4 START: thin and fat starts agree.
+ CONTROL: weight off.
+GUESS. 25% hump that scales, 45% spike or stutter, 30% flat or thin and stringy.
+
+RESULT (10:46). Mark 0 PASS. Marks 1 to 4: NO VERDICT, the runs never settled (volume stuck 1.4 to 4 times over target, events hard to remove). What they lean to:
+ no hump (cos^3 fits no better than a Gaussian; profiles near flat with even-odd stutter)
+ stringy: 7 to 9 pieces per event (regular 24); walk dimension 2.2 to 2.4 with the weight, 1.8 to 1.9 without; 2.7 to 3.3 in the smallest
+ weight on or off changes little
+ only 4% of events have exactly four next-tick links (11-12% have none, most 18).

@@ -1,0 +1,12 @@
+Einstein size 64.50 | no ways: mean size 63.66 spread 3.09 ln total -2.7e-14
+  grid 0.1, sizes 20-110, time 60, tick 0.5
+Einstein size 52.28 | no ways: mean size 52.08 spread 2.55 ln total -1.7e-14
+  grid 0.1, sizes 34-64, time 25, tick 0.5
+   ways factor   1.0 x price, contrast across sizes e^1 | global: size 52.08 (-0.00%) spread 2.55 total 1.0000 | local: +0.1%, ln total +0.1
+   ways factor  10.0 x price, contrast across sizes e^5 | global: size 52.08 (-0.00%) spread 2.55 total 1.0000 | local: +0.9%, ln total +0.6
+   ways factor  40.0 x price, contrast across sizes e^22 | global: size 52.07 (-0.02%) spread 2.55 total 1.0000 | local: +3.8%, ln total +2.7
+   ways factor  80.0 x price, contrast across sizes e^39 | global: size 51.64 (-0.86%) spread 3.88 total 1.0000 | local: +7.9%, ln total +5.7
+Einstein size 52.28 | no ways: mean size 52.08 spread 2.55 ln total -2.7e-14
+  grid 0.1, sizes 34-64, time 25, tick 0.333333
+   ways factor  10.0 x price, contrast across sizes e^4 | global: size 52.08 (-0.00%) spread 2.55 total 1.0000 | local: +0.6%, ln total +0.4
+   ways factor  40.0 x price, contrast across sizes e^15 | global: size 52.08 (-0.01%) spread 2.55 total 1.0000 | local: +2.5%, ln total +1.7

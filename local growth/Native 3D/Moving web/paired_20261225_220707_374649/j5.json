@@ -1,0 +1,134 @@
+[
+  {
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "results": [
+      {
+        "perturbation": 0.0,
+        "error": 0.0018854527039137248,
+        "energy": 0.0018854527039137248,
+        "momentum": 0.0002148497151816708,
+        "inverse": 0.0,
+        "unchanged": true
+      },
+      {
+        "perturbation": 0.001,
+        "error": 0.006099967359801894,
+        "energy": 0.0018663852265086718,
+        "momentum": 0.006099967359801894,
+        "inverse": 6.938893903907228e-18,
+        "unchanged": true
+      },
+      {
+        "perturbation": 0.01,
+        "error": 0.007658808970837039,
+        "energy": 0.002142955185180509,
+        "momentum": 0.007658808970837039,
+        "inverse": 1.3877787807814457e-17,
+        "unchanged": true
+      }
+    ]
+  },
+  {
+    "center": [
+      3,
+      8,
+      2
+    ],
+    "results": [
+      {
+        "perturbation": 0.0,
+        "error": 0.015398932399430678,
+        "energy": 0.015398932399430678,
+        "momentum": 0.0006151985575939933,
+        "inverse": 3.469446951953614e-18,
+        "unchanged": true
+      },
+      {
+        "perturbation": 0.001,
+        "error": 0.015551416159030265,
+        "energy": 0.015551416159030265,
+        "momentum": 0.0069391260844894245,
+        "inverse": 6.938893903907228e-18,
+        "unchanged": true
+      },
+      {
+        "perturbation": 0.01,
+        "error": 0.015576768301881353,
+        "energy": 0.015576768301881353,
+        "momentum": 0.010388580803026558,
+        "inverse": 1.3877787807814457e-17,
+        "unchanged": true
+      }
+    ]
+  },
+  {
+    "center": [
+      7,
+      4,
+      10
+    ],
+    "results": [
+      {
+        "perturbation": 0.0,
+        "error": 0.00037065749054698935,
+        "energy": 0.00037065749054698935,
+        "momentum": 8.29561492508978e-05,
+        "inverse": 0.0,
+        "unchanged": true
+      },
+      {
+        "perturbation": 0.001,
+        "error": 0.006328919129743775,
+        "energy": 0.00047330447822010123,
+        "momentum": 0.006328919129743775,
+        "inverse": 1.3877787807814457e-17,
+        "unchanged": true
+      },
+      {
+        "perturbation": 0.01,
+        "error": 0.010431170005855988,
+        "energy": 0.00046593625126811365,
+        "momentum": 0.010431170005855988,
+        "inverse": 1.3877787807814457e-17,
+        "unchanged": true
+      }
+    ]
+  },
+  {
+    "center": [
+      12,
+      15,
+      11
+    ],
+    "results": [
+      {
+        "perturbation": 0.0,
+        "error": 0.006896237823736579,
+        "energy": 0.006896237823736579,
+        "momentum": 0.00048030833042450875,
+        "inverse": 1.734723475976807e-18,
+        "unchanged": true
+      },
+      {
+        "perturbation": 0.001,
+        "error": 0.006957556583528957,
+        "energy": 0.006957556583528957,
+        "momentum": 0.006679087932156168,
+        "inverse": 1.3877787807814457e-17,
+        "unchanged": true
+      },
+      {
+        "perturbation": 0.01,
+        "error": 0.00725186532356705,
+        "energy": 0.00725186532356705,
+        "momentum": 0.004730737796911267,
+        "inverse": 1.3877787807814457e-17,
+        "unchanged": true
+      }
+    ]
+  }
+]

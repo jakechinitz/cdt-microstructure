@@ -1,0 +1,71 @@
+{
+ "seed": 1201,
+ "n": 15,
+ "rule": "seed",
+ "intervals": 5,
+ "exact": true,
+ "stored_bytes": 3091904,
+ "extra_rounds": 3884,
+ "cleared": true,
+ "trajectory_final": {
+  "t": 1.05,
+  "H": 0.3077638144339087,
+  "kinetic": 0.18888812646772693,
+  "strain": 0.11887568796618177,
+  "norm": 0.00880183435035005,
+  "peak": 0.04248384133097716,
+  "mean_p": -0.014793069849107585,
+  "shadow": 0.3077638144339087,
+  "freq2": 3755.955871537718
+ },
+ "details": [
+  {
+   "old": 6750,
+   "born": 6968,
+   "blocks": 134,
+   "max_nearest": 45,
+   "max_block": 105,
+   "max_slots": 3,
+   "max_distance": 8,
+   "route": 90,
+   "collect": 101,
+   "deal": 155
+  },
+  {
+   "old": 13718,
+   "born": 36972,
+   "blocks": 711,
+   "max_nearest": 21,
+   "max_block": 49,
+   "max_slots": 1,
+   "max_distance": 6,
+   "route": 42,
+   "collect": 73,
+   "deal": 77
+  },
+  {
+   "old": 50690,
+   "born": 71396,
+   "blocks": 1373,
+   "max_nearest": 40,
+   "max_block": 250,
+   "max_slots": 5,
+   "max_distance": 8,
+   "route": 52,
+   "collect": 287,
+   "deal": 351
+  },
+  {
+   "old": 122086,
+   "born": 48932,
+   "blocks": 941,
+   "max_nearest": 146,
+   "max_block": 822,
+   "max_slots": 16,
+   "max_distance": 15,
+   "route": 222,
+   "collect": 1291,
+   "deal": 1143
+  }
+ ]
+}

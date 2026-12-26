@@ -1,0 +1,73 @@
+{
+  "n": 20,
+  "cells_before": 48000,
+  "cells_after": 48014,
+  "ports_checked": true,
+  "ports_recovered": true,
+  "index": 1189,
+  "best": {
+    "increase": 0.2580086880532253,
+    "volume_ratio": 14.999999999999993,
+    "inner_edges": 18,
+    "extra_deficit": 3.0875362235722,
+    "parent_kinetic": -0.013024273581303467,
+    "parent_shear": 0.10072393876383659,
+    "inner_R_over_V": [
+      72.49043991571706,
+      47.25240493015812,
+      49.161938730694914,
+      72.70620742000142
+    ],
+    "inner_kinetic": [
+      -0.01302427358130347,
+      -0.01302427358130347,
+      -0.01302427358130347,
+      -0.01302427358130347
+    ],
+    "internal_balance": 72.71923169358273,
+    "all_vertex_integrated_change": 2.680313366499971,
+    "exterior_reconstructed": true
+  },
+  "subdivision": {
+    "increase": -3.469446951953614e-17,
+    "volume_ratio": 0.9999999999999981,
+    "inner_edges": 18,
+    "extra_deficit": 6.217248937900877e-15,
+    "parent_kinetic": -0.013024273581303467,
+    "parent_shear": 0.10072393876383659,
+    "inner_R_over_V": [
+      -4.377158275544654e-13,
+      1.0281146441456779e-12,
+      -1.4846098882854254e-12,
+      -3.0033991064964116e-13
+    ],
+    "inner_kinetic": [
+      -0.013024273581303437,
+      -0.013024273581303376,
+      -0.013024273581303408,
+      -0.013024273581303467
+    ],
+    "internal_balance": 0.01302427358233149,
+    "all_vertex_integrated_change": 2.5922898564353746e-05,
+    "exterior_reconstructed": true
+  },
+  "no_addition": {
+    "cells": 48000,
+    "V": 855.8430717152373,
+    "tet_volume": 854.9437572228278,
+    "max_deficit": 0.05096824744713002,
+    "balance": 0.019168488409420016,
+    "energy": 0.00024013901812081073,
+    "mean_rate": 0.0758753988786513,
+    "min_rate": 0.061670028783977454,
+    "max_rate": 0.08444795587886156,
+    "max_shear": 0.15379380741612583
+  },
+  "count_eligible": 0,
+  "minimum": 72.7192316935827,
+  "median": 94.92758342324343,
+  "maximum": 114.78927073754457,
+  "max_original_shear": 0.18427648746475475,
+  "least_required_peak_shear": 12.05862408569082,
+  "minimum_fixed_shape_error_any_uniform_T": 12.726901244921638
+}

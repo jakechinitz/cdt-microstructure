@@ -1,0 +1,103 @@
+=== runs
+# grid check
+H 0.0060 sizes 40-52 w 40 eta 0.50 g 1 | phase per tick 0.50, per birth 11, births per tick 0.09 | time 19.3+4.9i Einstein 20.0+4.7i ratio 0.968+0.017i MISS 3.6% | cancelling 1e-01, ticks 313
+# damping
+H 0.0060 sizes 40-52 w 40 eta 0.30 g 1 | phase per tick 0.50, per birth 11, births per tick 0.09 | time 22.3+3.5i Einstein 21.1+3.1i ratio 1.060+0.011i MISS 6.1% | cancelling 1e-01, ticks 468
+H 0.0060 sizes 40-52 w 40 eta 0.15 g 1 | phase per tick 0.50, per birth 11, births per tick 0.09 | time 23.1+0.4i Einstein 21.6+1.6i ratio 1.067-0.059i MISS 9.0% | cancelling 9e+00, ticks 818
+# smoothing width
+H 0.0060 sizes 40-52 w 10 eta 0.50 g 1 | phase per tick 0.50, per birth 11, births per tick 0.09 | time 6.3+0.2i Einstein 20.0+4.7i ratio 0.299-0.060i MISS 70.3% | cancelling 3e-01, ticks 228
+H 0.0060 sizes 40-52 w 20 eta 0.50 g 1 | phase per tick 0.50, per birth 11, births per tick 0.09 | time 5.8-1.9i Einstein 20.0+4.7i ratio 0.253-0.156i MISS 76.3% | cancelling 4e-01, ticks 265
+H 0.0060 sizes 40-52 w 80 eta 0.50 g 1 | phase per tick 0.50, per birth 11, births per tick 0.09 | time 21.6+2.3i Einstein 20.0+4.7i ratio 1.045-0.134i MISS 14.1% | cancelling 2e-01, ticks 370
+# birth strength
+H 0.0060 sizes 40-52 w 40 eta 0.50 g 0.1 | phase per tick 0.50, per birth 11, births per tick 0.09 | time 6.3-0.4i Einstein 20.0+4.7i ratio 0.293-0.091i MISS 71.3% | cancelling 7e-01, ticks 199
+H 0.0060 sizes 40-52 w 40 eta 0.50 g 10 | phase per tick 0.50, per birth 11, births per tick 0.09 | time 1985767463.1+7955955373.3i Einstein 20.0+4.7i ratio 182650074.429+353924527.276i MISS 39827580937.2% | cancelling 2e+02, ticks 260
+# finer ticks
+H 0.0060 sizes 40-52 w 40 eta 0.50 g 1 | phase per tick 0.25, per birth 11, births per tick 0.05 | time 19.2+2.9i Einstein 20.0+4.7i ratio 0.942-0.076i MISS 9.6% | cancelling 6e-02, ticks 616
+# size
+H 0.0060 sizes 60-72 w 40 eta 0.50 g 1 | phase per tick 1.46, per birth 22, births per tick 0.13 | time 4.9-0.2i Einstein 14.0+3.3i ratio 0.330-0.091i MISS 67.6% | cancelling 6e-01, ticks 93
+H 0.0060 sizes 80-92 w 40 eta 0.50 g 1 | phase per tick 3.24, per birth 38, births per tick 0.17 | time 3.4+0.7i Einstein 10.7+2.5i ratio 0.318-0.007i MISS 68.2% | cancelling 3e+00, ticks 51
+=== runs2
+# base, finer grid
+H 0.0060 sizes 40-60 w 12 U1 4 eta 0.50 g 1 | phase per tick 0.56, per birth 12, births per tick 0.10 | time 25.9+2.2i Einstein 25.6+6.0i ratio 0.977-0.147i MISS 14.8% | cancelling 7e+00, ticks 313
+real	0m0.858s
+H 0.0060 sizes 40-60 w 12 U1 4 eta 0.50 g 1 | phase per tick 0.56, per birth 12, births per tick 0.10 | time 26.1+3.5i Einstein 25.6+6.0i ratio 0.995-0.100i MISS 10.0% | cancelling 7e+00, ticks 313
+# damping
+H 0.0060 sizes 40-60 w 12 U1 4 eta 0.80 g 1 | phase per tick 0.56, per birth 12, births per tick 0.10 | time -279545.6-421824.3i Einstein 23.2+8.1i ratio -16396.681-12417.551i MISS 2056889.6% | cancelling 1e+05, ticks 305
+H 0.0060 sizes 40-60 w 12 U1 4 eta 0.30 g 1 | phase per tick 0.56, per birth 12, births per tick 0.10 | time 26.5+1.1i Einstein 27.0+4.0i ratio 0.969-0.102i MISS 10.7% | cancelling 4e-02, ticks 451
+# w
+H 0.0060 sizes 40-60 w 6 U1 2 eta 0.50 g 1 | phase per tick 0.56, per birth 12, births per tick 0.10 | time 395.6-300.5i Einstein 25.6+6.0i ratio 11.998-14.559i MISS 1824.6% | cancelling 2e+02, ticks 305
+H 0.0060 sizes 40-60 w 20 U1 7 eta 0.50 g 1 | phase per tick 0.56, per birth 12, births per tick 0.10 | time 25.8+3.5i Einstein 25.6+6.0i ratio 0.985-0.097i MISS 9.8% | cancelling 3e-01, ticks 331
+# g
+H 0.0060 sizes 40-60 w 12 U1 4 eta 0.50 g 0.1 | phase per tick 0.56, per birth 12, births per tick 0.10 | time 25.9+2.2i Einstein 25.6+6.0i ratio 0.977-0.147i MISS 14.8% | cancelling 7e+00, ticks 313
+H 0.0060 sizes 40-60 w 12 U1 4 eta 0.50 g 10 | phase per tick 0.56, per birth 12, births per tick 0.10 | time 25.9+2.2i Einstein 25.6+6.0i ratio 0.977-0.147i MISS 14.8% | cancelling 7e+00, ticks 313
+# U1
+H 0.0060 sizes 40-60 w 12 U1 1 eta 0.50 g 1 | phase per tick 0.56, per birth 12, births per tick 0.10 | time 26.0+2.6i Einstein 25.6+6.0i ratio 0.985-0.130i MISS 13.0% | cancelling 9e-01, ticks 347
+H 0.0060 sizes 40-60 w 12 U1 8 eta 0.50 g 1 | phase per tick 0.56, per birth 12, births per tick 0.10 | time -2790.2-9754.1i Einstein 25.6+6.0i ratio -188.237-336.178i MISS 38578.0% | cancelling 5e+02, ticks 305
+=== runs3
+H 0.0060 sizes 40-60 w 12 U1 4 eta 0.50 g 1 | phase per tick 0.56, per birth 12, births per tick 0.10 | time 25.8+3.7i Einstein 25.6+6.0i ratio 0.987-0.087i MISS 8.8% | cancelling 8e+00, ticks 313
+H 0.0060 sizes 40-60 w 12 U1 4 eta 0.50 g 1 | phase per tick 0.56, per birth 12, births per tick 0.10 | time 25.8+3.7i Einstein 25.6+6.0i ratio 0.987-0.088i MISS 8.9% | cancelling 8e+00, ticks 313
+# damping
+H 0.0060 sizes 40-60 w 12 U1 4 eta 0.80 g 1 | phase per tick 0.56, per birth 12, births per tick 0.10 | time -60344.6-377804.2i Einstein 23.2+8.1i ratio -7397.302-13678.290i MISS 1555090.0% | cancelling 2e+05, ticks 305
+H 0.0060 sizes 40-60 w 12 U1 4 eta 0.30 g 1 | phase per tick 0.56, per birth 12, births per tick 0.10 | time 26.9+1.8i Einstein 27.0+4.0i ratio 0.985-0.079i MISS 8.0% | cancelling 4e-02, ticks 443
+H 0.0060 sizes 40-60 w 12 U1 4 eta 0.15 g 1 | phase per tick 0.56, per birth 12, births per tick 0.10 | time 27.2-0.2i Einstein 27.6+2.1i ratio 0.979-0.079i MISS 8.2% | cancelling 2e-01, ticks 761
+# w
+H 0.0060 sizes 40-60 w 6 U1 2 eta 0.50 g 1 | phase per tick 0.56, per birth 12, births per tick 0.10 | time 52.2-12.4i Einstein 25.6+6.0i ratio 1.821-0.913i MISS 122.8% | cancelling 2e+02, ticks 305
+H 0.0060 sizes 40-60 w 20 U1 7 eta 0.50 g 1 | phase per tick 0.56, per birth 12, births per tick 0.10 | time 27.1+3.4i Einstein 25.6+6.0i ratio 1.029-0.111i MISS 11.5% | cancelling 3e-01, ticks 331
+H 0.0060 sizes 40-60 w 30 U1 11 eta 0.50 g 1 | phase per tick 0.56, per birth 12, births per tick 0.10 | time 23.8+1.3i Einstein 25.6+6.0i ratio 0.889-0.159i MISS 19.4% | cancelling 6e-02, ticks 350
+# U1
+H 0.0060 sizes 40-60 w 12 U1 1 eta 0.50 g 1 | phase per tick 0.56, per birth 12, births per tick 0.10 | time 25.9+4.1i Einstein 25.6+6.0i ratio 0.994-0.075i MISS 7.5% | cancelling 1e+00, ticks 347
+H 0.0060 sizes 40-60 w 12 U1 8 eta 0.50 g 1 | phase per tick 0.56, per birth 12, births per tick 0.10 | time -2680.0-4530.3i Einstein 25.6+6.0i ratio -138.586-144.062i MISS 20059.5% | cancelling 5e+02, ticks 305
+=== runs4
+# eta to 0
+H 0.0060 sizes 40-60 w 12 U1 4 eta 0.20 g 1 | phase per tick 0.56, per birth 12, births per tick 0.10 | time 27.1+0.5i Einstein 27.4+2.7i ratio 0.981-0.079i MISS 8.1% | cancelling 5e-02, ticks 580
+H 0.0060 sizes 40-60 w 12 U1 4 eta 0.08 g 1 | phase per tick 0.56, per birth 12, births per tick 0.10 | time 27.2-1.1i Einstein 27.8+1.1i ratio 0.976-0.079i MISS 8.3% | cancelling 2e+01, ticks 3193
+# odd cases, eta .2
+H 0.0060 sizes 40-60 w 6 U1 2 eta 0.20 g 1 | phase per tick 0.56, per birth 12, births per tick 0.10 | time 27.0+0.5i Einstein 27.4+2.7i ratio 0.976-0.079i MISS 8.2% | cancelling 3e-02, ticks 758
+H 0.0060 sizes 40-60 w 20 U1 7 eta 0.20 g 1 | phase per tick 0.56, per birth 12, births per tick 0.10 | time 28.6+0.1i Einstein 27.4+2.7i ratio 1.031-0.097i MISS 10.2% | cancelling 1e-01, ticks 660
+H 0.0060 sizes 40-60 w 12 U1 8 eta 0.20 g 1 | phase per tick 0.56, per birth 12, births per tick 0.10 | time 27.1+0.5i Einstein 27.4+2.7i ratio 0.981-0.079i MISS 8.1% | cancelling 3e-02, ticks 561
+H 0.0060 sizes 40-60 w 12 U1 1 eta 0.20 g 1 | phase per tick 0.56, per birth 12, births per tick 0.10 | time 27.1+0.5i Einstein 27.4+2.7i ratio 0.982-0.079i MISS 8.1% | cancelling 8e-02, ticks 613
+# size
+H 0.0060 sizes 60-80 w 10 U1 5 eta 0.20 g 1 | phase per tick 1.60, per birth 24, births per tick 0.14 | time 18.3+0.9i Einstein 19.3+1.9i ratio 0.943-0.049i MISS 7.5% | cancelling 6e-01, ticks 246
+H 0.0060 sizes 60-80 w 20 U1 10 eta 0.20 g 1 | phase per tick 1.60, per birth 24, births per tick 0.14 | time 19.5+1.1i Einstein 19.3+1.9i ratio 1.003-0.041i MISS 4.2% | cancelling 6e-02, ticks 277
+H 0.0060 sizes 80-100 w 10 U1 6 eta 0.20 g 1 | phase per tick 3.47, per birth 39, births per tick 0.18 | time 9.9-5.6i Einstein 14.9+1.5i ratio 0.617-0.434i MISS 57.9% | cancelling 4e+00, ticks 168
+H 0.0060 sizes 80-100 w 20 U1 12 eta 0.20 g 1 | phase per tick 3.47, per birth 39, births per tick 0.18 | time 7.7-3.3i Einstein 14.9+1.5i ratio 0.486-0.267i MISS 58.0% | cancelling 3e-01, ticks 168
+H 0.0060 sizes 100-120 w 10 U1 7 eta 0.20 g 1 | phase per tick 6.41, per birth 59, births per tick 0.22 | time 4.9+0.0i Einstein 12.2+1.2i ratio 0.398-0.039i MISS 60.4% | cancelling 1e+00, ticks 137
+H 0.0060 sizes 100-120 w 20 U1 14 eta 0.20 g 1 | phase per tick 6.41, per birth 59, births per tick 0.22 | time -29.9-101.7i Einstein 12.2+1.2i ratio -3.251-8.035i MISS 909.0% | cancelling 3e-01, ticks 137
+# smaller size
+=== runs5
+H 0.0060 sizes 40-60 w 12 U1 4 eta 0.20 g 1 | phase per tick 0.56, per birth 12, births per tick 0.10 | time 27.2+0.8i Einstein 27.4+2.7i ratio 0.985-0.068i MISS 7.0% | cancelling 2e-02, ticks 1710
+H 0.0060 sizes 80-100 w 10 U1 6 eta 0.20 g 1 | phase per tick 3.47, per birth 39, births per tick 0.18 | time 5.5-1.2i Einstein 14.9+1.5i ratio 0.358-0.116i MISS 65.2% | cancelling 2e+01, ticks 672
+H 0.0060 sizes 80-100 w 20 U1 12 eta 0.20 g 1 | phase per tick 3.47, per birth 39, births per tick 0.18 | time 14.3+1.0i Einstein 14.9+1.5i ratio 0.957-0.030i MISS 5.3% | cancelling 9e-02, ticks 672
+H 0.0060 sizes 100-120 w 20 U1 14 eta 0.20 g 1 | phase per tick 6.41, per birth 59, births per tick 0.22 | time 22.9+39.6i Einstein 12.2+1.2i ratio 2.184+3.037i MISS 326.0% | cancelling 1e+00, ticks 685
+=== runs6
+u0 5 | H 0.0060 sizes 80-100 w 10 U1 6 eta 0.20 g 1 | phase per tick 3.47, per birth 39, births per tick 0.18 | time 7.8+0.6i Einstein 14.9+1.5i ratio 0.519-0.012i MISS 48.1% | cancelling 1e+01, ticks 672
+u0 12 | H 0.0060 sizes 100-120 w 20 U1 14 eta 0.20 g 1 | phase per tick 6.41, per birth 59, births per tick 0.22 | time 8.2-3.0i Einstein 12.2+1.2i ratio 0.639-0.311i MISS 47.6% | cancelling 2e+01, ticks 685
+u0 6 | H 0.0060 sizes 100-120 w 20 U1 14 eta 0.20 g 1 | phase per tick 6.41, per birth 59, births per tick 0.22 | time 9.4-15.8i Einstein 12.2+1.2i ratio 0.637-1.360i MISS 140.7% | cancelling 4e+01, ticks 685
+u0 18 | H 0.0060 sizes 100-120 w 20 U1 14 eta 0.20 g 1 | phase per tick 6.41, per birth 59, births per tick 0.22 | time -22.7-0.7i Einstein 12.2+1.2i ratio -1.851+0.123i MISS 285.4% | cancelling 3e+02, ticks 685
+u0 24 | H 0.0060 sizes 100-120 w 40 U1 29 eta 0.20 g 1 | phase per tick 6.41, per birth 59, births per tick 0.22 | time 11.9+0.6i Einstein 12.2+1.2i ratio 0.977-0.045i MISS 5.1% | cancelling 8e+01, ticks 685
+u0 0 | H 0.0060 sizes 100-120 w 40 U1 29 eta 0.20 g 1 | phase per tick 6.41, per birth 59, births per tick 0.22 | time 12.6-0.7i Einstein 12.2+1.2i ratio 1.024-0.156i MISS 15.8% | cancelling 5e-02, ticks 685
+# same, everyone on one end tick
+u0 12 | H 0.0060 sizes 100-120 w 20 U1 14 eta 0.20 g 1 | phase per tick 6.41, per birth 59, births per tick 0.22 | time 8.6+0.3i Einstein 12.2+1.2i ratio 0.706-0.044i MISS 29.7% | cancelling 3e-01, ticks 137
+=== runs7
+u0 24 | H 0.0060 sizes 100-120 w 40 U1 29 eta 0.10 g 1 | phase per tick 6.41, per birth 59, births per tick 0.22 | time 12.1+0.4i Einstein 12.3+0.6i ratio 0.979-0.014i MISS 2.6% | cancelling 2e-01, ticks 685
+u0 0 | H 0.0060 sizes 100-120 w 40 U1 29 eta 0.10 g 1 | phase per tick 6.41, per birth 59, births per tick 0.22 | time 14.1-3.3i Einstein 12.3+0.6i ratio 1.134-0.326i MISS 35.2% | cancelling 3e+00, ticks 1030
+u0 0 | H 0.0060 sizes 100-120 w 60 U1 43 eta 0.10 g 1 | phase per tick 6.41, per birth 59, births per tick 0.22 | time 17.2+0.9i Einstein 12.3+0.6i ratio 1.395-0.000i MISS 39.5% | cancelling 5e+04, ticks 1250
+u0 36 | H 0.0060 sizes 100-120 w 60 U1 43 eta 0.10 g 1 | phase per tick 6.41, per birth 59, births per tick 0.22 | time 12.2+0.4i Einstein 12.3+0.6i ratio 0.987-0.018i MISS 2.2% | cancelling 8e-02, ticks 685
+u0 0 | H 0.0060 sizes 100-120 w 80 U1 58 eta 0.10 g 1 | phase per tick 6.41, per birth 59, births per tick 0.22 | time 21787.2+21405.4i Einstein 12.3+0.6i ratio 1852.695+1647.119i MISS 247826.0% | cancelling 3e+08, ticks 1410
+u0 0 | H 0.0060 sizes 80-100 w 40 U1 24 eta 0.10 g 1 | phase per tick 3.47, per birth 39, births per tick 0.18 | time 14.4-0.1i Einstein 15.1+0.8i ratio 0.949-0.056i MISS 7.6% | cancelling 3e+02, ticks 1320
+# one common end tick, wide smoothing
+u0 0 | H 0.0060 sizes 100-120 w 40 U1 29 eta 0.10 g 1 | phase per tick 6.41, per birth 59, births per tick 0.22 | time -34.4-46.7i Einstein 12.3+0.6i ratio -2.980-3.643i MISS 539.6% | cancelling 1e+02, ticks 214
+# twice as slow growth
+H 0.0030 sizes 80-100 w 40 U1 12 eta 0.20 g 1 | phase per tick 0.87, per birth 20, births per tick 0.09 | time 28.2+1.9i Einstein 29.9+3.0i ratio 0.939-0.028i MISS 6.7% | cancelling 3e-02, ticks 1485
+=== runs8
+u0 24 | H 0.0045 sizes 100-120 w 40 U1 29 eta 0.10 g 1 | phase per tick 3.61, per birth 45, births per tick 0.16 | time 9.7-0.1i Einstein 16.4+0.8i ratio 0.587-0.037i MISS 41.5% | cancelling 4e+02, ticks 915
+u0 24 | H 0.0075 sizes 100-120 w 40 U1 29 eta 0.10 g 1 | phase per tick 10.01, per birth 74, births per tick 0.27 | time 9.7-0.1i Einstein 9.8+0.5i ratio 0.986-0.057i MISS 5.8% | cancelling 1e-01, ticks 550
+u0 16 | H 0.0060 sizes 100-120 w 40 U1 29 eta 0.10 g 1 | phase per tick 6.41, per birth 59, births per tick 0.22 | time 12.0+0.1i Einstein 12.3+0.6i ratio 0.970-0.036i MISS 4.7% | cancelling 4e-02, ticks 685
+u0 32 | H 0.0060 sizes 100-120 w 40 U1 29 eta 0.10 g 1 | phase per tick 6.41, per birth 59, births per tick 0.22 | time 11.5+1.8i Einstein 12.3+0.6i ratio 0.943+0.100i MISS 11.5% | cancelling 9e+01, ticks 685
+u0 28 | H 0.0060 sizes 100-120 w 60 U1 43 eta 0.10 g 1 | phase per tick 6.41, per birth 59, births per tick 0.22 | time 12.3-0.1i Einstein 12.3+0.6i ratio 0.993-0.057i MISS 5.8% | cancelling 4e-02, ticks 685
+u0 44 | H 0.0060 sizes 100-120 w 60 U1 43 eta 0.10 g 1 | phase per tick 6.41, per birth 59, births per tick 0.22 | time 11.5+0.8i Einstein 12.3+0.6i ratio 0.933+0.021i MISS 7.0% | cancelling 3e+00, ticks 685
+=== runs9
+u0 24 | H 0.0045 sizes 100-120 w 40 U1 22 eta 0.10 g 1 | phase per tick 3.61, per birth 45, births per tick 0.16 | time 16.2+0.6i Einstein 16.4+0.8i ratio 0.989-0.010i MISS 1.5% | cancelling 5e+00, ticks 915
+u0 16 | H 0.0045 sizes 100-120 w 40 U1 22 eta 0.10 g 1 | phase per tick 3.61, per birth 45, births per tick 0.16 | time 16.5+0.3i Einstein 16.4+0.8i ratio 1.006-0.031i MISS 3.1% | cancelling 4e-02, ticks 915
+u0 12 | H 0.0045 sizes 100-120 w 40 U1 22 eta 0.10 g 1 | phase per tick 3.61, per birth 45, births per tick 0.16 | time 16.5+0.2i Einstein 16.4+0.8i ratio 1.002-0.036i MISS 3.7% | cancelling 2e-02, ticks 940
+u0 18 | H 0.0045 sizes 100-120 w 40 U1 22 eta 0.20 g 1 | phase per tick 3.61, per birth 45, births per tick 0.16 | time 17.1+1.7i Einstein 16.2+1.6i ratio 1.054-0.002i MISS 5.4% | cancelling 1e+01, ticks 915

@@ -1,0 +1,7 @@
+# Replace the global enlargement first
+
+Keep the Adaptive diamond test, classical gravity and its units. Replace Fourier enlargement with a nested 3 by 3 by 3 split of an A/B pair. Try to preserve the old anchor, a connected graph with four reciprocal distinct neighbours, one old channel per unfinished face, and the exact fine diamond wherever the neighbourhood has finished. No merging. During a partial split allow the two port numbers at opposite ends of an edge to differ. These are spatial graphs, with no assertion about a four-dimensional filling.
+
+Check an isolated split, irregular masks, a travelling front and a finished grid. Compare physical volume, constraint residuals, and a scalar wave at the same mean scale against the regular grid. Keep the previous sustained late curvature and expansion tests, peak constraints below .001 and positive lapse. Seek transfer volume changes below 1e-5 and final relative scalar field error below 5% for a long wave. Report the largest intermediate error too. The coarse start may already have a phase error, so compare with fixed coarse and instant uniform refinement. Do not hide failures by looking only at the final regular graph.
+
+Trigger from volume per pair. First use a controlled spreading delay to expose the rim. Check zero vacuum for unwanted triggering. A successful test concerns numerical growth and field transfer under these assumptions. It does not infer the cosmological term, an intrinsic birth probability, or expansion from quantum histories.

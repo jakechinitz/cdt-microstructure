@@ -1,0 +1,130 @@
+{
+  "Aligned": {
+    "lattice": {
+      "samples": 4095,
+      "kinetic_error": 7.771561172376096e-16,
+      "hermitian_error": 2.793075650521137e-15,
+      "closure": 2.1238568093333366e-13,
+      "min_speed": 0.6366197723675813,
+      "max_speed": 1.1693903886307155,
+      "max_split": 0.24614154850773506,
+      "lowest_squared_frequency": 0.15224093497742663
+    },
+    "periods": {
+      "8": {
+        "samples": 145,
+        "kinetic_error": 5.551115123125783e-16,
+        "hermitian_error": 8.656706494946199e-16,
+        "closure": 7.779166220490499e-16,
+        "min_speed": 0.9744953584044326,
+        "max_speed": 1.0555862354785241,
+        "max_split": 0.06770287062510316,
+        "lowest_squared_frequency": 0.5857864376269047
+      },
+      "16": {
+        "samples": 145,
+        "kinetic_error": 4.440892098500626e-16,
+        "hermitian_error": 7.485095219682477e-16,
+        "closure": 5.607403496456417e-16,
+        "min_speed": 0.9935868511442063,
+        "max_speed": 1.0154487049225325,
+        "max_split": 0.018645822828889602,
+        "lowest_squared_frequency": 0.15224093497742663
+      },
+      "32": {
+        "samples": 145,
+        "kinetic_error": 7.771561172376096e-16,
+        "hermitian_error": 8.007162009028566e-16,
+        "closure": 6.433927598244579e-16,
+        "min_speed": 0.9983943930356205,
+        "max_speed": 1.0039760904492614,
+        "max_split": 0.004778972725374531,
+        "lowest_squared_frequency": 0.038429439193539264
+      },
+      "64": {
+        "samples": 145,
+        "kinetic_error": 4.440892098500626e-16,
+        "hermitian_error": 8.033246963292449e-16,
+        "closure": 5.337219024354185e-16,
+        "min_speed": 0.9995984531496852,
+        "max_speed": 1.0010014846825739,
+        "max_split": 0.0012022630348295094,
+        "lowest_squared_frequency": 0.009630546655606345
+      },
+      "128": {
+        "samples": 145,
+        "kinetic_error": 4.440892098500626e-16,
+        "hermitian_error": 7.85185412940242e-16,
+        "closure": 6.217218960738341e-16,
+        "min_speed": 0.9998996042161745,
+        "max_speed": 1.0002508403680337,
+        "max_split": 0.00030103856788121774,
+        "lowest_squared_frequency": 0.002409087589655372
+      }
+    }
+  },
+  "Relaxed": {
+    "lattice": {
+      "samples": 4095,
+      "kinetic_error": 7.771561172376096e-16,
+      "hermitian_error": 1.2485281122275033e-15,
+      "closure": 1.8630401711390828e-13,
+      "min_speed": 0.6366197723675812,
+      "max_speed": 0.9935868511442061,
+      "max_split": 7.771561172376096e-16,
+      "lowest_squared_frequency": 0.15224093497742636
+    },
+    "periods": {
+      "8": {
+        "samples": 145,
+        "kinetic_error": 5.551115123125783e-16,
+        "hermitian_error": 4.590179472140927e-16,
+        "closure": 7.216873106545527e-16,
+        "min_speed": 0.9744953584044322,
+        "max_speed": 0.9914546280599048,
+        "max_split": 8.881784197001252e-16,
+        "lowest_squared_frequency": 0.5857864376269045
+      },
+      "16": {
+        "samples": 145,
+        "kinetic_error": 4.440892098500626e-16,
+        "hermitian_error": 3.3664648408326903e-16,
+        "closure": 2.344586767030796e-16,
+        "min_speed": 0.9935868511442054,
+        "max_speed": 0.9978595345912608,
+        "max_split": 1.9984014443252818e-15,
+        "lowest_squared_frequency": 0.15224093497742636
+      },
+      "32": {
+        "samples": 145,
+        "kinetic_error": 7.771561172376096e-16,
+        "hermitian_error": 3.3274081897499685e-16,
+        "closure": 2.3525870014275285e-16,
+        "min_speed": 0.9983943930356172,
+        "max_speed": 0.999464625700526,
+        "max_split": 7.105427357601002e-15,
+        "lowest_squared_frequency": 0.038429439193539
+      },
+      "64": {
+        "samples": 145,
+        "kinetic_error": 4.440892098500626e-16,
+        "hermitian_error": 3.3175251854706874e-16,
+        "closure": 2.35450629241517e-16,
+        "min_speed": 0.9995984531496677,
+        "max_speed": 0.9998661402988127,
+        "max_split": 2.886579864025407e-14,
+        "lowest_squared_frequency": 0.009630546655606007
+      },
+      "128": {
+        "samples": 145,
+        "kinetic_error": 4.440892098500626e-16,
+        "hermitian_error": 3.315046889509906e-16,
+        "closure": 2.35498093660125e-16,
+        "min_speed": 0.999899604216109,
+        "max_speed": 0.9999665340667724,
+        "max_split": 1.0869083411080283e-13,
+        "lowest_squared_frequency": 0.002409087589655057
+      }
+    }
+  }
+}

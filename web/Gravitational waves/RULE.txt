@@ -1,0 +1,20 @@
+GRAVITATIONAL WAVES FROM THE WEB'S OWN MOVES. Written 26 Dec 2026, after 12:19, before running.
+NOT A TEST: laying a smooth wave on the web and measuring its weight. Any fine Regge grid passes that.
+THE TEST. The web can only add events along its four link families. Smoothed over blocks that is four numbers per place, s_f = extra links of family f, and the step along f becomes (1+s_f) times the old step (space and ticks). A general shape of space-time needs 6 numbers per place (10 less 4 for names of places). Four is fewer.
+ 1. Put s_f(x) into Einstein's quadratic weight, vary only the four s_f, and list every wave that solves the equations: how many, how fast. MARK: exactly two, both at light speed in every direction, both true gravitational waves (they bend space-time, no Ricci). FAIL if fewer than two, or other speeds, or extra waves.
+ 2. Check the 4x4 table against the web itself (angle weight, chain lengths, small s waves). Mark 5 percent at long wavelength.
+ 3. ON PAPER, births only (every event keeps four outputs): a birth sheet of family f never ends, so s_f can only rise along the other three links. Does that leave room for waves, and for the still field of a star?
+GUESS. 1: 35 percent pass. 2: 90. 3: no room for a still field: 85.
+RESULT 1: FAIL. Four numbers per place: four speeds, different in each direction, some complex (growing), none at light speed except along the four link axes. To be checked below before use.
+ADDED, written before running. MISSING MOVE: SLIDES. Crossing a sheet of family f you may arrive one step of family g further: step f becomes e_f + s_fg e_g. f = g is a birth (new row). f != g adds no events: rows slide past each other (a glide in a crystal, close to CDT's re-linking moves). Question: which set of moves is enough? Enough = moves + renaming of places give all 10 shapes at every wave direction; then varying the moves gives all of Einstein's equations and so exactly the two known waves at light speed.
+ Sets: births (4), slides (12), births + even slides s_fg = s_gf (10), slides even only (6), all (16).
+ The web check covers births and slides alike: angle weight of the web against Einstein's table, relative error and how it falls with wave length.
+
+GRAVITATIONAL WAVES: BIRTHS ALONE CANNOT MAKE THEM. BIRTHS PLUS SLIDES GIVE ALL OF THEM. (26 Dec, 12:19 to 12:22. "Free webs 2026-12-26/Gravitational waves/RULE.txt")
+ 1. BIRTHS ONLY: FAIL. Four numbers per place reach 8 of the 10 shapes of space-time. Varying them gives four waves at wrong, direction-dependent speeds, some growing without end. The last entry's plan (one rule for both, births only) does not work.
+ 2. ON PAPER, births only: a sheet of new rows never ends, so the stretch of a family can never fall again along the other three links. A lump that stands still (a star's field) must fall off on all sides: impossible. A wave's strain rate could not exceed about the rate of expansion.
+ 3. SLIDES (rows slide past each other, no events added; close to CDT's re-linking and to our own old swap move). Reach all 10 shapes at every wave direction tried (300), with or without births, also when no tick count changes. All 10 reached + varied = all of Einstein's linear equations = exactly two waves, light speed, every direction. Algebra checked: renaming costs nothing (3e-17), true wave solves it (1e-16).
+ 4. THE WEB agrees with Einstein's table, births, slides and both, random waves, imaginary time: worst error 0.12 percent at wave length 100 links, 0.8 at 40, 3 at 20, 12 at 10. Falls like 1 over wave length squared.
+ LIMITS. Gentle (smoothed) slides. Small waves. NOT BUILT: a whole slide as a proper web (no folds, real pieces, four links in and out, sheet that can end). That is what births had to pass.
+ ASSUMPTIONS. "Births only" is dropped, not a new thing added: allow every re-linking that keeps four in and four out, as CDT allows its moves.
+ NEXT. Build one whole slide that starts and ends.

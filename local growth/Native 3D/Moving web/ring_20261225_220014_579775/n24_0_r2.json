@@ -1,0 +1,60 @@
+{
+  "n": 24,
+  "center": [
+    0,
+    0,
+    0
+  ],
+  "padding": 2,
+  "unknowns": 811,
+  "sites": 252,
+  "tetrahedra": 900,
+  "initial": {
+    "energy": 0.003478039028653211,
+    "momentum": 0.04209398551585669,
+    "maxratecorrection": 0.0
+  },
+  "final": {
+    "energy": 0.00035023075893489175,
+    "momentum": 9.38837268340619e-05,
+    "maxratecorrection": 0.047745980767517904
+  },
+  "iterations": [
+    {
+      "energy": 0.003478039028653211,
+      "momentum": 0.04209398551585669,
+      "maxratecorrection": 0.0
+    },
+    {
+      "energy": 0.0006781264187653978,
+      "momentum": 8.335394026641406e-05,
+      "maxratecorrection": 0.03190676462523044
+    },
+    {
+      "energy": 0.00038374320358357613,
+      "momentum": 9.101174364383325e-05,
+      "maxratecorrection": 0.03974699666301945
+    },
+    {
+      "energy": 0.0003693036807987121,
+      "momentum": 8.96694192614976e-05,
+      "maxratecorrection": 0.046362105895222425
+    },
+    {
+      "energy": 0.00035114305961777865,
+      "momentum": 9.133258394682519e-05,
+      "maxratecorrection": 0.04677312837810191
+    },
+    {
+      "energy": 0.0003510644860745457,
+      "momentum": 9.312193294981504e-05,
+      "maxratecorrection": 0.04747605182167847
+    },
+    {
+      "energy": 0.00035023075893489175,
+      "momentum": 9.38837268340619e-05,
+      "maxratecorrection": 0.047745980767517904
+    }
+  ],
+  "volume_change": -1.3606900923890386e-05
+}

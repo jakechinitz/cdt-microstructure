@@ -1,0 +1,32 @@
+BIRTHS ONLY, TOTAL KEPT EXACTLY, NO SMOOTHING PUT IN BY HAND. Written 26 Dec 2026, after 14:00, before running.
+FROM GPT (Records/Local/BIRTH.md): one two-way switch kept per step lets births alone keep the total, forget the timing and still interfere. My no-go of 13:49 assumed no inner state.
+A. WHY DID ADD-AND-REMOVE SWING? Births step phase g sin p - r p with r = g cos p has two branches, curvature +1/(g sin p) or -. Gravity's term enters with curvature -6kL. Last run used the opposite sign: fast and slow motions then pull apart. Other branch: same sign, should be calm. MARK: solver settles; rate within 5 percent of H from size 85 on, from rest and from triple.
+B. EXACT BIRTHS-ONLY MODEL. State: number of births N and the last w ticks as yes/no (each birth takes w ticks to finish, spread as three even waits). Each tick the OLDEST yes/no, now finished, is turned by a 2x2 rotation into the new yes/no (GPT's switch). So nothing is added or thrown away: the step is exactly norm-keeping, births only. Phase per tick: gravity's -(3k L L'^2 + lambda L^3). Every history summed exactly. No birth rate, no end condition, no sum over durations.
+ STARTS: births under way at rest-ish, right and too fast. READ: mean size against Einstein's solution for the same starting rate, and against H.
+ MARK: total 1 to 1e-9; mean rate moves toward H from both sides and matches Einstein's solution within 10 percent.
+ GUESS. A 70 percent. B 45 percent (short memory, lattice effects).
+
+ROWS ADDED AND REMOVED, TOTAL KEPT EXACTLY: EINSTEIN'S RATE SURVIVES (leading order). EXACT ONE-SWITCH MODEL: SCRAMBLES. (26 Dec, 14:00 to 14:05. "Free webs 2026-12-26/Both ways/RULE.txt")
+ A. Why the 13:55 run swung: wrong branch of the births step (its curvature had the opposite sign to gravity's term). On the other branch the stationary history is an ordinary minimum and the solver settles (left-over 1e-13). The births step's own constant energy (g per link) is an overall phase and is taken out.
+    True delays, width 50 to 200, durations added. Rate / H at sizes 52, 60, 70, 85 ... 180:
+      rest, H 0.003, g 6   1.13 1.01 1.00 1.00 ... 1.00
+      triple, H 0.003      2.48 1.13 1.00 1.00 ... 1.00
+      rest, H 0.003, g 20  1.11 1.02 1.00 1.00 ... 1.00
+      rest, H 0.004, g 6   1.14 1.01 1.00 1.00 ... 1.00
+    With the constant left in: rate falls to 1.02 to 1.05 by size 180 at g 6, 1.27 at g 20 (it acts like extra dust).
+    Net births are negative for a while near the ends in these runs (down to -0.3 to -2.4 a link), allowed here. PASS. Leading order only. Which branch nature takes is not derived: the calm one is a choice.
+ B. Exact births-only model with GPT's kept switch (N and the last 12 or 16 ticks as yes/no). Total kept. FAILS: grows at about half a birth a tick whatever the start, and THE SAME WITH NO DARK ENERGY. Scrambled. Reason on paper: all of space is one step, its phase per tick is larger than a turn, so the energy is known only up to a turn and the memory heats up. Weaker phase (k/100): slow, not Einstein either, and no longer near classical. A model with one size for all space cannot settle this. Per event the phase per tick is small, so a LOCAL model may not heat. Not shown.
+ FROM GPT (read only, 14:00): the kept switch rescues births only + total kept + interference (exact two-state step). My no-go holds only without inner state. Also: wave amplitude can be kept exactly through a split if each site stores extra amplitudes. Started 13:59: "Local expansion", every site with its own size and no scale put in.
+ ASSUMPTIONS, US AGAINST CDT
+    pieces                CDT fixed lengths, one ratio free (alpha)  | us fixed by fewest links, nothing free
+    time layers for all   CDT yes                                    | us no (order of events only)
+    number of links       CDT free                                   | us at most four in, four out
+    shape of space        CDT chosen (sphere or torus)               | us chosen (box)
+    weight                CDT Regge, strength free (k0)              | us Regge, strength from the paper (two readings, 0.0459 and 0.0768)
+    layer asymmetry       CDT free (Delta)                           | us none
+    volume price          CDT tuned to its critical value            | us from the paper's horizon count; left-over vacuum price (13:20) NOT dealt with
+    counting              CDT each web once, imaginary time          | us waves, total kept at each tick
+    smoothed weight       CDT none                                   | us YES, an extra
+    result                CDT full sum on webs                       | us one size, leading order
+ SO. Fewer dials, one extra postulate, and a less complete sum. PARITY NEEDS THE SMOOTHED WEIGHT GONE OR DERIVED.
+ NEXT. CDT does not ask that the bare strength be the final one, only that the sum has the right FORM. So try the raw weight: big-box slope of the raw cross term (11.5 at width 3, 10.4 at 4). If the slope is positive, the form is Einstein's with a weaker strength and the postulate can go. If zero or negative, it must stay or be derived.

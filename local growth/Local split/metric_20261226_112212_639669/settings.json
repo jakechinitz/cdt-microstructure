@@ -1,0 +1,9 @@
+{
+ "n": 9,
+ "threshold": 0.086,
+ "delay": 0.02,
+ "dt": 0.01,
+ "vac": 3,
+ "anis": 0.0,
+ "duration": 1.05
+}

@@ -1,0 +1,58 @@
+[
+ {
+  "old": 182250,
+  "born": 178932,
+  "blocks": 3441,
+  "max_nearest": 65,
+  "max_block": 149,
+  "max_slots": 3,
+  "max_distance": 9,
+  "route": 130,
+  "collect": 153,
+  "deal": 213,
+  "inverse_bits": 23328000,
+  "extra_rounds": 496
+ },
+ {
+  "old": 361182,
+  "born": 945100,
+  "blocks": 18175,
+  "max_nearest": 26,
+  "max_block": 60,
+  "max_slots": 2,
+  "max_distance": 8,
+  "route": 52,
+  "collect": 81,
+  "deal": 99,
+  "inverse_bits": 46231296,
+  "extra_rounds": 232
+ },
+ {
+  "old": 1306282,
+  "born": 1824160,
+  "blocks": 35080,
+  "max_nearest": 33,
+  "max_block": 212,
+  "max_slots": 5,
+  "max_distance": 7,
+  "route": 52,
+  "collect": 371,
+  "deal": 295,
+  "inverse_bits": 167204096,
+  "extra_rounds": 718
+ },
+ {
+  "old": 3130442,
+  "born": 1392664,
+  "blocks": 26782,
+  "max_nearest": 194,
+  "max_block": 1300,
+  "max_slots": 25,
+  "max_distance": 16,
+  "route": 294,
+  "collect": 1971,
+  "deal": 1811,
+  "inverse_bits": 400696576,
+  "extra_rounds": 4076
+ }
+]

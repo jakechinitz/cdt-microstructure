@@ -1,0 +1,21 @@
+A BIRTH PATCH THAT ENDS. Written 26 Dec 2026, after 13:49, before running.
+Patch D: m x m x m events u in one layer of family j, finite in space and time. One new event y(u) for each u in D (rows added, later gone).
+ PLAIN: u -j-> y(u) -j-> u + e_j. The way through D is one tick longer. Ticks are longest path (an event waits for all its inputs), so on paper everything later is late by one tick, spreading for ever: a scar.
+ SIDEWAYS: u -j-> y(u) -j-> u + e_j + e_k. The upper part is moved by e_j - e_k: one row added, no path longer. On paper ticks stay the plain label sum everywhere.
+ Rows next to each other: y(u) -f-> y(u+e_f) inside D. At the end of the patch a y has outputs left over. Two rules: FOUR (each left-over output goes to the nearest later event, so some events get 5 or more inputs) or MIRROR (the end is the start run backwards: outputs simply fewer, no event with more than 4 inputs).
+ Pieces: nearest neighbours of link-fitted positions, then the exact solver near bad pieces. Lengths fewest links, mean.
+MARKS. 1 ticks: no event late outside the patch. 2 no impossible piece (imaginary and real), walls once from each side, volume unchanged, outputs joined. 3 bending stays near the edge.
+GUESS. PLAIN fails mark 1: 90 percent. SIDEWAYS passes mark 1: 95; mark 2 at size 1 or 2: 50.
+FOUND ON THE WAY. Mark 1 was the wrong worry: a plain birth does make later events one tick late for ever (384 to 1331 in view), but this bends nothing: a shift of the clock alone is a renaming (flat space seen through a bent time label). Bending of plain size 2 ends 0.61 links from the edge, same in two windows, total cost 0.17. So plain births may end too. Added: plain 3 and 4, then the solver on what is left.
+
+ROWS CAN END. BIRTH PATCHES AND SLIDES, FINITE IN SPACE AND TIME, WITH NEVER MORE THAN FOUR IN OR FOUR OUT. (26 Dec, 13:49 to 13:58. "Free webs 2026-12-26/Ending births/RULE.txt")
+ RULE CHANGE. "Every event keeps four outputs" becomes "never more than four in or four out; four and four away from the edges". The end of a patch is its start run backwards (MIRROR). Same forward and backward in time.
+ PLAIN BIRTH PATCH (u -> y -> next), mirror end, sizes 1, 2, 3, 4: pieces 5940, 12384, 22236, 40200; 0 impossible (imaginary, real), 0 bad walls, all outputs joined. Straight from nearest neighbours, NO solver needed. Bending within 0.63 links of the edge. Cost 0.54, 0.17, -1.18, 1.32 for these fillings.
+   Later events run one tick late for ever, but nothing bends there: a shift of the clock is a renaming. (My worry about a scar, mark 1, was wrong.)
+   With the other rule (FOUR outputs always, left-over ones sent to the nearest later event): events with 5 inputs, 12 impossible pieces at size 2.
+ SIDEWAYS BIRTH (row added, no path longer): sizes 1, 2 clean, no late events. Sizes 3, 4: 28 and 112 impossible before any solver; not pursued, plain births do the job.
+ HALF-SLIDE, mirror end (the doubled link dropped): sizes 1 (trivial, flat), 2, 3 clean after the solver; 12192 and 21638 pieces, 0 impossible, 0 bad walls; ins and outs 3 or 4 only. Bending within 1.04 links. Ticks unchanged.
+ SO. All moves gravity needs (rows added, rows removed, rows slid) exist as whole webs. No event has to squeeze five lines into four (GPT's storage point). At a start one line becomes four, at an end four become one: lines that end must be blank for the total to be kept. On paper only.
+ Same-tick pairs remain in some edge pieces (144 pieces at plain size 2).
+ NOT SETTLED. Long lead-in repeated with births and removals (births step e^(i g sin p), total kept exactly): the solver did not settle, even from the right start. The one run that did had births and removals swinging from -73 to +59 a link and rate / H falling 3.6 to 1.2. So whether Einstein's rate is still chosen once rows may be removed freely is OPEN. This morning's and midday's results are for births only.
+ NEXT. Why the solver swings: the smoothed weight hardly feels quick add-and-remove pairs. Either they are harmless vacuum jitter to be averaged first, or removal must be rarer than birth. Small exact model first.

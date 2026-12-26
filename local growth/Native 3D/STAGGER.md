@@ -1,0 +1,7 @@
+# Component alignment check
+
+The head-indexed metric uses backwards coordinate differences. In a wave with components k, write D_i=1-exp(-ik_i). If a displacement component u_i lives halfway back along axis i, then D_i u_j lives halfway back along both i and j. D_i u_i lives one full step back along i. Pairing the three diagonal components at the same head in the kinetic energy thus compares three different places.
+
+Reindex each diagonal to its own physical vertex before taking the kinetic trace. The stored field h now contributes h_ii(head-i) to the head-indexed edge map. Leave the off-diagonal terms in place. For a linear wave, remove the shear phase exp(-i(k_i+k_j)/2). Then a pure displacement has the symmetric gradient with real wave vector 2 sin(k_i/2), up to a common imaginary factor. Both quadratic kinetic invariants are unchanged by unphasing shear. This argument is linear only.
+
+Test the reindexed version using the original body diagonal first. Also test stationarity of the body diagonal as a separate linear control. In addition to the existing wave gates, require that the Hamiltonian row times the acceleration symbol vanish on the full scan to 1e-8. Check two transverse modes, momentum, and real-space force differences. Test the *nonlinear* reindexed equations on the same zero-vacuum families at 8, 12, 16 sites per axis. Compare angular energy and collocated metric constraint errors with the earlier 0.001 threshold. No cosmological runs.

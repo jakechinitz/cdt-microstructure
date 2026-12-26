@@ -1,0 +1,26 @@
+WHICH PIECES DOES A BIRTH MAKE? Written 25 Dec 2026, after 22:34, before running. (All parts of this file were written between 22:34 and 22:45, in this order.)
+BIRTH (LOG, EXACT 2). At event u0, family j: every event u reached from u0 by the other three families gets a copy y(u): u -> y(u) -> old next(u). Links of the copy follow the links of the original.
+PIECES. Where the sheet is doubled there are simply two regular layers. Along the edge where doubling begins the second layer must close down.
+ Closing is done by merging the copy of a not-doubled event with (UP) the event after it, or (DOWN) the event itself. Pieces that lose a corner vanish. Nothing else is chosen.
+LENGTHS. Only by ticks spanned, as before. For T ticks: space part r(4-r)/3 with r = T mod 4 (four links bring you back to the same place), time part T^2/9. T = 5 is new.
+MARKS
+ a. Every wall inside is shared by exactly two pieces, and around every inner event the pieces close up like a sphere (count check).
+ b. No time fold: every wall that is not time-like has one piece before it and one after it.
+ c. Every piece is a real shape: positive in imaginary time, one time and three space directions in real time.
+ d. The number of pieces per tick grows.
+ e. Every inner event has at most 4 links in and 4 out (links = one step of a family).
+ If UP or DOWN passes all: that is the birth's piece. If both fail: say what fails.
+
+ADDED after the open-space result (UP passes a, b, c, e; DOWN makes flat pieces of zero size), before the closed run.
+ CLOSED BOX, n wide, one birth starting a new sheet in each of the four families, then left to finish. General code: the sheet is found by walking through pieces.
+ On paper strict pieces in a closed space cannot change their number per tick. The finished birth must give (n+1)^3 events per tick (tests 37, 38). So SOMETHING must break strictness while the edges meet. Marks a, b, c, e again, and:
+ f. Afterwards: regular web, (n+1)^3 events per tick, 24 pieces per event.
+ g. Report exactly which other pieces or folds appear, how many, and when.
+
+RESULT CLOSED: a, b, f PASS. e: links in always 4, links out up to 11 at a few events by the birth: FAIL as marked. c: FAIL, some stretched pieces are flat.
+ADDED, before running. The flat ones may come from "length by ticks only": three ticks were read as three different links, but at an edge the path can use the same family twice.
+ LENGTH RULE 2: distance between two events = where the longest path between them leads: sum of its steps in space, number of steps in time. On a regular web this is the same as before.
+ MARKS. h. All longest paths between two joined events lead to the same place (else the rule is not defined). i. Every piece is then a real shape (imaginary time positive, real time one time and three space). j. Then report the change of ln W and of 4-volume for the birth, at strengths 0.0459 and 0.0768. No target.
+
+RESULT OF RULE 2: h. landing places unique where a path exists, but 2,245 joined pairs at the birth have none, so the rule is not defined there. FAIL.
+ADDED, before running. Keep every length the rule gives. Leave only the 2,245 undefined ones free. MARK k: lengths exist that make EVERY piece a real shape (imaginary time positive, real time one time + three space). If found: ln W and 4-volume of that example. It is an example, not a rule.

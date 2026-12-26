@@ -1,0 +1,20 @@
+{'slab': 12288, 'U': 512, 'fail': 0}
+{'slab': 15312, 'U': 642, 'fail': 0}
+{'slab': 19112, 'U': 805, 'fail': 0}
+{'slab': 23880, 'U': 1009, 'fail': 0}
+  walls not shared by two 0 | events not closing like a sphere 0 | folded walls 0 {} at ticks {}
+    (0, 1, 2, 3, 4) 54144 4-volume 0.0428 smallest 0.374 real -+++ 
+    (0, 3, 4, 5, 6) 1296 4-volume 0.0428 smallest 0.318 real -+++ first ticks 9 to 14
+    (0, 1, 4, 5, 6) 1008 4-volume 0.0000 smallest 0.000 real -0++ first ticks 8 to 13
+    (0, 2, 3, 4, 5) 864 4-volume 0.0428 smallest 0.230 real -+++ first ticks 8 to 12
+    (0, 1, 2, 5, 6) 768 4-volume 0.0000 smallest -0.000 real -0++ first ticks 8 to 12
+    (0, 1, 3, 4, 5) 768 4-volume 0.0000 smallest -0.000 real -0++ first ticks 7 to 11
+    (0, 1, 2, 4, 5) 672 4-volume 0.0000 smallest -0.000 real -0++ first ticks 6 to 10
+    (0, 4, 5, 6, 7) 648 4-volume 0.0428 smallest 0.200 real -+++ first ticks 10 to 16
+    (0, 1, 2, 3, 6) 576 4-volume 0.0428 smallest 0.285 real -+++ first ticks 8 to 11
+    (0, 1, 2, 3, 5) 576 4-volume 0.0428 smallest 0.248 real -+++ first ticks 6 to 9
+    (0, 1, 5, 6, 7) 432 4-volume 0.0428 smallest 0.122 real -+++ first ticks 10 to 15
+    (0, 1, 2, 6, 7) 288 4-volume 0.0428 smallest 0.117 real -+++ first ticks 10 to 14
+  events per tick [64, 64, 64, 64, 64, 64, 64, 67, 73, 82, 94, 106, 115, 121, 124, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125]
+  pieces per tick [1536, 1560, 1632, 1800, 2016, 2136, 2112, 2016, 1944, 2040, 2256, 2544, 2760, 2904, 2976, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000]
+  links (in,out) {(4, 4): 2870, (4, 11): 4, (4, 7): 28, (4, 5): 48, (4, 10): 6, (4, 6): 24}  pieces around an event {76: 6, 84: 8, 90: 72, 100: 108, 102: 4, 104: 6, 110: 36, 114: 4, 120: 2588, 126: 4, 130: 24, 138: 4, 140: 48, 144: 6, 150: 24, 156: 4, 170: 24, 196: 6, 216: 4}

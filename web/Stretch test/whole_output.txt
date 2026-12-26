@@ -1,0 +1,35 @@
+# same kind of spot, three members [1.119, 1.119, 1.119]
+box 3 runs 40 not real 0
+  gap 0 spots covered 27 of 27: mean 7.75  range -16.5 to 20.1
+  gap 1 spots covered 27 of 27: mean 6.72  range -16.1 to 19.5
+  gap 2 spots covered 27 of 27: mean 3.49  range -18.0 to 11.8
+  gap 3 spots covered 27 of 27: mean 1.58  range -0.2 to 9.7
+  gap 4 spots covered 27 of 27: mean 0.44  range -0.8 to 3.1
+  gap 5 spots covered 27 of 27: mean 0.56  range 0.0 to 3.8
+  gap 6 spots covered 27 of 27: mean 0.39  range -0.9 to 1.0
+  gap 7 spots covered 27 of 27: mean 0.13  range -0.1 to 0.8
+  total 11.5 known 73.9 ratio 0.16
+# stopped 5 12
+# stopped 5 12
+# stopped 5 4
+# stopped 5 4
+# stopped 6 6
+# stopped 6 24
+# stopped 6 4
+# stopped 6 4
+# stopped 5 12
+# stopped 5 4
+# stopped 5 12
+# stopped 6 4
+# stopped 6 6
+# stopped 6 4
+# stopped 6 6
+# stopped 6 6
+box 4 runs 46 not real 0
+  gap 0 spots covered 64 of 64: mean 4.39  range -20.2 to 25.1
+  gap 1 spots covered 64 of 64: mean 4.03  range -20.2 to 21.8
+  gap 2 spots covered 64 of 64: mean 3.21  range -20.3 to 23.6
+  gap 3 spots covered 64 of 64: mean 2.28  range -20.5 to 14.1
+  gap 4 spots covered 64 of 64: mean 1.58  range -21.1 to 11.0
+  gap 5 spots covered 4 of 64: mean 0.83  range 0.8 to 0.8
+  total 9.4 known 92.4 ratio 0.10

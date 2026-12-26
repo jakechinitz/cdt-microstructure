@@ -1,0 +1,14 @@
+density 0.01 extra 9 pieces not real 0 not unique 0 sum -5.23 per extra event -0.581  2s
+density 0.01 extra 7 pieces not real 0 not unique 0 sum -5.86 per extra event -0.837  3s
+density 0.02 extra 17 pieces not real 0 not unique 0 sum -12.31 per extra event -0.724  4s
+density 0.02 extra 16 pieces not real 0 not unique 0 sum -13.50 per extra event -0.844  5s
+density 0.04 extra 39 pieces not real 0 not unique 3 sum -34.65 per extra event -0.888  6s
+density 0.04 extra 26 pieces not real 0 not unique 0 sum -17.71 per extra event -0.681  7s
+density 0.08 extra 77 pieces not real 7 not unique 10 sum -87.36 per extra event -1.135  9s
+density 0.08 extra 63 pieces not real 0 not unique 1 sum -52.50 per extra event -0.833  10s
+order against disorder, per extra event:
+  density 0.01  disorder gain 5.61  weight gain of a sheet 0.047 to 0.079
+  density 0.10  disorder gain 3.35  weight gain of a sheet 0.047 to 0.079
+  density 0.50  disorder gain 1.91  weight gain of a sheet 0.047 to 0.079
+  density 1.00  disorder gain 1.39  weight gain of a sheet 0.047 to 0.079
+  density 3.00  disorder gain 0.75  weight gain of a sheet 0.047 to 0.079

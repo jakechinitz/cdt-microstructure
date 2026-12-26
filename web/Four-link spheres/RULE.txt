@@ -1,0 +1,10 @@
+CAN A ROUND SPACE OBEY THE FOUR-LINK RULE? Written 26 Dec 2026, after 10:53, before running. A minute or two.
+RULE. A 4-coloured triangulated 3-sphere in which every corner has exactly four neighbours of the next colour and four of the previous one (colours in a ring). Then in the web every event has four links in and four out.
+ON PAPER. All four colours have the same number N of corners, so N >= 4. Join of two 8-rings, one with colours 0 and 2, one with 1 and 3: 16 corners, 64 cells, N = 4. A join of two circles is a 3-sphere. So the answer to "at all" is yes, and nothing smaller is possible.
+CHECK 1 by code: 4-colouring, four next, four previous, every corner's surroundings a sphere, Euler number 0; the 4D web from it: every event 4 in 4 out, walls paired, pieces regular.
+QUESTION 2. Are there LARGER ones? Search: moves that keep a 4-coloured sphere (swap a patch of the 16-cell for the rest of it), cooled towards the rule at a fixed N. MARK: found for N = 5 ... 12 or not. Finding none is not a proof.
+WHY IT MATTERS. If only tiny ones exist, the four-link rule keeps space either tiny or flat.
+
+RESULT (10:58). CHECK 1 PASS: join of two 8-rings, 16 corners, 64 cells; web has 4 out, 4 in, 4 events per tick, 16 pieces per event.
+QUESTION 2: found N = 4 (two kinds: 64 and 68 cells) and N = 5 (90 cells, very even). N = 6: closest miss 2. N = 7 to 12: not found in one or two minutes. Not a proof that there are none.
+THEN, ON PAPER, checked by names.py on the finds and the flat box: see LOG.
