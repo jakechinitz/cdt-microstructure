@@ -1,0 +1,4 @@
+M,m 4 1 old 384 local additions 192 new 3072 old/new records 192 1536 permuted bonds 5600 of 6144
+All three spatial graphs connected, simple, degree 4, balanced. Inverse port error 0
+M,m 4 5 old 48000 local additions 2496 new 82944 old/new records 24000 41472 permuted bonds 144800 of 165888
+All three spatial graphs connected, simple, degree 4, balanced. Inverse port error 0

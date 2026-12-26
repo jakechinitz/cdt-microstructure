@@ -1,0 +1,15 @@
+edge changes {((0, 0, 0, 0), 3): 2, ((1, 0, 1, 0), 7): 1/3, ((1, 0, 0, 0), 7): -1/3, ((0, 1, 1, 0), 7): 1/3, ((0, 1, 0, 0), 7): -1/3, ((0, 0, 2, 0), 7): -1/3, ((0, 0, 1, 0), 7): 1, ((0, 0, 0, 0), 7): 4/3, ((1, 0, 0, 1), 11): 1/3, ((1, 0, 0, 0), 11): -1/3, ((0, 1, 0, 1), 11): 1/3, ((0, 1, 0, 0), 11): -1/3, ((0, 0, 0, 2), 11): -1/3, ((0, 0, 0, 1), 11): 1, ((0, 0, 0, 0), 11): 4/3, ((1, 0, 1, 1), 15): 1/3, ((1, 0, 0, 0), 15): -1/3, ((0, 1, 1, 1), 15): 1/3, ((0, 1, 0, 0), 15): -1/3, ((0, 0, 2, 1), 15): -1/6, ((0, 0, 2, 0), 15): -1/6, ((0, 0, 1, 2), 15): -1/6, ((0, 0, 1, 1), 15): 2/3, ((0, 0, 1, 0), 15): 1/2, ((0, 0, 0, 2), 15): -1/6, ((0, 0, 0, 1), 15): 1/2, ((0, 0, 0, 0), 15): 1}
+affected edges, cubes, simplices, internal/boundary tetrahedra 27 16 328 Counter({2: 616, 1: 408})
+vertices and tick interval 88 -4 3
+amplitude 0.01 touched triangles 1150 {'angle': 962, 'area': 262, 'both': 238, 'lower_sector': 90}
+log W (packet, continuous) -0.001794711153502091 -0.0018161855724921974 delta V 0.0028005165024725803
+max tick span of changed edges 4
+max forward and inverse register error 2.220446049250313e-16
+amplitude -0.01 touched triangles 1150 {'angle': 962, 'area': 262, 'lower_sector': 100, 'both': 238}
+log W (packet, continuous) -0.0018058796174146026 -0.0018284714300973461 delta V -0.002973258434038062
+max tick span of changed edges 4
+max forward and inverse register error 2.220446049250313e-16
+amplitude 0.001 touched triangles 1150 {'angle': 962, 'area': 262, 'both': 238, 'lower_sector': 88}
+log W (packet, continuous) -1.8019042575635117e-05 -1.821685258700792e-05 delta V 0.00028781158387441996
+max tick span of changed edges 4
+max forward and inverse register error 2.220446049250313e-16

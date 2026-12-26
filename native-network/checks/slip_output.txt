@@ -1,0 +1,14 @@
+### slip.py (search stopped by time limit after 400 s)
+flips on the regular web, per event: 10, all 12 pieces -> 12 pieces, one diagonal out, the crossing one in
+webs reached by number of flips per event {0: 1, 1: 10, 2: 90, 3: 330, 4: 720, 5: 2750, 6: 10140, 7: 5843 (not complete)}
+slip b -> b+a: found all 12, 4 flips per event each (pieces 12, 8, 8, 12)
+slip b -> b+a-c (one tick kept): none within 6 flips
+### slip2.py
+most even web 
+  slip 0 .25 .5 .75 1 1.5 2
+  links kept       [ 0.    -0.074 -0.932 -0.129  0.969  2.65   3.744] 
+  links after slip [ 0.981 -0.128 -0.932 -0.074  0.    -0.932  0.969]
+tick 1/3 
+  slip 0 .25 .5 .75 1 1.5 2
+  links kept       [ 0.    -0.043 -0.593 -0.356  0.863  2.53   3.689] 
+  links after slip [ 0.22  -0.441 -0.389 -0.068  0.    -0.593  0.863]

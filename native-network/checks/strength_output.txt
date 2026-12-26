@@ -1,0 +1,32 @@
+### strength.py
+size of web x lambda in l^2: change / ln(lambda) = -7.5000 (should be -7.5)
+1. correction against tick length, volume fixed (all of these are the same flat space)
+   grid 8 0.150:-7.8670 0.200:-8.0377 0.258:-8.0851 0.333:-8.0463 0.450:-7.9928 0.600:-8.3571
+   grid 12 0.150:-7.8669 0.200:-8.0377 0.258:-8.0851 0.333:-8.0464 0.450:-7.9929 0.600:-8.3572
+2. most even web (five equal directions) grid 6  push 0.0005  cost of squeezing, nine shapes [-0.739 -0.739 -0.738 -0.738 -0.738  0.457  0.458  0.459  0.459]
+2. most even web (five equal directions) grid 8  push 0.0003  cost of squeezing, nine shapes [-0.739 -0.739 -0.738 -0.738 -0.737  0.457  0.458  0.458  0.458]
+2. most even web (five equal directions) grid 10  push 0.0003  cost of squeezing, nine shapes [-0.739 -0.739 -0.738 -0.738 -0.737  0.457  0.458  0.458  0.458]
+   same for a power of the lengths, sum ln l^2: push 0.0001 [2.361 2.361 2.361 2.361 2.361 2.674 2.674 2.674 2.674]
+2. your web, tick = 1/3 grid 6  push 0.1554  cost of squeezing, nine shapes [-0.971 -0.97  -0.97  -0.436 -0.436  0.176  0.504  0.505  0.505]
+2. your web, tick = 1/3 grid 8  push 0.1553  cost of squeezing, nine shapes [-0.971 -0.97  -0.97  -0.436 -0.435  0.176  0.503  0.504  0.504]
+2. your web, tick = 1/3 grid 10  push 0.1553  cost of squeezing, nine shapes [-0.971 -0.97  -0.97  -0.436 -0.435  0.176  0.503  0.504  0.504]
+   same for a power of the lengths, sum ln l^2: push 1.3279 [2.242 2.242 2.41  2.41  2.41  2.491 2.491 2.491 3.313]
+### strength2.py
+three ways of pinning relabelings, change from tick 1/3 to 1/2: -0.023552 -0.023552 -0.023552
+power p of the lengths needed: for the five shapes 0.313, for the four -0.171 (must be equal to repair it)
+most even web: link^2 1.196, five equal steps: [1.196 1.196 1.196]  smallest triangle 0.579
+p 0.000: cost of a gravity wave that does not fade: -0.739 .. 0.458, typical size 0.525 ; share of waves with negative cost 59%
+     typical: equals Einstein's cost at wavelength 1.73 * sqrt(N) links
+     worst: equals Einstein's cost at wavelength 1.46 * sqrt(N) links
+p 0.313: cost of a gravity wave that does not fade: -0.001 .. 1.294, typical size 0.776 ; share of waves with negative cost 8%
+     typical: equals Einstein's cost at wavelength 1.42 * sqrt(N) links
+     worst: equals Einstein's cost at wavelength 1.10 * sqrt(N) links
+p -0.171: cost of a gravity wave that does not fade: -1.143 .. 0.001, typical size 0.784 ; share of waves with negative cost 99%
+     typical: equals Einstein's cost at wavelength 1.42 * sqrt(N) links
+     worst: equals Einstein's cost at wavelength 1.17 * sqrt(N) links
+p 0.500: cost of a gravity wave that does not fade: 0.442 .. 1.795, typical size 1.178 ; share of waves with negative cost 0%
+     typical: equals Einstein's cost at wavelength 1.16 * sqrt(N) links
+     worst: equals Einstein's cost at wavelength 0.94 * sqrt(N) links
+p 1.000: cost of a gravity wave that does not fade: 1.622 .. 3.132, typical size 2.372 ; share of waves with negative cost 0%
+     typical: equals Einstein's cost at wavelength 0.81 * sqrt(N) links
+     worst: equals Einstein's cost at wavelength 0.71 * sqrt(N) links
