@@ -790,3 +790,16 @@ CHECK OF GPT's "Uneven growth" (25 Dec, 21:02). PASS.
  Rerun here: main solver at 512 to 4096 layers (1,012 rows agree to 1e-12), unequal, clock and dip to 4096, strong case at 4096, the separate solver built on the spatial angles (to 1e-5), the four-dimensional angle check (to 3e-4), the viewer (72 views). Not rerun: 8192, 10240 and 20480 layers.
  What it adds to ON PAPER 8: three free directions, waves, strong starts (rates up to 11 times), 7 of 7 expanding starts settle, worst RMS curvature error 0.056%.
  What it is: the smooth equations in the main solver, the angles in the second. One direction of variation. Classical. Expanding at the start. A contracting pocket got worse, not better, in the short time tested. Sizes keep a memory.
+
+CURVED OPENING (seam_check.py). GPT's strip copied at a curved opening leaves an energy error of 0.052 at the seam that does not shrink with finer grids. Marks written before running.
+ Reading. The strip copies size, rate and slope, but not the BENDING (second change of size along the row). The bending then jumps at the seam. That is a kink, allowed by the equations, and a grid cannot show it at one point.
+ MARK 1 (it is a kink): the largest error stays, but its average over space falls in step with the grid.
+ MARK 2 (the cure): copy the bending too, let it die out smoothly inside the strip, and solve the energy and momentum rules there. Then the largest error must fall with the grid, and the two solvers must agree on the final peak curvature error within 5%.
+RESULT, CURVED OPENING. BOTH MARKS PASS.
+ 1. It is a kink. GPT's copy: largest energy error 0.0517 on every grid, but its average falls 5.8e-4, 2.9e-4, 1.45e-4, 7.3e-5 as the grid is halved.
+ 2. Cured. With the bending copied, and the energy and momentum rules solved inside the strip, the largest error falls 7.9e-5, 2.0e-5, 4.9e-6, 1.2e-6. Both solvers end at the same peak curvature error, 0.01799%, on all four grids. Before: 0.018% against 0.256% on the finest, and growing.
+ RULE. New space can join smoothly if it copies four things at the cut: size, rate, slope and bending. At a flat cut the bending is zero, which is why GPT's flat case worked.
+CHECK OF GPT's "Cell additions" (21:14). Rerun: flat opening at 448, 896, 1792 layers in both solvers (within 3e-5), all ball runs (1e-6), angle sum over all 86,016 tetrahedra (1e-8), action check, first wiring at 224 and 448. Not rerun: 3584 and 7168, the repeated addition.
+ WHAT THE CELLS DO THERE. The wiring is real and correct, but it only tells the equations which layers are new. That mask is always simply the last eighth of the layers. The equations never see a cell or a link. So the strip runs show: if a smooth strip of SPACE is put in, expanding space settles again. They do not show that adding CELLS does it.
+ The one test at cell level is the 1 -> 15 ball, and it FAILS: vacuum balance off by 348, four times worse for each halving of the cell size, cells squashed within 0.03 time units. With starting motion that restores the balance, it still fails sooner (0.011 to 0.015).
+ OPEN: a way for single additions to open into a strip.

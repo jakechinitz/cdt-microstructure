@@ -224,6 +224,17 @@ From the angle sum alone (`neigh.py`, `neigh2.py`, `neigh3.py`), with every bloc
 
 **What those runs already show.** Cells re-link there under the paper's own weight. Shapes like de Sitter space are steady at 16,000, 32,000 and 64,000 cells, and the sign of the bad phase does not grow up to 128,000. Two things are not settled: whether the result depends on the start, and what happens at larger sizes.
 
+## Adding cells to expanding space
+
+GPT put new strips of space into an expanding, uneven history (`Uneven growth/Cell additions/RESULT.md`). Checked and rerun here.
+
+- **A smooth strip is absorbed.** 14% more space is added, the old region is disturbed by up to 12%, and three expansion times later 0.011% is left. The added space stays.
+- **One addition of 1 to 15 cells is not.** It breaks the vacuum balance and gets worse for smaller cells. The new cells are squashed almost at once.
+- **What the strip runs do not show.** The equations see layers of space, not cells. The wiring of all 344,064 cells is real, but it only marks which layers are new.
+- **The curved opening is solved** (`seam_check.py`). GPT's strip left an error where space was curved at the cut. New space must copy four things there: size, rate, slope and bending. With the bending included, the error falls with the grid, and both solvers agree.
+
+The missing step is how single additions open up into a smooth strip.
+
 ## The one question left
 
 Which moves of single cells add up to these sheets, with this weight, on a web that is not regular? The target is now exact on the regular web: the moves must change the 15 lengths per event with the weights in `loops.py`. The smallest move is now known. What is missing is whether space made with these moves stays smooth and three-dimensional.
