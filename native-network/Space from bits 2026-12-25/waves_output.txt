@@ -1,0 +1,34 @@
+s1 h 0.0565 k 0.097 speed 0.2333 lost per radian 0.1266 start share 0.99
+s1 h 0.0565 k 0.195 speed 0.1819 lost per radian 0.3312 start share 1.10
+s1 h 0.0565 k 0.292 speed 0.1588 lost per radian 0.3111 start share 1.02
+s1 h 0.0565 k 0.487 speed 0.1468 lost per radian 0.4130 start share 1.05
+s2 h 0.0376 k 0.094 speed 0.3077 lost per radian 0.0321 start share 0.97
+s2 h 0.0376 k 0.188 speed 0.2858 lost per radian 0.1484 start share 1.07
+s2 h 0.0376 k 0.282 speed 0.2727 lost per radian 0.2261 start share 1.09
+s2 h 0.0376 k 0.471 speed 0.2480 lost per radian 0.3320 start share 1.08
+s4 h 0.0180 k 0.088 speed 0.3852 lost per radian 0.0344 start share 1.01
+s4 h 0.0180 k 0.176 speed 0.3804 lost per radian 0.1278 start share 1.08
+s4 h 0.0180 k 0.264 speed 0.3706 lost per radian 0.1862 start share 1.09
+s4 h 0.0180 k 0.440 speed 0.3387 lost per radian 0.2944 start share 1.11
+s5 h 0.0114 k 0.095 speed 0.4363 lost per radian 0.0496 start share 1.03
+s5 h 0.0114 k 0.189 speed 0.4366 lost per radian 0.1070 start share 1.05
+s5 h 0.0114 k 0.284 speed 0.4259 lost per radian 0.1950 start share 1.13
+s5 h 0.0114 k 0.474 speed 0.3987 lost per radian 0.2682 start share 1.13
+s0 h 0.0000 k 0.393 elsewhere: start 0.0000, at 2,4,6 rad 0.0000 0.0000 0.0000 | rate per radian 0.00000
+s0 h 0.0000 k 0.589 elsewhere: start 0.0000, at 2,4,6 rad 0.0000 0.0000 0.0000 | rate per radian -0.00000
+s0 h 0.0000 k 0.982 elsewhere: start 0.0000, at 2,4,6 rad 0.0000 0.0000 0.0000 | rate per radian 0.00000
+s1 h 0.0565 k 0.195 elsewhere: start 0.0698, at 2,4,6 rad 0.0685 0.0925 0.0938 | rate per radian 0.01230
+s1 h 0.0565 k 0.292 elsewhere: start 0.1157, at 2,4,6 rad 0.0904 0.1310 0.1295 | rate per radian 0.00970
+s1 h 0.0565 k 0.487 elsewhere: start 0.1627, at 2,4,6 rad 0.1159 0.1655 0.1709 | rate per radian 0.00703
+s3 h 0.0258 k 0.174 elsewhere: start 0.0447, at 2,4,6 rad 0.0371 0.0799 0.0890 | rate per radian 0.01271
+s3 h 0.0258 k 0.262 elsewhere: start 0.0646, at 2,4,6 rad 0.0483 0.1207 0.1298 | rate per radian 0.01569
+s3 h 0.0258 k 0.436 elsewhere: start 0.1102, at 2,4,6 rad 0.0784 0.1459 0.1693 | rate per radian 0.01516
+s2 h 0.0376 k 0.188 elsewhere: start 0.0655, at 2,4,6 rad 0.0595 0.0933 0.0906 | rate per radian 0.01514
+s2 h 0.0376 k 0.282 elsewhere: start 0.1017, at 2,4,6 rad 0.0754 0.1195 0.1419 | rate per radian 0.01337
+s2 h 0.0376 k 0.471 elsewhere: start 0.1400, at 2,4,6 rad 0.0913 0.1471 0.1601 | rate per radian 0.00920
+s4 h 0.0180 k 0.176 elsewhere: start 0.0446, at 2,4,6 rad 0.0393 0.1007 0.1030 | rate per radian 0.01409
+s4 h 0.0180 k 0.264 elsewhere: start 0.0777, at 2,4,6 rad 0.0663 0.1406 0.1781 | rate per radian 0.01728
+s4 h 0.0180 k 0.440 elsewhere: start 0.1228, at 2,4,6 rad 0.0794 0.1546 0.1918 | rate per radian 0.01017
+s5 h 0.0114 k 0.189 elsewhere: start 0.0745, at 2,4,6 rad 0.0416 0.0952 0.1390 | rate per radian 0.01220
+s5 h 0.0114 k 0.284 elsewhere: start 0.1155, at 2,4,6 rad 0.0621 0.1301 0.1885 | rate per radian 0.01197
+s5 h 0.0114 k 0.474 elsewhere: start 0.1390, at 2,4,6 rad 0.0802 0.1465 0.1944 | rate per radian 0.01088

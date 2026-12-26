@@ -1,0 +1,4 @@
+A same steps       Mercury 21.49 arcsec per century (seen: 43.0)
+B same everywhere  Mercury 57.31 arcsec per century (seen: 43.0)
+C equivalence      Mercury 42.98 arcsec per century (seen: 43.0)
+C left over in Einstein's equations with Lambda = 3H^2: [0, 0, 0, 0]

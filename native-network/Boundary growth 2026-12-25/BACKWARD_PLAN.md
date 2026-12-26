@@ -1,0 +1,5 @@
+# Working from the target back to the cells
+
+Use the signed Weyl operator of N.13, transformed unitarily to the physical three-volume measure dV. Use the auxiliary ideal clock of N.15. Check its action on a generalized shape mode, including the manuscript's explicit 5/2 example. Use a central three-point derivative on the site's fixed volume grid and a missing link at either end. Compare against the uncorrected grouped shift. Check continuum action and the large-volume expansion equation on smooth data separately from release at the smallest site count. No retuning to improve agreement.
+
+On the saved tetrahedral catalogue try a fixed total share of the radial current at a given source divided uniformly among legal ordered marked placements, and use the adjoint to return. Determine the measure needed at the next size. Test all 10–50 growth edges and shape measurements separately. Examine the intrinsic two-step shape operator with a round trip subtracted from the identity. Use volume-independent signs fixed by N.13 and report if the spatial shapes remain crowded. Matching a prescribed radial model by construction is a consistency check only.

@@ -1,0 +1,20 @@
+TEST 23: space part g needed so that the boosted field weighs what M5 counts
+  v 0.1: g = 1.0002
+  v 0.3: g = 1.0002
+  v 0.6: g = 1.0003
+  Mercury with q = 1 - a/r (area radius), first-order space part g = 1: 42.98
+TEST 24: spinning ring, field that drags (time-space part) against Einstein
+  at (20.0, 0, 0) g=1: ratio to Einstein far formula 1.001
+  at (20.0, 0, 0) g=0: ratio to Einstein far formula 0.500
+  at (0, 14.0, 14.0) g=1: ratio to Einstein far formula 0.999
+  at (0, 14.0, 14.0) g=0: ratio to Einstein far formula 0.499
+  at (5.0, 3.0, 4.0) g=1: ratio to Einstein far formula 0.995
+  at (5.0, 3.0, 4.0) g=0: ratio to Einstein far formula 0.498
+TEST 25: waves from a pair
+  sheets through both, 6 steps apart: link direction along the line 0.042 (1 = along, 0.333 = even, 0 = across)
+  sheets through both, 12 steps apart: link direction along the line 0.010 (1 = along, 0.333 = even, 0 = across)
+  sheets through both, 24 steps apart: link direction along the line 0.003 (1 = along, 0.333 = even, 0 = across)
+  orbit 0.0, across (as the sheets have it): strength 0.25 of the quadrupole formula, left over that no two-kind wave can carry 0.75
+  orbit 0.0, along: strength 1.00 of the quadrupole formula, left over that no two-kind wave can carry 0.00
+  orbit 0.6, across (as the sheets have it): strength 0.35 of the quadrupole formula, left over that no two-kind wave can carry 0.74
+  orbit 0.6, along: strength 1.00 of the quadrupole formula, left over that no two-kind wave can carry 0.00

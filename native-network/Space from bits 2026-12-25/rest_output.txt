@@ -1,0 +1,11 @@
+(a) tick 12: cells touched 455, outside light 0.818, farthest 12 against light 4.0
+(a) tick 24: cells touched 2925, outside light 0.768, farthest 24 against light 8.0
+(a) tick 48: cells touched 20825, outside light 0.737, farthest 48 against light 16.0
+(b) at rest         v 0.00: copies per sheet at the same own-time: mean 1.090 = 1.00 x rest | by family 1.08 1.10 1.10 1.07 | paper 1.00
+(b) along a link    v 0.10: copies per sheet at the same own-time: mean 1.078 = 0.99 x rest | by family 1.41 0.96 0.98 0.96 | paper 1.04
+(b) along a link    v 0.20: copies per sheet at the same own-time: mean 1.166 = 1.07 x rest | by family 1.83 0.95 0.94 0.95 | paper 1.15
+(b) along a link    v 0.28: copies per sheet at the same own-time: mean 1.346 = 1.24 x rest | by family 2.43 0.96 0.99 1.00 | paper 1.29
+(b) against a link  v 0.20: copies per sheet at the same own-time: mean 1.414 = 1.30 x rest | by family 0.59 1.70 1.68 1.68 | paper 1.36
+(b) against a link  v 0.28: copies per sheet at the same own-time: mean 2.763 = 2.53 x rest | by family 0.46 3.52 3.56 3.52 | paper 2.64
+(b) across (axis)   v 0.20: copies per sheet at the same own-time: mean 1.252 = 1.15 x rest | by family 1.67 1.67 0.83 0.84 | paper 1.21
+(b) across (axis)   v 0.28: copies per sheet at the same own-time: mean 1.571 = 1.44 x rest | by family 2.31 2.30 0.84 0.83 | paper 1.51

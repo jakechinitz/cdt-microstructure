@@ -1,0 +1,53 @@
+== f0
+all start 633 inside 429
+ sheets put in 35, by direction {0: 6, 1: 6, 2: 6, 3: 6, 4: 5, 5: 6} | impossible {4: 1} | undecided {} | cells 633 -> 4266 | inside cells without 4 links: 0 | 119s
+ cells within 1..8 steps [  5.   13.1  25.8  44.   68.2  99.3 137.3 182.4]
+ doubled per sheet [61, 66, 87, 80, 88, 81, 56, 89, 93, 93, 93, 71, 106, 99, 101, 100, 106, 98, 126, 106, 108, 115, 112, 112, 146, 113, 114, 114, 118, 120, 166, 120, 120, 129, 126]
+ near the middle: pairs where steps differ from bits 0 of 1570
+== f1
+all start 633 inside 429
+ sheets put in 18, by direction {0: 3, 1: 4, 2: 3, 3: 3, 4: 2, 5: 3} | impossible {0: 1} | undecided {4: 1} | cells 633 -> 2265 | inside cells without 4 links: 0 | 108s
+ cells within 1..8 steps [  5.   13.   25.5  44.4  73.6 119.1 187.6 286.3]
+ doubled per sheet [51, 65, 79, 81, 50, 63, 85, 112, 46, 95, 73, 71, 150, 87, 107, 107, 107, 203]
+ near the middle: pairs where steps differ from bits 32 of 2362
+== f2
+one start 633 inside 429
+ sheets put in 36, by direction {0: 36} | impossible {} | undecided {} | cells 633 -> 2829 | inside cells without 4 links: 0 | 2s
+ cells within 1..8 steps [  5.   13.   25.   41.   61.   84.8 111.6 140.4]
+ doubled per sheet [61, 61, 61, 61, 61, 61, 61, 61, 61, 61, 61, 61, 61, 61, 61, 61, 61, 61, 61, 61, 61, 61, 61, 61, 61, 61, 61, 61, 61, 61, 61, 61, 61, 61, 61, 61]
+ near the middle: pairs where steps differ from bits 0 of 1602
+== g0
+all start 633 inside 429
+ start: cells within 4, 8 steps, exponent [ 83.   456.15   2.46]
+ sheets put in 15, by direction {0: 3, 1: 3, 2: 3, 3: 3, 4: 1, 5: 2} | impossible {4: 1} | undecided {} | cells 633 -> 1878 | inside cells without 4 links: 0 | 114s
+ cells within 1..8 steps [  5.   13.4  27.6  49.7  82.8 130.2 196.3 286. ]
+ doubled per sheet [61, 66, 87, 80, 88, 81, 56, 89, 93, 93, 94, 54, 106, 99, 98]
+ near the middle: pairs where steps differ from bits 0 of 2242
+ END exponent [ 49.7  286.05   2.52] | closed loops 32 of doubled inside cells 911: 0.035 per cell, lengths {12: 4, 4: 10, 14: 12, 6: 2, 8: 1, 10: 1, 16: 2}
+== g1
+most links 4
+110 start 504 inside 336
+ start: cells within 4, 8 steps, exponent [ 69.  365.    2.4]
+ sheets put in 36, by direction {0: 6, 1: 6, 2: 6, 3: 6, 4: 6, 5: 6} | impossible {} | undecided {} | cells 504 -> 2464 | inside cells without 4 links: 0 | 3s
+ cells within 1..8 steps [ 5.  13.  24.  36.  48.  60.1 72.6 86.4]
+ doubled per sheet [56, 56, 56, 56, 56, 56, 56, 56, 56, 56, 42, 56, 56, 56, 56, 56, 42, 52, 56, 56, 56, 56, 46, 56, 56, 56, 56, 56, 46, 52, 56, 56, 56, 56, 56, 56]
+ near the middle: pairs where steps differ from bits 0 of 2676
+ END exponent [36.   86.35  1.26] | closed loops 254 of doubled inside cells 1644: 0.155 per cell, lengths {6: 254}
+== g2
+most links 4
+100 start 504 inside 336
+ start: cells within 4, 8 steps, exponent [ 69.  365.    2.4]
+ sheets put in 36, by direction {0: 12, 1: 12, 2: 12} | impossible {} | undecided {} | cells 504 -> 4536 | inside cells without 4 links: 0 | 3s
+ cells within 1..8 steps [  5.   13.   25.   41.   61.   85.  113.  145.2]
+ doubled per sheet [56, 56, 72, 64, 64, 88, 72, 80, 96, 72, 88, 104, 80, 104, 112, 88, 120, 120, 96, 136, 128, 104, 152, 136, 112, 80, 136, 112, 184, 144, 120, 200, 152, 128, 216, 160]
+ near the middle: pairs where steps differ from bits 0 of 1910
+ END exponent [ 41.   145.2    1.82] | closed loops 393 of doubled inside cells 3640: 0.108 per cell, lengths {4: 175, 8: 52, 6: 58, 10: 13, 12: 13, 14: 12, 16: 11, 20: 12, 18: 18, 24: 7, 28: 2, 22: 13, 36: 1, 40: 1, 26: 4, 44: 1}
+== g3
+most links 4
+111 start 504 inside 336
+ start: cells within 4, 8 steps, exponent [ 69.  365.    2.4]
+ sheets put in 36, by direction {0: 9, 1: 9, 2: 9, 3: 9} | impossible {} | undecided {} | cells 504 -> 2286 | inside cells without 4 links: 0 | 4s
+ cells within 1..8 steps [  5.   13.2  26.   43.   63.2  86.2 112.1 141.7]
+ doubled per sheet [42, 42, 66, 54, 48, 48, 42, 54, 48, 48, 42, 60, 48, 48, 42, 54, 48, 48, 42, 48, 48, 48, 42, 62, 48, 66, 42, 62, 48, 48, 42, 62, 48, 48, 42, 54]
+ near the middle: pairs where steps differ from bits 0 of 2044
+ END exponent [ 43.05 141.7    1.72] | closed loops 236 of doubled inside cells 1650: 0.143 per cell, lengths {6: 161, 8: 74, 10: 1}

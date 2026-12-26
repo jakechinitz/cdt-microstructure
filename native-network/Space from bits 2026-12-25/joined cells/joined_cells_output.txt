@@ -1,0 +1,27 @@
+run 0 3s
+run 1 3s
+run 2 3s
+cells 40 mean distance 3.43 | within 1,2,3,4,6,8 steps [ 5.  11.8 20.8 29.8 38.7 40. ] | links from a lump to the rest 6.0, how many have each number {4: 2, 8: 2}
+cells 80 mean distance 4.73 | within 1,2,3,4,6,8 steps [ 5.  12.1 22.6 36.4 64.  77.4] | links from a lump to the rest 6.6, how many have each number {4: 3, 6: 2, 8: 2, 10: 1}
+cells 160 mean distance 6.07 | within 1,2,3,4,6,8 steps [  5.   12.2  23.6  41.1  90.6 135.2] | links from a lump to the rest 6.8, how many have each number {4: 6, 6: 4, 8: 2, 10: 2, 12: 1, 14: 1}
+cells 320 mean distance 7.82 | within 1,2,3,4,6,8 steps [  5.   12.3  24.3  43.2 104.7 188.7] | links from a lump to the rest 6.9, how many have each number {2: 1, 4: 12, 6: 7, 8: 6, 10: 2, 12: 1, 14: 1, 16: 2}
+cells 640 mean distance 9.95 | within 1,2,3,4,6,8 steps [  5.   12.1  23.6  42.2 109.  220.7] | links from a lump to the rest 7.0, how many have each number {2: 2, 4: 23, 6: 12, 8: 11, 10: 6, 12: 7, 14: 1, 16: 1, 18: 1}
+growth of mean distance, powers between sizes [0.463 0.358 0.366 0.348] | per doubling adds [1.3  1.33 1.75 2.13]
+pairs of joins on four different links: 300 | both orders allowed and same web 294 | second join no longer allowed in at least one order 6 (allowed in only one order: 0) | pairs sharing a link, not used: 16
+run 0 3s
+run 1 3s
+run 2 4s
+cells 40 mean distance 3.50 | within 1,2,3,4,6,8 steps [ 5.  11.9 20.5 28.8 38.4 40. ] | links from a lump to the rest 6.0, how many have each number {4: 2, 8: 2}
+cells 80 mean distance 4.76 | within 1,2,3,4,6,8 steps [ 5.  12.2 22.8 36.5 63.  76.8] | links from a lump to the rest 6.6, how many have each number {4: 5, 10: 3}
+cells 160 mean distance 6.04 | within 1,2,3,4,6,8 steps [  5.   12.3  24.2  41.8  90.5 136.3] | links from a lump to the rest 6.9, how many have each number {4: 8, 6: 3, 8: 1, 10: 1, 12: 2, 16: 1}
+cells 320 mean distance 7.52 | within 1,2,3,4,6,8 steps [  5.   12.3  24.6  45.1 112.2 200.6] | links from a lump to the rest 6.9, how many have each number {4: 15, 6: 5, 8: 5, 10: 3, 14: 1, 16: 1, 18: 2}
+cells 640 mean distance 9.36 | within 1,2,3,4,6,8 steps [  5.   12.5  25.4  46.6 122.6 251.6] | links from a lump to the rest 6.9, how many have each number {2: 2, 4: 29, 6: 9, 8: 9, 10: 7, 12: 1, 14: 2, 16: 3, 20: 2}
+growth of mean distance, powers between sizes [0.445 0.342 0.317 0.316] | per doubling adds [1.26 1.27 1.48 1.84]
+flat cells 686 | mean distance 7.25 | within 4 steps 83 | walk dimension 3.29 3.65 5.05 | narrowest cut 130 links (parts 511 and 175) | slowest wave 0.2931
+flat cells 2662 | mean distance 11.43 | within 4 steps 83 | walk dimension 3.16 3.20 3.42 | narrowest cut 330 links (parts 665 and 1997) | slowest wave 0.1209
+joined cells 640 | mean distance 10.30 | within 4 steps 44 | walk dimension 1.39 1.50 1.85 | narrowest cut 6 links (parts 348 and 292) | slowest wave 0.0082
+joined cells 1280 | mean distance 11.98 | within 4 steps 41 | walk dimension 1.39 1.47 1.76 | narrowest cut 8 links (parts 839 and 441) | slowest wave 0.0065
+joined cells 2560 | mean distance 13.57 | within 4 steps 46 | walk dimension 1.36 1.42 1.74 | narrowest cut 16 links (parts 879 and 1681) | slowest wave 0.0047
+joined cells 640 | mean distance 9.48 | within 4 steps 43 | walk dimension 1.41 1.49 1.81 | narrowest cut 14 links (parts 160 and 480) | slowest wave 0.0170
+joined cells 1280 | mean distance 11.01 | within 4 steps 40 | walk dimension 1.31 1.39 1.74 | narrowest cut 22 links (parts 958 and 322) | slowest wave 0.0096
+joined cells 2560 | mean distance 12.57 | within 4 steps 46 | walk dimension 1.32 1.42 1.77 | narrowest cut 34 links (parts 640 and 1920) | slowest wave 0.0076

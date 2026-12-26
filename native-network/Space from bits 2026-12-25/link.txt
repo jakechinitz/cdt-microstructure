@@ -1,0 +1,5 @@
+m 20 links per event 7.847498 shortfall x m^2 61.001  shortfall / Lambda (3 pi^2/m^2) 2.0602
+m 40 links per event 7.966063 shortfall x m^2 54.299  shortfall / Lambda (3 pi^2/m^2) 1.8339
+m 100 links per event 7.994955 shortfall x m^2 50.451  shortfall / Lambda (3 pi^2/m^2) 1.7039
+m 1000 links per event 7.999952 shortfall x m^2 48.241  shortfall / Lambda (3 pi^2/m^2) 1.6293
+m 100000 links per event 8.000000 shortfall x m^2 48.002  shortfall / Lambda (3 pi^2/m^2) 1.6212
