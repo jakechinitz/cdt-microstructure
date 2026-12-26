@@ -29,6 +29,8 @@ At the finest cutoff zero vacuum held the initial static geometry exactly. Choos
 
 This precision tests the numerical solution of the chosen reduced action. Spatial homogeneity, isotropy, flat slices and the metric light cone are inputs. In particular this calculation cannot detect a tendency of an unrestricted system to crumple, clump or select another dimension.
 
+**Follow-up with unequal widths.** [The shear test](GROWTH_SHEAR.md) relaxes equality of the three directional expansion rates. A small initial rate difference falls to 0.2501% of its starting value by time 2 at the finest resolution. A pre-existing static aspect ratio remains to within 0.0025%. Isotropic expansion is approached in this homogeneous test. Spatially varying clumps remain untested.
+
 ## 2. A genuine addition with the same exterior
 
 Take a spatial tetrahedron with four distinct outside neighbors. Label its vertices $0,1,2,3$ and introduce four alternate vertices $4,5,6,7$. Take the 16 tetrahedra choosing one vertex from each pair $(i,i+4)$. They form the boundary of a four-dimensional cross-polytope. Remove the all-original tetrahedron. Its complement is a ball of 15 tetrahedra with exactly the same four boundary faces. The dual graph is a four-cube with a vertex removed. Each boundary face belongs to a different new tetrahedron. The parity of the choice of alternate vertices supplies the bipartition, flipped so all four external contacts match the old cell's class.
