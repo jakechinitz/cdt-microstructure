@@ -1,0 +1,47 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Uneven expansion | Sol and Fable</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f4ee;color:#172f38;font:16px/1.5 system-ui;margin:auto;padding:4vh 5vw;max-width:1160px}
+main{background:white;border:1px solid #d5ddd9;padding:1.5rem;border-radius:14px}h1{font:clamp(28px,4vw,46px)/1.12 Georgia;margin:.5em 0}h2{font-size:16px;margin:0}.k{font-weight:650;color:#267366;letter-spacing:.11em;font-size:12px}
+header,nav,.stats,.head{display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+select,button{font:inherit;border:1px solid #b8c7c4;padding:.45rem .8rem;border-radius:8px;background:white;color:#143945}
+button:hover{cursor:pointer;background:#edf4f1}button.active{color:white;background:#155d52}
+small,.info,footer{font-size:14px;color:#4d6368}.stats{padding:1.2rem 0}.stats div{flex:1;min-width:154px;padding-left:12px;border-left:3px solid #a4c3b8}
+strong{display:block;font:600 23px/1.5 system-ui;font-variant-numeric:tabular-nums}
+article{border-top:1px solid #dfe7e4;padding-top:1rem;margin-top:.4rem}
+svg{width:100%;display:block}#steps{display:flex;gap:4px;flex-wrap:wrap}
+footer{margin:1.2rem 0}button{min-width:44px}
+@media(max-width:600px){main{padding:12px}body{padding:16px}.stats div{min-width:125px}button{padding:4px}strong{font-size:19px}svg{height:150px}}
+</style>
+<header><span class="k">SOL AND FABLE &nbsp; / &nbsp; UNEVEN GROWTH</span><select id="case" aria-label="Initial condition"></select></header>
+<h1>Expansion rates converge.<br>Regions keep a memory of their size.</h1>
+<p>Compare six saved moments along a periodic line. Each position represents a layer of space. The vacuum expansion rate is one. The calculation allows the three directions to grow differently.</p>
+<main>
+<nav><b>Proper time</b><div id="steps"></div><label><input type="checkbox" id="zoom"> Rescale each plot</label></nav>
+<section class="stats" id="stats"></section>
+<div class="info"><b style="color:#14685d">━ Selected time</b> &nbsp; <b style="color:#9d7243">┄ Initial</b> &nbsp; · &nbsp; Position runs from left to right through one period.</div>
+<div id="plots"></div>
+</main>
+<footer>4,096 layers · Two translation symmetries · Positive vacuum density · 512 points displayed per line. Statistics use the full saved grid. Curvature error compares local spacetime curvature with de Sitter in the frame of the layer observers. Volume ratios follow the same coordinate intervals. These are classical metric histories. No average over microscopic webs was taken.</footer>
+<script>
+const D=/*DATA*/;
+const el=id=>document.getElementById(id),fmt=x=>Number(x).toPrecision(4);
+const sel=el('case');sel.innerHTML=Object.keys(D).map(k=>'<option>'+k+'</option>').join('');
+let t=5;
+function draw(){
+ const data=D[sel.value],now=data[t],zoom=el('zoom').checked;
+ el('steps').innerHTML=data.map((r,i)=>'<button class="'+(t===i?'active':'')+'" onclick="t='+i+';draw()">'+r.t+'</button>').join('');
+ el('stats').innerHTML=[['Expansion range',fmt(now.Hmin)+' – '+fmt(now.Hmax)],['RMS curvature error',fmt(now.Rrms)],['Largest / smallest volume',fmt(now.volratio)],['Layers per horizon, min.',fmt(now.horizonCells)]].map(([k,v])=>'<div><small>'+k+'</small><strong>'+v+'</strong></div>').join('');
+ el('plots').innerHTML=['Local expansion rate','Volume relative to mean','Directional wave rate'].map((title,j)=>{
+ const ref=j<2?1:0,lines=(zoom?[now]:data).flatMap(r=>r.profile[j]),min=Math.min(ref,...lines),max=Math.max(ref,...lines),span=Math.max(1e-6,max-min),lo=min-.08*span,hi=max+.08*span;
+ const Y=x=>12+127*(hi-x)/(hi-lo),path=r=>r.profile[j].concat(r.profile[j][0]).map((x,i)=>(i?'L':'M')+(90+845*i/512).toFixed(1)+' '+Y(x).toFixed(3)).join('');
+ let svg='<svg role="img" aria-label="'+title+'" viewBox="0 0 950 157" preserveAspectRatio="none">';
+ for(let k of [max,min,...(ref>min+.14*span&&ref<max-.14*span?[ref]:[])]){
+ if(max===min&&k===min)continue;
+ svg+='<text x="80" y="'+(Y(k)+5)+'" text-anchor="end" font-size="14" fill="#52656b">'+(+k.toPrecision(5))+'</text><path d="M90 '+Y(k)+'h845" stroke="'+(k===ref?'#849897':'#dce4e3')+'"/>'}
+ if(!zoom&&t>0)svg+='<path d="'+path(data[0])+'" fill="none" stroke="#b08755" stroke-dasharray="5 5" stroke-width="2"/>';
+ return '<article><div class="head"><h2>'+title+'</h2><small>'+['One third of the volume growth rate','Each region divided by the current mean','Half the difference of the transverse rates'][j]+'</small></div>'+svg+'<path d="'+path(now)+'" fill="none" stroke="#12685b" stroke-width="2.7"/></svg></article>';
+ }).join('');
+}
+sel.onchange=draw;el('zoom').onchange=draw;draw();
+</script></html>
