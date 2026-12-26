@@ -218,6 +218,7 @@ By direct search (`slip.py`, `slip2.py`):
 From the angle sum alone (`neigh.py`, `neigh2.py`, `neigh3.py`), with every block flat and nothing forcing the regions to be equal:
 
 - **In real time they settle.** Regions that start at 1.3 and 0.7 grow at different rates. The difference falls to under 1% of its start in one and a half expansion times. The ratio of sizes stops changing at about 1.5. It does not go back to 1, and it does not run away.
+- **GPT took this much further** (`Uneven growth/UNEQUAL_RESULT.md`). Three free directions, up to 20,480 layers, seven kinds of uneven start, some growing 11 times too fast in places. All seven settle to the de Sitter rate, with a curvature error of at most 0.056% on average. Rerun and checked here up to 4,096 layers. It is classical, varies along one direction, and starts out expanding. A pocket that was shrinking got worse in the short time tested.
 - **The weight alone prefers bumps.** In imaginary time every pattern of unequal sizes is favoured, 20,000 out of 20,000. The pull grows with the number of channels per loop. This is a known trouble of Einstein's action.
 - **So only the number of ways to build a web can keep it smooth.** That cannot be read from the angles. It has to be counted, and that is what the CDT-type runs do.
 

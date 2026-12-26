@@ -12,6 +12,7 @@ Work of December 2026, directed by Jake Chinitz. The calculations were done by t
 | Connected four-link cells can carry the shapes and areas this needs | Exact proof of an eight-cell block | [`gravity/PAIRED_INTERFACE.md`](gravity/PAIRED_INTERFACE.md) |
 | For even, flat, three-dimensional space with a positive vacuum density, the same rule gives de Sitter expansion | Derived and solved step by step, rate within 4 parts in a million at the finest setting | [`growth/GROWTH_BRIDGE.md`](growth/GROWTH_BRIDGE.md) |
 | Different expansion rates even out in this setting, both between directions and between neighbouring places. The difference falls to about 1% or less of its start. Differences in size freeze, they do not vanish | Derived from the angles and solved step by step | [`growth/GROWTH_SHEAR.md`](growth/GROWTH_SHEAR.md), [`checks/neigh2.py`](checks/neigh2.py) |
+| Uneven space that is already expanding settles towards de Sitter. Seven of seven uneven starts did, including one with places growing 11 times too fast. Average curvature error at the end is at most 0.056% | Solved with up to 20,480 layers that vary along one direction. A second solver built on the angles agrees | [`growth/Uneven growth/UNEQUAL_RESULT.md`](<growth/Uneven growth/UNEQUAL_RESULT.md>) |
 | Webs that re-link under the paper's own weight hold steady de Sitter-like shapes at 16,000, 32,000 and 64,000 cells | Registered CDT runs, reported in the companion paper. Larger sizes and independence of the start are not settled | Not in this repository |
 | A block of 15 cells can take the place of 1 with the same outside, and a finer web can be wired in and taken out again | Built and counted | [`growth/GROWTH_BRIDGE.md`](growth/GROWTH_BRIDGE.md) |
 | The smallest re-linking move swaps 12 pieces for 12 others and costs nothing in flat space | Found by direct search | [`checks/slip.py`](checks/slip.py) |
@@ -27,6 +28,7 @@ Work of December 2026, directed by Jake Chinitz. The calculations were done by t
 ## What is not shown
 
 - **That space stays smooth at any size.** This is the main open question. In imaginary time the angle rule by itself favours uneven space ([`checks/neigh3.py`](checks/neigh3.py)). Only the number of ways to build a web can hold it smooth. The registered runs show that this works at the sizes tried. Whether it lasts at larger sizes, and whether it depends on the start, is open.
+- **That every start recovers.** The seven starts were expanding on the whole. A pocket that was shrinking got worse in the short time tested. Differences in size remain after the rates agree.
 - **That fixed links are enough.** They are not. Once the web jitters, gravity on fixed links reaches only about 1.7 root N links, where N is the number of channels in the smallest loop ([`checks/strength.py`](checks/strength.py)). Links must be able to change, and it is not shown that a web that does so stays smooth and three-dimensional.
 - **The strength of gravity at large scales, to high precision.** The match of 0.9975 is for one cell. The registered runs give a large-scale strength of 1.064 times that, with an error of 0.089. That agrees, but only one run counted for the result.
 - **How often new cells appear.** The angle rule does not produce the rules of the growing-web simulation.
@@ -36,7 +38,7 @@ Work of December 2026, directed by Jake Chinitz. The calculations were done by t
 | Folder | Contents |
 | --- | --- |
 | [`gravity`](gravity) | GPT's derivation of the action. Start with `PATCH_RESULT.md`, then `PAIRED_INTERFACE.md` and `PATCH_ANGLES.md`. Results of the checks are in `patch verification/verified.txt` |
-| [`growth`](growth) | From the angle rule to expansion (`GROWTH_BRIDGE.md`, `GROWTH_ANGLES.md`), and the earlier growing-web simulation with its replay, `A growing web.html` |
+| [`growth`](growth) | From the angle rule to expansion (`GROWTH_BRIDGE.md`, `GROWTH_ANGLES.md`), uneven space with an interactive page (`Uneven growth/Uneven expansion.html`), and the earlier growing-web simulation with its replay, `A growing web.html` |
 | [`checks`](checks) | Claude's independent checks. `WHERE WE STAND.md` is the plain summary, `LOG.txt` the full record with pass marks, failures and corrections |
 | [`archive`](archive) | Everything earlier: the first networks of 23 and 24 December, dropped ideas, and side calculations of 25 December. Kept for the record |
 
@@ -44,6 +46,6 @@ Work of December 2026, directed by Jake Chinitz. The calculations were done by t
 
 Python 3 with NumPy, SciPy and SymPy, plus mpmath for `gravity` and Numba for the growing web. Run each script from a copy of its own folder, because some refuse to overwrite their tables. In `gravity`, start with `patch_exact.py`. In `checks`, `loops2.py` takes seconds, and `strength.py` must be run before `strength2.py`. `slip.py` searches for about seven minutes.
 
-All of GPT's `gravity` scripts except `local_history.py` were rerun by Claude. They passed, and both tables came out identical. `growth_shear.py` was rerun too and matched apart from rounding. In `checks`, `neigh2.py` and `neigh3.py` need JAX. `neigh.py` holds the angle sum they use, and its own stepping is a kept first attempt that fails.
+All of GPT's `gravity` scripts except `local_history.py` were rerun by Claude. They passed, and both tables came out identical. `growth_shear.py` was rerun too and matched apart from rounding. `Uneven growth` was rerun up to 4,096 layers and matched, and its equations were checked symbolically with `checks/uneven_check.py`. Its large snapshot files are left out, and `layers.py` makes them again. In `checks`, `neigh2.py` and `neigh3.py` need JAX. `neigh.py` holds the angle sum they use, and its own stepping is a kept first attempt that fails.
 
 Some notes link to the papers or to files that are not in this repository. Large snapshot tables are left out. A few links inside the notes were changed when files moved to these folders.

@@ -784,3 +784,9 @@ RESULT, ON PAPER 8.
     So only the number of ways to build a web can hold it smooth. The pull is N times stronger with N channels: for sizes off by 10% it is 0.04 per event at N = 1 and 3.75 at N = 100. Few channels per loop help here, many hurt.
  WHAT THE RUNS ALREADY SAY (companion paper, 04_registered_alpha7_results). There cells re-link under the paper's own weight, with 1 and 3 channels per triangle. Steady de Sitter-like shapes at 16k, 32k and 64k cells; the sign of the bad phase does not grow up to 128k. NOT settled: independence of the start (undetermined), and larger volumes (a published fit puts this weight in the other phase at large volume).
 CORRECTION. In ON PAPER 6 I quoted an old pilot, 1.498 of G* at large scales. The registered result is newer: G_vol/G_0 = 1.064 with error 0.089, so 1.061 of G*. Bare 0.9975. They agree within the error. One run counted for this; the 64k and 128k runs give 1.00 and 1.05, reported only.
+
+CHECK OF GPT's "Uneven growth" (25 Dec, 21:02). PASS.
+ Equations: worked out from the metric with uneven_check.py. The three evolution rules, the energy rule and the momentum rule are exactly Einstein's with a vacuum term.
+ Rerun here: main solver at 512 to 4096 layers (1,012 rows agree to 1e-12), unequal, clock and dip to 4096, strong case at 4096, the separate solver built on the spatial angles (to 1e-5), the four-dimensional angle check (to 3e-4), the viewer (72 views). Not rerun: 8192, 10240 and 20480 layers.
+ What it adds to ON PAPER 8: three free directions, waves, strong starts (rates up to 11 times), 7 of 7 expanding starts settle, worst RMS curvature error 0.056%.
+ What it is: the smooth equations in the main solver, the angles in the second. One direction of variation. Classical. Expanding at the start. A contracting pocket got worse, not better, in the short time tested. Sizes keep a memory.
