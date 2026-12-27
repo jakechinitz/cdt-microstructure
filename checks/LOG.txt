@@ -1266,3 +1266,44 @@ A. Leak every tick, share gamma per unit of size. Clean line, large size, solves
  Rate follows dark energy only while D is below about 1-r^2: the leak must be smaller than the dark energy itself. With NO dark energy a small leak still gives growth, sqrt(2D).
 B. If only the TOTAL number of renewals is recorded (H.14's share depends on n-m only), the outcome is exactly an even mix of leak-free runs with price q + lambda. Checked to 6e-17. So that record keeps the Einstein relation in each branch and makes the price a constant that differs between branches (as in unimodular gravity).
 17:30 Jake: stop deriving everything, one unified build (GPT), put everything on GitHub laid out like GPT's assessment. Records, start phase, export: research backlog.
+
+TWO CHECKS FOR THE UNIFIED BUILD (26 Dec, after 17:44, on GPT's Integrated geometry). Folder "Solver and loop". Small runs.
+A. State as a sum of M plain products (cost M x regions x heights) instead of 32 per connection (32^6 per region in 3D). Exact ring states, r 0.85, t 1.5, overlap 0.99 and spread within 5%: M = 6, 8, 12 for 2, 3, 4 regions. Passed the mark. Scaling to 27 not known. My 17:42 suggestion of splitting the start did not work as written and is replaced by this.
+B. Total curvature of a closed space of equal-edge tetrahedra = 2 pi N - (6 arccos(1/3) - 2 pi) T. Counts only, no shape. So the angle action read on a space slice acts as a price per point: -1.18 for reconnecting, +2.98 for keeping faces. It can tell the two filling rules apart but cannot reward smoothness. Shape can only enter through how many meshes there are (as in CDT) or through unequal lengths, or angles in time.
+ANGULAR FEEDBACK (GPT, 17:53, read only). Its shape term is alpha c (3(b-B) + E - 3B), b = occupied cubes, E = occupied contacts. Once every cube holds a unit, b = B and E = 3B, so the term is exactly 0 for ANY heights. In its data the largest value is rounding. A better solver cannot reveal a larger effect: the mesh rule only asks occupied or not. What is left is a price of -0.118 per added point, which moves q = -1.98 to -2.098, past the edge.
+
+FIRST SUM OVER WHOLE WEBS, ONE DIRECTION OF BIRTHS (26 Dec, after 18:05). Folder "One direction sum".
+Price list: four numbers fail on general arrangements (up to 1.1; GPT found the same, 18:06). One price per 2x2x2 pattern (256 numbers, none fitted) is exact on 2 of 9 unseen ragged shapes and off by 0.004-0.19 in total cost on the rest. Strict mark 0.01 failed; in the weight at most 0.015 per 19-event shape.
+Sampler agrees with an exact sum (18 places, strength 1) within 3 standard errors.
+32^3 places, two starts, 12 settings: starts agree. Filled share at z=1: weight off 0.500, 0.0459 0.507, 0.0768 0.511, tripled 0.532. Neighbour pairs within 0.002 of chance. Events per tick spread like chance.
+Web built from it: ball growth power 3.9-4.0 as the flat web, never more than 8 links. No crumpling. Dimension was put in, it survives.
+MEANING. (1) At the smallest scale the paper's weight is worth about 0.02 per event and counting about 0.7. Counting decides. (2) So exact mixed costs matter much less than WHICH webs are allowed and how they are counted. A four-direction run with the weight off would already show most of the answer. (3) No expansion here: extra events that end give their space back. Size can only change through rows that do not end.
+
+ROWS THAT LAST, AND THE PORT RULE (26 Dec, after 18:10). Folder "Lasting rows".
+EXACT: links across a cut change by the sum of (out - in) of the events between. A web with 4 in and 4 out everywhere can never grow, whatever its weight. Net unused inputs per event = 12 H. Checked on a sampled web, 8 of 8.
+Give every unused side link a factor w. The one-direction sum is then the 3D Ising magnet, K = -ln(w)/2, turning point w = 0.642. Above: scatter, a lasting row dissolves. Below (0.5): a lasting row lasts, but no new one started by itself. Size wanders (what expansion needs) only close to the turning point: mean square change per event 0.29 0.50 0.78 1.06 over 1 2 4 8 ticks at w = 0.642.
+So one direction alone does not give expansion. The unknown that decides: what does an unused link cost. The paper has every bond shared by two cells; the start of a row breaks that.
+18:11 Jake asks if this way (list, moves, sample, look) is quicker, like CDT. Yes.
+
+A WEB THAT CAN FORGET ITS START (26 Dec, after 18:17). Folder "Free web".
+Paper on the cost of an unused link, my reading: no free price. Weight = bond trace, a half bond has trace 1, a factor per vertex is excluded, slice factors D = 1. So unused links are free or forbidden.
+SIGN CORRECTION: the paper's weight is exp(+kappa C). "One direction sum" and "Lasting rows" used exp(-kappa C). Effect there about 0.01 in filled share. Conclusions unchanged.
+FLAW FOUND: in both, the flat start could never be removed, so size was held in place by hand.
+New sampler: state is only the web, no event marked as original, any event can be added or removed by a local rule. Checks passed.
+Weight off: does not freeze and does not collapse. Becomes tangled: about 5 dimensions instead of 4, 1.5 of 4 inputs unused, 4-6% of events full. Two of three starts agree, a long thin box is remembered.
+MEANING: counting over ALL such webs is too loose. The set of allowed webs is the missing rule: only webs with a proper 4D filling. GPT has that.
+
+HINGES FROM THE WEB ITSELF (26 Dec 18:38-). Folder "Hinges from links".
+GPT asked: do the cells already say which hinges belong together? For full events YES: a pair of faces names one hinge, follow it round, no search. For events with unused links NO.
+Loop reading in the free web: rule Q (quarter turns) breaks the paper's flat rule, out. Rule F (flat m-sided cells) keeps it. Paper's strength: ball at 6 1.31 to 1.49 times flat, FAIL. Fixed topology, no number: 1.16 to 1.33 times flat, NOT PASSED (mark 1.15).
+On paper: a flat-sided cell against a full cell needs 7 of its 8 links. No finite one-family patch of births has that. So births in the four-link web are points, not cells, and links do not fix the geometry.
+18:40 GPT: do not enforce commuting squares. Right, dropped.
+NEXT (proposal): an event = five four-faced cells meeting (Q.11b's own piece). Every pair of the five shares exactly one hinge. No unused faces. k cells in, 5-k out, so number can grow. No slices put in, only arrows. Not 0.326, not the old runs.
+
+WHEN MUST LOOPS CLOSE, AND EQUAL FACES (26 Dec 18:47-). Folder "Loops and equal faces".
+All loops closed = flat space only (proof: steps commute; checked by force on small webs). Free web: 1 to 2 percent of loop turns closed. Births that finish themselves: broken loops only on the moving edge, count grows as its length. But that is the old sheet birth with the hidden rest (test 59).
+Paper has two cells: cage (H.9a, rings 6m, angle 60 degrees, never positive bend) and tetrahedron (App. J); 7636 leaves the map open. 7608 already names the space change: a Pachner move swaps a ball for a ball.
+FIVE-CELL EVENT WITH ALL FACES EQUAL: rigid. Two real-time shapes, no dial. A: 2 regular space-like cells + 3 light-like, boost between the two exactly ln 2 (cosh 5/4). B: 4 light-like + 1 time-like. Open: do they fit together, and hinge weight at light-like walls.
+
+WHOLE UNIVERSE BUILD STARTED (26 Dec 18:55-19:17). Folder "Free webs 2026-12-26/Whole universe", see STATUS.txt. Five-cell events, GPT's alpha = 1 and causal rule, weight 4^points, no slices. Light-like A/B shapes and four-link births parked.
+Checks: exact small 4-spheres PASS; GPT's causal.py on a 1,066-piece web PASS; odds check with causal labels OPEN. No physics result yet.

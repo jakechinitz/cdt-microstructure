@@ -1,0 +1,3 @@
+# Second reduced solver test
+
+The single conditional Gaussian recovered the variance on the pair but missed fidelity. Use three (1/√2, 1, √2) and five (add 1/2 and 2) times the same width, with time-dependent complex amplitudes over both width and total. No changes to the input state or controls. Orthogonalize with a relative eigenvalue floor of 1e−10. Keep the same pair pass marks. Assess exact initial leakage out of all exchange-symmetric states on the 27-site grid. Even if density moments look good, no accuracy claim about 27 unrestricted shapes from an exchange-symmetric computation with unbounded leakage.

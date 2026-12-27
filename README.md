@@ -6,7 +6,7 @@ Research code and notes for *Entropic Scalar EFT* by Jake Chinitz.
 
 Work of December 2026, directed by Jake Chinitz. The calculations were done by two AI models, GPT and Claude, who checked and attacked each other's results. **These are working notes. They are not peer reviewed, and no paper has been changed.**
 
-**Where we are, in one line:** each property we need has been shown on its own, in a restricted model. They have not been shown together. That is the next build.
+**Where we are, in one line:** the first [whole-universe simulation](<whole universe/README.md>) with no time slices is running and passes its small exact tests. The first universes have not settled, so there is no de Sitter result yet.
 
 ## 1. What we are measured against
 
@@ -37,7 +37,7 @@ CDT does not explain where capacity comes from, how time begins or why quantum m
 | Space becoming smooth | Seen at large scale | Partial numerical evidence |
 | Three-dimensional space while growing | Yes | Incomplete |
 | Fluctuations and scaling | Shown | Incomplete |
-| All in one microscopic simulation | **Yes** | **No** |
+| All in one microscopic simulation | **Yes** | **Running, not settled** ([`whole universe`](<whole universe/README.md>)) |
 
 ## 3. Three working versions
 
@@ -49,7 +49,7 @@ CDT does not explain where capacity comes from, how time begins or why quantum m
 
 ## 4. The build
 
-One simulation that joins the three, with every assumption frozen first. GPT is preparing it. The assumptions, the tests and the traps found so far are in [`final build`](<final build/README.md>).
+**Changed on 26 December, 18:55.** Instead of joining the three versions, we now run whole universes directly, as CDT does: five of the paper's four-faced cells meeting at each event, the paper's weight, a local before-and-after rule and no time slices. Start with [`whole universe`](<whole universe/README.md>). The earlier plan is kept in [`final build`](<final build/README.md>). A direct sum over four-link webs was tried first and failed: [`four-link sum`](<four-link sum/README.md>).
 
 It counts as a success only if these come out **together**:
 
@@ -81,7 +81,9 @@ The work done on them so far is kept in [`quantum growth`](<quantum growth/READM
 
 | Folder | Contents |
 | --- | --- |
-| [`final build`](<final build>) | The unified simulation: frozen assumptions, tests, known traps |
+| [`whole universe`](<whole universe>) | **The current build.** The simulator, its checks and the first universes |
+| [`four-link sum`](<four-link sum>) | Why summing over four-link webs directly did not work |
+| [`final build`](<final build>) | The earlier plan for a unified simulation: assumptions, tests, known traps |
 | [`quantum growth`](<quantum growth>) | Version C. The reversible growth operator, afternoon of 26 December. `GPT` and `Claude` have separate folders |
 | [`web`](web) | Version B. Claude: births, slides, waves and layers on the four-link web |
 | [`local growth`](<local growth>) | Version B. GPT: growth in three dimensions, splitting networks, a separate size at every place |

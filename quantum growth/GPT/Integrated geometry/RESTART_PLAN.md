@@ -1,0 +1,3 @@
+# Test propagation through compression
+
+The snapshot diagnostic picks rank 32 as the first tested value passing all its marks. Test repeated propagation for the two-region model at cap 448, truncate at each 0.25 interval, enforce the triangle, renormalize, and continue with that state. Compare to the untruncated cap 448 reference. Check r=0.99, 0.85 and 1. Require throughout <1% mean error and <5% relative standard deviation error, final infidelity below 0.001. Record energy drift, losses and time reversal. Test rank 8 as a negative control. No claim of acceleration. Full inter-checkpoint propagation, then truncation, cannot directly solve 27 regions. A stored rank representation plus a fixed cap mask reconstructs each checkpoint.

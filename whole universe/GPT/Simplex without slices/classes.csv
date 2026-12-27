@@ -1,0 +1,35 @@
+mask,edges,T,labelled,tri0,tri1,tri2,tri3,allS_tetra,det2G,at_1,at_7,at_5/8,at_2,at_3
+0,,0,1,10,0,0,0,5,5,Lorentzian,Lorentzian,Lorentzian,Lorentzian,Lorentzian
+1,01,1,10,7,3,0,0,2,-x*(3*x - 8),OK,Euclidean,OK,OK,Euclidean
+3,01 02,2,30,5,4,1,0,1,-4*x**2 + 12*x - 3,OK,Euclidean,OK,OK,Euclidean
+7,01 02 03,3,20,4,3,3,0,1,-3*x**2 + 12*x - 4,OK,Euclidean,OK,OK,OK
+15,01 02 03 04,4,5,4,0,6,0,1,8*x - 3,OK,OK,OK,OK,OK
+19,01 02 12,3,10,3,6,0,1,0,-x**2*(4*x - 9),Lorentzian,Euclidean,Lorentzian,Lorentzian,Euclidean
+20,03 12,2,15,4,6,0,0,0,x**2*(x - 6)*(x - 2),Lorentzian,Euclidean,Lorentzian,Euclidean,Euclidean
+21,01 03 12,3,60,3,5,2,0,0,(x**2 - 3*x - 3)*(x**2 - 3*x + 1),null,Euclidean,OK,Lorentzian,Euclidean
+23,01 02 03 12,4,60,2,5,2,1,0,x*(x**3 - 8*x**2 + 16*x - 4),Lorentzian,Euclidean,Lorentzian,Lorentzian,Euclidean
+28,03 04 12,3,30,2,7,1,0,0,-x*(8*x**2 - 17*x + 4),Lorentzian,Euclidean,Lorentzian,Euclidean,Euclidean
+29,01 03 04 12,4,60,2,4,4,0,0,-4*x**3 + 8*x**2 + 4*x - 3,null,Euclidean,OK,Lorentzian,Euclidean
+31,01 02 03 04 12,5,30,2,2,5,1,0,-x*(4*x**2 - 13*x + 4),Lorentzian,Euclidean,Lorentzian,Lorentzian,Euclidean
+54,02 03 12 13,4,15,2,4,4,0,0,-(2*x - 7)*(2*x - 1),OK,Euclidean,OK,OK,OK
+55,01 02 03 12 13,5,30,1,5,2,2,0,-x*(4*x**2 - 13*x + 4),Lorentzian,Euclidean,Lorentzian,Lorentzian,Euclidean
+58,02 04 12 13,4,60,1,6,3,0,0,x*(x - 2)*(x**2 - 10*x + 4),null,Euclidean,Lorentzian,Euclidean,Euclidean
+59,01 02 04 12 13,5,60,1,4,4,1,0,(x**2 - 7*x + 1)*(x**2 - 3*x + 1),null,Euclidean,Lorentzian,Lorentzian,Euclidean
+62,02 03 04 12 13,5,60,1,3,6,0,0,-4*x**3 + 9*x**2 + 4*x - 4,null,Euclidean,OK,Lorentzian,Euclidean
+63,01 02 03 04 12 13,6,60,1,2,5,2,0,-4*x**3 + 16*x**2 - 8*x + 1,Lorentzian,Euclidean,Lorentzian,Lorentzian,Lorentzian
+126,02 03 04 12 13 14,6,10,1,0,9,0,0,12*x - 7,OK,OK,OK,OK,OK
+127,01 02 03 04 12 13 14,7,10,1,0,6,3,0,x*(9*x - 4),Lorentzian,Lorentzian,Lorentzian,Lorentzian,Lorentzian
+183,01 02 03 12 13 23,6,5,0,6,0,4,0,-x**3*(3*x - 8),Lorentzian,Euclidean,Lorentzian,Lorentzian,Euclidean
+184,04 12 13 23,4,10,0,9,0,1,0,-x**3*(7*x - 12),Lorentzian,Euclidean,Lorentzian,Euclidean,Euclidean
+185,01 04 12 13 23,5,60,0,6,3,1,0,-x*(4*x**3 - 4*x**2 - 9*x + 4),null,Euclidean,Lorentzian,Euclidean,Euclidean
+187,01 02 04 12 13 23,6,60,0,4,4,2,0,-x*(3*x**3 - 4*x**2 - 8*x + 4),null,Euclidean,Lorentzian,Lorentzian,Euclidean
+191,01 02 03 04 12 13 23,7,20,0,3,3,4,0,-x**2*(4*x**2 - 12*x + 3),Lorentzian,Euclidean,Lorentzian,Lorentzian,Euclidean
+207,01 02 03 04 14 23,6,15,0,4,4,2,0,-x**2*(x - 2)*(7*x - 2),Lorentzian,Euclidean,Lorentzian,Euclidean,Euclidean
+220,03 04 12 14 23,5,12,0,5,5,0,0,5*(x**2 - 3*x + 1)**2,null,Euclidean,Lorentzian,Lorentzian,Euclidean
+221,01 03 04 12 14 23,6,60,0,3,6,1,0,-(2*x - 1)*(4*x**2 - 10*x + 1),null,Euclidean,Lorentzian,Lorentzian,Euclidean
+223,01 02 03 04 12 14 23,7,60,0,2,5,3,0,-(x**2 - 3*x + 1)*(3*x**2 + 3*x - 1),null,Euclidean,Lorentzian,Lorentzian,Euclidean
+254,02 03 04 12 13 14 23,7,30,0,1,7,2,0,-x*(4*x**2 - 17*x + 8),Lorentzian,Euclidean,Lorentzian,Lorentzian,Lorentzian
+255,01 02 03 04 12 13 14 23,8,30,0,1,4,5,0,-x**2*(3*x**2 - 12*x + 4),Lorentzian,Euclidean,Lorentzian,Lorentzian,Lorentzian
+495,01 02 03 04 13 14 23 24,8,15,0,0,6,4,0,(2*x - 1)*(6*x - 1),Lorentzian,Lorentzian,Lorentzian,Lorentzian,Lorentzian
+511,01 02 03 04 12 13 14 23 24,9,10,0,0,3,7,0,x**2*(8*x - 3),Lorentzian,Lorentzian,Lorentzian,Lorentzian,Lorentzian
+1023,01 02 03 04 12 13 14 23 24 34,10,1,0,0,0,10,0,5*x**4,Lorentzian,Lorentzian,Lorentzian,Lorentzian,Lorentzian

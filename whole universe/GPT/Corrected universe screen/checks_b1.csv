@@ -1,0 +1,13 @@
+file,causal,N4,N0,peak,clock_triangles
+n2048_0_b1.txt,True,2160,148,223,8
+n2048_0_b1_mid.txt,True,2152,150,200,22
+n2048_3_b1.txt,True,2094,138,435,286
+n2048_3_b1_mid.txt,True,2188,139,488,236
+n2048_6_b1.txt,True,2132,140,253,104
+n2048_6_b1_mid.txt,True,2138,151,266,88
+n512_0_b1.txt,True,544,56,130,28
+n512_0_b1_mid.txt,True,606,53,153,22
+n512_3_b1.txt,True,584,51,161,70
+n512_3_b1_mid.txt,True,558,58,145,96
+n512_6_b1.txt,True,610,72,121,92
+n512_6_b1_mid.txt,True,564,68,149,28

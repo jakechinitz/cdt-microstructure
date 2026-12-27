@@ -1,0 +1,4 @@
+from,to,labelled_up,labelled_down,distinct,reachable
+7,8,62,18,12,12
+8,9,664,312,278,257
+9,10,30000,25766,25434,23736

@@ -1,0 +1,3 @@
+# Exploratory postulate after the symmetric tie
+
+Both observed minimum-change ties trade pairs with a forward path against pairs needing a backward step. Test a secondary preference for the fewest distinct simplex edges unsupported by any directed path. Count each edge once, independent of incidence. Use full reachability in the finite graph. No angular data enter the decision. Reject uniqueness if a third solve can recover a different optimum. Check all six repaired pilot classes, plus wider search domains for the two ties. Use an identical rule on an untested patch if feasible. Measure sensitivity to missing candidate simplices separately. This is a new assumption motivated by the first two ties.

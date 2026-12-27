@@ -1,0 +1,30 @@
+HINGES READ STRAIGHT FROM THE WEB (written before running, 26 Dec, after 18:38)
+
+IDEA. An event is a cell, a link is a face shared by two cells, and a hinge is where two faces of a cell meet. So a hinge is named by TWO link families. Follow it: enter a cell by one face, leave by the next used face in that pair's fixed order (+f,+g,-f,-g), and repeat until the loop closes. The loop is the ring of cells round that hinge. No search, no filling, no radius.
+
+WHAT IS FIXED: names of links, hence which edge of a shared face lands on which. WHAT IS MY RULE: an unused face is skipped.
+
+WEIGHT exp(K C), C = sum of (full turn - angles round the hinge).
+ Reading Q: every corner is a quarter turn. C/2pi = rings - 1.5 links.
+ Reading F: a cell with m used faces in a plane is a flat m-sided shape, angles add to (m-2) half turns. Then C/2pi = rings - links + events, added over the six planes (pieces with no loop count zero).
+ K = 0.050 or 0.084 (the two readings times the area 1.0887 of the hinge). 0 and larger values are controls, not candidates.
+
+CHECKS: flat web C = 0. Rings in flat web all have 4 cells. A plain extra event on a link must carry no weight (the paper: flat subdivision has no weight). Change in C computed locally = change recomputed from the whole web.
+
+QUESTION. With the paper's K, does the free web become four-dimensional? Marks: half-size radius ball at 6 within 15 percent of flat (1125 at 8^4) = pass. Above 1.3 times flat = still tangled = fail.
+18:40 GPT: commuting squares must NOT be enforced, one-event birth breaks them. Checked: true (loop x-g, x, y, z, x-g+f has 5 cells). Never enforced here.
+CHECKS PASSED: flat C = 0 both readings, all flat rings 4 cells, local = global change exactly.
+
+RESULT 1 (4096 events, 9000 sweeps): ball at 6, flat 1125. Weight off 1755-1794. Reading F: 1649-1681 (K 0.050), 1469-1540 (K 0.084). Reading Q: 1405-1484. FAIL at both strengths (needs within 15 percent). Moving the right way. A plain extra event: reading F change 0 (right), reading Q -1.5 (wrong: breaks the paper's flat rule). Q is out.
+
+RULE 2 (written before running). For each pair of families (f,g), the f and g links alone with their loops form a surface, a "sheet". In the flat web each sheet is a plane (a torus in the closed box). FIXED TOPOLOGY: a move is refused if it changes events - links + loops summed over sheets (no new handles). CDT also fixes topology. No number. Symmetric for add and remove. Weight off (the F sum is then constant, so the weight drops out anyway).
+Same marks. Starts 8x8x8x8, 6x6x6x6 grown, 4x8x8x16.
+WEAKNESS KNOWN BEFORE RUNNING: sheets flat in topology is weaker than, and not the same as, a proper 4D filling.
+
+RESULT 2, FIXED TOPOLOGY. Ball at 6 (flat 1125): 1402-1501 from 8^4, 1300-1381 from 6^4 grown. 1.16 to 1.33 times flat; last readings 1.33 and 1.23. Mark was 1.15: NOT PASSED. 4x8x8x16 still remembers its shape (1155-1184). Loops up to 140 cells long. At 20736: ball at 6 1608-1770 against 1285.
+
+WHY, ON PAPER (no simulation needed).
+ 1. Both faces used: the hinge is fixed by the pair of names. No search. Yes to GPT's question, for full events.
+ 2. If a cell is flat-sided and sits against a full cell, the face they share has six sides. Each side leads to a DIFFERENT other face of the new cell. So the new cell needs at least 7 faces: at most one unused link.
+ 3. A first birth has 2 links. Any FINITE patch of births on one family has a corner event (largest a, then b, then c) with at most 5. So no finite patch of births on one family is made of flat-sided cells. (Peeling check: cubes of side 2, 3, 5, 9 leave nothing at 7 links.) Several families together: not proven.
+ SO in the four-link web a new event cannot be a solid flat cell. It can only be a point, and then links alone do not say which hinges exist. That is GPT's search-radius trouble, at its root.

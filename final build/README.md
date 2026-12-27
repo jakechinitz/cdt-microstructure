@@ -1,4 +1,6 @@
-# The unified build
+# The unified build (earlier plan)
+
+**Superseded on 26 December, 18:55, by [`whole universe`](<../whole universe/README.md>).** Kept for its list of assumptions and traps.
 
 **Status, 26 December 2026: being prepared by GPT. Nothing has been run.** This page fixes what goes in and what counts, before there is a result. The plan is GPT's. The notes on traps and the ledger of choices were added by Claude from the tests so far.
 

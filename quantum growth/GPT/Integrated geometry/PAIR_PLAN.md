@@ -1,0 +1,5 @@
+# Fallback after the spread gate failed
+
+The 27-region product approximation misses most of the pair variance. Retain its outputs as diagnostics only. Apply the favourable periodic retriangulation directly to the exact entangled pair probabilities to test what can still be claimed. This is a two-region control, never a 3D interacting quantum validation.
+
+Take unchanged K=48, cap 448, r=.85, .99 and 1. Compare initial, half-duration and terminal distributions at durations 1.5, 2, 2. Reproduce the means for the previous r values at all shared times. Repeat the r=1 control at cap 320. Use 24 stratified joint draws from each distribution sorted by total extras then second height. Partition the reference torus into two halves for this deliberately coarse pair. Place each stream in its own half, hold the seed fixed within each sample across snapshots. Treat results as a diagnostic of spatial observables for a given instantaneous distribution. No paths or branch decisions. If approximation or topology fails, report the failure. No adjustment of r or flags.

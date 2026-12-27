@@ -1,0 +1,44 @@
+{
+  "flat": {
+    "N": 1296,
+    "arrows": 5184,
+    "square": {
+      "agree": 7776
+    },
+    "hinge_turn": {
+      "closed": 15552
+    },
+    "hexagons": 5184
+  },
+  "birth": {
+    "N": 1297,
+    "arrows": 5185,
+    "square": {
+      "open": 9,
+      "agree": 7770,
+      "differ": 3
+    },
+    "hinge_turn": {
+      "open": 24,
+      "closed": 15534,
+      "mismatch": 6
+    },
+    "hexagons": 5178
+  },
+  "death": {
+    "N": 1295,
+    "arrows": 5177,
+    "square": {
+      "agree": 7752,
+      "open": 15,
+      "differ": 3
+    },
+    "hinge_turn": {
+      "closed": 15480,
+      "open": 48,
+      "mismatch": 12
+    },
+    "hexagons": 5160
+  },
+  "reachable_masks": 175
+}
