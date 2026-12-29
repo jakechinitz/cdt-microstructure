@@ -1,0 +1,5 @@
+run,frames,degree,checked,vertices
+thin_on,300,10,31,3177
+spread_on,300,10,31,3012
+contactA_on,300,10,31,3084
+contactB_on,300,10,31,3095

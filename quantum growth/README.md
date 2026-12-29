@@ -36,6 +36,8 @@ A region is a **line** of cells that can get longer or shorter. Every step adds 
 | `Return phase` | What is the energy of doing nothing? | Two consistent answers |
 | `Port returns` | Can the price come from counting ports? | Yes, with a postulate. Gives the nearby-rank rule |
 | `Three dimensional growth` | Which starts expand on a 3D grid? | Large, smooth, phase-aligned ones |
+| `Integrated geometry` | Can the shapes be summed over while space grows? | The refill rule passes length scaling, the split rule fails |
+| `Angular feedback` | Does the angle rule steer the shape? | No. Once every region is filled it only acts as a price per point |
 
 ## Claude, in order
 
@@ -52,6 +54,7 @@ In each folder `RULE.txt` has the question and pass marks, written before the ru
 | `Even growth` | Does GPT's net-link rule make growth even? | Yes on two lines |
 | `Seven lines` | And with six neighbours each? | It stops, because of layers |
 | `Nearby ranks` | Does GPT's newer rule avoid that? | Yes. One pass mark missed |
+| `Solver and loop` | Is there a cheaper way to store many regions at once? | Yes for up to four (6, 8 and 12 plain products for 2, 3 and 4 regions). Larger is not known |
 
 ## Set aside
 

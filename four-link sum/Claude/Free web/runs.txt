@@ -1,0 +1,31 @@
+checks: removable in flat web 500 of 500, add-then-remove 300 of 300, size back 1, broken links 0
+start 8x8x8x8 N 4096 ball 2 4 6 8: 41 317 1125 2371
+sweep 8000 N 4107 price -4.594 | unused inputs an event 1.528, full events 0.05, bare beads 0.06 | ball 2 4 6 8 10: 27 302 1673 3653 4101 | broken 0
+sweep 16000 N 4101 price -4.644 | unused inputs an event 1.519, full events 0.05, bare beads 0.05 | ball 2 4 6 8 10: 24 286 1674 3694 4097 | broken 0
+sweep 24000 N 4066 price -4.973 | unused inputs an event 1.520, full events 0.04, bare beads 0.05 | ball 2 4 6 8 10: 28 343 1877 3782 4065 | broken 0
+sweep 32000 N 4013 price -4.973 | unused inputs an event 1.519, full events 0.04, bare beads 0.04 | ball 2 4 6 8 10: 23 285 1694 3679 4011 | broken 0
+sweep 40000 N 4045 price -4.973 | unused inputs an event 1.527, full events 0.04, bare beads 0.04 | ball 2 4 6 8 10: 25 313 1777 3733 4044 | broken 0
+accepted add 0.006 remove 0.006
+checks: removable in flat web 500 of 500, add-then-remove 300 of 300, size back 1, broken links 0
+start 6x6x6x6 N 1296 ball 2 4 6 8: 41 285 779 1171
+sweep 8000 N 4086 price -4.355 | unused inputs an event 1.643, full events 0.08, bare beads 0.07 | ball 2 4 6 8 10: 26 309 1644 3592 4077 | broken 0
+sweep 16000 N 4096 price -4.568 | unused inputs an event 1.642, full events 0.07, bare beads 0.07 | ball 2 4 6 8 10: 29 346 1861 3790 4094 | broken 0
+sweep 24000 N 4095 price -4.638 | unused inputs an event 1.637, full events 0.07, bare beads 0.06 | ball 2 4 6 8 10: 27 312 1726 3715 4092 | broken 0
+sweep 32000 N 4131 price -4.638 | unused inputs an event 1.623, full events 0.07, bare beads 0.06 | ball 2 4 6 8 10: 24 282 1656 3715 4127 | broken 0
+sweep 40000 N 4149 price -4.638 | unused inputs an event 1.620, full events 0.06, bare beads 0.06 | ball 2 4 6 8 10: 22 270 1620 3734 4147 | broken 0
+accepted add 0.007 remove 0.007
+checks: removable in flat web 500 of 500, add-then-remove 300 of 300, size back 1, broken links 0
+start 4x8x8x16 N 4096 ball 2 4 6 8: 40 278 888 1800
+sweep 8000 N 4098 price -4.464 | unused inputs an event 1.477, full events 0.06, bare beads 0.05 | ball 2 4 6 8 10: 27 295 1330 2792 3898 | broken 0
+sweep 16000 N 4086 price -4.643 | unused inputs an event 1.497, full events 0.05, bare beads 0.05 | ball 2 4 6 8 10: 26 277 1298 2791 3891 | broken 0
+sweep 24000 N 4066 price -4.717 | unused inputs an event 1.499, full events 0.05, bare beads 0.04 | ball 2 4 6 8 10: 25 275 1308 2844 3916 | broken 0
+sweep 32000 N 4132 price -4.717 | unused inputs an event 1.507, full events 0.04, bare beads 0.05 | ball 2 4 6 8 10: 26 283 1338 2905 3986 | broken 0
+sweep 40000 N 4148 price -4.717 | unused inputs an event 1.519, full events 0.04, bare beads 0.05 | ball 2 4 6 8 10: 22 251 1258 2799 3957 | broken 0
+accepted add 0.007 remove 0.007
+checks: removable in flat web 500 of 500, add-then-remove 300 of 300, size back 1, broken links 0
+start 12x12x12x12 N 20736 ball 2 4 6 8: 41 321 1285 3485
+sweep 1000 N 20747 price -3.877 | unused inputs an event 1.465, full events 0.06, bare beads 0.07 | ball 2 4 6 8 10: 28 322 1984 7078 14751 | broken 0
+sweep 2000 N 20717 price -4.127 | unused inputs an event 1.473, full events 0.06, bare beads 0.06 | ball 2 4 6 8 10: 28 336 2065 7345 15230 | broken 0
+sweep 3000 N 20799 price -4.127 | unused inputs an event 1.486, full events 0.06, bare beads 0.06 | ball 2 4 6 8 10: 26 314 2014 7358 15434 | broken 0
+sweep 4000 N 20849 price -4.127 | unused inputs an event 1.484, full events 0.06, bare beads 0.06 | ball 2 4 6 8 10: 29 343 2123 7658 15788 | broken 0
+accepted add 0.013 remove 0.013

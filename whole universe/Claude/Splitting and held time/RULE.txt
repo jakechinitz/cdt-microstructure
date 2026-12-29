@@ -1,0 +1,33 @@
+GPT'S POINT SPLITTING, FROM BOTH SIDES (written before running, 26 Dec, after 20:30)
+GPT's new move splits a point into an earlier and a later copy. It adds a point, which is what my runs could not do. Put together with my faster moves. Weight unchanged.
+TEST, about a minute each. 1,000 pieces, 10 steps. LOW = usual start. HIGH = 12 s at a high point price first.
+MARKS: points agree within 5 percent, busiest point within 20 percent, round trip within 20 percent, over the last quarter.
+WATCH: the round trip is now free. CDT keeps it fixed. If it keeps growing, the universe is turning into a long thin tube: that is not de Sitter.
+
+RESULT 1 (last quarter)     points      busiest     round trip
+ 1,000 pieces  LOW / HIGH   212 / 225   7.7 / 6.9%   18 / 23
+   500 pieces  LOW / HIGH   125 / 133   11.7 / 9.3%  12 / 15
+ Points 6 percent apart (mark 5, just missed), without splitting they were 60 percent apart. Busiest: 11 percent (pass) and 23 percent (miss, noisy). Round trip 20 to 25 percent apart: miss. Big step forward all the same.
+TEST 2 (written before running). IS IT A TUBE? Round trip against size, from a short (5 or 10) and a long (20 or 30) start. L ~ size^q. q about 0.25: four-dimensional. q above 0.6: a long thin tube.
+
+RESULT 2. 500 pieces: 12 (short start, rising) and 20 (long start). 2,000: 13 (short start, rising) and 44 (from 30, still rising). q is about 0.9 or more. IT IS A TUBE when time is free. Not de Sitter.
+TEST 3 (written before running). HOLD THE ROUND TRIP, as CDT holds its number of slices. A split or merge that would change the shortest round trip is refused, both ways alike. An assumption CDT also makes. 10 steps, 1,000 and 2,000 pieces, LOW and HIGH, 60 s.
+ MARKS: round trip exactly 10 at every reading. Points within 5 percent between starts, busiest within 20 percent.
+
+RESULT 3, round trip held at 10 (last two readings averaged)
+                   points      busiest      widest/narrowest V
+ 1,000 LOW/HIGH    144 / 134   13.0/14.1%   3.6 / 4.4
+ 2,000 LOW/HIGH    248 / 256   10.4/ 9.0%   9.3 / 7.4      one hump in both
+ 2,000: points 3 percent apart, busiest 14 percent: PASS. 1,000: points 7 percent apart: just missed (single noisy readings).
+ Round trip: 10 or 11 at every reading. My reading looks from 40 random points, so 11 can be a miss of the shortest. The 1,000 HIGH run read 11 throughout and refused most splits: it had slipped to 11 before the hold began. NOT exactly held in that run.
+TEST 4 (written before running). IS THE HUMP REAL? 2,000 pieces (two seeds) and 4,000. Average over the second half, lined up on the busiest point, with and without the pieces touching it. REAL if, without them, the middle 6 of 20 bins still hold at least 1.5 times the outer 10.
+
+RESULT 4. Middle against outer, with / without the pieces that touch the busiest point:
+ 2,000 LOW 1.74 / 1.38   2,000 HIGH 1.35 / 0.98   4,000 (10 steps) 1.69 / 1.36   4,000 (20 steps) 1.36 / 1.19
+ MARK 1.5 FAILED in all four. The hump is mostly the crowded point. Beyond it space is lumpy, with several bumps that hardly move in a minute. NO de Sitter hump.
+ Points at 2,000 in this pair: 232 and 268, 14 percent apart (3 percent in the pair before). So "the starts agree" holds for some pairs, not all.
+WHERE THINGS STAND
+ Good: GPT's splitting removes most of the memory of the start (points 60 percent apart became 3 to 14 percent).
+ Good: holding the round trip works and is needed. Free, time becomes a tube.
+ Open: one crowded point, slow lumps, no hump.
+NEXT (proposal). KNOWN-ANSWER CHECK. Run this same simulator at a setting where CDT is known to give de Sitter. If a hump shows at 2,000 to 4,000 pieces in a minute, the tool can see one, and its absence here is about our weight or lengths. If not, these runs are too small to judge anything.

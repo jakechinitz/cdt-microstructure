@@ -1266,3 +1266,327 @@ A. Leak every tick, share gamma per unit of size. Clean line, large size, solves
  Rate follows dark energy only while D is below about 1-r^2: the leak must be smaller than the dark energy itself. With NO dark energy a small leak still gives growth, sqrt(2D).
 B. If only the TOTAL number of renewals is recorded (H.14's share depends on n-m only), the outcome is exactly an even mix of leak-free runs with price q + lambda. Checked to 6e-17. So that record keeps the Einstein relation in each branch and makes the price a constant that differs between branches (as in unimodular gravity).
 17:30 Jake: stop deriving everything, one unified build (GPT), put everything on GitHub laid out like GPT's assessment. Records, start phase, export: research backlog.
+
+TWO CHECKS FOR THE UNIFIED BUILD (26 Dec, after 17:44, on GPT's Integrated geometry). Folder "Solver and loop". Small runs.
+A. State as a sum of M plain products (cost M x regions x heights) instead of 32 per connection (32^6 per region in 3D). Exact ring states, r 0.85, t 1.5, overlap 0.99 and spread within 5%: M = 6, 8, 12 for 2, 3, 4 regions. Passed the mark. Scaling to 27 not known. My 17:42 suggestion of splitting the start did not work as written and is replaced by this.
+B. Total curvature of a closed space of equal-edge tetrahedra = 2 pi N - (6 arccos(1/3) - 2 pi) T. Counts only, no shape. So the angle action read on a space slice acts as a price per point: -1.18 for reconnecting, +2.98 for keeping faces. It can tell the two filling rules apart but cannot reward smoothness. Shape can only enter through how many meshes there are (as in CDT) or through unequal lengths, or angles in time.
+ANGULAR FEEDBACK (GPT, 17:53, read only). Its shape term is alpha c (3(b-B) + E - 3B), b = occupied cubes, E = occupied contacts. Once every cube holds a unit, b = B and E = 3B, so the term is exactly 0 for ANY heights. In its data the largest value is rounding. A better solver cannot reveal a larger effect: the mesh rule only asks occupied or not. What is left is a price of -0.118 per added point, which moves q = -1.98 to -2.098, past the edge.
+
+FIRST SUM OVER WHOLE WEBS, ONE DIRECTION OF BIRTHS (26 Dec, after 18:05). Folder "One direction sum".
+Price list: four numbers fail on general arrangements (up to 1.1; GPT found the same, 18:06). One price per 2x2x2 pattern (256 numbers, none fitted) is exact on 2 of 9 unseen ragged shapes and off by 0.004-0.19 in total cost on the rest. Strict mark 0.01 failed; in the weight at most 0.015 per 19-event shape.
+Sampler agrees with an exact sum (18 places, strength 1) within 3 standard errors.
+32^3 places, two starts, 12 settings: starts agree. Filled share at z=1: weight off 0.500, 0.0459 0.507, 0.0768 0.511, tripled 0.532. Neighbour pairs within 0.002 of chance. Events per tick spread like chance.
+Web built from it: ball growth power 3.9-4.0 as the flat web, never more than 8 links. No crumpling. Dimension was put in, it survives.
+MEANING. (1) At the smallest scale the paper's weight is worth about 0.02 per event and counting about 0.7. Counting decides. (2) So exact mixed costs matter much less than WHICH webs are allowed and how they are counted. A four-direction run with the weight off would already show most of the answer. (3) No expansion here: extra events that end give their space back. Size can only change through rows that do not end.
+
+ROWS THAT LAST, AND THE PORT RULE (26 Dec, after 18:10). Folder "Lasting rows".
+EXACT: links across a cut change by the sum of (out - in) of the events between. A web with 4 in and 4 out everywhere can never grow, whatever its weight. Net unused inputs per event = 12 H. Checked on a sampled web, 8 of 8.
+Give every unused side link a factor w. The one-direction sum is then the 3D Ising magnet, K = -ln(w)/2, turning point w = 0.642. Above: scatter, a lasting row dissolves. Below (0.5): a lasting row lasts, but no new one started by itself. Size wanders (what expansion needs) only close to the turning point: mean square change per event 0.29 0.50 0.78 1.06 over 1 2 4 8 ticks at w = 0.642.
+So one direction alone does not give expansion. The unknown that decides: what does an unused link cost. The paper has every bond shared by two cells; the start of a row breaks that.
+18:11 Jake asks if this way (list, moves, sample, look) is quicker, like CDT. Yes.
+
+A WEB THAT CAN FORGET ITS START (26 Dec, after 18:17). Folder "Free web".
+Paper on the cost of an unused link, my reading: no free price. Weight = bond trace, a half bond has trace 1, a factor per vertex is excluded, slice factors D = 1. So unused links are free or forbidden.
+SIGN CORRECTION: the paper's weight is exp(+kappa C). "One direction sum" and "Lasting rows" used exp(-kappa C). Effect there about 0.01 in filled share. Conclusions unchanged.
+FLAW FOUND: in both, the flat start could never be removed, so size was held in place by hand.
+New sampler: state is only the web, no event marked as original, any event can be added or removed by a local rule. Checks passed.
+Weight off: does not freeze and does not collapse. Becomes tangled: about 5 dimensions instead of 4, 1.5 of 4 inputs unused, 4-6% of events full. Two of three starts agree, a long thin box is remembered.
+MEANING: counting over ALL such webs is too loose. The set of allowed webs is the missing rule: only webs with a proper 4D filling. GPT has that.
+
+HINGES FROM THE WEB ITSELF (26 Dec 18:38-). Folder "Hinges from links".
+GPT asked: do the cells already say which hinges belong together? For full events YES: a pair of faces names one hinge, follow it round, no search. For events with unused links NO.
+Loop reading in the free web: rule Q (quarter turns) breaks the paper's flat rule, out. Rule F (flat m-sided cells) keeps it. Paper's strength: ball at 6 1.31 to 1.49 times flat, FAIL. Fixed topology, no number: 1.16 to 1.33 times flat, NOT PASSED (mark 1.15).
+On paper: a flat-sided cell against a full cell needs 7 of its 8 links. No finite one-family patch of births has that. So births in the four-link web are points, not cells, and links do not fix the geometry.
+18:40 GPT: do not enforce commuting squares. Right, dropped.
+NEXT (proposal): an event = five four-faced cells meeting (Q.11b's own piece). Every pair of the five shares exactly one hinge. No unused faces. k cells in, 5-k out, so number can grow. No slices put in, only arrows. Not 0.326, not the old runs.
+
+WHEN MUST LOOPS CLOSE, AND EQUAL FACES (26 Dec 18:47-). Folder "Loops and equal faces".
+All loops closed = flat space only (proof: steps commute; checked by force on small webs). Free web: 1 to 2 percent of loop turns closed. Births that finish themselves: broken loops only on the moving edge, count grows as its length. But that is the old sheet birth with the hidden rest (test 59).
+Paper has two cells: cage (H.9a, rings 6m, angle 60 degrees, never positive bend) and tetrahedron (App. J); 7636 leaves the map open. 7608 already names the space change: a Pachner move swaps a ball for a ball.
+FIVE-CELL EVENT WITH ALL FACES EQUAL: rigid. Two real-time shapes, no dial. A: 2 regular space-like cells + 3 light-like, boost between the two exactly ln 2 (cosh 5/4). B: 4 light-like + 1 time-like. Open: do they fit together, and hinge weight at light-like walls.
+
+WHOLE UNIVERSE BUILD STARTED (26 Dec 18:55-19:17). Folder "Free webs 2026-12-26/Whole universe", see STATUS.txt. Five-cell events, GPT's alpha = 1 and causal rule, weight 4^points, no slices. Light-like A/B shapes and four-link births parked.
+Checks: exact small 4-spheres PASS; GPT's causal.py on a 1,066-piece web PASS; odds check with causal labels OPEN. No physics result yet.
+
+LONG TIME CIRCLES (26 Dec 19:42-19:51). Folder "Free webs 2026-12-26/Whole universe/Long time circles".
+CDT fixes total time too, so GPT's unchanged round trip need not be a fault. Circles of 10 and 20 steps, 8,000 pieces, two starts. No blob from the even starts: mark failed. Busiest point agrees between starts (3.7 and 3.8 percent at 20 steps). Number of points still differs and is drifting together, so not settled. Bottleneck: moves are too slow.
+
+FASTER MOVES AND FIRST SETTLED-LOOKING UNIVERSE (26 Dec 19:53-20:22). Same folder, FASTER.txt.
+Better choice of moves, same weight, passes GPT's 18-web list. 20 steps, 2,000 pieces: thin and even starts now agree on busiest point (7.3, 7.4 percent), V ratio (5.6, 5.9) and average shape. Points 6 percent apart, still creeping. Shape: one narrow hump about 3 steps wide on a level floor of 0.75. Not de Sitter; more like CDT's collapsed direction. Small, not a verdict.
+8,000 pieces: not settled. Jake: tests must be short. About a minute each from here.
+
+BOTH SIDES, SPLITTING, HELD TIME (26 Dec 20:19-20:50). Folders "Whole universe/Both sides" and "Whole universe/Splitting and held time" (RULE.txt in each).
+1. The spike seen earlier is mostly one crowded point.
+2. All earlier big runs were stuck with too few points. True number near 0.2 a piece at 1,000 pieces.
+3. GPT's point splitting + my faster moves: starts go from 60 percent apart to 3 to 14 percent.
+4. With the round trip free, time grows into a tube (12 to 20 steps at 600 pieces, over 40 at 2,000). So hold it fixed, as CDT does. Works.
+5. Held at 10 or 20 steps, 2,000 and 4,000 pieces: lumps, one crowded point, NO de Sitter hump. Mark failed.
+NEXT: known-answer check of the simulator at a setting where CDT gives de Sitter.
+
+KNOWN-ANSWER CHECK (26 Dec 20:43-20:55). Folder "Whole universe/Known answer check". Our simulator with CDT's slices.
+CDT's best setting: no single hump in a minute at 1,500 or 5,000 pieces, so a minute is short even for CDT.
+Paper's weight at equal lengths, with slices, nothing tuned: at 2,000 pieces ONE HUMP WITH THIN TAIL, same average shape from two starts (top 5.1 times the tail in both). 4,000 not settled. De Sitter or collapse not known.
+CDT's map: this setting lies beside the edge of the collapsed phase, where single crowded points are expected. The lever is the time/space length ratio. Next: scan it, report all.
+GPT found and fixed a leak in my held round trip ("Local time trades/Fixed_period_patch.zip").
+
+CHECK OF GPT'S "Local mixing" (26 Dec 21:28-21:50). Folder "Whole universe/Check of new moves".
+New moves: right odds (own test: 4 seeds with old moves only stay where the new moves lead). The BLOCK move (changing a group of arrows at a point) opens most of the allowed webs. Old moves alone sat at mismatch 0.45, true value 0.91.
+So every slice-free run before it, mine and GPT's, saw only a small part: tube, two-sided tests, crowding numbers need redoing. Runs with slices are not touched.
+Busiest point failing is within plain noise, 6 to 23 independent looks a run. Held time holds through every point (10 to 14).
+
+ONE UNIVERSE OR MANY (26 Dec 21:43-21:55). Folder "Whole universe/One or many".
+Cut each web at all its smallest necks (5 cells), count parts. No clock needed. GPT's 12 webs at 512: 31 to 54 parts, largest 8 to 19 percent. Bigger, thin start, one minute: largest part falls 36 to 21 percent at 2,048 and 98 to 47 percent at 4,096 while necks multiply. Even start: no necks in a minute at 2,048 and up, but at 512 it broke up too.
+Not settled above 512. Leaning: equal lengths, no slices = many small universes. Next lever: time/space length ratio.
+
+WEIGHT OR COUNTING (26 Dec 22:07-22:25). Folder "Whole universe/Weight or counting".
+Slice-free, equal lengths, held time 10. Counting alone: 60 to 67 percent of the web in one part at 640 pieces, 94 to 95 percent at 1,400, both starts agree. Paper's factor 4 a point: 14 to 15 percent, both starts agree. In between it falls smoothly, breaking between factors 1 and 2. So the paper's weight, not the pieces, breaks the slice-free universe up. GPT's local count (121 against 8) does not carry over to whole webs. Counting alone is a control, not the theory.
+GPT, 22:15, "Counting control", 12 runs, own code: at 1,024 pieces largest part 80 percent counting alone, 25 with the paper's weight. Same answer as mine, found separately.
+Paper J.10 already has this weight: equal lengths gives kappa_0 = 2 ln 2 = ln 4. So the translation is right. With slices it was tested there to 40,000 and does not settle. Labels on cells (left out so far): exact sums give -0.21 a neck, right direction, several times too weak.
+THE OPEN NUMBER IS r, the whole number of channels on a time triangle (J.12). Point factor 4^r. r = 1: slice-free, breaks up. r >= 2: slices follow from the pieces. Next: derive r, no runs that choose it.
+
+0.326 AGAIN (26 Dec 22:25). Folder "Whole universe/Channel count check". r = 3 is exactly the old large-run setting. Parity (r odd) is right but needs one channel on a space face and tetrahedral side faces. GPT's premise "distinct, each the smallest" selects 1, not 3: "unequal" is the undeclared choice. Large runs there: fine to 128k, two of four stutter at 260k, unresolved. Proposal: "a tick renews every label once" (C.8) forbids two sheets of space meeting at a point, so slices follow for r = 1 as well.
+
+GROUPING CELLS (26 Dec 22:36-22:55). Folder "Whole universe/Grouping check". GPT's counting is exact (13 webs). Its sign reversal is not safe: it summed only 2->8, the rarest of the four small insertions. With 2->4, 4->6 and 3->3 in, first order, Delta goes down in both of its cases. The paper's own rule (what no record keeps is summed) picks the summed case, also down. Grouping does not give 1 and 3 channels either.
+
+PAIRED FACES CHECK (26 Dec 22:44-23:00). Folder "Whole universe/Paired faces check". GPT's face rule leaves only the two sliced pieces. My slices-only simulator gives the same averages (points 100, 101 against 99, 100). So it is the sliced equal-length model = paper J.10, which fails its size test at 40,000. New and good: slices now follow from the face rule from ordinary starts. Not new: the universe itself.
+
+CONTACT BRIDGE CHECK (26 Dec 22:59-23:08)
+Folder: Free webs 2026-12-26/Whole universe/Contact bridge check (NOTE.md, RULE.txt, data).
+GPT's finding confirmed. Shortest loop held at 10: no touching layers. Loosened: layers touch.
+New: with the lowest allowed loop at 4 the hold refuses zero moves at 512, 1,024 and 2,048 pieces. The loop settles by itself (5 to 9). The layer count D stays 10 without being held.
+Touching points stay at about 4 to 7 while the web grows, so unsliced pieces fall: 32%, 11%, 8%.
+Correction: exact slices do NOT follow from the face rule. The L=10 hold kept them exact. The face rule gives mostly sliced webs with a few touching points.
+Limits: one-minute runs, thin start only, single runs at 512 and 2,048. No de Sitter measurement.
+Suggested next: drop the loop hold, keep D only, compare touching and thin starts at 2,048 and 4,096.
+
+START AGREEMENT CHECK (26 Dec 23:09-23:15)
+Folder: Free webs 2026-12-26/Whole universe/Start agreement check (NOTE.md, RULE.txt, data).
+GPT's "independence from the start: failed" should read NOT SETTLED YET. Its contact starts begin beside the thin start and drift away later. Settling takes 200 to 800 sweeps, so its late halves hold only about 4 to 18 independent looks.
+512 pieces, four starts, 14,000 sweeps: gaps shrink and the class order reverses. Two of three marks pass, distance misses narrowly (0.28 against 0.22). R-hat still 1.18 to 1.28.
+Touching points: about 0.6 per layer in all eight 10-layer runs and both 5-layer runs. This already agrees between starts.
+Return to fully layered: rare. One in two 5-layer runs (mark was 10, not met).
+J.10 (equal lengths, sliced) used 400 sweeps and two seeds; the paper itself asks for longer runs. Treat it as open.
+Suggested next: longer runs before any new move.
+
+MIXED VOLUME MOVES CHECK (26 Dec 23:39-23:48)
+Folder: Free webs 2026-12-26/Whole universe/Mixed volume moves check (NOTE.md, RULE.txt, code, data).
+GPT timed its two volume moves alone, where each must stall. Mixed into the ordinary sampler they help: hump size moves 1.85 times faster per second (range 1.20 to 2.83), better on all 4 starts. Mark met.
+Each move changing one part is normal. Standard CDT moves do the same and work by alternating. A single coupled move is not required.
+The volume profile needs about 1,000 to 2,000 sweeps to settle. Runs so far had 3,000 to 6,000. Need roughly 100,000 to 200,000 without the new moves (my earlier 80,000 was too low).
+Limits: 200-sweep horizon, one mixing ratio, no equilibrium or de Sitter result.
+Suggested next: one long mixed run from the four starts, then judge agreement.
+
+LONG MIXED RUN (26 Dec 23:50 - 27 Dec 01:12)
+Folder: Free webs 2026-12-26/Whole universe/Long mixed run (NOTE.md, RULE.txt, result.txt, data, code).
+Four starts, 100,000 sweeps each, 1,024 pieces. The starts have nearly come together: R-hat 1.01 to 1.06 (mark 1.05, one quantity at 1.056; looks per chain 17 to 131, mark 100). Rule verdict: not settled, by a small margin. GPT's separate chains give the same averages.
+GPT's volume moves cut the settling time of the hump from about 8,000 to about 3,000 sweeps. Safety check at 512 passed.
+Volume per layer: one hump with a thin part, same from all starts: 41 42 51 93 190 244 175 91 54 45.
+WARNING: from 512 to 1,024 pieces the hump gets narrower (about 0.85 times). De Sitter needs it wider (about 1.3 times). Tiny sizes, not a verdict.
+Suggested next: hump width at 2,048 and 4,096. No new moves.
+
+2,048 PIECES, EARLY READING (27 Dec 08:10-08:35)
+Folder: Free webs 2026-12-26/Whole universe/Bigger webs (RULE.txt, data, controls.tar.gz, width2.py).
+Two opposite starts, about 28,000 sweeps each, first third dropped. PAUSED at 08:33, saved in data/*.state.
+ even start:   effective layers 5.79 +- 0.27, connected width 3.59 +- 0.25, neighbour link 0.70
+ humped start: effective layers 6.31 +- 0.23, connected width 4.04 +- 0.18, neighbour link 0.71
+Starts agree within errors. At 1,024: 5.5 +- 0.1, about 3.0, 0.6. By RULE.txt this reads WIDENS on both measures. Only 8 to 20 looks per run, so errors are rough. Not a de Sitter result.
+Correction: the 0.85 narrowing was overstated. My width ignored layer order, centring blurred the 512 hump, and 20 is not the smallest layer (16 seen).
+512 source for w = 6.27: the 55,000 to 65,000 sweep runs in Long mixed run/control.tar.gz, folder s.
+Controls (exact slices, k0 = 2.0, Delta = 0.4): two 1,024 starts disagree on connected width (3.13, 2.31), so not settled. The 2,048 control had 13,000 sweeps, too short. No reading.
+
+NEW WEBS AGAINST THE OLD CDT RUNS (27 Dec 08:45). Read only, same measure: connected width at half height, 3-layer smoothing for the old 80-slice runs, thin background removed.
+ Old, Delta 0.326: 64k (N4 145,000) width 12.0, 13.0. 260k (N4 592,000) H1 17.0, H2 17.2, H3 20.2, H4 16.0. Growth about 1.41 for 4.08 times the size. De Sitter expects 1.42.
+ New: 1,024 width 2.8. 2,048 width 3.6, 4.0 (early).
+ width / N4^(1/4): old 0.58 to 0.73 at 260k, new 0.50 at 1,024 and 0.53 to 0.59 at 2,048. Different edge lengths, so the constant need not match.
+ Busiest point: old 3.0 to 3.3% at 64k, 1.7 to 2.5% at 260k. New 17.7% at 1,024, 14% at 2,048.
+ So widening alone does NOT separate new from old: the old runs widened correctly too. They failed on start agreement and alternating layers (H3, H4) at 260k. That still has to be tested here.
+ Next check: busiest point per layer, and whether it alternates layer to layer, on the saved frames.
+
+STUTTERING CHECK (27 Dec 08:46-08:55). Folder: Whole universe/Stuttering check (RULE, stutter.py, alternate.py, result.txt). Saved frames only.
+No stuttering seen beyond the smooth CDT setting at 1,024 and 2,048. Formal rule verdict UNCLEAR, since one of the two checks was flawed (smooth CDT fails it too).
+Watch the alternation rank at larger size: 0.61 at 1,024, 0.68 and 0.77 at 2,048. A known stuttering example at 2,048 is still needed to prove the test can catch it.
+
+FASTER SAMPLER AND FINAL 2,048 READING (27 Dec 10:12-10:20, Claude's check)
+Speed: compared the benchmark files myself. 24 of 24 file pairs match byte for byte, apart from the elapsed-time bytes. The speed-up is safe on those tests. It went live at 10:07.
+2,048 pieces, 10 layers, 100,000 sweeps per start (first third dropped): effective layers 5.33 +- 0.32, 5.54 +- 0.44. Connected width 3.29 +- 0.20, 3.46 +- 0.25. Starts agree.
+1,024, same measure (four chains): effective 5.62, connected 2.86.
+By Bigger webs/RULE.txt: connected width UP (1.17 times, de Sitter needs about 1.19). Effective layers FLAT. De Sitter-like needed both, so NOT MET.
+CORRECTION: my early "widens on both" at 28,000 sweeps did not hold for effective layers.
+4,096 at about a quarter done: starts still far apart (effective 9.2 and 6.1 on 10 layers). No reading.
+Stuttering: GPT's replay of the old runs shows T does catch it (C15 T -0.37, C40 +0.15, H3 and H4 negative in every kept frame). New webs at 1,024 and 2,048 had T above 0.
+Settling at 2,048 is slow: 5 to 12 looks per run. Use the speed-up for longer runs before larger sizes.
+
+4,096 PROGRESS LOOK (27 Dec 10:57, 53,000 to 58,000 of 100,000 sweeps). No verdict, starts not yet in agreement.
+Average pieces per layer, last 3,000 sweeps, centred:
+ 20 layers even:   34 29 26 30 33 30 36 87 290 719 1055 895 455 177 47 40 32 26 26 30 (connected width 3.3, last quarter)
+ 20 layers humped: 31 31 30 31 29 36 73 223 506 774 861 724 431 135 33 33 32 27 28 29 (4.7)
+ 10 layers humped: 46 71 238 491 773 876 730 519 255 101 (5.1)
+ 10 layers even: still spread out, thinnest 239. Not settled.
+On 20 layers both starts made one hump about 8 layers long with a thin stretch of about 30 per layer.
+
+4,096 FINISHED (27 Dec 11:47, 100,000 sweeps each, first third dropped). Read by Claude 12:03.
+ Connected width: 10 layers even 4.01 +- 0.30, humped 4.01 +- 0.27. 20 layers even 3.70 +- 0.22, humped 4.20 +- 0.17. Starts agree within 2 errors on both rings, and the two rings agree.
+ By size (10 layers): 512 2.68, 1,024 2.86, 2,048 3.37, 4,096 4.01. From 1,024 to 4,096: 1.40 times. De Sitter needs 1.41.
+ Effective layers: 10 even 7.5 +- 1.1 (only 3 looks, hump formed late, after about 70,000 sweeps), 10 humped 6.24 +- 0.25, 20 even 6.04 +- 0.24, 20 humped 6.51 +- 0.21. At 1,024: 5.62.
+ Rule (Bigger webs/RULE.txt): connected width WIDENS. Effective layers up in the humped 10-layer run, not settled in the even one. So the full two-measure mark is still open.
+ Stuttering T +0.16, +0.23, +0.28, +0.23. No sign of it.
+
+8,192 STUTTER WARNING, 20 layers even start (27 Dec 12:57, Claude's check on saved frames)
+Per 10 frames (2,000 sweeps), T: ... +0.11 +0.04 -0.09 -0.14 +0.02 +0.06. Alternation size: ... 0.057 0.080 0.145 0.172 0.102 0.070.
+A real episode at about 28,000 to 32,000 sweeps, close to the old stuttering size (C15 0.22, clean 0.04 to 0.06), now fading.
+It came just after this web finished merging two humps into one (two humps at 9,000 sweeps, one broad hump at 18,000). The humped partner is clean throughout (T +0.20 to +0.57).
+Not a failure and not cleared. Mark set now: a problem if, over the last third of the 100,000 sweeps, average T is below 0 by 2 errors or average alternation size is above 0.12. Cleared if T is above 0 by 2 errors and size is under 0.08.
+
+8,192 NEAR THE END (27 Dec 14:50, about 90 to 99% done). Claude's check on committed frames.
+10 layers even: STUTTERS. T by 20,000 sweeps +0.07 +0.06 -0.10 -0.19 -0.46, alternation size 0.05 to 0.32. Two giant points two sheets apart (for example 1,158 and 1,214 pieces, 462 between them).
+1,024 LIMIT: confirmed in the source (block move refuses points above 1,024; CAP 1,024 in the split and merge code). That run was above it 39% of the time overall, 99% in the last third. T was already below 0 when the biggest point averaged 940, so the limit did not start it. It may block recovery.
+20 layers humped: T +0.34 +0.26 +0.16 by thirds. Above 1,024 only 2% of the time, never in the last third.
+WIDTH: predicted 4.7 in advance. Seen 4.00 +- 0.11 (20 layers humped), 4.13 +- 0.14 (10 layers even); GPT gives 4.0 for both 20-layer runs. At 4,096 it was 4.0. So NO GROWTH from 4,096 to 8,192. The limit cannot explain this in the 20-layer humped run.
+PROPOSED before 16,384: raise the limit, then restart the stuttering web with the limit on and off, and a clean web with it off. MARK: if the freed copy gets T above 0 by 2 errors in its last third while the limited copy stays below 0, the limit was trapping it. If the freed copy stays below 0, the stuttering is the model's own at this size.
+
+PAIRED REPLAY, Claude's note (27 Dec 15:15). GPT's two copies start from sweep 0 of even10, not from the stuttering endpoint. They must stay identical until a point reaches 1,024 pieces, so identical at 4,800 says nothing yet. It also does not test recovery. The recovery test needs the finished even10 endpoint, limit on and limit off.
+Jake's stop rule: if the freed stuttering web does not recover, do not release 16,384. GPT's queue currently releases 16,384 on implementation checks only.
+
+DEAD MOVES, Claude's check (27 Dec 15:33). GPT's proof (arrow_rigidity/RESULT.md) reads correct: with exactly two owners per spatial triangle, the label of each tetrahedron containing x is fixed by the ones without x. Data agree: 0 ordinary splits and 0 merges in about 1,170 saved run files, 1,024 to 8,192.
+CONSEQUENCE: the 1,024 limit guarded the arrow-block and ordinary split/merge moves, which can never succeed. Only the contact split/merge was really affected. So raising the limit is less likely to free the stuttering web than hoped.
+NOT shown: that a needed move is missing. The moves CDT itself uses (2-8, 4-6, 2-4, 3-3) are all present, and both 2-8 and 4-6 were seen working in the slices-only check.
+
+WHAT IS WRONG WITH THE MODEL (27 Dec 15:52, Claude, from the paper and October tests; reading only, no runs)
+1. Paper J.10 (line 13593) already puts this setting (k0 = 2 ln 2, Delta = 0) on the published edge of the stuttering phase and says it is not the de Sitter phase. The 8,192 result agrees with that.
+2. Cause in plain terms: one channel on a time face, same as on a space face (r = 1), gives Delta = 0. Time and space links are treated alike. Delta is what holds off stuttering.
+3. Cell labels (left out here) act the right way but weakly: October, 8k tuned, biggest point 378 instead of 496, worth about +0.07 in Delta.
+4. WEAK ASSUMPTION: equal lengths was selected by "one physical event per piece". J.10 calls that an additional convention, and J.11 does not derive it (its profile fits want about 7 to 22 pieces per event).
+5. Layer height at a = 2.53: r = 1 gives 3.0 ticks, r = 2 4.8, r = 3 6.9, r = 4 9.0, r = 5 11.1. So choosing r is the same question as how many ticks one layer lasts.
+6. r = 3 is the old 0.326 setting (H3, H4 stuttered). r = 5 passes the parity rule and gives (3.42, 0.585). Neither may be picked because of its phase. The tick count must be derived first.
+Suggested: stop scaling the r = 1 model. No 16,384.
+
+TICKS PER LAYER (27 Dec 16:05, Claude, paper only). Folder: Free webs 2026-12-26/Ticks per layer/NOTE_CLAUDE.md.
+r = 1 was chosen in J.10 with event volume 1. C.8 derives 3.80. With that value an equal-length piece holds only 0.25 to 0.44 events, so the reason for r = 1 is gone.
+Same rule corrected: exactly one event per piece needs r of 3.1 to 3.4. Nearest allowed r = 3 (0.88 to 0.98 events). At least one event: r = 5.
+Not unique yet. "One event per piece" is still a convention, and "thinnest layer possible" would give r = 1.
+
+SETTLED ON PAPER (27 Dec, Claude and GPT separately): records and events do NOT fix the layer height. My lean to "at least one event" is withdrawn.
+Allowing layers to touch forces equal lengths (GPT's proof). r = 1 fails with and without touching, so drop it. For r of 3 or more, slices follow from the lengths.
+r is the shape of the bricks (same edge, same G0): one odd whole number against CDT's two free numbers. Physics must not depend on it.
+Honest test: r = 5 (3.422, 0.585) on the old H engine, four marks set in Ticks per layer/NOTE_CLAUDE.md, including G_vol/G0 in 0.80 to 1.25. Not started.
+
+R = 5 GO (27 Dec 16:25). Jake: "we're gonna rip it". Claude checked GPT's pilots: couplings match an independent calculation to 12 digits. Marks locked in Free webs 2026-12-26/Five channels/RULE_R5.txt before the long run.
+
+R = 5 INTERIM (28 Dec 05:35, about 155,000 of 200,000 sweeps). Official local score L (read_71_a4, protective U check shown separately), last half so far. Clean at or below 0.135, stuttering at or above 0.165.
+ C40 0.025 (U 0.077), C40B 0.078 (U 0.106): clean. C15 0.152 (U 0.160): between, last 40,000 sweeps 0.173. C15B 0.180 (U 0.203): stuttering.
+ For comparison r = 3 at 64k read 0.085 to 0.126. No dead zone. Shapes: widths 12 to 14, biggest points 2.3 to 3.0 percent, close in all four.
+ Not a verdict. RULE_R5.txt is read at 200,000. Script: Five channels/interim_L.py
+
+R = 5 (28 Dec 08:30). GPT built a replica-exchange sampler (R5 200k/Exchange). Engineering checks pass, benefit unknown. The four live runs are untouched. A 1,000-sweep pilot is queued behind them.
+Important find by GPT: all four r = 5 starts share one ancestor (A5c), so they are not independent. Two fresh webs now exist. Rule addendum 1 written: fresh pair plus the two rough extensions.
+
+R = 5 AT 200,000 (28 Dec 14:40): UNDECIDED under RULE_R5. L -0.03, 0.090, 0.151, 0.146. See Five channels/READING_200k.txt. Rough runs easing late, smooth runs drifting up late.
+Fresh web 8171 shows alternation in GPT's exchange test, fresh 3299 does not. To be confirmed on the ordinary sampler.
+
+FRESH WEBS, CORRECTION BY CLAUDE (28 Dec 14:45). GPT is right (Exchange/HELPER_EXPOSURE_41K.md): fresh8171 spent 60% of the quoted stretch in the slot that favors stuttering, and later eased. fresh3299 is no longer clean. My "fresh8171 stutters by itself" and "the other is clean" are withdrawn.
+Size of the nudge: weight exp(16 q), so going from alternation 0.05 to 0.19 is favored at most about 9 times in that slot, and disfavored in the two smoothing slots. The nudge is modest. If stuttering were strongly suppressed at r = 5 it could not have become common this way. Not equilibrium, so this is a hint only.
+The ordinary control decides. 50,000 sweeps is a first look. The addendum asks for 200,000.
+
+R = 5 ORDINARY CONTROL, INTERIM (28 Dec 19:05, 21,000 of 50,000 sweeps). Reader: Five channels/read_fresh.py. Mean local amplitude U per 5,000 sweeps (not the official L):
+ fresh8171 0.13 0.11 0.13 0.11 (exchange, same stretch: 0.19 0.18 0.21 0.17). fresh3299 0.13 0.12 0.13 0.13. C40 0.05. C15 0.16 0.16 0.14 0.12.
+ Fresh humps still forming (width about 6, busiest point 0.9 percent). Without nudging fresh8171 is much calmer, so GPT's exposure point holds.
+ Exchange run finished: C15 still rough after 50,000 sweeps (L 0.160). No sign yet that the new sampler frees a rough web.
+
+R = 5 ORDINARY CONTROL (28 Dec 21:40, 40,400 of 50,000 sweeps, no nudging). Mean U per 5,000 sweeps:
+ C15 rough 0.14 0.16 0.16 0.14 0.10 0.09 0.09 0.06 0.04. L over the last half 0.044. First rough web to become as clean as the smooth one on the ordinary sampler.
+ C40 smooth steady 0.05 to 0.06, L 0.042. fresh8171 down to 0.10, fresh3299 down to 0.11, humps still forming.
+ One stream. The two adaptive C15 runs read 0.151 and 0.146 at 200,000. Fresh pair continues to 200,000 next.
+
+FRESH WEBS AT 127,000 (29 Dec 06:15, Claude, read_fresh_humps.py). Fresh 1 is slow, not stuttering: several humps competed (layers 2, 21, 50). One now leads at layer 22 (1,856 pieces). Share of volume in the fullest 20 layers 29% to 43%, flat since 90,000 sweeps. Fresh 2: 28% to 57%, three humps partly merged, 24 thin layers, U up to 0.18 in the last block, L since 100,000 is 0.053.
+ Likely at 200,000: at least one fresh web still without a single hump, so UNDECIDED under addendum 1.
+ Cause: a hump covers about 25 to 30 layers, the ring has 80, so several can start far apart. Cheaper test: fresh webs at N41 = 16,000 on 40 layers. Also gives the second size needed for marks 3 and 4.
+
+16K VOLUME SETTING CHECK (29 Dec, Claude, from Fresh16k/blocks.jsonl). Frozen k4 1.0452 is an average taken while the webs were still settling. Value implied by the N41 offset (applied + 0.002 x offset) fell all the way: 1.074 to 1.017 (fresh16171), 1.120 to 1.021 (fresh16399). In the last 400 sweeps N41 sat 14.1 and 12.1 below target.
+ Effect: the same weight as Delta lower by about 0.024 to 0.028 (from 0.585), with kappa0+6Delta unchanged. So 1.0452 would not be an r = 5 run.
+ 64k runs: k4 1.020134, offset under 1.1 pieces in every sixth after the first, Delta shift 0.001 or less. Fine.
+ Recommend: start 16k from 1.0201344, tune through 20,000 discarded sweeps, freeze only when offset is within 1 piece in two successive 5,000-sweep blocks.
+
+16K PAIR HELD AT 08:04 (29 Dec 08:15, Claude). Written from the volume counts only, before opening any shape data.
+ Measurement never began. The settling gate I proposed (offset within 1 piece in two 5,000-sweep blocks) is too tight. Natural spread of a 5,000-sweep mean offset is 1.2 (fresh16171) and 0.7 (fresh16399). The added 1% ratio tests are also inside natural spread.
+ N32/N41 has shown no trend since 10,000 sweeps: 0.72 to 0.75 and 0.73 to 0.75.
+ Fix: freeze k4 = 1.0192, the mean implied value of both webs over 20,000 to 80,000 (1.01896, 1.01936). Continue from the 80,000 checkpoint. Volume check: mean offset within 2 pieces over each 100,000-sweep half (2 pieces is 0.004 in Delta, under 1%). Shape marks unchanged.
+ Shapes, read after the fix above was written (read_fresh16.py, settling data only, not scored):
+ fresh16399: one leading hump at layer 2 (1,239 pieces, average 400), effective layers 37.7 to 22.2, L 0.028 over 50,000 to 80,000, width about 6 and falling, smaller second hump at layer 34.
+ fresh16171: two humps at layers 1 and 13 (740 and 939), effective layers 36.0 to 27.1, U 0.070, L not readable over 50,000 to 80,000 (split regions).
+ 64k at 144,500: fresh8171 leading hump 2,236, U 0.074, effective share 46%. fresh3299 one side 62%, but L since 100,000 rose from 0.053 to 0.107 (clean mark 0.135), U 0.15 to 0.19 since 120,000. Watch.
+
+16K PAIR STOPPED BEFORE MEASUREMENT (29 Dec 08:20, Claude, read_16k_settling.py, k4_16k.py). It hit its 80,000-sweep settling limit at 08:04 because the steadiness gate never passed. No scored data exist.
+ The gate is too tight: 1% and 2.5-error limits on short batches, with an N32/N41 ratio that wanders 0.72 to 0.75 per 10,000 sweeps and shows no lasting trend. Claude's proposed 1-piece offset limit was part of this.
+ k4 from volume data only, sweeps 10,000 to 80,000: 1.01915 +/- 0.0003 (webs 1.0190, 1.0193). Remaining error is about 0.0003 to 0.0006 in Delta.
+ Settling data, shapes seen, NOT scored: web 2 has one main hump (layers 0 to 4, about 1,250 pieces), 12 thin layers, effective layers 37.7 to 22.2, L -0.018 in the last 10,000. Web 1 has humps near 1 and 13 partly joined, effective layers 36.0 to 27.1, L not readable.
+ 64k at 145,700: Fresh 1 leading hump at layer 20 (about 2,250), U 0.07. Fresh 2 fullest 20 layers 62%, 32 thin layers, L since 100,000 is 0.106, up from 0.053 at 127,000. Pass mark 0.135.
+
+16K FROZEN RUN AT 58,400 OF 200,000 (29 Dec 09:20, Claude, read_16k_frozen.py). Interim, not scored. k4 = 1.018461, 0.0007 below the pooled 1.01915, effect on Delta about 0.0007 (negligible).
+ Web 2: ONE hump grown from a flat start. Width by 10,000 blocks 7.6, 8.5, 7.1, 8.8, 7.7, 7.8 (expected 8.3 to 8.6). Fullest 10 layers 76%, 17 thin layers, effective layers 14.8, L 0.031 since 20,000.
+ Web 1: TWO near-equal humps on opposite sides (layers 16 and 38 to 39), about 1,280 and 1,010 pieces, 16 thin layers. No stuttering sign (U 0.07). L unreadable.
+ 64k at 154,500: Fresh 1 one leading hump, 46% in fullest 20 layers, broad background. Fresh 2 L since 100,000 is 0.098 (was 0.106), U 0.10 (was 0.19), 59%, still several joined peaks.
+
+CHECK 09:50 (29 Dec, Claude, two_humps_16k.py). Interim, not scored.
+ 16k web 1: the lead changed hands. Hump A (layers 8-25) 9,287 at 55-60k to 6,125 at 85-90k. Hump B 6,575 to 9,643, now 61% of the two. Largest lead so far.
+ 16k web 2: one hump, width 6.2 to 8.0 in the last three 10,000 blocks, effective layers 13.3 to 15.7.
+ 64k: GPT is right that concentration has stalled. Effective layers per 10,000 for the last 30,000: Fresh 1 58, 58, 59. Fresh 2 41, 40, 41. The inherited smooth runs sit at 18 to 20.
+ Proposed split of jobs: 16k flat starts answer whether a hump forms alone, inherited 32k and 64k answer width and gravity. No extension of the 64k flat pair past 200,000.
+
+THIN-STRETCH MISS AT 16K (29 Dec 11:00, Claude, thin_stretch_16k.py, at 159,800 of 200,000). Rule unchanged: this blocks a clean pass.
+ Web 2, scored frames so far 299: 31 fail the 5% line (25 of 500 allowed), 0 fail at 10%. Width 7.89. One hump throughout.
+ Reason: empty layers hold about 50 to 60 pieces with noise, while the 5% line at this size is only about 90 to 95 pieces. The bar should have been checked against small-size noise before locking. The two inherited 64k webs pass the matching 16-of-80 test in 100% of frames.
+ Web 1: 104 of 299 fail, and it still has two humps. The lead changed hands three times (50:50, 41:59, 70:30). Smaller hump 31% at 150-160k. Real undecided, separate from the noise point.
+
+32K STARTS DECLINED BY JAKE (29 Dec 11:02). A4_sweep470000 and A6_sweep300000 are December webs run at r = 3, copied into RULE_R5 on 27 Dec by Claude. They bring an inherited hump and share one older ancestor (B1, 8k). GPT's launcher is on HOLD. Nothing ran.
+ Proposed native replacement: when the 16k pair ends, grow 16k web 2 (flat start, hump formed at r = 5) to 32,000 on the same 40 layers, two copies with separate random streams, k4 tuned on volume only. Then width 32k over 16k against 1.19, and gravity at 32k. Later the same web to 64k.
+ Limits: both copies come from one web, so this tests scaling and gravity, not independence. Needs RULE_R5_ADDENDUM_2 before launch. No r = 5 data at 32k exist yet.
+
+TWO HUMPS IN 16K WEB 1 (29 Dec 11:15, Claude, two_hump_pull_a.py, two_hump_pull_b.py, at 168,700). Exploratory, changes no mark.
+ Share of hump A by 10,000 sweeps from the start of measurement: 49 51 50 56 58 58 53 46 41 41 43 59 67 67 70 71 71 percent.
+ Estimate: de Sitter volume action S = (1/Gamma)[(dN)^2/sum + mu N^(1/3)] gives one hump a weight c sqrt(V), c = 9/(Gamma b^2) = about 0.83 (Gamma about 31, b from width 8.4). An even split costs about 40 units. Volume exchange is a random walk with 107 pieces^2 per sweep. Predicted time from even to one hump: median 47,000 sweeps, 90% by about 90,000.
+ Observed: two humps for over 200,000 sweeps. 0 of 4,000 simulated webs last that long at full strength, 2% at half, 8% at 0.3, 17% at 0.2, 50% at zero. Web 2's lost side bump gives 0.19 +/- 0.09.
+ Reading: lead swaps near 50:50 are expected. The slow finish is not. The pull toward one hump looks 3 to 5 times weaker than the estimate, or slow internal structure (each hump has its own giant points, 1,376 and 822) holds the humps up. Not decided. Assumes the share alone is the slow variable.
+ At strength 0.2 to 0.3 from 71%: A wins 90 to 94%, done within 100,000 sweeps 74 to 85%.
+
+WEB 1 AGAIN: STICKY LOOKS MORE LIKELY THAN WEAK PULL (29 Dec 11:30, Claude, fit_local_action.py, two_hump_pull_c.py, giant_points_16k.py). Exploratory.
+ 1. Local volume action fitted from snapshots (pairs of layers exchanging pieces at fixed total, so it does not depend on run speed): Gamma 53.8 +/- 1.0 in web 1, 52.3 +/- 1.8 in web 2, mu/Gamma 0.67 +/- 0.04 and 0.87 +/- 0.10. Old 64k: Gamma 57.2 +/- 3.6 and 54.6 +/- 2.1. Replaces the Gamma of 31 used at 11:15.
+ 2. That action, simulated on 40 layers, gives one hump of width 7.6 and 14.8 effective layers. Web 2 reads about 8 and 14.
+ 3. Its pull toward one hump, fluctuations included, is about 0.6 of the 11:15 estimate. A web would still last 200,000 sweeps only about 2% of the time if the share were the only slow thing.
+ 4. Points: 17% of all points survive 4,000 sweeps. Of the 30 busiest, 92 to 93% survive 40,000 and 73 to 76% survive 80,000, in both webs. Each hump has a long-lived core. Hump share and giant share move together (correlation 0.60 at no lag).
+ Reading: long-lived cores are the likelier cause of the slow merge. Not proved. Consequence for all runs: starts are remembered for 200,000 sweeps or more, so copies of one web are not independent.
+
+DO THEY FORGET (29 Dec 11:45, Claude, forget_16k.py, forget_old_runs.py, forget_64k_r5.py). Share of the 30 busiest points' connections still held by the same points.
+ 16k, r = 5: after 80,000 sweeps 56 and 65%, after 200,000 29 and 39%. Of the 30 points, 23 and 43% still exist at 200,000.
+ 64k settled, r = 5: after 40,000 94 and 89%. 64k settled, r = 3 (C40): after 40,000 94%, after 200,000 74%.
+ 260k, r = 3 (H3): after 200,000 89%, after 570,000 81%.
+ Rough memory time (sweeps to fall to 37%): 16k 0.18 million, 64k 0.66 million, 260k 2.7 million. About proportional to size. Extrapolated from partial decay, r mixed, one or two webs each.
+ Reading: r = 5 does not forget faster than r = 3 at 64k. Small webs forget. Guess for 32k: about 0.35 million sweeps.
+ forget_64k_r5.py: rows labelled C40 past 50,000 are invalid (file 1 becomes fresh3299 there).
+ Consequence: independence at 32k and up must come from separately grown seeds, not from waiting.
+
+HOW CDT HANDLES SLOW SAMPLING (29 Dec 11:40, Claude). 16k web 1 at 189,000: losing hump down to about 20% of the volume.
+ CDT practice: grow from a minimal start, stay well inside the de Sitter phase, space measurements by the autocorrelation time, compare different starts, and measure the layer-to-layer action in short periodic universes (arXiv 1111.6938, 1302.2210, 1802.10434). 1802.10434 (torus slices) reports start dependence near the C to C_b line after months and a few x 10^12 attempted moves. Our 16k webs have had about 8 x 10^9 each.
+ Proposal: short r = 5 universes, 4 layers, fresh seeds. A middle layer of a 64k web holds about 4,800 pieces, so 4 layers need about 19,000. Gives Gamma and mu at large layer sizes at small-web cost. Supports the full runs, does not replace them. Assumes only neighbouring layers interact.
+
+16K PAIR FINISHED (29 Dec 11:52, Claude, width_history_16k.py). No pass: widths disagree (5.56, 8.25), thin-stretch mark missed, no valid full-window L.
+ Web 1: main hump held 57% of the volume at 100-110k and 87% at 190-200k. Width over the last five 10,000 blocks 4.7, 4.8, 5.4, 5.9, 6.5. The 5.56 average is of a web still merging, so it is not a settled width.
+ Web 2: one hump throughout. Width by 10,000 blocks wanders 6.2 to 10.2, mean 8.24, block error about 0.4.
+ 32k forecast: 8.24 x 1.19 = 9.8, a step of 1.6. With errors near 0.4 to 0.5 on each side that is only about 2 to 3 errors, a soft test.
+ GAP: GROW_FRESH_32.md says the grown pair cannot stand in for the registered gravity result, and the registered A4 and A6 pair is on hold. No gravity test is scheduled. Needs an addendum before 32k measurement begins.
+
+GRAVITON CODE REVIEW FOR r = 5 (29 Dec 12:25, Claude). Read only: Graviton campaign 2026-12-10, package 2026-12-21c, RULE_33_RESULTS. Nothing run or edited.
+ Reusable as is: engine source, TT instrument, chart from geometry (rechart.py), planted-signal controls, chain driver and supervisor, sealing. No r = 3 number was found in these programs. Couplings sit in pilot_plan.json.
+ Change for r = 5: kappa0, Delta, k4 start (1.06 to about 1.02, then tuned), the two preparation Deltas (0.60 is now almost the host value), and a^2/G_0 = 6.403 in the R5 amplitude test.
+ Not finished at either r: amplitude dictionary, production sizing formula, sealed TT step on the new chart, analysis for sizes other than L = 9.
+ Open blocker: at L = 6 the lattice shortens as it settles. At sweep 6,000 the instrument passes 14 of 18 checks (condition number 1.93, limit 1.5). The RULE 34 scout that tests this on settled webs is packaged, no run found.
+ Points per N41 are nearly equal at the two settings (0.162 at r = 3, 0.168 at r = 5, 64k), so r = 5 is not expected to cure this by itself.
+
+IDEA (Jake, 29 Dec 12:35): the microstructure may rule out warp drives and any FTL.
+ Argument so far (Claude): used capacity cannot be negative, so the free share is at most 1 and a clock never runs faster than in empty space. With no slip, light near stock is only delayed. Visser, Bassett, Liberati (gr-qc/9810026): in linearized gravity the null energy condition makes the light delay always a delay, and effective FTL needs a violation.
+ Shown: static, weak field. MISSING: (1) used capacity >= 0 implies the null energy condition for moving and pressured matter, (2) quantum negative energy (Casimir) from fewer allowed states, (3) one speed limit for all fields on the web.
+ If (1) to (3) hold: a no-FTL statement from finite capacity. Not derived, not in the paper.
+
+STATUS 12:27 ET (29 Dec, Claude, read_grown32.py). Grown 32k pair at full size, 3,480 of 20,000 settling sweeps. Not scored.
+ Both have one hump. Web 1: width about 8 (3-layer smoothed), fullest 10 layers 80%, second hump gone. Web 2: about 13, 67%. Target 9.8. The two have not met yet.
+ 64k at 182,100: Fresh 1 not one hump, a second bump near layer 72 has regrown (1,514 against 1,875). Fresh 2 fullest 20 layers 67%, L since 100,000 is 0.037, last 2,000 sweeps rougher (U 0.13).
+ RULE_R5_ADDENDUM_2 not found yet. Measurement starts about 13:05 ET.

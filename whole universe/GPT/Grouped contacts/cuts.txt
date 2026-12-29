@@ -1,0 +1,4 @@
+thin_on_6000.txt pieces 1034 necks   0 parts   1 | largest 100% next  0%  0% | parts over 10%: 1 | largest part: 1034 pieces, its busiest point holds 15%
+spread_on_6000.txt pieces 1028 necks   1 parts   1 | largest 100% next  0%  0% | parts over 10%: 1 | largest part: 1028 pieces, its busiest point holds 14%
+contactA_on_6000.txt pieces 1022 necks   4 parts   4 | largest  93% next  2%  2% | parts over 10%: 1 | largest part: 950 pieces, its busiest point holds 23%
+contactB_on_6000.txt pieces 1020 necks   1 parts   1 | largest 100% next  0%  0% | parts over 10%: 1 | largest part: 1020 pieces, its busiest point holds 22%

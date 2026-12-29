@@ -1,0 +1,13 @@
+run,size,tries,complete,accept,changed,weightchanges
+thin_on,2,1490,272,77,77,19
+thin_on,3,761,64,3,3,3
+thin_on,4,749,104,60,14,4
+spread_on,2,1479,305,106,106,18
+spread_on,3,752,65,3,3,3
+spread_on,4,769,156,102,29,7
+contactA_on,2,1535,327,105,105,20
+contactA_on,3,744,62,8,8,8
+contactA_on,4,721,142,84,23,3
+contactB_on,2,1516,297,88,88,20
+contactB_on,3,722,71,7,7,7
+contactB_on,4,762,152,93,20,3

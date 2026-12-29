@@ -1,0 +1,1 @@
+{"pieces": 7238, "bad_e": 0, "bad_l": 0, "bad_walls": 0, "missing": 0, "indeg": 4, "outdeg": 4, "cost": -0.5559555872954491, "volume_diff": 3.789561257387201e-14, "interior": -0.5559555872983893, "boundary": 617.7108863798524, "total": 617.154930792554, "volume": 333.202817604272, "disjoint_rings": 0}

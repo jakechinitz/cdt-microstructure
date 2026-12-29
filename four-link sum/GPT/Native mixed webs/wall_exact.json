@@ -1,0 +1,21 @@
+{
+  "1": {
+    "wall_rank": 3,
+    "wall_det": "32/27",
+    "assigned": "34/9",
+    "six_point_gram_det": "680/729",
+    "flat": "2*sqrt(94)/9 + 23/9",
+    "barycentric": [
+      "(13*sqrt(2) + 4*sqrt(47))/(6*(4*sqrt(2) + sqrt(47)))",
+      "0",
+      "5*sqrt(2)/(2*(4*sqrt(2) + sqrt(47)))",
+      "(-2*sqrt(2) + sqrt(47))/(3*(4*sqrt(2) + sqrt(47)))"
+    ]
+  },
+  "-1": {
+    "wall_rank": 2,
+    "wall_det": "0",
+    "assigned": "-16/9",
+    "six_point_gram_det": "-1280/729"
+  }
+}

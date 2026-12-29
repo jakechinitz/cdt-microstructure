@@ -1,0 +1,11 @@
+# Supplemental long comparison, December 27, 2026
+
+Run an independent-seed replication with the relocation proposal enabled. The trial missed its short performance gate. Retain Claude's existing run as the reference. This supplemental test addresses agreement under an extra move, without claiming a speed gain. Both share the native code and starting meshes, so common errors remain possible.
+
+Four saved Replica exchange endpoints, net wall period ten, target M=1,024 four-simplices, paired faces and equal lengths. Log target n ln 4 − 0.8 M − 0.02 (M − 1024)² before symmetry counting. Grouped sweeps, 5,000 time-edge attempts and 14,000 simple vertex transfers every ten sweeps. Add 100 random ordered-incidence relocation attempts per ten sweeps. No new physical term. Seeds in the order thin, spread, contactA, contactB are 1007311, 1007329, 1007351, 1007357.
+
+Run 100,000 sweeps per start with two low-priority workers. Use non-overwriting 2,500-sweep checkpoints including random state, signed simplices, winding and unused vertex stack. Save profiles every ten sweeps, full diagnostics every hundred and binary frames every two hundred. Use new files for each attempt. A checkpoint reload can reorder internal incidence lists, so the Markov state and measure are the claim, not identity with a chain that never serializes.
+
+Use the Long mixed run/RULE.txt and judge.py gates separately for each sampler. Drop first 20%. All five split folded rank R-hats must be below 1.05 and each metric must reach 100 effective observations per chain. Metrics are first volume harmonic, distance, busiest share, unsliced share and vertex count. A miss with fewer effective observations is inconclusive. Check agreement across both methods by applying the same diagnostics jointly to all eight completed chains, only after both pass separately. No cosmological profile interpretation before agreement. No de Sitter verdict at this size.
+
+To resume after interruption, first verify the old controller and its workers have stopped. Run python -B manage.py from this folder. Run python -B status.py for progress. An existing checkpoint is read only after the controller records its successful validation. No reference run is changed.

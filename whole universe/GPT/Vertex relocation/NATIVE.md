@@ -1,0 +1,5 @@
+# Native mixed comparison
+
+Freeze reference at the two earlier transfers interleaved every ten grouped sweeps, 5,000 temporal attempts then 14,000 spatial. Test adding 100 random oriented simplex-edge incidence attempts each ten sweeps. Draws with degree outside 10,12,14 or unsuitable signs are null. Require all accepted splits to have the inverse in the same parent, with identical volume, vertex count and period. Vertex link size above 256 skips a proposal. Use the common-parent tree rule with up to 64 tries including the donor itself in the pool. Use a simplified symmetric screening predicate for speed. Verify forced inverses on each of four inputs before timing.
+
+For 200 sweeps use 12 resets per start per arm with fresh seeds, and include all search cost. Compare pooled squared amplitude change per second and whole ten-bin displacement after cyclic alignment, with centered spread and individual starts for context. Advance only with both pooled ratios above one and at least three wins in amplitude rate. This is a short screen only. Leave Claude's long runs untouched.

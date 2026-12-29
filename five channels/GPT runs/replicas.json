@@ -1,0 +1,75 @@
+{
+  "directory": "C:\\cdt_phase_test\\r5_200k_2026-12-27",
+  "engine": "C:\\cdt_phase_test\\cdt4z.exe",
+  "engine_hash": "a4e41ee7e0aa1f0438d90b51ca213bc1bbe1aa806876cdb95b618780d119731d",
+  "jobs": {
+    "C40B": {
+      "start": "C:\\cdt_phase_test\\r5_200k_2026-12-27\\C40\\pilot.json",
+      "sha256": "a1ccaaa15763a2f5d0a5435b763c5bcdfc3928fbe950d2f220679be5dd59d96d",
+      "cfg": {
+        "couplings": {
+          "eps": 0.001,
+          "k0": 3.4215623928143537,
+          "Delta": 0.5849849021308499,
+          "k4": 1.0345515462762578,
+          "target_N41": 64000
+        },
+        "input": "pilot.json",
+        "output": "state.json",
+        "seed": 59123,
+        "to_sweep": 1000800,
+        "gate": false,
+        "profile_log": "profile.jsonl",
+        "k4_log": "k4.csv",
+        "stats_json": "stats.json",
+        "log": "log.jsonl",
+        "stop_file": "STOP",
+        "stage": 4,
+        "reseed": true,
+        "resume_if_exists": true,
+        "audit_every": 200,
+        "links_every": 800,
+        "born_audit_every": 0,
+        "checkpoint_every": 200,
+        "emulate_python_82": false,
+        "feedback": true,
+        "segment": 40,
+        "gain": 0.5
+      }
+    },
+    "C15B": {
+      "start": "C:\\cdt_phase_test\\r5_200k_2026-12-27\\C15\\pilot.json",
+      "sha256": "21d44736189ef907ca958346ec241e8e9c252f67094dcf8c3260541a7645696c",
+      "cfg": {
+        "couplings": {
+          "eps": 0.001,
+          "k0": 3.4215623928143537,
+          "Delta": 0.5849849021308499,
+          "k4": 1.0202515462762576,
+          "target_N41": 64000
+        },
+        "input": "pilot.json",
+        "output": "state.json",
+        "seed": 59124,
+        "to_sweep": 1000800,
+        "gate": false,
+        "profile_log": "profile.jsonl",
+        "k4_log": "k4.csv",
+        "stats_json": "stats.json",
+        "log": "log.jsonl",
+        "stop_file": "STOP",
+        "stage": 4,
+        "reseed": true,
+        "resume_if_exists": true,
+        "audit_every": 200,
+        "links_every": 800,
+        "born_audit_every": 0,
+        "checkpoint_every": 200,
+        "emulate_python_82": false,
+        "feedback": true,
+        "segment": 40,
+        "gain": 0.5
+      }
+    }
+  }
+}

@@ -1,0 +1,391 @@
+{
+ "exchange": {
+  "epochs": 12500,
+  "elapsed_epoch_seconds": 19314.851775657386,
+  "adjacent_swap_acceptance": [
+   0.66128,
+   0.64064,
+   0.63888
+  ],
+  "block_acceptance": [
+   0.89104,
+   0.93472,
+   1.0,
+   0.93616
+  ],
+  "target_slots": {
+   "2": {
+    "proxy_halves": [
+     0.14365419055983547,
+     0.13605569792738223
+    ],
+    "peak_share_halves": [
+     0.019138230324849306,
+     0.019764958792751537
+    ],
+    "effective_layers_halves": [
+     49.92081857568672,
+     46.79062158021341
+    ],
+    "mean_N41_halves": [
+     64001.72192,
+     64000.20128
+    ],
+    "N41_range": [
+     63916,
+     64090
+    ],
+    "proxy_last_quarter": 0.13932871107638636
+   }
+  },
+  "by_start": [
+   {
+    "start": "fresh8171",
+    "round_trips": 428,
+    "proxy_band_crossings": 30,
+    "initial_peak": 308,
+    "final_peak": 1361,
+    "original_peak_still_highest": false,
+    "proxy_halves": [
+     0.1601022278455676,
+     0.10607311703618728
+    ],
+    "peak_share_halves": [
+     0.007538150154156043,
+     0.011193004467005439
+    ],
+    "effective_layers_halves": [
+     74.4477769901111,
+     64.70034008377016
+    ],
+    "mean_N41_halves": [
+     64005.93984,
+     63999.53536
+    ],
+    "N41_range": [
+     63914,
+     64108
+    ],
+    "proxy_last_quarter": 0.10404014950836554
+   },
+   {
+    "start": "C40",
+    "round_trips": 263,
+    "proxy_band_crossings": 8,
+    "initial_peak": 3254,
+    "final_peak": 3858,
+    "original_peak_still_highest": true,
+    "proxy_halves": [
+     0.09686011908916237,
+     0.06546416147688017
+    ],
+    "peak_share_halves": [
+     0.028411757176407947,
+     0.029077188966209987
+    ],
+    "effective_layers_halves": [
+     19.93553430601389,
+     19.807920564635225
+    ],
+    "mean_N41_halves": [
+     63999.6656,
+     63999.65792
+    ],
+    "N41_range": [
+     63912,
+     64088
+    ],
+    "proxy_last_quarter": 0.06105681108335724
+   },
+   {
+    "start": "fresh3299",
+    "round_trips": 406,
+    "proxy_band_crossings": 41,
+    "initial_peak": 341,
+    "final_peak": 1212,
+    "original_peak_still_highest": false,
+    "proxy_halves": [
+     0.13671472406864726,
+     0.17065065636534554
+    ],
+    "peak_share_halves": [
+     0.0073952932170546545,
+     0.010010917939926629
+    ],
+    "effective_layers_halves": [
+     75.78989500082656,
+     71.6860449136842
+    ],
+    "mean_N41_halves": [
+     64003.87744,
+     63999.99392
+    ],
+    "N41_range": [
+     63904,
+     64096
+    ],
+    "proxy_last_quarter": 0.14501080931209348
+   },
+   {
+    "start": "C15",
+    "round_trips": 382,
+    "proxy_band_crossings": 11,
+    "initial_peak": 5516,
+    "final_peak": 4071,
+    "original_peak_still_highest": false,
+    "proxy_halves": [
+     0.14023606412180983,
+     0.14849430981485623
+    ],
+    "peak_share_halves": [
+     0.035665259898539456,
+     0.03240322515473981
+    ],
+    "effective_layers_halves": [
+     19.428155238578025,
+     18.888587931675197
+    ],
+    "mean_N41_halves": [
+     64000.048,
+     64000.45408
+    ],
+    "N41_range": [
+     63920,
+     64086
+    ],
+    "proxy_last_quarter": 0.17334802769963226
+   }
+  ]
+ },
+ "ordinary": {
+  "epochs": 12500,
+  "elapsed_epoch_seconds": 22797.304932128638,
+  "adjacent_swap_acceptance": [
+   null,
+   null,
+   null
+  ],
+  "block_acceptance": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "target_slots": {
+   "0": {
+    "proxy_halves": [
+     0.11069831091330812,
+     0.11375156361391317
+    ],
+    "peak_share_halves": [
+     0.0071201809591837865,
+     0.010323530867661329
+    ],
+    "effective_layers_halves": [
+     74.9157512065432,
+     69.8378565667279
+    ],
+    "mean_N41_halves": [
+     64005.51008,
+     63999.64832
+    ],
+    "N41_range": [
+     63894,
+     64098
+    ],
+    "proxy_last_quarter": 0.11155646772533179
+   },
+   "1": {
+    "proxy_halves": [
+     0.07843065585361098,
+     0.07447797170809936
+    ],
+    "peak_share_halves": [
+     0.032162200573696585,
+     0.030673239160984227
+    ],
+    "effective_layers_halves": [
+     19.790608700245944,
+     19.69372076937807
+    ],
+    "mean_N41_halves": [
+     64000.43872,
+     63999.59296
+    ],
+    "N41_range": [
+     63918,
+     64080
+    ],
+    "proxy_last_quarter": 0.0824789733567694
+   },
+   "2": {
+    "proxy_halves": [
+     0.12036404251800283,
+     0.13880026466275538
+    ],
+    "peak_share_halves": [
+     0.0073479353219514,
+     0.010393479865270502
+    ],
+    "effective_layers_halves": [
+     75.07821889696349,
+     70.6513771024319
+    ],
+    "mean_N41_halves": [
+     64003.7824,
+     63999.27552
+    ],
+    "N41_range": [
+     63914,
+     64088
+    ],
+    "proxy_last_quarter": 0.13870094103627817
+   },
+   "3": {
+    "proxy_halves": [
+     0.1403578271349346,
+     0.08265377604361641
+    ],
+    "peak_share_halves": [
+     0.0362260203231137,
+     0.034568581187118974
+    ],
+    "effective_layers_halves": [
+     18.720482135153187,
+     18.726252300165626
+    ],
+    "mean_N41_halves": [
+     64000.13152,
+     64000.69216
+    ],
+    "N41_range": [
+     63908,
+     64084
+    ],
+    "proxy_last_quarter": 0.06702043139304484
+   }
+  },
+  "by_start": [
+   {
+    "start": "fresh8171",
+    "round_trips": 0,
+    "proxy_band_crossings": 34,
+    "initial_peak": 308,
+    "final_peak": 1324,
+    "original_peak_still_highest": false,
+    "proxy_halves": [
+     0.11069831091330812,
+     0.11375156361391317
+    ],
+    "peak_share_halves": [
+     0.0071201809591837865,
+     0.010323530867661329
+    ],
+    "effective_layers_halves": [
+     74.9157512065432,
+     69.8378565667279
+    ],
+    "mean_N41_halves": [
+     64005.51008,
+     63999.64832
+    ],
+    "N41_range": [
+     63894,
+     64098
+    ],
+    "proxy_last_quarter": 0.11155646772533179
+   },
+   {
+    "start": "C40",
+    "round_trips": 0,
+    "proxy_band_crossings": 2,
+    "initial_peak": 3254,
+    "final_peak": 3264,
+    "original_peak_still_highest": false,
+    "proxy_halves": [
+     0.07843065585361098,
+     0.07447797170809936
+    ],
+    "peak_share_halves": [
+     0.032162200573696585,
+     0.030673239160984227
+    ],
+    "effective_layers_halves": [
+     19.790608700245944,
+     19.69372076937807
+    ],
+    "mean_N41_halves": [
+     64000.43872,
+     63999.59296
+    ],
+    "N41_range": [
+     63918,
+     64080
+    ],
+    "proxy_last_quarter": 0.0824789733567694
+   },
+   {
+    "start": "fresh3299",
+    "round_trips": 0,
+    "proxy_band_crossings": 45,
+    "initial_peak": 341,
+    "final_peak": 1330,
+    "original_peak_still_highest": false,
+    "proxy_halves": [
+     0.12036404251800283,
+     0.13880026466275538
+    ],
+    "peak_share_halves": [
+     0.0073479353219514,
+     0.010393479865270502
+    ],
+    "effective_layers_halves": [
+     75.07821889696349,
+     70.6513771024319
+    ],
+    "mean_N41_halves": [
+     64003.7824,
+     63999.27552
+    ],
+    "N41_range": [
+     63914,
+     64088
+    ],
+    "proxy_last_quarter": 0.13870094103627817
+   },
+   {
+    "start": "C15",
+    "round_trips": 0,
+    "proxy_band_crossings": 5,
+    "initial_peak": 5516,
+    "final_peak": 3652,
+    "original_peak_still_highest": true,
+    "proxy_halves": [
+     0.1403578271349346,
+     0.08265377604361641
+    ],
+    "peak_share_halves": [
+     0.0362260203231137,
+     0.034568581187118974
+    ],
+    "effective_layers_halves": [
+     18.720482135153187,
+     18.726252300165626
+    ],
+    "mean_N41_halves": [
+     64000.13152,
+     64000.69216
+    ],
+    "N41_range": [
+     63908,
+     64084
+    ],
+    "proxy_last_quarter": 0.06702043139304484
+   }
+  ]
+ },
+ "notes": [
+  "Control concatenates O50k01 through epoch 1200 and O50k01R1 thereafter. Excludes downtime, repeated work and first 250 warmup epochs.",
+  "Only unbiased slots estimate the target. Band crossings are exploratory."
+ ]
+}

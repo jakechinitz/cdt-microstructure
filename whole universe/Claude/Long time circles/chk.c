@@ -1,0 +1,5 @@
+#include "f_small.h"
+int main(int a,char**v){int mode=atoi(v[1]);s_[0]^=atol(v[2])*0x9e3779b97f4a7c15ULL;for(int i=0;i<99;i++)R();init();EPS=0;TG=0;
+ if(mode){K0=log(4);K4=0;hook=1;seed(3,0);for(int i=0;i<60;i++){memcpy(RC[i],C[alive[i]],20);srt(RC[i],5);for(int x=0;x<5;x++)for(int y=0;y<5;y++)if(x!=y)RL[RC[i][x]][RC[i][y]]=raw(RC[i][x],RC[i][y]);}long c[8]={0},n=300000000;for(long i=0;i<n;i++){step();c[N4-60]++;if(i%60000000==59999999){static long q[8];if(0)printf("   block %.2f\n",100.*(c[4]-q[4])/6e7);memcpy(q,c,64);}}printf("60: %.3f%% (1.429)  62: %.3f%% (64.286)  64: %.3f%% (34.286)\n",100.*c[0]/n,100.*c[2]/n,100.*c[4]/n);return 0;}
+ K0=0;K4=-.15;MAXV=8;plain=1;for(int o=0;o<6;o++){int w[5],e=0;for(int i=0;i<6;i++)if(i!=o)w[e++]=i;np=0;addc(w);}nv=0;for(int i=60;i>=6;i--)vfre[nv++]=i;
+ for(long k=0;k<30000;k++){for(int i=0;i<1500;i++)step();for(int i=0;i<N4;i++){int*w=C[alive[i]];printf("%d %d %d %d %d ",w[0],w[1],w[2],w[3],w[4]);}printf("\n");}return 0;}

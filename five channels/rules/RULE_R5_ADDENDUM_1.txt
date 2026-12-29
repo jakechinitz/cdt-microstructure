@@ -1,0 +1,16 @@
+ADDENDUM 1 TO RULE_R5.txt. Written 28 Dec 2026, 08:30, with the four runs at about 185,000 of 200,000 sweeps. RULE_R5.txt is unchanged and is still read at 200,000 as written.
+
+WHY. GPT found (R5 200k/SAMPLING_150K.md) that all four starts descend from one web, A5c_sweep500000, and still share its largest point. So "opposite starts" in mark 1 are not independent, for the clean runs as well as the rough ones. This was not known when the rule was written.
+KNOWN WHEN THIS WAS WRITTEN: official L over the last half so far 0.025, 0.078 (smooth), 0.152, 0.180 (rough).
+
+CHANGE. When the four finish, the one allowed extension is split:
+ - two FRESH webs built from nothing (fresh8171, fresh3299: uniform, no hump, no crowded point, no shared history), ordinary H sampler, same couplings, 64k, 200,000 sweeps;
+ - the two rough runs, C15 and C15B, extended to 600,000 as already allowed.
+READ the last half of each fresh run with the same L:
+ GOOD: both fresh runs form one hump, L at or below 0.135 in both, and width, largest-layer share and largest-point share agree with the two smooth runs within 3 combined errors.
+ FAIL: L at or above 0.165 in either fresh run.
+ Between: UNDECIDED.
+A good fresh pair does not cancel the rough runs. They still have to come to 0.135 or below by 600,000, or it is reported that r = 5 holds two long-lived states.
+
+THE NEW SAMPLER (replica exchange) is a separate tool. It cannot turn a FAIL or UNDECIDED from the ordinary runs into a PASS until it has shown, against ordinary controls, that individual webs really change between rough and clean and that its unbiased slot gives the same averages.
+Total time limit from RULE_R5 stays. No other r is run in place of a failure.

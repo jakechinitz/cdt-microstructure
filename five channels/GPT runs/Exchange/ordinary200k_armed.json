@@ -1,0 +1,27 @@
+{
+ "source": "C:\\cdt_phase_test\\exchange5_O50k01R1",
+ "destination": "C:\\cdt_phase_test\\exchange5_Ofresh200k01",
+ "first": 12750,
+ "last": 50250,
+ "watch": 66012,
+ "selected": [
+  0,
+  2
+ ],
+ "schedule": "fixed_200k",
+ "measured_per_geometry": 200000,
+ "code": {
+  "ordinary200k.py": "277a35b72adb92340f57fd68d7d8519d200cdc2e5def42b501953137edc485b4",
+  "FRESH_200K_FIXED.md": "747a11711e2cb7b9accc9598f7cb82ff1c0d2f8097a8e9cf7cb0e2f10f1f4884",
+  "monitor.py": "08ed17fd5ae9763fff2811f4cf0a75e567c8b8aa586949a71adceac6cf8d49ba",
+  "paired_50k.py": "a728dcb4f31261f994d8c1186cb900b12a34db155387cc91bf2a9e6278492290",
+  "design.json": "1d3cab1bc2232c389f4e043b66932f44bc456da9de24a47aee715484266a3bc1"
+ },
+ "engine": {
+  "driver.py": "2c9b03e17e1483ca5d1e02e21012a15a8dc0d296b68a02f9f83de65a499a3f20",
+  "exchange_math.py": "ecbdc4516a469507934f8f191bec95fd6c410ebf024c5ae200643761cadc53c7",
+  "geometry.py": "9601a072e7ef12fefeb308115ccfe7a63c1c2bc3ddab6570db7b68a5fd54c9b1",
+  "settings.py": "53c0b2888d865f48c93f57748333fbb4be36eb013a16a91f9c1795b42cfdf430",
+  "exchange2.dll": "9b297dc315fdbb0ea9f5a76cfe3414d1c8ee34939300ea9ddd103f8229c176e5"
+ }
+}

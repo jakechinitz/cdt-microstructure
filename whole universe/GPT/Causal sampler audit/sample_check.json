@@ -1,0 +1,22 @@
+{
+  "N4": 1066,
+  "N0": 117,
+  "inconsistent_clock_faces": 175,
+  "peak": 205,
+  "peak_share": 0.19230769230769232,
+  "signs_consistent": true,
+  "degree2": 50,
+  "risk2": 47,
+  "degree3": 15,
+  "risk3": 5,
+  "diagnostic": {
+    "median": 9.0,
+    "R": 5.729577951308232,
+    "cdf": 0.07308475368646017,
+    "gram": 0.30708664066582453,
+    "origin_scatter": 0.08794639456836008,
+    "local_dimension": null,
+    "screen": "unresolved",
+    "N4": 1066
+  }
+}

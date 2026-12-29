@@ -1,0 +1,11 @@
+2026-12-27T01:17:49.097562
+thin checked 100000 latest 100000 relocations in checked blocks 2161
+spread checked 100000 latest 100000 relocations in checked blocks 2099
+contactA checked 100000 latest 100000 relocations in checked blocks 2062
+contactB checked 100000 latest 100000 relocations in checked blocks 2180
+relocation A Rhat 1.0777 min ESS 6.46 means [0.44778, 0.45506, 0.42566, 0.38494]
+relocation distance Rhat 1.0552 min ESS 8.68 means [9.88849, 9.92534, 10.02826, 10.14808]
+relocation peak Rhat 1.0355 min ESS 16.81 means [0.17837, 0.17611, 0.16988, 0.16865]
+relocation unsliced Rhat 1.047 min ESS 34.13 means [0.19334, 0.17434, 0.1635, 0.18373]
+relocation points Rhat 1.0088 min ESS 45.3 means [98.43925, 98.50325, 98.29112, 98.6905]
+relocation Gate not met

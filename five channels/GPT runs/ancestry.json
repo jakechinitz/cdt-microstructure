@@ -1,0 +1,128 @@
+{
+ "C15_control": {
+  "rank": 1,
+  "order": 6067,
+  "oldv": 70,
+  "n": 9792,
+  "neighbours": 1038,
+  "old_contacts": 14,
+  "old_top10_surviving": 9,
+  "top10_from_ancestor": 9,
+  "top10_overlap": 4,
+  "shared_pieces": 0
+ },
+ "C40_control": {
+  "rank": 1,
+  "order": 3494,
+  "oldv": 114,
+  "n": 10357,
+  "neighbours": 655,
+  "old_contacts": 22,
+  "old_top10_surviving": 10,
+  "top10_from_ancestor": 10,
+  "top10_overlap": 5,
+  "shared_pieces": 0
+ },
+ "C21_control": {
+  "rank": 1,
+  "order": 4592,
+  "oldv": 87,
+  "n": 9961,
+  "neighbours": 798,
+  "old_contacts": 20,
+  "old_top10_surviving": 10,
+  "top10_from_ancestor": 10,
+  "top10_overlap": 5,
+  "shared_pieces": 0
+ },
+ "C15": {
+  "rank": 1,
+  "order": 3024,
+  "oldv": 49,
+  "n": 10718,
+  "neighbours": 635,
+  "old_contacts": 11,
+  "old_top10_surviving": 9,
+  "top10_from_ancestor": 9,
+  "top10_overlap": 2,
+  "shared_pieces": 0
+ },
+ "C15B": {
+  "rank": 1,
+  "order": 2983,
+  "oldv": 53,
+  "n": 10709,
+  "neighbours": 617,
+  "old_contacts": 12,
+  "old_top10_surviving": 9,
+  "top10_from_ancestor": 8,
+  "top10_overlap": 3,
+  "shared_pieces": 0
+ },
+ "C40": {
+  "rank": 1,
+  "order": 2963,
+  "oldv": 69,
+  "n": 10726,
+  "neighbours": 606,
+  "old_contacts": 11,
+  "old_top10_surviving": 9,
+  "top10_from_ancestor": 8,
+  "top10_overlap": 4,
+  "shared_pieces": 0
+ },
+ "C40B": {
+  "rank": 1,
+  "order": 2861,
+  "oldv": 73,
+  "n": 10711,
+  "neighbours": 588,
+  "old_contacts": 14,
+  "old_top10_surviving": 8,
+  "top10_from_ancestor": 9,
+  "top10_overlap": 5,
+  "shared_pieces": 0
+ },
+ "root": {
+  "rank": 1,
+  "order": 5140,
+  "oldv": 10242,
+  "n": 10242,
+  "neighbours": 930,
+  "old_contacts": 930,
+  "old_top10_surviving": 10,
+  "top10_from_ancestor": 10,
+  "top10_overlap": 10,
+  "shared_pieces": 5140
+ },
+ "all_shared": {
+  "common": [
+   1066,
+   3209861,
+   6770586,
+   9413542,
+   9965129,
+   16719267,
+   17126415,
+   17452146,
+   20744094,
+   21744813,
+   25088784,
+   27496177,
+   29087376,
+   29870546,
+   31215657,
+   32362475,
+   34372095,
+   164762427,
+   201685119,
+   217329562,
+   378934810
+  ],
+  "near": [
+   3209861,
+   17126415,
+   21744813
+  ]
+ }
+}

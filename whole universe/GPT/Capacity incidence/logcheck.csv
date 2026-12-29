@@ -1,0 +1,13 @@
+web,checks,passes,first_fail,last_excess
+r0_spread_off,601,13,10,42
+r0_spread_on,601,3,10,350
+r0_thin_off,601,1,10,54
+r0_thin_on,601,1,10,348
+r1_spread_off,601,1,10,28
+r1_spread_on,601,1,10,284
+r1_thin_off,601,1,10,50
+r1_thin_on,601,1,10,340
+r2_spread_off,601,1,10,64
+r2_spread_on,601,1,10,276
+r2_thin_off,601,1,10,62
+r2_thin_on,601,1,10,310

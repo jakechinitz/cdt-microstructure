@@ -1,0 +1,20 @@
+WHEN MUST THE HINGE LOOPS CLOSE? (written before running, 26 Dec, after 18:47)
+GPT's idea: a new event is unfinished, its broken loops close later. Its counter hinge_probe.h is used as is, measuring only.
+CHECKS. (1) counter compiled natively gives GPT's table: flat 5184 loops, 0 open, 0 mismatched; first birth 5178, 24, 6; first removal 5160, 48, 12.
+ON PAPER. (A) Side + to side - to side + with names i then k is the step s_ik = in_k(out_i). All loops closed means steps s_1k, s_2k, s_3k commute. Connected and commuting = a flat lattice wrapped on a box. So "every loop closed" = flat space only.
+(B) So a finite patch of new cells must keep broken loops somewhere: on its edge.
+TESTS. (2) free webs: share of loops closed, open, mismatched. (3) births that finish themselves (each new event has all four outputs; the copy spreads forward along the links): are the broken loops ONLY at the moving edge? Mark: none more than 2 links from the edge. Count of broken loops per tick: like the length of the edge (power 1), not its area (2).
+
+TEST 4 (written before running), against my own proposal. An event = five four-faced cells meeting = 10 faces-of-faces (triangles), 10 edges. Paper: every primitive face has the same area. Ten equal areas, ten unknown edge lengths squared (may be negative = time-like). Find ALL solutions from many random starts. Pass: a solution with real spacetime signature (one time, three space) exists, so lengths come from the paper, no dial. Fail: only the regular Euclidean shape.
+
+RESULTS
+1. PASS: GPT's counter compiled natively gives its table exactly (5184/0/0, 5178/24/6, 5160/48/12).
+2. Free webs: 1.0 to 1.8 percent of loop turns closed, 93 to 95 open, 4 to 6 mismatched. Fixed-topology rule: 1.6 closed. So the free web has almost no finished cells.
+3. PASS: births that finish themselves: 3,816 broken turns, none more than 2 links inside the edge. Per tick 33, 60, 87, ... : 27 more each tick, a straight line = length of the edge.
+A. By force on small webs (2,3,4 places): every web with all loops closed is flat, no exception.
+SO: loops can close behind a birth, but the edge must keep moving. That is the old sheet birth: its corners outrun light 3 to 1 (test 59, hidden rest).
+4. Equal faces, five cells: 19,875 converged starts of 60,000, only 3 shapes (up to overall sign): the regular Euclidean one and TWO with real spacetime signature. Search, not proof of completeness. Exact values (exact.py):
+   A: nine edges 1, one edge root 3. Cells: 2 regular space-like, 3 light-like. Boost between the two space-like cells: cosh = 5/4, exactly ln 2.
+   B: eight edges 1, two opposite edges root 3. Cells: 4 light-like, 1 time-like.
+   PASS on "lengths without a dial". NOT shown: that A and B fit together into a space, or how to weigh hinges at light-like walls (their angles are infinite one by one).
+   ln 2 here is a fact about the shape. That it is the theory's ln 2 is not shown.

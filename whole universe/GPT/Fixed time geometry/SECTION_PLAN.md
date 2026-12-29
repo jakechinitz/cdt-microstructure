@@ -1,0 +1,7 @@
+# Secondary intrinsic diagnostics
+
+The initial runs fail the between-start screen, so make no cosmological fit. The clock feasibility check passed on the snapshots. Use it to measure intrinsic geometry on closed spatial cuts. These are diagnostics specified after checking clock existence and before calculating section geometry.
+
+Use 20 equally spaced generic phases per winding with a nonvertex offset. Count connected components, total induced three-volume, largest fraction carried by the cells meeting one cut vertex, and mean dual graph distance across the section. Compute the intrinsic integrated scalar curvature via lengths and interior angles on the actual cut, and the fraction of absolute integrated deficits remaining after signed cancellation. Compare K = sum(length × deficit) to 3 V / R² for the radius R of a round three-sphere of equal volume. This is a comparison for sectional curvature, not a new weight or an expected identity for arbitrary slicings. Curvature in a chosen cut also depends on the clock and can be large at lattice scales.
+
+Check the calculation on a cut approaching the seed boundary of a regular 4-simplex, with known volume and deficits. Confirm the same formula on increasingly fine independent inscribed convex hulls on S³. Use a second clock minimizing edge interval error subject to at least half the first clock's safety margin to check sensitivity. No dimension or continuum claim from tiny spatial graphs.

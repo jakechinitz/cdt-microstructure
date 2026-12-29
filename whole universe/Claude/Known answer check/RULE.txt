@@ -1,0 +1,38 @@
+KNOWN-ANSWER CHECK (written before running, 26 Dec, after 20:43). THIS TESTS OUR SIMULATOR, NOT THE THEORY.
+Our simulator, allowed only CDT's two piece types (4+1 and 3+2 points on neighbouring steps, which forces slices), with CDT's own action at its best-known de Sitter setting, k0 = 2.2, Delta = 0.6 (published). One extra move CDT has and we lacked: 4 pieces <-> 6 (two cells of space become three).
+ weight = exp( (k0 + 6 Delta) points - k4 pieces - Delta (2 N41 + N32) ), pieces held near a target.
+START even: the same amount of space in every step. 30 steps, about 5,000 pieces. About a minute.
+MEASURE N3(t), cells of space in each step, counted directly, centred on the middle of space, averaged over the last third.
+MARKS. SEES IT: from the even start one hump forms, top at least 4 times the average of the 8 steps farthest away, and those are thin (under 15 cells; 5 is the least possible).
+ If not in a minute: our runs are too small or short to judge shapes.
+SECOND RUN, same code, k0 = ln 4, Delta = 0: the paper's weight at equal lengths, but WITH slices. What does CDT itself do there?
+
+RESULT 1, 5,000 pieces, 30 steps, 60 s. Slices never broken, both 4<->6 and in/out moves balance. CDT setting: steps next to each other start to move together, thinnest down to 5, but no single hump. MARK NOT MET. A minute is too short at this size even for CDT.
+TEST 2 (written before running). Smaller, so faster: 1,500 pieces, 20 steps, 60 s, even start. Same marks, stalk under 15. CDT setting twice, paper's weight with slices twice.
+
+RESULT 2, 1,500 pieces, 20 steps. Top of the averaged hump against the 8 farthest steps:
+ CDT setting 26.8/15.6 = 1.7 and 36.8/12.9 = 2.9: not met. Paper's weight at equal lengths WITH slices 48.2/9.3 = 5.2 (met) and 40.5/10.4 = 3.9 (just missed). Tail 7 to 12 cells, 5 is the least possible.
+ Care: lining up on the middle makes any lumpy run look a little like a hump.
+TEST 3 (written before running). HUMP OR COLLAPSE? Paper's weight, equal lengths, slices, no number tuned. 24 steps, 1,000, 2,000, 4,000 pieces, about 70 s.
+ WIDTH w = (sum of N3-5)^2 / sum of (N3-5)^2, taken web by web, no lining up. n = pieces above the thinnest possible (24 x 20 = 480).
+ De Sitter: w ~ n^0.25. Collapse: w flat or falling, and the busiest point's share does not fall. Two starts (even, thin) at 2,000 and 4,000 must agree within 20 percent, else not settled.
+
+RESULT 3 (20:50). Paper's weight, equal lengths, slices, no number tuned. 24 steps.
+  pieces   start   width w   top / 8 farthest steps    busiest
+  1,000    even    10.0      no hump, level            7.6%
+           thin     9.6      no hump, level            8.0%
+  2,000    even     9.6      47.6 / 9.3 = 5.1          9.0%
+           thin    12.3      50.4 / 9.9 = 5.1          9.8%
+  4,000    even    16.3      50.5 / 30  = 1.7          5.2%
+           thin    16.0      lumps, no single hump     5.5%
+ 2,000: ONE HUMP, THIN TAIL, SAME AVERAGE SHAPE FROM BOTH STARTS. Mark of test 1 (4 times, tail under 15) MET by both. Widths differ by 24 percent (mark 20): just missed.
+ 1,000: too little above the thinnest possible for a hump. 4,000: a minute is too short, lumps still merging.
+ So the width test CANNOT be read yet: only one size has a settled hump. Hump, yes. De Sitter or slow collapse, not known.
+CAUTION. Slices are put in here, as CDT does. Delta = 0 and k0 = ln 4 come from the paper's weight at equal lengths. This is not the slice-free universe.
+GPT, 20:50: found that ordinary moves could slip past my held round trip (saved webs read 10 and 11), fixed it in "Local time trades/Fixed_period_patch.zip". Right. With slices built in this cannot happen.
+
+CDT'S PUBLISHED MAP, looked up after the runs.
+ At k0 = 2.0 the edge between the collapsed phase B and the crowded phase C_b sits at Delta about 0 (arXiv 2303.13120). At k0 = 2.2 the good de Sitter phase starts near Delta 0.30 to 0.35 (1510.08672). In C_b every second slice has one point with a huge number of pieces (1905.08669). De Sitter-like scaling was also seen in part of C_b (same).
+ Our setting is k0 = 1.386, Delta = 0. Nobody's number for exactly that point was found, but it lies beside that edge. So one crowded point is what the map leads one to expect. It fits what we see with AND without slices.
+ MEANING: the lever on crowding is how long time edges are against space edges, not the price of a point.
+NEXT: the paper's weight at several time/space length ratios, all reported, none picked. One minute each, 2,000 pieces, slices on, busiest point and hump.

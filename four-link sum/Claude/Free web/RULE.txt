@@ -1,0 +1,18 @@
+A WEB THAT CAN FORGET ITS START. Written 26 Dec 2026, after 18:17, before running. Small runs.
+COST OF AN UNUSED LINK (paper, my reading). Q.11: weight = bond trace, half bond has trace 1; "the same refinements exclude a factor per vertex"; free slice factors set to D = 1 by the single weight. And a charge from outside is ruled out by Jake. So no price w to choose: unused links are allowed free (w = 1) or forbidden (then size can never change, port rule).
+CORRECTION. The paper's weight is exp(+kappa C). My last two runs had exp(-kappa C). At these strengths it moved the filled share by 0.01 at most, so the conclusions stand; sign fixed from here on.
+FLAW IN MY RUNS SO FAR. The flat start could never be removed. So size was held by the start.
+NEW STATE. Only the web: each event has 4 named inputs and 4 named outputs, used or not. No event is marked as original.
+MOVES. ADD: pick an event and a named link out of it; put a new event in that link. Its side links join by one local rule: for side direction g, follow g from the event before, then the same named link; if that event has a free g input, join. Same backwards. REMOVE: pick any event and a name; join its input to its output of that name; allowed only if adding again would give the same web back. Weight off (kappa = 0), as the baseline agreed for the four-direction run. Each web once (labels divided out). Size held near a target, as in CDT.
+CHECKS. Links stay consistent; add then remove returns the same web; from a flat web any event can be removed (all alike).
+QUESTIONS. 1. Do webs from two different starts (6^4 grown to size, 8^4) agree? 2. Does the web stay spread out in four dimensions, or crumple or go stringy? Ball growth, busiest shortcuts. 3. Share of unused inputs.
+MARKS. Good: starts agree within 5 percent on balls of radius 4 to 8 and ball growth power near the flat web's (within 0.3). Bad: ball at radius 6 more than twice the flat one (crumpled) or less than half (stringy).
+NOT INCLUDED: whether each web has a proper 4D filling (GPT is testing that). So this is counting alone, over a set that may be too large.
+
+CHECKS PASSED: 500 of 500 events removable from the flat web, 300 of 300 add-then-remove, no broken links. Runs: 4096 events, 40000 sweeps, starts 8x8x8x8, 6x6x6x6 grown up, 4x8x8x16.
+
+RESULTS (weight off, 4096 events, 40000 sweeps; 20736 events, 4000 sweeps).
+1. Starts 8^4 and 6^4-grown agree: ball at radius 4: 286-343 / 270-346, radius 6: 1674-1877 / 1620-1861, radius 8: 3653-3782 / 3592-3790. Start 4x8x8x16 does NOT: radius 6 1258-1338, radius 8 2791-2905 (25 percent less). The overall shape of the closed box is remembered. MARK FAILED on that one.
+2. Ball at radius 6, big web: 1984-2123 against 1285 flat (1.6 times). Inside the "not crumpled" limit of 2, but clearly more tangled than flat. Radius holding half the web: 6.3 at 4096 and 8.8 at 20736: grows as size^(1/5), flat 1/4. So about 5 dimensions, not 4. Rough, two sizes.
+3. Unused inputs 1.5 of 4 an event. Only 4 to 6 percent of events have all 8 links. The flat order is gone.
+Moves accepted about 1 in 150, so slow. "Full events" still drifting down (0.05 to 0.04): not settled.

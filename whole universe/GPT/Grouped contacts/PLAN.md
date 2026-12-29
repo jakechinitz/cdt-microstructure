@@ -1,0 +1,9 @@
+# Grouped contacts at wall period ten
+
+Compare to Free shortest loop, same four starts, seeds 706331 through 706334, D = 10, no cut on L, equal lengths with the original paired-face extension, no change in angular weight or the volume restraint. Four runs at 1,024 target, 6,000 sweeps of the original moves with an extra batch proposal every second sweep. This costs more than the baseline. Record elapsed time and effective observations per second. No volume increase on a failed test.
+
+Draw a pattern of two, three or four directed contacts with the same chance as its time reverse with operations inverted. Choose uniformly from local plans for each indicated direction. Every change must pass the same legality checks. Reject a repeated consecutive retained center. Apply a single Metropolis decision to the whole path, including the reverse plan counts. Treat failed plans and rejected paths as self-loops. No production plot counts individual substeps as observed states.
+
+Check deterministic disabled-kernel regression. Test the reversed paths including winding data, signs, normalization of the odds and restoration on failure. Require genuine accepted batches in the preflight. Validate the degree on saved frames and the independent winding, cone, paired and neck checks from the previous run.
+
+Carry forward the last screen. Look for at least two observed returns per chain from L below 10 to L at least 10 and repeated class changes from both initial classes. Require split rank and folded R-hat below 1.05, minimum ESS 100 per chain for L, median vertex loop, largest part after spatial cuts, distance, vertex count and busiest share. Last half and endpoints must have a largest part at least 50%. Compare geometry by continuing to record all observables including failures. No cosmological inference based on a sampler improvement.

@@ -1,0 +1,21 @@
+CHECK OF GPT'S BLOCKING (Capacity incidence/BLOCKING_THE_ANGULAR_WEIGHT.md). Written before running, 26 Dec, after 22:36.
+1. Its counting formulas for cutting each piece into b^4: build it on real webs, b = 2, 3, and count.
+2. IS THE SIGN SAFE? It sums one insertion, 2->8 (weight 4 exp(-6 mu)). Two other smallest ones were left out: 2->4 and 4->6 (weight exp(-2 mu) each). At mu near 0.88 (where our one-channel sliced runs sat) they weigh 0.17 against 0.02.
+ Count legal places for each on the cut webs, fit places = k points + p N41 + q N32. To first order the change in Delta is -sum of weight x (p - q).
+ Split places into INSIDE a big piece, and touching the shared faces, as GPT does.
+MARK. If the left-out kinds do not change the sign of either answer, GPT's reversal is safe. If they do, the sign is not settled even inside this scheme.
+
+RESULTS
+1. GPT's counting formulas: EXACT. Pieces, points and N41 match on all 13 cut webs (8 at b = 2, 5 at b = 3). Its places for 2->8 match too: inside A + 3B, all 5A + 3B at b = 2.
+2. THE REVERSAL IS NOT SAFE. Change in Delta at mu 0.88, first order:
+              2->8    2->4    4->6    3->3    all four
+  b 2 inside  +0.04   -0.64   +0.32    0      -0.28
+  b 2 all     -0.04   -1.47   -0.39   +1.31   -0.59
+  b 3 inside  +0.18   -2.86   +1.59    0      -1.09
+  b 3 all     -0.09   -6.74   -1.51   +0.21   -8.13
+ The 2->8 GPT summed is the smallest of the four. With the others in, both of its cases point DOWN, at mu 0.80 to 1.00.
+ I left out 3->3 at first (it costs nothing, weight 1, so it matters) and added it before reading the sign.
+LIMITS. First order only: insertions that overlap are treated as if they did not. The sizes are not small, so the numbers are not to be trusted, only that GPT's sign change does not survive. Local legality only (levels, faces). Four small sets of webs. One way of cutting.
+WHICH CASE DOES THE PAPER PICK? Lines 424 and 2283-2292: a distinction no record keeps is summed over. A coarse piece in our simulator carries no note of what its shared faces looked like inside. So those are summed: the "all" case, the one that goes down in GPT's version as well.
+DOWN IS THE UNHELPFUL WAY (towards the collapsed side of CDT's map). Said here because it is true, not used to choose.
+Also from GPT's own section 6: this blocking gives equal growth of both channel counts and never gives 1 and 3.

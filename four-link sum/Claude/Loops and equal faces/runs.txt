@@ -1,0 +1,26 @@
+== start 6 6 6 6 target 1296 K 0.000 mode 2 | flat C/2pi Q 0.0 F 0.0
+ rings: mean 4.00 max 4 | share <4 0.000 4 1.000 5 0.000 6 0.000 7 0.000 8 0.000 9-12 0.000 13-20 0.000 more 0.000
+local change = global change: worst gap 0.00e+00 over 274 moves, broken 0
+   GPT counter, after check moves: loops 2656 open 7188 mismatch 1404 degenerate 0 | turns closed 0.481 open 0.434 mismatch 0.085
+   GPT counter, flat: loops 5184 open 0 mismatch 0 degenerate 0 | turns closed 1.000 open 0.000 mismatch 0.000
+   GPT counter, first birth: loops 5178 open 24 mismatch 6 degenerate 0 | turns closed 0.998 open 0.002 mismatch 0.000
+   GPT counter, first removal: loops 5160 open 48 mismatch 12 degenerate 0 | turns closed 0.996 open 0.003 mismatch 0.001
+sweep 10000 N 1289 price -4.22 | unused 1.479 full 0.054 | C/2pi an event Q -2.182 F -0.355 | ball 2 4 6 8 10: 27 296 1063 1287 1289 | acc 0.0093 broken 0
+ rings: mean 9.70 max 328 | share <4 0.000 4 0.311 5 0.237 6 0.131 7 0.070 8 0.038 9-12 0.081 13-20 0.055 more 0.077
+   GPT counter, free web: loops 93 open 14312 mismatch 877 degenerate 0 | turns closed 0.018 open 0.925 mismatch 0.057
+sweep 20000 N 1408 price -4.22 | unused 1.499 full 0.062 | C/2pi an event Q -2.358 F -0.496 | ball 2 4 6 8 10: 28 323 1179 1407 1408 | acc 0.0089 broken 0
+ rings: mean 11.10 max 808 | share <4 0.001 4 0.320 5 0.236 6 0.119 7 0.071 8 0.040 9-12 0.083 13-20 0.054 more 0.077
+   GPT counter, free web: loops 59 open 15750 mismatch 969 degenerate 0 | turns closed 0.010 open 0.932 mismatch 0.057
+== start 8 8 8 8 target 4096 K 0.000 mode 2 | flat C/2pi Q 0.0 F 0.0
+ rings: mean 4.00 max 4 | share <4 0.000 4 1.000 5 0.000 6 0.000 7 0.000 8 0.000 9-12 0.000 13-20 0.000 more 0.000
+local change = global change: worst gap 0.00e+00 over 341 moves, broken 0
+   GPT counter, after check moves: loops 11901 open 11106 mismatch 2475 degenerate 0 | turns closed 0.724 open 0.225 mismatch 0.050
+   GPT counter, flat: loops 16384 open 0 mismatch 0 degenerate 0 | turns closed 1.000 open 0.000 mismatch 0.000
+   GPT counter, first birth: loops 16378 open 24 mismatch 6 degenerate 0 | turns closed 0.999 open 0.000 mismatch 0.000
+   GPT counter, first removal: loops 16360 open 48 mismatch 12 degenerate 0 | turns closed 0.999 open 0.001 mismatch 0.000
+sweep 3000 N 4084 price -3.73 | unused 1.570 full 0.047 | C/2pi an event Q -1.781 F 0.000 | ball 2 4 6 8 10: 26 291 1547 3446 4060 | acc 0.0162 broken 0
+ rings: mean 8.08 max 93 | share <4 0.000 4 0.305 5 0.235 6 0.131 7 0.074 8 0.048 9-12 0.084 13-20 0.062 more 0.060
+   GPT counter, free web: loops 348 open 45849 mismatch 2115 degenerate 0 | turns closed 0.021 open 0.936 mismatch 0.043
+sweep 6000 N 4234 price -3.73 | unused 1.639 full 0.043 | C/2pi an event Q -1.842 F 0.000 | ball 2 4 6 8 10: 26 288 1549 3529 4203 | acc 0.0141 broken 0
+ rings: mean 8.69 max 90 | share <4 0.000 4 0.277 5 0.233 6 0.124 7 0.081 8 0.046 9-12 0.098 13-20 0.068 more 0.072
+   GPT counter, free web: loops 263 open 48158 mismatch 1861 degenerate 0 | turns closed 0.016 open 0.948 mismatch 0.037

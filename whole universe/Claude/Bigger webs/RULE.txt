@@ -1,0 +1,10 @@
+BIGGER WEBS: DOES THE HUMP WIDEN? (written before running, 27 Dec 08:10)
+Same model as Long mixed run: equal lengths, paired faces, 4^points, 10 layers, touching allowed, no loop hold, both volume moves mixed in. Nothing tuned.
+2,048 pieces, then 4,096. Two opposite starts at each size: EVEN (all layers equal) and HUMPED (grown from the end of a 1,024 run).
+MEASURE. Effective layers w = (sum e)^2 / sum e^2, e = volume above the smallest possible layer (20). No centring. Drop the first third.
+So far: 512 gives 6.27 +- 0.16 (4 runs), 1,024 gives 5.5 +- 0.1 (8 runs).
+STARTS AGREE if the two w differ by less than twice their combined error. Otherwise NOT SETTLED and no reading is given.
+READING, only if they agree. WIDENS: w above 5.5 by more than twice the error. CONDENSES: w below 5.5 by more than twice the error. FLAT otherwise.
+LIMIT: w cannot pass 10. The known-answer control (CDT setting at the same sizes) decides whether widening could be seen at all with 10 layers.
+ADDED 27 Dec 08:26, before scoring any 2,048 run on these (GPT's points, both right): the smallest layer is 16 or less once layers touch, so background 16 is used from here and the 1,024 value is recomputed. The effective layer count ignores order, so two more are reported: connected full width at half height above the thinnest layer, and neighbour correlation.
+READING OF CONNECTED WIDTH: compared with 1,024 by the same 2-error rule. De Sitter-like needs BOTH the effective layers and the connected width to rise. One up and one down is MIXED. The CDT control at the same sizes shows what de Sitter looks like in these measures.

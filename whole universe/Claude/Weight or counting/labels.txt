@@ -1,0 +1,9 @@
+states 1680 mean K2 50.223 (paper 50.223)
+two cells sharing a face           all differ ln(label weight / separate cells) = +0.0000
+ring of 3 round an edge            all differ ln(label weight / separate cells) = -0.0282
+point with 4 cells                 all differ ln(label weight / separate cells) = -0.0754
+neck: closed space of 5 cells      all differ ln(label weight / separate cells) = -0.2105
+two cells sharing a face           with K2    ln(label weight / separate cells) = +0.0004
+ring of 3 round an edge            with K2    ln(label weight / separate cells) = -0.0276
+point with 4 cells                 with K2    ln(label weight / separate cells) = -0.0738
+neck: closed space of 5 cells      with K2    ln(label weight / separate cells) = -0.2101

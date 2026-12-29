@@ -1,0 +1,41 @@
+b 2 c1.txt n A B 40 80 112 | pieces per parent 16 | GPT counts MATCH bad walls 0 {'24 edge': 876, '24 in': 2240, '28 edge': 320, '28 in': 416, '33 edge': 215, '46 edge': 170, '46 in': 224}
+b 2 c2.txt n A B 46 118 166 | pieces per parent 16 | GPT counts MATCH bad walls 0 {'24 edge': 1128, '24 in': 3312, '28 edge': 472, '28 in': 616, '33 edge': 325, '46 edge': 311, '46 in': 332}
+b 2 c3.txt n A B 62 180 246 | pieces per parent 16 | GPT counts MATCH bad walls 0 {'24 edge': 1910, '24 in': 4980, '28 edge': 720, '28 in': 918, '33 edge': 462, '46 edge': 510, '46 in': 492}
+b 2 c4.txt n A B 82 302 348 | pieces per parent 16 | GPT counts MATCH bad walls 0 {'24 edge': 2999, '24 in': 7708, '28 edge': 1208, '28 in': 1346, '33 edge': 685, '46 edge': 884, '46 in': 696}
+b 2 c5.txt n A B 70 292 320 | pieces per parent 16 | GPT counts MATCH bad walls 0 {'24 edge': 2789, '24 in': 7288, '28 edge': 1168, '28 in': 1252, '33 edge': 584, '46 edge': 899, '46 in': 640}
+b 2 c6.txt n A B 81 252 292 | pieces per parent 16 | GPT counts MATCH bad walls 0 {'24 edge': 2406, '24 in': 6448, '28 edge': 1008, '28 in': 1128, '33 edge': 561, '46 edge': 708, '46 in': 584}
+b 2 c7.txt n A B 48 128 164 | pieces per parent 16 | GPT counts MATCH bad walls 0 {'24 edge': 1260, '24 in': 3432, '28 edge': 512, '28 in': 620, '33 edge': 334, '46 edge': 324, '46 in': 328}
+b 2 c8.txt n A B 70 230 320 | pieces per parent 16 | GPT counts MATCH bad walls 0 {'24 edge': 2323, '24 in': 6420, '28 edge': 920, '28 in': 1190, '33 edge': 610, '46 edge': 621, '46 in': 640}
+  2->8 inside places = 0.00 n +1.00 A +3.00 B   (worst miss 0.0%)  p-q = -2.00
+  2->8 all    places = 0.00 n +5.00 A +3.00 B   (worst miss 0.0%)  p-q = +2.00
+  2->4 inside places = 0.00 n +14.00 A +10.00 B   (worst miss 0.0%)  p-q = +4.00
+  2->4 all    places = -0.03 n +21.35 A +12.07 B   (worst miss 1.1%)  p-q = +9.27
+  4->6 inside places = 0.00 n +0.00 A +2.00 B   (worst miss 0.0%)  p-q = -2.00
+  4->6 all    places = -2.70 n +4.10 A +1.64 B   (worst miss 2.7%)  p-q = +2.46
+  3->3 inside places = 0.00 n +0.00 A +0.00 B   (worst miss 0.0%)  p-q = +0.00
+  3->3 all    places = 0.78 n -0.09 A +1.80 B   (worst miss 5.0%)  p-q = -1.89
+  mu 0.80 inside change in Delta: 2-8 +0.065  2-4 -0.736  4-6 +0.368  3-3 -0.000  total -0.303
+  mu 0.80 all    change in Delta: 2-8 -0.065  2-4 -1.706  4-6 -0.452  3-3 +1.310  total -0.913
+  mu 0.88 inside change in Delta: 2-8 +0.040  2-4 -0.635  4-6 +0.317  3-3 -0.000  total -0.277
+  mu 0.88 all    change in Delta: 2-8 -0.040  2-4 -1.472  4-6 -0.390  3-3 +1.310  total -0.593
+  mu 1.00 inside change in Delta: 2-8 +0.020  2-4 -0.508  4-6 +0.254  3-3 -0.000  total -0.234
+  mu 1.00 all    change in Delta: 2-8 -0.020  2-4 -1.177  4-6 -0.312  3-3 +1.310  total -0.199
+b 3 c1.txt n A B 40 80 112 | pieces per parent 81 | GPT counts MATCH bad walls 0 {'24 edge': 3568, '24 in': 15264, '28 edge': 1080, '28 in': 2736, '33 edge': 631, '46 edge': 803, '46 in': 1888}
+b 3 c2.txt n A B 46 118 166 | pieces per parent 81 | GPT counts MATCH bad walls 0 {'24 edge': 4887, '24 in': 22572, '28 edge': 1593, '28 in': 4050, '33 edge': 885, '46 edge': 1405, '46 in': 2796}
+b 3 c7.txt n A B 48 128 164 | pieces per parent 81 | GPT counts MATCH bad walls 0 {'24 edge': 5338, '24 in': 23328, '28 edge': 1728, '28 in': 4104, '33 edge': 909, '46 edge': 1501, '46 in': 2808}
+b 3 c3.txt n A B 62 180 246 | pieces per parent 81 | GPT counts MATCH bad walls 0 {'24 edge': 8030, '24 in': 33912, '28 edge': 2430, '28 in': 6048, '33 edge': 1225, '46 edge': 2281, '46 in': 4164}
+b 3 c8.txt n A B 70 230 320 | pieces per parent 81 | GPT counts MATCH bad walls 0 {'24 edge': 9971, '24 in': 43740, '28 edge': 3105, '28 in': 7830, '33 edge': 1599, '46 edge': 2776, '46 in': 5400}
+  2->8 inside places = 0.00 n +9.00 A +18.00 B   (worst miss 0.0%)  p-q = -9.00
+  2->8 all    places = -0.00 n +22.50 A +18.00 B   (worst miss 0.0%)  p-q = +4.50
+  2->4 inside places = -0.00 n +90.00 A +72.00 B   (worst miss 0.0%)  p-q = +18.00
+  2->4 all    places = -1.79 n +122.67 A +80.21 B   (worst miss 0.7%)  p-q = +42.46
+  4->6 inside places = -0.00 n +4.00 A +14.00 B   (worst miss 0.0%)  p-q = -10.00
+  4->6 all    places = -8.34 n +21.57 A +12.08 B   (worst miss 2.1%)  p-q = +9.50
+  3->3 inside places = 0.00 n +0.00 A +0.00 B   (worst miss 0.0%)  p-q = +0.00
+  3->3 all    places = 5.06 n +2.06 A +2.36 B   (worst miss 3.9%)  p-q = -0.30
+  mu 0.80 inside change in Delta: 2-8 +0.291  2-4 -3.310  4-6 +1.839  3-3 -0.000  total -1.180
+  mu 0.80 all    change in Delta: 2-8 -0.146  2-4 -7.809  4-6 -1.747  3-3 +0.207  total -9.494
+  mu 0.88 inside change in Delta: 2-8 +0.181  2-4 -2.857  4-6 +1.587  3-3 -0.000  total -1.089
+  mu 0.88 all    change in Delta: 2-8 -0.091  2-4 -6.741  4-6 -1.508  3-3 +0.207  total -8.132
+  mu 1.00 inside change in Delta: 2-8 +0.089  2-4 -2.285  4-6 +1.269  3-3 -0.000  total -0.927
+  mu 1.00 all    change in Delta: 2-8 -0.044  2-4 -5.390  4-6 -1.206  3-3 +0.207  total -6.432

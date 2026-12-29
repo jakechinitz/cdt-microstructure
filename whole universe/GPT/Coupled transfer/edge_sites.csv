@@ -1,0 +1,4 @@
+start,vertex,simplices,bins,support,ratio,partners
+thin,22206,6,6.7,2,3.0,23
+thin,22730,6,2.3,2,3.0,32
+spread,16624,6,0.1,2,3.0,4

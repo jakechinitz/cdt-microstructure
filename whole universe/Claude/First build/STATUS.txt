@@ -1,0 +1,23 @@
+STATUS, 26 Dec 2026, 19:13. WORK IN PROGRESS. No physics result yet.
+
+u.c   the whole sampler (alpha = 1, S3 x circle, weight 4^points, volume held near a target).
+      Build: gcc -O3 -march=native -o u u.c -lm
+      Run:   ./u slices target sweeps report_every seed [K0=ln4] [eps] [starting K4] [output file]
+      Output file: one piece a line, 5 point ids, then 10 arrows for pairs (01 02 03 04 12 13 14 23 24 34): +1 second is later, -1 earlier, 0 space-like.
+      Moves: point in/out of edge, triangle, cell, piece; 2-4; 4-2; 3-3; relabel an edge.
+t.c, cls.py   checks on small webs (cls.py needs pynauty).
+RULE.txt      rule and marks, written before running.
+
+CHECKS
+ PASS  4-spheres without labels up to 8 points: finds exactly the known 1, 2, 8 webs; odds match weight/symmetry, total variation 0.0028 (60,000 samples).
+ PASS  the seed (80 pieces) meets my own causal rule.
+ OPEN  the same odds check WITH causal labels. First two tries had too many different webs to compare. Needed before trusting a universe.
+ OPEN  GPT's causal.py on my final webs.
+FIXED a wrong factor 1/3 when a point is put in an edge (found by reading, before the checks).
+KNOWN on the smallest webs: putting a point into an edge is rare (108 of 13 million tries at 60-64 pieces); putting a point in a triangle, cell or piece never succeeded there. Better proposals may be needed.
+
+UPDATE 19:17. PASS: GPT's causal.py accepts web1000.txt (1,066 pieces, 175 clock-breaking triangles, so no hidden slices).
+Early sign, not a result: in this tiny web the busiest point touches 19 percent of all pieces.
+Still open: the odds check with causal labels.
+
+NOTE ADDED 26 Dec, 19:16. Superseded. This version has a storage limit that lets some moves happen that can never be undone, which biases the sum. GPT found and fixed it. Use ../../GPT/Causal sampler audit/u_checked.c. web1000.txt was made with the faulty version: use it only to test checkers.

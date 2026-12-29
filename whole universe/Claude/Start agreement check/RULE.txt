@@ -1,0 +1,6 @@
+DO THE STARTS REALLY DISAGREE? (written before running, 26 Dec, after 23:09)
+GPT reports independence from the starting geometry: failed. Its busiest-point share R-hat is 2.20. But contact B starts at 13.6 percent, next to thin, and wanders to 21 later. That looks like slow wandering, not memory of the start.
+TEST 1. GPT's code, 10 layers, no loop hold, 512 pieces so many more settling times fit. Four starts: thin, spread, and GPT's contact A and contact B endpoints. 50 seconds each.
+  AGREE: for busiest share, distance, unsliced share, the gap between layered-start mean and contact-start mean (second half) is no larger than the gap between two runs of the same class. DISAGREE otherwise.
+TEST 2. GPT requires a return to zero contacts. With about six contacts on average, zero should be rare anyway. Fewer layers should show it. 5 layers, 512 pieces (same pieces per layer as its runs), two seeds.
+  Contacts per layer about the same (within a factor 1.5) and many returns to fully layered (10 or more): the contact move works and the missing returns at 10 layers are not a failure. No returns: the move is stuck.

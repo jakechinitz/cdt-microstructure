@@ -1,0 +1,5 @@
+# Width cross-check on saved histories
+
+Read only existing ten-interval data. Compare the four 512 starts from Start agreement check with the four 1,024 mixed and four 1,024 relocation runs. Use the last two thirds per run, a second-half sensitivity check, and equal weight per start. Report individual runs. The small runs were shorter and used the older sampler. Both long groups missed their full convergence gates. Results are descriptive. No new simulation or change to Claude's test.
+
+Check the participation count at fixed backgrounds 0, 10 and 20 and the observed minimum. Check whether 20 is obeyed by the samples. Include two order-sensitive checks unchanged by adding a uniform background or multiplying by a positive constant. Measure the connected full width at half of the peak above the snapshot minimum, with interpolation and ties averaged. Measure adjacent correlation after subtracting the mean. Compare with a shuffle of every snapshot. Use a sampled cosine-cubed hump with increasing support as a direction check. Widths here refer only to the ten net wall intervals. No profile scaling claim.

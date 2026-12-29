@@ -1,0 +1,4 @@
+r0_thin_off_6000.txt pieces 1038 necks  11 parts  11 | largest  85% next  5%  4% | parts over 10%: 1 | largest part: 882 pieces, its busiest point holds 22%
+r0_thin_on_6000.txt pieces 1142 necks  65 parts  65 | largest   8% next  7%  6% | parts over 10%: 0 | largest part: 86 pieces, its busiest point holds 55%
+r0_spread_off_6000.txt pieces  976 necks   7 parts   7 | largest  97% next  1%  0% | parts over 10%: 1 | largest part: 948 pieces, its busiest point holds 13%
+r0_spread_on_6000.txt pieces 1200 necks  67 parts  67 | largest  13% next 11%  6% | parts over 10%: 2 | largest part: 156 pieces, its busiest point holds 49%

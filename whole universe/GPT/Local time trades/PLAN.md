@@ -1,0 +1,5 @@
+# Local spatial and time trades | 26 December 2026
+
+Keep the causal geometry, topology, weight, and earlier convergence gates. Trade a spatial subdivision for a tent split on one of its vertices through their common parent. Require the same point count, simplex count and signed exterior. Only proposal multiplicities can affect acceptance. Include the reverse, checking every trial. Test on old 512 spread and small-start endpoints, including fully mature examples. Audit reciprocal ratios and exact restoration before stochastic claims.
+
+For free sampling use the earlier sampler with tent probability 1/12, replacing some original attempts with trades. Compare equal proposal budgets and a control with the same random choice of proposal categories where the trade slot holds. Report accepted moves, shortest odd winding, point share, distances and agreement across starts. A change in an individual history alone is a mobility check. Maintain the preliminary split R-hat screen at 1.10. No equilibrium or de Sitter claim from short runs. Keep individual tests short.

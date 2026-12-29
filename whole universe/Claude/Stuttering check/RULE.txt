@@ -1,0 +1,9 @@
+DO THE NEW WEBS STUTTER? (written before looking, 27 Dec 08:46). Saved frames only, no new runs.
+STUTTERING means every second sheet of space holds one giant point, and the sheets between do not.
+Each point is given to the one sheet where it has most space cells. m = pieces on the busiest point of a sheet. f = m divided by the pieces in the two layers next to that sheet (so the hump does not fake it).
+Take the sheet p with the biggest m. T = ln( (m[p-1]+m[p+1]) / (m[p-2]+m[p+2]) ). Same with f, called Tf.
+ Smooth: sheets next door are more alike than sheets two away, T above 0. Stuttering: two away beats next door, T below 0.
+STUTTERS: T below 0 by more than 2 errors in both starts at 2,048, or T and Tf both clearly falling from 1,024 to 2,048 and Tf below 0.
+SMOOTH SO FAR: T above 0 by more than 2 errors in every run, and Tf not below 0 by more than 2 errors. Otherwise UNCLEAR.
+Also reported: share of frames with T below 0. Errors allow for slow settling.
+LIMIT: the old runs stuttered only at large size. Passing here is an early check, not a clearance.

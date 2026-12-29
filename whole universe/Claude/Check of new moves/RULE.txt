@@ -1,0 +1,18 @@
+CHECK OF GPT'S TWO NEW MOVES (written before running, 26 Dec, after 21:28)
+If a new move has the wrong odds, adding it changes the averages. Small universe, 6 steps, target 220 pieces, so each run settles many times in a minute. OLD moves only against NEW moves used for HALF of all tries. Two seeds each, 60 s.
+Compare pieces, points, busiest share, share of pieces with mismatched unit timing. MARK: old and new agree within 3 standard errors on all four, errors from 20 blocks.
+
+RESULT 1. MARK FAILED. Mismatched pieces: old moves 0.47, 0.44, new 0.92, 0.92. Points 68, 66 against 74, 76.
+TEST 2 (written before running). WHICH IS IT? 12 s with the new moves, then 45 s old moves ONLY. If the new moves have right odds, the old ones (already checked) leave the average where it is: about 0.92 and 75 points. If the new odds are wrong, it drifts back towards 0.45. Four seeds.
+ And one move at a time: 4-6 only, blocks only.
+
+RESULT 2. Old moves only, started from new-move universes: mismatch stays 0.85 to 0.94, points stay 70 to 90, four seeds, 45 s. So the new odds are RIGHT, and the old moves alone were STUCK in a small part of what is allowed (mismatch about 0.45).
+ One at a time: blocks alone reach 0.92. The 4-6 move alone stays at 0.41. The BLOCK move is the key.
+ MEANING: every earlier slice-free run, mine and GPT's, before the block move saw only that small part. That includes my tube, my two-sided tests and the crowding numbers. They need redoing with it. The runs WITH slices are not touched by this.
+CHECK OF THE SIX TESTS (GPT, target 512, six runs, my error bars from each run's own memory):
+ busiest point: spread between runs fits plain noise (chi2 6.1 for 5). Only 6 to 23 independent looks a run.
+ points: 130 to 138, chi2 19 for 5. Less comfortable, though it passed. My error bars are probably somewhat small.
+ So the busiest point is not special. All six measures have too few independent looks (GPT's own gate asks 100).
+HELD TIME: checked on 11 saved webs. Shortest loop through any point 10 to 14, everywhere. Holds. No stretching elsewhere.
+
+RESULT 3. Block move alone, two seeds: points 72.3, 75.8, mismatch 0.91, 0.91. Both moves together: 74.2, 75.6, 0.92, 0.92. Agree, so the 4-6 move does not shift the averages either.

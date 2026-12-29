@@ -1,0 +1,146 @@
+== r1
+== steps 10 LOW target 1000 K0 1.39 splitting on
+sweep 1169 N4 1082 N0 159 busiest 0.098 | round trip 13 | bad loops 0 | V max/min 4.1, hump covers 0.35 of time | V: 0.62 0.87 1.35 1.23 1.20 0.73 0.62 0.91 0.75 0.97 1.82 1.74 1.63 1.41 0.90 0.97 0.82 0.48 0.50 0.45
+sweep 2314 N4 1092 N0 168 busiest 0.117 | round trip 16 | bad loops 0 | V max/min 4.0, hump covers 0.25 of time | V: 0.57 1.95 1.52 0.65 0.75 0.65 0.57 0.89 1.19 1.51 2.11 1.93 1.12 0.78 0.79 0.80 0.53 0.60 0.55 0.54
+sweep 3369 N4 1070 N0 192 busiest 0.093 | round trip 19 | bad loops 0 | V max/min 3.0, hump covers 0.20 of time | V: 0.95 1.82 1.26 0.65 0.73 0.78 0.66 0.75 0.78 1.93 1.87 0.90 0.84 0.82 0.83 0.68 0.78 0.70 0.88 1.38
+sweep 4329 N4 1052 N0 182 busiest 0.094 | round trip 17 | bad loops 0 | V max/min 2.9, hump covers 0.15 of time | V: 0.99 0.96 0.71 0.77 0.70 0.74 0.71 1.08 1.11 1.98 1.39 0.68 0.72 0.80 0.95 0.73 1.01 1.62 1.15 1.22
+sweep 5491 N4 1034 N0 189 busiest 0.099 | round trip 16 | bad loops 0 | V max/min 3.8, hump covers 0.10 of time | V: 1.02 1.23 0.72 0.72 0.65 0.59 0.65 0.71 1.93 2.27 1.05 1.16 1.14 0.86 0.83 0.88 0.98 0.80 0.96 0.86
+sweep 6498 N4 1130 N0 217 busiest 0.086 | round trip 21 | bad loops 0 | V max/min 3.2, hump covers 0.10 of time | V: 0.63 1.13 0.83 0.97 0.91 1.10 0.75 0.67 0.92 1.97 0.80 0.78 1.09 0.94 1.42 0.90 0.84 1.27 1.20 0.88
+sweep 7309 N4 1096 N0 211 busiest 0.072 | round trip 18 | bad loops 0 | V max/min 2.2, hump covers 0.30 of time | V: 1.14 0.91 0.83 0.85 1.13 0.90 0.77 0.89 1.03 1.54 1.36 0.71 0.88 0.76 0.95 1.43 0.86 1.18 1.11 0.77
+sweep 8171 N4 1136 N0 212 busiest 0.081 | round trip 18 | bad loops 0 | V max/min 2.3, hump covers 0.20 of time | V: 0.76 0.94 0.89 1.44 1.07 0.80 0.89 0.65 0.86 1.42 0.81 1.06 0.67 1.06 1.52 1.07 1.00 0.97 1.21 0.91
+   splits 21916 of 339816, merges 21775 of 341625
+== r2
+== steps 10 HIGH target 1000 K0 1.39 splitting on
+sweep 651 N4 1068 N0 209 busiest 0.103 | round trip 17 | bad loops 0 | V max/min 2.7, hump covers 0.35 of time | V: 1.04 0.94 1.01 1.14 0.86 0.73 0.72 0.80 1.01 1.64 1.25 1.20 1.33 1.13 0.95 0.98 0.61 0.69 0.83 1.13
+sweep 1384 N4 1062 N0 207 busiest 0.104 | round trip 17 | bad loops 0 | V max/min 2.7, hump covers 0.20 of time | V: 1.03 0.77 1.11 0.86 0.72 0.67 0.94 1.38 0.88 1.83 1.26 0.91 1.33 1.09 0.86 0.99 0.76 1.07 0.83 0.71
+sweep 2294 N4 1112 N0 219 busiest 0.076 | round trip 19 | bad loops 0 | V max/min 2.4, hump covers 0.25 of time | V: 0.86 0.98 0.82 1.07 0.67 0.76 1.01 1.22 0.89 1.57 0.83 1.08 1.23 0.82 1.06 1.21 0.88 0.94 0.97 1.14
+sweep 3249 N4 1144 N0 239 busiest 0.095 | round trip 22 | bad loops 0 | V max/min 1.9, hump covers 0.25 of time | V: 1.02 1.02 1.04 0.75 1.02 0.89 1.18 0.98 1.39 1.17 1.23 0.79 0.86 1.09 0.87 0.90 1.00 1.06 0.85 0.90
+sweep 4233 N4 1176 N0 232 busiest 0.071 | round trip 19 | bad loops 0 | V max/min 1.8, hump covers 0.10 of time | V: 1.06 0.88 0.94 0.81 0.90 0.86 0.97 1.07 0.83 1.47 1.14 1.10 0.88 0.90 0.98 1.11 1.14 0.92 0.95 1.09
+sweep 5210 N4 1126 N0 230 busiest 0.074 | round trip 21 | bad loops 0 | V max/min 1.9, hump covers 0.45 of time | V: 0.70 0.78 0.98 1.32 0.89 0.91 1.26 1.34 0.81 1.15 1.00 1.06 1.01 1.06 1.12 0.74 1.18 0.72 1.03 0.93
+sweep 6173 N4 1060 N0 221 busiest 0.074 | round trip 23 | bad loops 0 | V max/min 1.7, hump covers 0.15 of time | V: 0.94 0.93 1.10 1.10 0.87 1.22 0.96 0.86 1.01 1.11 1.39 0.98 0.93 0.84 0.81 0.96 0.98 0.97 1.04 1.00
+sweep 7186 N4 1124 N0 228 busiest 0.064 | round trip 23 | bad loops 0 | V max/min 1.7, hump covers 0.50 of time | V: 1.02 0.89 0.96 0.98 0.73 0.77 1.13 1.03 0.97 1.25 1.07 1.06 0.82 0.89 0.94 1.06 0.95 1.23 1.25 1.02
+   splits 24009 of 299831, merges 23951 of 298958
+== r3
+== steps 10 LOW target 500 K0 1.39 splitting on
+sweep 807 N4 602 N0 119 busiest 0.093 | round trip 16 | bad loops 0 | V max/min 1.8, hump covers 0.25 of time | V: 1.10 0.85 1.08 1.03 1.01 0.80 0.87 0.93 0.88 1.40 1.08 0.88 1.09 0.83 0.76 1.31 1.34 0.97 0.87 0.94
+sweep 1856 N4 632 N0 129 busiest 0.101 | round trip 14 | bad loops 0 | V max/min 1.9, hump covers 0.40 of time | V: 1.32 1.22 1.09 0.97 0.80 0.92 0.86 1.03 1.11 0.89 1.17 1.00 1.01 0.87 1.16 1.02 0.70 0.99 0.89 0.98
+sweep 2904 N4 626 N0 128 busiest 0.150 | round trip 13 | bad loops 0 | V max/min 2.6, hump covers 0.10 of time | V: 1.00 0.85 0.81 0.75 0.87 1.21 0.72 0.80 0.99 1.85 0.98 0.88 0.96 1.14 1.36 0.90 0.91 1.28 0.94 0.81
+sweep 3949 N4 640 N0 135 busiest 0.098 | round trip 14 | bad loops 0 | V max/min 1.5, hump covers 0.30 of time | V: 1.20 1.14 0.82 1.00 0.94 1.00 1.25 0.85 1.02 0.97 1.22 0.81 0.93 0.90 0.94 0.94 0.85 1.05 1.03 1.13
+sweep 5073 N4 608 N0 122 busiest 0.138 | round trip 14 | bad loops 0 | V max/min 2.1, hump covers 0.20 of time | V: 1.00 1.27 0.93 0.84 0.74 0.98 0.81 1.08 1.15 1.33 1.58 0.97 1.12 0.78 0.75 0.80 0.84 0.91 0.91 1.19
+sweep 6111 N4 638 N0 123 busiest 0.118 | round trip 13 | bad loops 0 | V max/min 2.6, hump covers 0.30 of time | V: 0.80 1.25 0.84 0.64 0.78 0.69 0.76 1.32 1.56 1.64 1.04 0.76 0.92 0.93 0.76 1.18 0.87 1.08 1.30 0.87
+sweep 7208 N4 604 N0 119 busiest 0.131 | round trip 11 | bad loops 0 | V max/min 1.8, hump covers 0.45 of time | V: 1.15 0.75 0.82 1.20 1.25 1.16 0.72 0.88 0.97 1.21 1.29 0.83 0.93 1.07 1.18 0.93 0.75 0.94 0.91 1.08
+sweep 8327 N4 654 N0 131 busiest 0.102 | round trip 13 | bad loops 0 | V max/min 2.0, hump covers 0.25 of time | V: 1.15 0.79 0.97 1.07 1.09 1.20 0.83 1.00 0.95 1.09 1.47 1.32 1.12 1.07 0.96 0.89 0.77 0.72 0.73 0.79
+   splits 13781 of 173018, merges 13733 of 173290
+== r4
+== steps 10 HIGH target 500 K0 1.39 splitting on
+sweep 1036 N4 670 N0 136 busiest 0.115 | round trip 15 | bad loops 0 | V max/min 2.1, hump covers 0.15 of time | V: 0.86 0.77 1.04 0.79 0.84 1.25 1.14 0.98 0.94 1.42 1.60 1.04 1.04 1.09 0.80 0.78 1.04 0.93 0.82 0.83
+sweep 2129 N4 674 N0 131 busiest 0.128 | round trip 15 | bad loops 0 | V max/min 2.1, hump covers 0.30 of time | V: 0.97 0.74 0.90 1.13 0.73 0.98 1.16 0.92 0.85 1.51 1.45 0.81 0.73 1.16 0.97 1.04 0.95 1.19 0.81 1.00
+sweep 3431 N4 630 N0 134 busiest 0.111 | round trip 14 | bad loops 0 | V max/min 1.7, hump covers 0.05 of time | V: 1.11 1.09 1.05 1.01 1.06 0.99 0.95 0.88 0.82 1.04 1.41 0.90 0.99 0.89 0.98 0.97 0.83 1.10 1.02 0.91
+sweep 4813 N4 682 N0 134 busiest 0.160 | round trip 13 | bad loops 0 | V max/min 2.5, hump covers 0.25 of time | V: 0.83 0.69 0.82 0.73 0.73 0.91 1.06 0.90 1.34 1.74 1.37 0.96 0.86 1.32 0.99 0.82 0.84 0.82 1.29 0.96
+sweep 6097 N4 650 N0 140 busiest 0.102 | round trip 17 | bad loops 0 | V max/min 1.8, hump covers 0.20 of time | V: 0.94 1.13 1.03 1.03 0.87 0.92 0.95 0.83 0.80 1.42 1.07 0.82 1.00 0.91 1.27 1.15 0.81 0.91 1.10 1.06
+sweep 7434 N4 638 N0 134 busiest 0.121 | round trip 15 | bad loops 0 | V max/min 1.9, hump covers 0.45 of time | V: 0.82 0.82 0.83 1.18 0.89 0.79 0.98 0.73 1.06 1.38 1.09 1.12 1.39 0.87 1.13 0.92 0.88 0.84 1.15 1.12
+sweep 8789 N4 662 N0 139 busiest 0.091 | round trip 15 | bad loops 0 | V max/min 1.6, hump covers 0.35 of time | V: 1.15 0.99 0.92 0.93 1.22 1.00 0.82 0.92 0.78 1.21 1.09 0.98 1.02 0.97 0.97 0.89 1.25 0.96 0.85 1.10
+sweep 10193 N4 660 N0 127 busiest 0.095 | round trip 15 | bad loops 0 | V max/min 2.1, hump covers 0.15 of time | V: 0.85 1.17 1.01 1.06 0.83 1.41 1.10 1.03 0.93 0.98 1.57 0.90 1.06 0.90 0.79 0.96 0.84 1.05 0.82 0.73
+   splits 17213 of 211929, merges 17212 of 212948
+== r5
+== steps 5 LOW target 500 K0 1.39 splitting on
+sweep 1203 N4 558 N0 89 busiest 0.185 | round trip 8 | bad loops 0 | V max/min 3.0, hump covers 0.20 of time | V: 0.76 0.59 1.12 1.00 0.89 0.99 1.25 0.89 1.01 1.42 1.80 1.06 1.10 1.07 1.31 0.78 0.69 0.62 0.63 1.00
+sweep 2315 N4 604 N0 108 busiest 0.157 | round trip 9 | bad loops 0 | V max/min 3.0, hump covers 0.20 of time | V: 0.77 0.90 1.06 0.86 0.90 0.82 0.83 0.85 1.41 1.58 1.92 1.38 1.20 1.06 0.81 0.75 0.71 0.64 0.64 0.91
+sweep 3636 N4 620 N0 129 busiest 0.126 | round trip 11 | bad loops 0 | V max/min 1.9, hump covers 0.35 of time | V: 0.76 0.90 1.04 1.12 0.85 1.01 1.01 0.97 0.73 1.25 1.30 1.40 0.91 0.86 1.08 0.75 1.07 1.27 0.88 0.85
+sweep 4794 N4 600 N0 120 busiest 0.133 | round trip 12 | bad loops 0 | V max/min 2.1, hump covers 0.45 of time | V: 0.78 0.90 1.04 1.33 1.21 1.33 1.06 1.06 0.71 1.16 1.37 0.99 0.79 0.84 0.64 0.92 1.13 0.96 0.87 0.92
+sweep 6085 N4 620 N0 120 busiest 0.103 | round trip 12 | bad loops 0 | V max/min 1.7, hump covers 0.25 of time | V: 0.81 0.91 1.15 1.04 0.93 1.03 1.30 0.97 0.93 1.04 1.37 0.98 0.82 0.81 0.82 1.20 1.19 0.87 0.82 1.02
+   splits 9698 of 127167, merges 9569 of 126535
+== r6
+== steps 20 LOW target 500 K0 1.39 splitting on
+sweep 1719 N4 692 N0 137 busiest 0.064 | round trip 21 | bad loops 0 | V max/min 1.6, hump covers 0.25 of time | V: 0.98 1.04 1.06 0.86 1.09 0.93 1.05 0.83 0.81 1.28 1.30 0.81 0.92 1.01 1.28 1.02 0.96 0.86 0.94 0.96
+sweep 3453 N4 698 N0 137 busiest 0.080 | round trip 20 | bad loops 0 | V max/min 1.6, hump covers 0.45 of time | V: 1.01 1.05 0.87 0.88 0.95 1.09 0.98 1.16 0.89 1.19 1.22 0.96 1.11 0.96 0.79 1.01 1.12 0.94 0.97 0.86
+sweep 5167 N4 700 N0 140 busiest 0.077 | round trip 22 | bad loops 0 | V max/min 2.0, hump covers 0.25 of time | V: 0.87 1.06 0.97 1.12 0.85 0.87 0.74 1.01 0.95 1.44 1.25 0.78 1.02 1.16 0.99 1.01 0.88 1.15 0.94 0.96
+sweep 6915 N4 720 N0 147 busiest 0.082 | round trip 20 | bad loops 0 | V max/min 1.5, hump covers 0.15 of time | V: 0.95 0.93 0.99 0.95 0.99 0.95 0.98 0.89 0.93 1.36 1.14 0.97 1.02 1.05 0.90 1.17 1.07 0.95 0.91 0.91
+sweep 8643 N4 652 N0 130 busiest 0.077 | round trip 20 | bad loops 0 | V max/min 1.7, hump covers 0.35 of time | V: 0.86 0.77 0.88 0.80 1.00 1.01 0.85 0.78 1.12 1.31 1.18 1.06 1.02 0.98 1.13 1.24 0.93 0.84 1.24 1.00
+   splits 10919 of 179600, merges 10931 of 180272
+== r7
+== steps 10 LOW target 2000 K0 1.39 splitting on
+sweep 682 N4 2070 N0 231 busiest 0.075 | round trip 10 | bad loops 0 | V max/min 7.3, hump covers 0.25 of time | V: 1.54 0.99 0.45 0.63 1.01 1.17 1.69 1.04 0.66 0.70 1.38 2.15 1.94 1.15 0.48 0.30 0.41 0.70 0.68 0.93
+sweep 1390 N4 2144 N0 235 busiest 0.077 | round trip 10 | bad loops 0 | V max/min 6.9, hump covers 0.20 of time | V: 1.08 1.52 0.79 0.53 0.75 0.93 1.71 1.24 0.57 0.56 1.25 2.50 1.93 1.27 0.50 0.41 0.36 0.47 0.83 0.79
+sweep 2415 N4 2082 N0 236 busiest 0.089 | round trip 12 | bad loops 0 | V max/min 6.7, hump covers 0.20 of time | V: 1.24 0.51 0.39 0.41 1.02 1.15 1.30 0.75 0.66 2.43 2.61 1.75 0.65 0.47 0.43 0.84 0.48 0.48 0.75 1.68
+sweep 3347 N4 2098 N0 256 busiest 0.074 | round trip 14 | bad loops 0 | V max/min 8.2, hump covers 0.10 of time | V: 0.80 0.71 0.41 0.38 0.80 1.39 1.28 0.64 0.93 1.72 3.13 1.84 0.74 0.46 0.45 0.58 0.40 0.58 1.31 1.44
+sweep 4207 N4 2088 N0 262 busiest 0.085 | round trip 13 | bad loops 0 | V max/min 7.0, hump covers 0.20 of time | V: 1.33 1.13 0.56 0.43 0.38 1.09 1.65 1.37 0.61 0.81 1.94 2.63 2.27 0.74 0.50 0.41 0.50 0.40 0.47 0.79
+sweep 5089 N4 2070 N0 261 busiest 0.085 | round trip 13 | bad loops 0 | V max/min 8.1, hump covers 0.10 of time | V: 0.84 0.55 0.56 0.39 0.70 1.33 1.30 0.64 0.76 2.44 3.18 1.78 0.78 0.65 0.48 0.40 0.49 0.60 0.93 1.18
+   splits 12292 of 424842, merges 12177 of 424405
+== r8
+== steps 30 LOW target 2000 K0 1.39 splitting on
+sweep 709 N4 2104 N0 331 busiest 0.049 | round trip 34 | bad loops 0 | V max/min 2.7, hump covers 0.20 of time | V: 0.88 0.97 0.75 0.64 0.96 0.79 1.13 0.70 0.99 1.72 0.76 0.73 0.80 0.99 1.71 1.20 1.57 0.95 1.08 0.69
+sweep 1347 N4 2116 N0 364 busiest 0.045 | round trip 36 | bad loops 0 | V max/min 2.7, hump covers 0.20 of time | V: 0.90 1.47 0.78 1.23 1.05 0.86 0.76 0.84 0.91 1.14 1.74 1.09 0.96 0.64 1.32 0.95 0.83 1.06 0.75 0.72
+sweep 2002 N4 2098 N0 384 busiest 0.035 | round trip 39 | bad loops 0 | V max/min 2.2, hump covers 0.10 of time | V: 0.83 0.81 0.75 0.85 0.99 0.75 1.05 0.79 1.07 1.43 1.19 1.10 0.90 0.82 1.14 0.91 0.95 0.90 1.09 1.68
+sweep 2594 N4 2074 N0 381 busiest 0.045 | round trip 43 | bad loops 0 | V max/min 2.1, hump covers 0.15 of time | V: 1.17 1.12 1.03 0.85 1.51 0.91 1.34 0.86 1.04 0.82 1.58 0.98 0.80 0.93 0.98 0.81 0.87 0.84 0.79 0.77
+sweep 3191 N4 2140 N0 397 busiest 0.044 | round trip 41 | bad loops 0 | V max/min 2.0, hump covers 0.55 of time | V: 1.16 0.93 1.08 0.92 0.66 0.72 0.82 0.78 0.99 1.24 0.68 1.03 1.33 1.32 1.02 0.83 1.10 1.20 1.00 1.19
+sweep 3836 N4 2122 N0 419 busiest 0.037 | round trip 44 | bad loops 0 | V max/min 1.7, hump covers 0.30 of time | V: 0.85 1.16 0.90 0.79 0.89 0.80 0.83 1.00 1.02 1.33 0.88 1.01 1.12 1.02 1.01 1.16 1.00 1.16 1.20 0.88
+   splits 21902 of 320806, merges 21677 of 318390
+== t1
+== steps 10 LOW target 1000 K0 1.39 splitting on
+sweep 1012 N4 1088 N0 155 busiest 0.127 | round trip 10 | bad loops 0 | V max/min 3.8, hump covers 0.20 of time | V: 0.52 0.64 0.75 0.90 0.80 0.52 0.63 1.32 1.96 1.08 0.89 0.79 0.93 1.91 1.10 0.91 0.82 1.10 1.57 0.85
+sweep 2295 N4 1070 N0 136 busiest 0.112 | round trip 10 | bad loops 0 | V max/min 4.2, hump covers 0.45 of time | V: 1.25 0.90 0.59 0.80 1.19 1.40 1.61 1.42 0.80 0.55 1.16 1.79 1.33 1.04 0.43 0.49 0.55 0.69 0.75 1.30
+sweep 3563 N4 1074 N0 159 busiest 0.111 | round trip 10 | bad loops 0 | V max/min 2.9, hump covers 0.30 of time | V: 0.66 0.68 0.63 0.82 1.32 0.96 0.71 0.90 1.69 1.71 1.79 1.36 0.61 0.77 0.86 1.46 0.65 0.67 1.01 0.73
+sweep 4920 N4 1074 N0 152 busiest 0.115 | round trip 10 | bad loops 0 | V max/min 3.9, hump covers 0.25 of time | V: 0.57 0.51 0.51 1.24 1.63 1.50 0.81 0.65 1.24 1.98 1.18 0.88 1.26 0.82 0.63 0.88 1.14 0.72 1.20 0.67
+sweep 6268 N4 1000 N0 136 busiest 0.145 | round trip 10 | bad loops 0 | V max/min 3.3, hump covers 0.25 of time | V: 0.69 1.04 0.88 0.78 1.52 1.22 0.54 0.89 1.13 1.54 1.80 1.60 1.01 1.00 0.87 0.62 0.63 0.68 0.91 0.63
+   refused to keep the round trip: splits 2594 merges 0, new witness loops 1259
+   splits 8335 of 261746, merges 8438 of 262373
+== t2
+== steps 10 HIGH target 1000 K0 1.39 splitting on
+sweep 535 N4 1042 N0 156 busiest 0.160 | round trip 11 | bad loops 0 | V max/min 5.0, hump covers 0.25 of time | V: 0.60 1.14 0.87 1.11 0.67 0.48 0.50 0.76 1.77 2.35 1.07 1.48 1.65 1.49 1.01 0.55 0.61 0.74 0.61 0.54
+sweep 1363 N4 980 N0 133 busiest 0.140 | round trip 11 | bad loops 0 | V max/min 4.2, hump covers 0.25 of time | V: 0.73 0.87 1.53 1.08 0.72 0.60 0.49 0.65 1.28 1.99 1.12 1.06 2.07 1.46 0.79 1.00 0.91 0.54 0.56 0.55
+sweep 2636 N4 1080 N0 142 busiest 0.129 | round trip 11 | bad loops 0 | V max/min 3.1, hump covers 0.45 of time | V: 0.70 0.77 1.28 1.14 0.70 1.02 1.43 0.66 0.84 1.10 1.62 1.34 1.42 1.48 1.32 0.87 0.60 0.66 0.54 0.53
+sweep 4130 N4 1060 N0 126 busiest 0.121 | round trip 11 | bad loops 0 | V max/min 4.2, hump covers 0.50 of time | V: 1.22 1.57 1.46 1.00 1.13 0.85 0.48 0.95 0.86 1.18 1.03 1.49 1.37 1.56 0.90 0.76 0.55 0.37 0.41 0.86
+sweep 5960 N4 1092 N0 141 busiest 0.161 | round trip 11 | bad loops 0 | V max/min 4.7, hump covers 0.35 of time | V: 1.42 1.15 0.96 0.54 0.63 0.50 0.48 1.00 1.08 1.83 0.99 0.90 1.16 1.12 1.37 1.87 1.25 0.46 0.40 0.88
+   refused to keep the round trip: splits 7562 merges 0, new witness loops 85
+   splits 831 of 248001, merges 1378 of 248649
+== t3
+== steps 10 LOW target 2000 K0 1.39 splitting on
+sweep 528 N4 2052 N0 241 busiest 0.113 | round trip 10 | bad loops 0 | V max/min 11.2, hump covers 0.10 of time | V: 0.43 0.32 0.67 1.00 0.67 0.60 1.11 1.58 1.25 2.03 3.53 1.31 0.58 0.46 0.40 0.42 0.63 1.11 1.13 0.77
+sweep 1101 N4 2008 N0 226 busiest 0.113 | round trip 11 | bad loops 0 | V max/min 7.5, hump covers 0.15 of time | V: 0.42 0.36 0.40 1.00 0.82 0.79 0.88 0.93 1.82 2.71 2.72 1.50 0.52 0.44 0.41 0.42 0.84 1.17 1.07 0.78
+sweep 1612 N4 2084 N0 251 busiest 0.103 | round trip 10 | bad loops 0 | V max/min 9.3, hump covers 0.10 of time | V: 0.84 0.79 0.55 0.50 0.69 0.86 0.97 0.80 0.92 1.05 1.83 3.30 2.43 0.71 0.40 0.35 0.36 0.57 1.17 0.89
+sweep 2148 N4 2070 N0 249 busiest 0.110 | round trip 10 | bad loops 0 | V max/min 11.3, hump covers 0.15 of time | V: 0.63 0.53 0.42 0.61 0.92 0.95 1.05 0.88 0.74 1.40 2.27 3.43 1.98 0.61 0.30 0.34 0.67 0.84 0.96 0.46
+sweep 2810 N4 2018 N0 247 busiest 0.098 | round trip 10 | bad loops 0 | V max/min 7.2, hump covers 0.20 of time | V: 0.49 0.64 0.55 0.53 0.77 1.42 0.97 0.63 1.15 1.97 2.75 1.97 0.82 0.38 0.38 0.79 1.67 0.82 0.81 0.48
+   refused to keep the round trip: splits 2367 merges 0, new witness loops 577
+   splits 5124 of 234455, merges 5187 of 233701
+== t4
+== steps 10 HIGH target 2000 K0 1.39 splitting on
+sweep 563 N4 1992 N0 290 busiest 0.116 | round trip 10 | bad loops 0 | V max/min 11.3, hump covers 0.10 of time | V: 0.85 1.02 2.45 0.69 0.61 0.58 0.53 0.44 0.74 0.83 3.91 2.08 0.67 0.61 0.35 0.67 1.13 0.95 0.54 0.36
+sweep 1232 N4 2048 N0 268 busiest 0.097 | round trip 10 | bad loops 0 | V max/min 10.3, hump covers 0.10 of time | V: 0.88 1.32 1.68 0.58 0.67 0.47 0.47 0.45 0.79 1.62 3.62 1.99 0.86 0.83 0.46 0.72 0.86 0.96 0.39 0.35
+sweep 2169 N4 2080 N0 260 busiest 0.108 | round trip 10 | bad loops 0 | V max/min 6.4, hump covers 0.10 of time | V: 1.03 1.37 1.45 0.75 0.82 0.59 0.47 0.59 0.67 1.23 3.04 2.31 1.11 0.80 0.60 0.54 0.61 0.77 0.75 0.48
+sweep 2864 N4 2060 N0 279 busiest 0.091 | round trip 10 | bad loops 0 | V max/min 9.0, hump covers 0.05 of time | V: 0.85 1.29 1.71 0.81 0.82 0.60 0.42 0.80 0.57 1.37 3.52 1.73 0.82 0.76 0.53 0.59 0.72 0.92 0.76 0.39
+sweep 3677 N4 2024 N0 232 busiest 0.089 | round trip 10 | bad loops 0 | V max/min 5.7, hump covers 0.15 of time | V: 1.03 1.18 1.12 1.39 1.10 0.50 0.43 0.54 0.88 1.90 2.44 1.52 0.80 0.91 0.59 0.85 0.68 1.00 0.62 0.52
+   refused to keep the round trip: splits 1937 merges 0, new witness loops 789
+   splits 8644 of 305543, merges 8923 of 306557
+== v1
+== steps 10 LOW target 2000 K0 1.39 splitting on
+pieces 2075 points 232 busiest 0.087 V ratio 9.7 readings 183
+AVG 183 readings, centred on busiest point
+ all pieces     0.42 0.45 0.82 1.43 1.34 1.30 0.95 0.93 0.76 1.26 2.08 2.00 1.23 0.91 0.69 0.72 0.75 0.70 0.70 0.56
+ without its   0.42 0.45 0.82 1.43 1.34 1.30 0.95 0.93 0.74 0.91 1.31 1.44 1.20 0.91 0.69 0.72 0.75 0.70 0.70 0.56
+   refused to keep the round trip: splits 1573 merges 0, new witness loops 1021
+   splits 7394 of 328580, merges 7398 of 328120
+== v2
+== steps 10 HIGH target 2000 K0 1.39 splitting on
+pieces 2045 points 268 busiest 0.099 V ratio 5.3 readings 140
+AVG 140 readings, centred on busiest point
+ all pieces     0.89 1.17 0.95 1.22 1.22 1.30 0.48 0.50 0.81 1.36 1.57 1.42 1.66 1.01 0.81 0.87 0.74 0.57 0.66 0.78
+ without its   0.89 1.17 0.95 1.22 1.22 1.30 0.48 0.50 0.80 0.87 0.68 0.83 1.66 1.01 0.81 0.87 0.74 0.57 0.66 0.78
+   refused to keep the round trip: splits 2410 merges 0, new witness loops 806
+   splits 8361 of 298241, merges 8640 of 298012
+== v3
+== steps 10 LOW target 4000 K0 1.39 splitting on
+pieces 4063 points 410 busiest 0.071 V ratio 6.5 readings 138
+AVG 138 readings, centred on busiest point
+ all pieces     0.48 0.70 0.48 0.25 0.81 1.58 1.73 0.77 0.88 1.38 2.09 1.22 0.90 0.77 1.57 1.64 0.74 1.01 0.63 0.38
+ without its   0.48 0.70 0.48 0.25 0.81 1.58 1.73 0.77 0.87 1.08 1.34 0.86 0.89 0.77 1.57 1.64 0.74 1.01 0.63 0.38
+   refused to keep the round trip: splits 288 merges 0, new witness loops 302
+   splits 6480 of 404271, merges 6390 of 403419
+== v4
+== steps 20 LOW target 4000 K0 1.39 splitting on
+pieces 4079 points 429 busiest 0.047 V ratio 5.0 readings 135
+AVG 135 readings, centred on busiest point
+ all pieces     0.75 1.05 1.45 1.11 1.36 0.93 0.90 0.78 1.46 1.42 1.39 1.60 0.90 0.73 0.59 0.53 0.90 0.75 0.64 0.74
+ without its   0.75 1.05 1.45 1.11 1.36 0.93 0.90 0.78 1.46 1.34 0.67 1.45 0.90 0.73 0.59 0.53 0.90 0.75 0.64 0.74
+   refused to keep the round trip: splits 2338 merges 0, new witness loops 475
+   splits 5093 of 429408, merges 5144 of 428712

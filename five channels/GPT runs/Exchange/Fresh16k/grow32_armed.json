@@ -1,0 +1,39 @@
+{
+ "locks": {
+  "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Boundary growth 2026-12-25\\R5 200k\\Exchange\\Fresh16k\\grow_fresh32.py": "75090463a1482ec94ef71949bb8db7439ff4d46f984ba1a894ad8ab83cc48f5b",
+  "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Boundary growth 2026-12-25\\R5 200k\\Exchange\\Fresh16k\\GROW_FRESH_32.md": "5a1b56bc47c36b5d10c538b33b1ed59df63b742fd6824bbd1a1fcc40819a03a2",
+  "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Boundary growth 2026-12-25\\R5 200k\\Exchange\\Fresh16k\\room32.json": "c1d80b6135cd5fcf6111634fc860d517201b63bbe03a2341f95aba343b39b2f5",
+  "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Boundary growth 2026-12-25\\R5 200k\\Exchange\\Fresh16k\\room32.py": "e85d027928470ea76098f8775020c793ada13fbc6c92a2d13cb693eb0eec4013",
+  "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Boundary growth 2026-12-25\\R5 200k\\Exchange\\Fresh16k\\pair16_v2.py": "8c4e3bb231ff91ff5ea04c3ec5b901dbd76c796c54b0ea2493255773222d3008",
+  "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Boundary growth 2026-12-25\\R5 200k\\Exchange\\Fresh16k\\continue16_frozen.py": "9134fb111276e736a61e5a1d52737d934387c09ec7630c234cbe0ff99cecdad5",
+  "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Boundary growth 2026-12-25\\R5 200k\\Exchange\\Fresh16k\\read_pair16_v2.py": "8ef6d60f9a9f18ae477356c3734bd904ef9d429daeb648e300bcc27a77cb0f67",
+  "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Boundary growth 2026-12-25\\R5 200k\\Exchange\\Fresh16k\\clearance.py": "ebddbe176ac95ec531dd3f4d79cf48b348e49aa5c9069e51b4b02061cc017785",
+  "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Boundary growth 2026-12-25\\R5 200k\\Exchange\\Fresh16k\\calibrate16.py": "87a2927481868cd4d9ebadebe21f8126e63f5cd00a2085869e8f1bc26c28963e",
+  "C:\\cdt_phase_test\\ordinary5_Fresh16kFrozen01\\design.json": "2d10d3e52d96d0ef25a607c31d87377ccef7a6c27cada24858d724af8c2445e7",
+  "C:\\cdt_phase_test\\ordinary5_Fresh16kFrozen01\\common_frozen.json": "f9a20f2911be1654ec079b88fe6b4656bfbca7d5f97baf3f6363c2e24177faf0"
+ },
+ "pid": 63176,
+ "worker": 31656,
+ "created": 1798550538.5354648,
+ "schedule": [
+  [
+   "ramp",
+   16000
+  ],
+  [
+   "settle",
+   20000
+  ],
+  [
+   "measurement",
+   200000
+  ]
+ ],
+ "fixed": [
+  3.4215623928143537,
+  0.5849849021308499,
+  1.018461446276255,
+  0.001
+ ],
+ "source": "C:\\cdt_phase_test\\ordinary5_Fresh16kFrozen01\\measurement\\block_00200000"
+}

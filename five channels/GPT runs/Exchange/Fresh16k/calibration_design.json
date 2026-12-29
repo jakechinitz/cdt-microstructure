@@ -1,0 +1,30 @@
+{
+ "initial_cp": [
+  3.4215623928143537,
+  0.5849849021308499,
+  1.0201344462762552,
+  0.001,
+  16000.0
+ ],
+ "engine": {
+  "driver.py": "2c9b03e17e1483ca5d1e02e21012a15a8dc0d296b68a02f9f83de65a499a3f20",
+  "exchange_math.py": "ecbdc4516a469507934f8f191bec95fd6c410ebf024c5ae200643761cadc53c7",
+  "geometry.py": "9601a072e7ef12fefeb308115ccfe7a63c1c2bc3ddab6570db7b68a5fd54c9b1",
+  "settings.py": "53c0b2888d865f48c93f57748333fbb4be36eb013a16a91f9c1795b42cfdf430",
+  "exchange2.dll": "9b297dc315fdbb0ea9f5a76cfe3414d1c8ee34939300ea9ddd103f8229c176e5"
+ },
+ "pilot_seeds": [
+  16827133,
+  16912947
+ ],
+ "hashes": {
+  "calibrate16.py": "87a2927481868cd4d9ebadebe21f8126e63f5cd00a2085869e8f1bc26c28963e",
+  "PLAN.md": "f8ca3686a509bd30c1d6905f84dee404e73036dec987441ed0ad028dd8b3c8c7",
+  "meshes.json": "f9c63f54ffa12236551bc71072686fdb8867e5c2f4cd9863faeaab032dfdb974",
+  "clearance.json": "a9a22dfd14a8ccc532cee952d30f603150c7b46a2a19c5168baf05f03feaef24"
+ },
+ "attempts": 28160,
+ "discard": 800,
+ "collect": 1600,
+ "validate": 800
+}

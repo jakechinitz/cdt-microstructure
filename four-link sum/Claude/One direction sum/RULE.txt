@@ -1,0 +1,21 @@
+FIRST SUM OVER WHOLE WEBS: ONE DIRECTION OF BIRTHS. Written 26 Dec 2026, after 18:05, before running.
+STATE. Flat four-link web in a closed box. Each connection of direction 0 holds one extra event or none. Every arrangement is one web, counted once. No fixed size, no shared clock, no neighbour map that is frozen: links are read from the web.
+MOVES. Add or remove one event. Weight exp(-kappa C), C = area x missing angle, kappa = 0.0459 or 0.0768, or 0 (weight off). z = weight per event (sets the total, as CDT does).
+A. PRICE LIST. Does a short local list give the cost of ANY arrangement? Fit cells, side pairs, squares, cubes to GPT's 256 arrangements, then predict bigger ragged ones built with the full geometry. MARK: error under 0.01 on bigger ones; else add neighbours.
+B. IS THE SAMPLER RIGHT? Compare with exact sums on a tiny box. MARK: within 3 standard errors.
+C. THE RUN. 32^3 cells a sheet. Two starts (empty, full). Weight on (both strengths) and off. Measure filled share, side-pair excess, spread of the number of extra events per tick against pure chance.
+D. SPACE. Build the web in a 16^4 box with the sampled arrangement, count events within r links. MARK: same growth of the ball (dimension) as the flat web within 0.1, busiest event no more than 8 links.
+EXPECT (guess, before running). kappa x C per event is about 0.02, counting is worth about 0.7 per place. So the weight will hardly matter and the arrangement will look like random scatter. No de Sitter shape from this run: extra events that end give their space back.
+
+A, FIRST LISTS FAILED: four numbers miss by up to 1.1 on the 256, 0.6 with diagonals, 0.13 with corners. (GPT found the same from the same table, 18:06: -0.4544 against -0.1638 for a corner.) A run on four numbers would only be a control, so none is made.
+NEW LIST, before testing: one price for every pattern of a 2x2x2 block, 256 numbers, read off the exact table by inclusion and exclusion, nothing fitted. Total cost = sum over all blocks. Same mark, on ragged shapes it has not seen (up to 5 long).
+
+256-PATTERN LIST on unseen shapes: exact on 2 of 9, off by 0.004 to 0.19 on the rest (total cost, 6 to 24 events). MARK 0.01 FAILED. Something reaches further than one block. In the weight that is at most 0.19 x 0.0768 = 0.015 for a whole 19-event shape. So the run goes ahead with a guard: weight off, on (both strengths) and TRIPLED. If off and tripled agree, the missing part cannot matter.
+B: sampler against exact sum on a 3x3x2 box, strength set to 1 so that the weight shows.
+
+RESULTS.
+B PASSED: exact 9.1086 events, cost -4.3828 on 18 places; sampled 9.101 +- 0.003 and 9.107 +- 0.003, cost -4.373 +- 0.003 and -4.379 +- 0.004 (2.3 to 2.7 standard errors at worst).
+C. Two starts agree in all 12 settings. Weight off / 0.0459 / 0.0768 / tripled at z = 1: 0.500 0.507 0.511 0.532 of places filled. Pairs of neighbours differ from pure chance by at most 0.002 at the real strengths. Events per tick spread as pure chance (0.98 to 1.01). So: random scatter. The weight hardly matters, and neither does the gap in the price list.
+D. Ball growth power 3.87 flat; 3.90, 4.03, 4.04 at 5, 24, 51 percent filled; 3.87 full. Busiest event 8 links always. Mark "within 0.1 of flat" MISSED (0.17), no crumpling and no branching. The four dimensions were put in with the starting box: this shows they survive, not that they emerge.
+
+NOTE ADDED 26 Dec. Two faults found later. (1) The sign of the weight is wrong here: the paper has exp(+kappa C), these runs used exp(-kappa C). The effect is about 0.01 in the filled share. (2) The flat start could never be removed, so the size was partly held by hand. "Free web" fixes the second.

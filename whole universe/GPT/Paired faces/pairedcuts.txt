@@ -1,0 +1,4 @@
+paired_thin_off_6000.txt pieces 1030 necks   2 parts   2 | largest  97% next  3%  0% | parts over 10%: 1 | largest part: 1002 pieces, its busiest point holds 14%
+paired_thin_on_6000.txt pieces 1026 necks   1 parts   1 | largest 100% next  0%  0% | parts over 10%: 1 | largest part: 1026 pieces, its busiest point holds 13%
+paired_spread_off_6000.txt pieces 1034 necks   0 parts   1 | largest 100% next  0%  0% | parts over 10%: 1 | largest part: 1034 pieces, its busiest point holds 12%
+paired_spread_on_6000.txt pieces 1028 necks   2 parts   2 | largest  94% next  6%  0% | parts over 10%: 1 | largest part: 970 pieces, its busiest point holds 18%

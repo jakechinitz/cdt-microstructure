@@ -1,0 +1,18 @@
+WHOLE UNIVERSES, NO SLICES (written before running, 26 Dec, after 18:55)
+
+PIECES: five four-faced cells to an event (4-simplex). Edges: space-like (+1) or time-like (-1) with an arrow. GPT's alpha = 1: all absolute lengths equal. Six piece types allowed. Taking alpha = 1 is a postulate.
+CAUSAL RULE: at every point, edge and triangle exactly one past cone and one future cone (GPT's local rule). No slices, no clock put in.
+WEIGHT: the paper's, exp(b sum N_h angle), b = ln2/2pi, one channel a triangle. At fixed volume and shape-type this is exactly 4^(number of points). Volume held near a target by a price, as CDT does.
+SUM: each filled web once, divided by its symmetry.
+TOPOLOGY: three-sphere times a time circle, as CDT. An assumption, the same as CDT's.
+
+MOVES: put a point in a piece, cell, triangle or edge, and take it out; 2<->4; 3<->3; relabel an edge. Every move has its reverse with the exact proposal odds.
+
+CHECKS BEFORE ANY RESULT
+ 1. Without labels, on small 4-spheres (up to 8 points): how often each web comes up must match an exact list, weight/symmetry.
+ 2. GPT's own checker causal.py must accept my final webs.
+MARKS FOR THE UNIVERSE
+ a. NOT CRUMPLED: the busiest point holds a share of all pieces that falls as the volume grows (under 0.05 at the largest size).
+ b. FOUR-DIMENSIONAL: ball growth or size scaling gives 4 within 0.5.
+ c. DE SITTER: only looked at if a and b pass.
+WARNING WRITTEN FIRST. For old-style webs with no causal rule, a point price of ln 4 (kappa_2 = ln2 = 0.69) lies in the crumpled phase (the change is near 1.3). So the causal rule has to do the work. Crumpling is the likeliest way to fail.

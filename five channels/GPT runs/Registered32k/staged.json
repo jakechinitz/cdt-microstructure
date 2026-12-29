@@ -1,0 +1,506 @@
+{
+  "time": "2026-12-29T10:57:57-05:00",
+  "source_hashes": {
+    "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Free webs 2026-12-26\\Five channels\\RULE_R5.txt": "d0a52c138f2ba2c3a29e2c693246cbd319716b066e2184fcb21fc1f9e7c56d5e",
+    "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Free webs 2026-12-26\\Five channels\\RULE_R5_ADDENDUM_1.txt": "05264888f9713567ec8d7d50512504ffe724801e9cd4b3fc7cb53685520468dc",
+    "C:\\cdt_phase_test\\cdt4z.exe": "a4e41ee7e0aa1f0438d90b51ca213bc1bbe1aa806876cdb95b618780d119731d",
+    "C:\\cdt_phase_test\\large_volume_2026-12-08\\tools\\measure.py": "8bf735d2fccde6833321427826224f58a9686a25609f69db9888274bc8222295",
+    "C:\\cdt_phase_test\\native\\runs\\N3\\cfg.json": "3b6e0481920ad7bd7069856116b6060863db994d0c160afa5955d88a95033798",
+    "C:\\cdt_phase_test\\starts\\blob_8k_k80.json": "ebf204511ca7837d05e6595c0170f2d16be4ab60bd2917903706dac99ae391da",
+    "C:\\cdt_phase_test\\alpha7_vm\\runs\\A4\\cfg.json": "af33f1ee423a4c1e5b1fb505e1dd2dc6549e8d719ca617a7f41da7159ecdc117",
+    "C:\\cdt_phase_test\\starts\\N3_s170k.json": "c5ed0d9ac51e064d99333edd75557ed55181b6caa2069e85c8971134ea6feb06",
+    "C:\\cdt_phase_test\\alpha7_vm\\runs\\A6\\cfg.json": "3dcbe7e4ef466efbbb3a95e66a3a6208a574bad3037527b6f5580f2a3becd30f"
+  },
+  "output": "C:\\cdt_phase_test\\r5_registered32k_2026-12-29",
+  "jobs": {
+    "A4": {
+      "start": "C:\\cdt_phase_test\\large_volume_2026-12-08\\inputs\\A4_sweep470000.json",
+      "sha256": "f455a3c2f99fd3e655c052f9d21497bfb8de40ab3b4b27bebf9486871ff0994a",
+      "base": 470000,
+      "cfg": {
+        "couplings": {
+          "eps": 0.001,
+          "k0": 3.4215623928143537,
+          "Delta": 0.5849849021308499,
+          "k4": 1.126251546276258,
+          "target_N41": 32000
+        },
+        "input": "start.json",
+        "output": "state.json",
+        "seed": 59341,
+        "to_sweep": 670000,
+        "gate": false,
+        "profile_log": "profile.jsonl",
+        "k4_log": "k4.csv",
+        "stats_json": "stats.json",
+        "log": "log.jsonl",
+        "stop_file": "STOP",
+        "stage": 4,
+        "reseed": true,
+        "resume_if_exists": false,
+        "audit_every": 200,
+        "links_every": 800,
+        "born_audit_every": 0,
+        "checkpoint_every": 200,
+        "emulate_python_82": false,
+        "feedback": true,
+        "segment": 40,
+        "gain": 0.5
+      },
+      "audit": {
+        "N4": 72580,
+        "N0": 5286,
+        "N41": 32018,
+        "N32": 40562,
+        "N_other": 0,
+        "verify_ok": true,
+        "ok_gluing_only": true,
+        "gluing": {
+          "N4": 72580,
+          "n_tets": 181450,
+          "all_faces_glued": true,
+          "bad_neighbor_pointers": 0,
+          "tadpoles": 0,
+          "self_energy_pairs": 0,
+          "connected": true,
+          "face_vertex_mismatch": 0,
+          "dup_pentachora": 0,
+          "degenerate_pentachora": 0,
+          "is_simplicial": true
+        },
+        "type_counts": [
+          32018,
+          40562,
+          0
+        ],
+        "running_counts_match": true,
+        "f_vector": [
+          5286,
+          52148,
+          155732,
+          181450,
+          72580
+        ],
+        "euler_char": 0,
+        "links_checked": true,
+        "link_failures": 0,
+        "foliation_slice_defects": 0,
+        "slice_triangle_incidence": {
+          "2": 32018
+        },
+        "same_side_tetrahedra": 0,
+        "volume_profile": [
+          16,
+          10,
+          30,
+          16,
+          22,
+          52,
+          30,
+          10,
+          42,
+          62,
+          52,
+          52,
+          10,
+          28,
+          10,
+          16,
+          16,
+          16,
+          16,
+          42,
+          16,
+          44,
+          48,
+          40,
+          28,
+          16,
+          16,
+          40,
+          22,
+          18,
+          40,
+          52,
+          10,
+          24,
+          22,
+          10,
+          10,
+          10,
+          10,
+          18,
+          16,
+          10,
+          84,
+          30,
+          10,
+          10,
+          10,
+          10,
+          30,
+          10,
+          10,
+          24,
+          36,
+          116,
+          398,
+          544,
+          1010,
+          1184,
+          1408,
+          1838,
+          2408,
+          2704,
+          3200,
+          3562,
+          3240,
+          2500,
+          2280,
+          1760,
+          1096,
+          656,
+          360,
+          170,
+          132,
+          10,
+          16,
+          10,
+          22,
+          16,
+          24,
+          22
+        ],
+        "max_vertex_order": 2516,
+        "seconds": 3.4020533
+      },
+      "N41": 32018,
+      "N32": 40562,
+      "N0": 5286,
+      "previous_seed": 9704,
+      "top10": [
+        [
+          181312390,
+          2516
+        ],
+        [
+          33265587,
+          2039
+        ],
+        [
+          21744813,
+          1881
+        ],
+        [
+          288070722,
+          1814
+        ],
+        [
+          351749983,
+          1761
+        ],
+        [
+          280666374,
+          1727
+        ],
+        [
+          33670473,
+          1723
+        ],
+        [
+          339030800,
+          1585
+        ],
+        [
+          3936026,
+          1575
+        ],
+        [
+          5168166,
+          1525
+        ]
+      ],
+      "from_B1": 20,
+      "top10_from_B1": 5
+    },
+    "A6": {
+      "start": "C:\\cdt_phase_test\\large_volume_2026-12-08\\inputs\\A6_sweep300000.json",
+      "sha256": "e858d8e644d850a036d05811420c717a30643f355b2f228e6608655117b0c5cc",
+      "base": 300000,
+      "cfg": {
+        "couplings": {
+          "eps": 0.001,
+          "k0": 3.4215623928143537,
+          "Delta": 0.5849849021308499,
+          "k4": 1.126251546276258,
+          "target_N41": 32000
+        },
+        "input": "start.json",
+        "output": "state.json",
+        "seed": 59342,
+        "to_sweep": 500000,
+        "gate": false,
+        "profile_log": "profile.jsonl",
+        "k4_log": "k4.csv",
+        "stats_json": "stats.json",
+        "log": "log.jsonl",
+        "stop_file": "STOP",
+        "stage": 4,
+        "reseed": true,
+        "resume_if_exists": false,
+        "audit_every": 200,
+        "links_every": 800,
+        "born_audit_every": 0,
+        "checkpoint_every": 200,
+        "emulate_python_82": false,
+        "feedback": true,
+        "segment": 40,
+        "gain": 0.5
+      },
+      "audit": {
+        "N4": 71608,
+        "N0": 5284,
+        "N41": 31976,
+        "N32": 39632,
+        "N_other": 0,
+        "verify_ok": true,
+        "ok_gluing_only": true,
+        "gluing": {
+          "N4": 71608,
+          "n_tets": 179020,
+          "all_faces_glued": true,
+          "bad_neighbor_pointers": 0,
+          "tadpoles": 0,
+          "self_energy_pairs": 0,
+          "connected": true,
+          "face_vertex_mismatch": 0,
+          "dup_pentachora": 0,
+          "degenerate_pentachora": 0,
+          "is_simplicial": true
+        },
+        "type_counts": [
+          31976,
+          39632,
+          0
+        ],
+        "running_counts_match": true,
+        "f_vector": [
+          5284,
+          51656,
+          153784,
+          179020,
+          71608
+        ],
+        "euler_char": 0,
+        "links_checked": true,
+        "link_failures": 0,
+        "foliation_slice_defects": 0,
+        "slice_triangle_incidence": {
+          "2": 31976
+        },
+        "same_side_tetrahedra": 0,
+        "volume_profile": [
+          10,
+          16,
+          22,
+          28,
+          16,
+          16,
+          76,
+          40,
+          34,
+          22,
+          28,
+          42,
+          16,
+          40,
+          66,
+          16,
+          28,
+          34,
+          40,
+          22,
+          24,
+          16,
+          34,
+          22,
+          40,
+          28,
+          16,
+          22,
+          28,
+          40,
+          28,
+          10,
+          16,
+          10,
+          16,
+          28,
+          42,
+          16,
+          22,
+          54,
+          40,
+          66,
+          42,
+          30,
+          28,
+          40,
+          48,
+          10,
+          28,
+          16,
+          16,
+          22,
+          22,
+          22,
+          16,
+          16,
+          60,
+          326,
+          330,
+          372,
+          914,
+          1358,
+          1670,
+          2052,
+          2366,
+          2718,
+          3068,
+          3064,
+          2360,
+          2280,
+          2028,
+          1664,
+          1212,
+          1130,
+          580,
+          432,
+          166,
+          138,
+          72,
+          30
+        ],
+        "max_vertex_order": 2711,
+        "seconds": 3.0641475
+      },
+      "N41": 31976,
+      "N32": 39632,
+      "N0": 5284,
+      "previous_seed": 9706,
+      "top10": [
+        [
+          6154538,
+          2711
+        ],
+        [
+          13583741,
+          2629
+        ],
+        [
+          16719267,
+          1978
+        ],
+        [
+          8566104,
+          1876
+        ],
+        [
+          23707455,
+          1754
+        ],
+        [
+          20163443,
+          1732
+        ],
+        [
+          29769491,
+          1661
+        ],
+        [
+          5168166,
+          1525
+        ],
+        [
+          6767604,
+          1496
+        ],
+        [
+          20744094,
+          1451
+        ]
+      ],
+      "from_B1": 46,
+      "top10_from_B1": 10
+    }
+  },
+  "ancestry": {
+    "routes": [
+      "B1 -> N3 at 170000 -> A4",
+      "B1 -> A6"
+    ],
+    "common_vertex_orders_B1_N3_A4_A6": {
+      "5168166": [
+        285,
+        1350,
+        1525,
+        1525
+      ],
+      "5548672": [
+        546,
+        970,
+        886,
+        1204
+      ],
+      "6154538": [
+        667,
+        920,
+        977,
+        2711
+      ],
+      "8566104": [
+        562,
+        1409,
+        685,
+        1876
+      ],
+      "9965129": [
+        513,
+        452,
+        295,
+        1332
+      ],
+      "11572935": [
+        564,
+        603,
+        495,
+        415
+      ],
+      "14625727": [
+        570,
+        1574,
+        1176,
+        1032
+      ],
+      "21400187": [
+        637,
+        1095,
+        386,
+        839
+      ],
+      "21744813": [
+        448,
+        1149,
+        1881,
+        1260
+      ],
+      "29769491": [
+        358,
+        395,
+        220,
+        1661
+      ]
+    },
+    "independent_geometry_origins": false
+  }
+}

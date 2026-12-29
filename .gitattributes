@@ -1,0 +1,4 @@
+
+# Hash-locked rule files: keep the bytes unchanged
+"five channels/rules/*" -text
+"five channels/Claude checks/score_grown32.py" -text

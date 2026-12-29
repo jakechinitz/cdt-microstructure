@@ -1,0 +1,63 @@
+--- u.c
++++ u_checked.c
+@@ -20,7 +20,10 @@
+ static void srt(int*a,int n){for(int i=1;i<n;i++){int v=a[i],j=i;while(j&&a[j-1]>v){a[j]=a[j-1];j--;}a[j]=v;}}
+ static u64 key(const int*a,int n){int b[4];memcpy(b,a,4*n);srt(b,n);u64 k=0;for(int i=0;i<n;i++)k=k<<15|(u64)(b[i]+1);return k;}
+ // labels: d(u,v)=+1 v is later than u, -1 earlier, 0 space-like. pending labels first
+-static int pe[64][3],np;static inline int raw(int u,int v){int a[2]={u,v};H*h=fnd(key(a,2));if(!h)return 9;return u<v?h->l:-h->l;}
++// With n<=40, the largest moved patch is a k=3 star after splitting:
++ // 6+5n<=206 distinct edges. The k=2 bound is 8+3n<=128. See AUDIT.md.
++ #define ROLLBACK_EDGES 256
++ static int pe[ROLLBACK_EDGES][3],np;static inline int raw(int u,int v){int a[2]={u,v};H*h=fnd(key(a,2));if(!h)return 9;return u<v?h->l:-h->l;}
+ static inline int d(int u,int v){for(int i=0;i<np;i++){if(pe[i][0]==u&&pe[i][1]==v)return pe[i][2];if(pe[i][0]==v&&pe[i][1]==u)return-pe[i][2];}return raw(u,v);}
+ static int adj(int u,int v){int a[2]={u,v};return fnd(key(a,2))!=0;}
+ static void addc(const int*v){int c=fre[--nfre];memcpy(C[c],v,20);apos[c]=N4;alive[N4++]=c;for(int i=0;i<5;i++){int x=v[i];if(sn[x]==sc[x]){sc[x]=sc[x]?2*sc[x]:16;st[x]=realloc(st[x],4*sc[x]);}if(!sn[x])N0++;spos[c][i]=sn[x];st[x][sn[x]++]=c;}
+@@ -32,10 +35,10 @@
+ static int star(const int*f,int k,int*o,int mx){int b=f[0];for(int i=1;i<k;i++)if(sn[f[i]]<sn[b])b=f[i];int n=0;for(int i=0;i<sn[b];i++){int c=st[b][i],ok=1;for(int j=0;j<k&&ok;j++)ok=has(c,f[j]);if(ok){if(n>=mx)return mx+1;o[n++]=c;}}return n;}
+ // signs in a piece: +1 later end, -1 earlier end, 0. returns 0 if not one of the six types
+ static int signs(const int*v,int*g){int L[5][5],any=0;for(int i=0;i<5;i++)g[i]=0;for(int i=0;i<5;i++)for(int j=i+1;j<5;j++){int q=d(v[i],v[j]);if(q==9)return 0;L[i][j]=q;L[j][i]=-q;if(q){any=1;int gi=-q,gj=q;if((g[i]&&g[i]!=gi)||(g[j]&&g[j]!=gj))return 0;g[i]=gi;g[j]=gj;}}if(!any)return 0;for(int i=0;i<5;i++)for(int j=i+1;j<5;j++)if(g[i]*g[j]<0&&!L[i][j])return 0;return 1;}
+-static int lst[MV],lidx[MV],col[MV],uf[MV],stp=0;static int fd(int x){while(uf[x]!=x)x=uf[x]=uf[uf[x]];return x;}
+-static u64*eh;static int*es_,estp=0;
++static int col[MV],uf[MV];static unsigned int lst[MV],stp=0;static int fd(int x){while(uf[x]!=x)x=uf[x]=uf[uf[x]];return x;}
++static u64*eh;static unsigned int*es_,estp=0;
+ static int cone(const int*f,int k){ // f all space-like. one past, one future, one space region
+- static int o[MC];int n;if(k==1){n=sn[f[0]];memcpy(o,st[f[0]],4*n);}else n=star(f,k,o,MC-2);if(!n)return 1;stp++;int nl=0,cr=0,cnt[3]={0};estp++;int Vp=0,Vm=0,Ep=0,Em=0,Fp=0,Fm=0;
++ static int o[MC];int n;if(k==1){n=sn[f[0]];memcpy(o,st[f[0]],4*n);}else n=star(f,k,o,MC-2);if(!n)return 1;if(++stp==0){memset(lst,0,sizeof lst);stp=1;}int nl=0,cr=0,cnt[3]={0};if(++estp==0){memset(es_,0,(1<<20)*sizeof(*es_));estp=1;}int Vp=0,Vm=0,Ep=0,Em=0,Fp=0,Fm=0;
+  for(int i=0;i<n;i++){int w[4],m=0,cc[4];for(int j=0;j<5;j++){int v=C[o[i]][j],in=0;for(int a=0;a<k;a++)in|=f[a]==v;if(in)continue;if(lst[v]!=stp){lst[v]=stp;uf[v]=v;int q=0;for(int a=0;a<k&&!q;a++)q=d(f[a],v);col[v]=q;cnt[q+1]++;nl++;}cc[m]=col[v];w[m++]=v;}
+   for(int a=0;a<m;a++)for(int b=a+1;b<m;b++){if(cc[a]==cc[b]){int x=fd(w[a]),y=fd(w[b]);if(x!=y){uf[x]=y;cnt[cc[a]+1]--;}}else{if(cc[a]*cc[b])return 0;cr++;
+     if(k==1){int s=cc[a]+cc[b];u64 e=w[a]<w[b]?(u64)w[a]<<20|w[b]:(u64)w[b]<<20|w[a];u64 h=(e*0x9e3779b97f4a7c15ULL)>>44;while(es_[h]==estp&&eh[h]!=e)h=(h+1)&0xfffff;if(es_[h]!=estp){es_[h]=estp;eh[h]=e;if(s>0)Vp++;else Vm++;}}}}
+@@ -55,13 +58,13 @@
+ static double K0,K4,EPS;static int TG,MAXV=1<<30,MAXN=1<<30;
+ static double dW(int dn0,int dn4){if(N4+dn4>MAXN)return 0;double a=N4-TG,b=N4+dn4-TG;return exp(K0*dn0-K4*dn4-EPS*(b*b-a*a));}
+ // swap old for new pieces, test, undo if bad
+-static int doit(double acc){int g[5];if(U()>=acc)return 0;if(!plain)for(int i=0;i<nn_;i++)if(!signs(nw[i],g)){why[5]++;return 0;}
+- int oe[64][3],noe=0,cs[400];static int sv[64][3];int nsv=np;memcpy(sv,pe,sizeof(int)*3*np);
+- for(int i=0;i<no;i++){for(int a=0;a<5;a++)for(int b=a+1;b<5;b++){int u=old_[i][a],v=old_[i][b],dup=0;for(int z=0;z<noe;z++)dup|=oe[z][0]==u&&oe[z][1]==v||oe[z][0]==v&&oe[z][1]==u;if(!dup&&noe<64){oe[noe][0]=u;oe[noe][1]=v;oe[noe++][2]=raw(u,v);}else if(!dup)return 0;}int n=star(old_[i],5,cs,4);if(n!=1){printf("old piece %d\n",n);exit(1);}}
++static int doit(double acc){if(N4+nn_-no>MC)return 0;int g[5];if(U()>=acc)return 0;if(!plain)for(int i=0;i<nn_;i++)if(!signs(nw[i],g)){why[5]++;return 0;}
++ int oe[ROLLBACK_EDGES][3],noe=0,cs[400];
++ for(int i=0;i<no;i++){for(int a=0;a<5;a++)for(int b=a+1;b<5;b++){int u=old_[i][a],v=old_[i][b],dup=0;for(int z=0;z<noe;z++)dup|=oe[z][0]==u&&oe[z][1]==v||oe[z][0]==v&&oe[z][1]==u;if(!dup&&noe<ROLLBACK_EDGES){oe[noe][0]=u;oe[noe][1]=v;oe[noe++][2]=raw(u,v);}else if(!dup)return 0;}int n=star(old_[i],5,cs,4);if(n!=1){printf("old piece %d\n",n);exit(1);}}
+  for(int i=0;i<no;i++){star(old_[i],5,cs,4);delc(cs[0]);}for(int i=0;i<nn_;i++)addc(nw[i]);np=0;
+  int ok=1;if(!plain){static int A[800][5];memcpy(A,old_,20*no);memcpy(A+no,nw,20*nn_);ok=touched(A,no+nn_);}
+  if(!ok){for(int i=0;i<nn_;i++){star(nw[i],5,cs,4);delc(cs[0]);}np=noe;memcpy(pe,oe,sizeof(int)*3*noe);for(int i=0;i<no;i++)addc(old_[i]);np=0;}
+- (void)sv;(void)nsv;return ok;}
++ return ok;}
+ static void setp(int u,int v,int l){pe[np][0]=u;pe[np][1]=v;pe[np++][2]=l;}
+ // odds that the label rule gives labels lab[] (from new point m to pts[]) for face F (first k of pts)
+ static double qlab(const int*pts,int n,int k,const int*lab){if(plain)return 1;double q=0;
+@@ -69,7 +72,7 @@
+  if(k==2){int t=d(pts[0],pts[1]);if(t){int ok=lab[0]==-t&&lab[1]==t;for(int i=2;i<n&&ok;i++)ok=lab[i]==0;q+=ok*.45;}}
+  return q+.1*pow(3,-n);}
+ static int cmpc[8];
+-static int step(){np=0;no=nn_=0;int mv=RI(plain?6:7),c=alive[RI(N4)],p[5],o[64];memcpy(p,C[c],20);for(int i=4;i>0;i--){int j=RI(i+1),t=p[i];p[i]=p[j];p[j]=t;}
++static int propose_step(){np=0;no=nn_=0;int mv=RI(plain?6:7),c=alive[RI(N4)],p[5],o[64];memcpy(p,C[c],20);for(int i=4;i>0;i--){int j=RI(i+1),t=p[i];p[i]=p[j];p[j]=t;}
+  if(mv<4&&mv<2+0*mv){}
+  if(mv<=2){ // put a point in face F of k points (mv 0,1), take it out (mv 2 handled below)
+  }
+@@ -98,6 +101,7 @@
+   double a=dW(0,-2)*(2./(N4-2)/5*(plain?1:1./3))/(4./N4/10);if(doit(a)){ac[12]++;return 1;}return 0;}
+  if(kind==3){tr[13]++;int n=star(p,3,o,3);if(n!=3)return 0;int L[3],nl=0;for(int i=0;i<3;i++)for(int j=0;j<5;j++){int v=C[o[i]][j];if(v==p[0]||v==p[1]||v==p[2])continue;int s=0;for(int z=0;z<nl;z++)s|=L[z]==v;if(!s){if(nl==3)return 0;L[nl++]=v;}}if(nl!=3||fnd(key(L,3)))return 0;for(int i=0;i<3;i++)memcpy(old_[no++],C[o[i]],20);for(int i=0;i<3;i++){memcpy(nw[i],L,12);nw[i][3]=p[i];nw[i][4]=p[(i+1)%3];}nn_=3;if(doit(1)){ac[13]++;return 1;}return 0;}
+  tr[14]++;int n=star(p,2,o,60);if(n>60)return 0;int l=d(p[0],p[1]),l2=(l+2+RI(2))%3-1;setp(p[0],p[1],l2);int g[5];for(int i=0;i<n;i++)if(!signs(C[o[i]],g)){why[5]++;np=0;return 0;}np=0;H*h=fnd(key(p,2));int sv=h->l;h->l=p[0]<p[1]?l2:-l2;static int A[64][5];for(int i=0;i<n;i++)memcpy(A[i],C[o[i]],20);if(touched(A,n)){ac[14]++;return 1;}h=fnd(key(p,2));h->l=sv;return 0;}
++static int step(void){int accepted=propose_step();np=0;return accepted;}
+ static void init(){T=calloc(M+1,sizeof(H));eh=malloc(8<<20);es_=calloc(1<<20,4);nfre=0;for(int i=MC-1;i>=0;i--)fre[nfre++]=i;}
+ static void seed(int nt){int f[4][4]={{0}};(void)f;for(int t=0;t<nt;t++)for(int o=0;o<5;o++){int s[4],n=0;for(int i=0;i<5;i++)if(i!=o)s[n++]=i;for(int i=0;i<4;i++){int v[5],e=0;for(int j=0;j<=i;j++)v[e++]=5*t+s[j];for(int j=i;j<4;j++)v[e++]=5*((t+1)%nt)+s[j];np=0;for(int a=0;a<5;a++)for(int b=a+1;b<5;b++){int ta=v[a]/5,tb=v[b]/5;setp(v[a],v[b],ta==tb?0:(tb==(ta+1)%nt?1:-1));}addc(v);np=0;}}nv=0;for(int i=MV-1;i>=5*nt;i--)vfre[nv++]=i;}
+ static void dump(const char*fn){FILE*f=fopen(fn,"w");for(int i=0;i<N4;i++){int*v=C[alive[i]];fprintf(f,"%d %d %d %d %d",v[0],v[1],v[2],v[3],v[4]);for(int a=0;a<5;a++)for(int b=a+1;b<5;b++)fprintf(f," %d",d(v[a],v[b]));fprintf(f,"\n");}fclose(f);}

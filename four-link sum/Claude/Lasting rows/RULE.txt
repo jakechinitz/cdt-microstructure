@@ -1,0 +1,19 @@
+ROWS THAT LAST. Written 26 Dec 2026, after 18:10, before running. Small runs.
+PORT RULE (exact, counting only). Links crossing a cut change, from one cut to the next, by the sum of (out - in) over the events between. If every event has 4 in and 4 out the number of links across is the same for ever. Size = events per tick = links across / 4 (links one tick long). SO: no growth without unused inputs. Net unused inputs per event = 4 x fractional growth per tick = 12 H.
+ CHECK A on a sampled web: both sides counted separately. MARK: equal.
+WHAT DECIDES IF A ROW LASTS. In the one-direction sum an extra event has 3 side links in and 3 out. Give each unused side port a factor w (w = 1 is the last run, w = 0 forbids them).
+ Unused ports = pairs of neighbours, one filled and one empty. So this sum IS the three-dimensional Ising magnet with K = -ln(w)/2. Known: it orders at K = 0.22165, so w* = 0.642.
+ w > w*: scatter, rows do not last. w < w*: a sheet is nearly full or nearly empty, rows last.
+B. RUN w = 1, 0.8, 0.7, 0.642, 0.6, 0.5, with the paper's weight on (0.0459), 24^3 places. Start: rows present from half time on (a lasting row). Does it survive? MARK: predicted sides of w*.
+C. SIZE. D(s) = mean square change of events per tick over s ticks, divided by events per tick. What de Sitter needs (and CDT has): size wanders, D grows with s in proportion, and per event the same for all sizes. Scatter: D flat at once. Locked: D near 0.
+ GUESS: neither side gives a wandering size; only close to w*.
+D. HOW OFTEN DOES A WHOLE ROW START BY ITSELF (w = 0.5)? Cross-sections 3, 4, 5, 6 wide. GUESS: falls exponentially with the area. That would mean growth slows as space gets bigger, not de Sitter.
+
+RESULTS.
+A PASSED: change in links across = sum (out - in), 8 cuts of 8, exactly.
+CHECK: plain magnet orders between w 0.8 and 0.5, as known.
+B PASSED: the lasting row is gone (both halves alike) at w = 1, 0.8, 0.7, 0.642, 0.6 and still there at w = 0.5 (0.04 before, 0.97 after). At 0.6 the sheets are ordered (0.75) but the start wall dissolved.
+C. D at 1, 2, 4, 8 ticks: w 1: 0.51 0.50 0.50 0.50 (no wandering). 0.7: 0.35 0.56 0.78 0.89. 0.642: 0.29 0.50 0.78 1.06, still rising. 0.6: 0.17 0.27 0.42 0.71. As guessed, size wanders only near w*.
+D. No whole row started or ended by itself in any run (3 to 6 wide, 512 ticks, 20000 sweeps, w 0.5). Too rare to measure a trend. Guess about the area NOT tested.
+
+NOTE ADDED 26 Dec. Two faults found later. (1) The sign of the weight is wrong here: the paper has exp(+kappa C), these runs used exp(-kappa C). The effect is about 0.01 in the filled share. (2) The flat start could never be removed, so the size was partly held by hand. "Free web" fixes the second.

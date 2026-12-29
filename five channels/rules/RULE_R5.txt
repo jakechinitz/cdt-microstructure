@@ -1,0 +1,23 @@
+R = 5, THE DECIDING RUN. Marks written 27 Dec 2026, after the 800-sweep pilots and before any long run. Do not edit. Additions go in a new file.
+
+SETTINGS. H engine, exact slices, capacity gate off. alpha = 19, k0 = 3.4215623928143537, Delta = 0.5849849021308499. Recomputed independently by Claude from the hinge sums: 3.421562392814, 0.584984902131. No change to these for any reason.
+
+KNOWN IN ADVANCE. The published CDT map puts this in the smooth region, so a smooth result alone is weak evidence. The gravity number is the real test.
+SEEN IN THE PILOTS. Both humps narrowed (14.8 to 13.9 layers, 10.6 to 8.6) while the piece count was still falling. The rough start kept its alternation (0.120 to 0.125). No verdict is drawn from that.
+
+RUNS, at most four at once.
+ 64k smooth (from C40), 64k rough (from C15): continue the pilots.
+ 32k, two starts (archived A4 and A6 states). Gives width at two sizes and gravity at the size used for r = 3.
+ First reading at 200,000 sweeps. If not settled, extend once to 600,000. No further.
+
+READ THE LAST HALF OF EACH RUN.
+ 0. DEAD ZONE, checked every 20,000 sweeps: neighbouring-layer volume correlation below 0.5, or no single hump, for two checks in a row in both 64k runs. Then stop everything: FAIL.
+ 1. STARTS: the two 64k runs agree within 3 combined errors on width, largest-layer share and largest-point share.
+ 2. STUTTERING: local alternation L (Rule 71 revised reader) at or below 0.135 in both 64k runs. At or above 0.165 in either: FAIL. Between: extend.
+ 3. WIDTH: 64k over 32k equals 1.19 (2 to the 1/4) within 2 errors.
+ 4. GRAVITY: G_vol/G0 by the same J.11 and J.14 method used for r = 3, geometric mean between 0.80 and 1.25, from runs passing the same profile-fit and stationarity checks. Nothing adjusted.
+
+PASS: 1 to 4 all hold.
+FAIL: 0, or 2 at 0.165 or more after extension, or 4 outside the band by more than 2 errors.
+OTHERWISE: UNDECIDED, reported as that.
+NO SEARCH: if this fails, r = 7, 9 and other settings are not run in its place.
