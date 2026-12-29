@@ -1,0 +1,19 @@
+WHAT IS THE SPIKE? (written before running, 26 Dec, after 20:19). Each run about a minute. 10 steps of time, so it settles faster.
+A. ONE POINT? Line up the time on the busiest point. Pieces along time, with and without the pieces that touch it.
+   If the hump goes when those pieces go: the spike is one crowded point, on an otherwise even universe. If it stays: space itself is wide there.
+B. SIZE. 500, 1,000, 2,000 pieces, second half of each run, two starts. Share of the busiest point s ~ size^-p. p near 1: harmless. p near 0: collapse.
+C. CONTROL, NOT A CANDIDATE: point price 4 (the paper) against e^2.2 and e^3.2 at 1,000 pieces. Does the shape react?
+
+RESULT A: the spike is mostly one crowded point. Without the pieces that touch it the hump goes at 500 and 2,000 pieces, and shrinks at 1,000 (there a broad hump about 4 of 10 steps wide stays, from both starts).
+RESULT B, C: points at 500, 1,000, 2,000 = 122, 118, 160. Fewer points at 1,000 than at 500 makes no sense if settled.
+D. FROM BOTH SIDES (written before running). 1,000 pieces. LOW: usual start. HIGH: first 15 s at a high point price (e^3.2, about 290 points), then the paper's price. Mark: points agree within 5 percent after 60 s. If they do not: the runs are stuck, and every shape so far is a leftover of the start.
+
+RESULT D, 60 s. 1,000 pieces: LOW 115 -> 140 points, still climbing. HIGH 212 -> 231, nearly level. 500 pieces: LOW 80 -> 117, HIGH 148 -> 133 -> 143. MARK FAILED: the usual start is STUCK with too few points. True number is near 0.2 points a piece. All big runs so far (8,000 pieces: about 500 points, 0.06 a piece) were far from settled, and looked more crowded than they should.
+E. SIZE AGAIN, FROM THE HIGH START (written before running). 500 to 4,000 pieces, 10 steps, 60 s. Busiest share s ~ size^-p. Marks: points per piece level within 5 percent over the second half (else "not settled"), p above 0.3 = not collapsing, hump without the busiest point's pieces: yes or no.
+
+RESULT E.  pieces 642 1118 2065 4062 | points a piece 0.20 0.20 0.14 0.12 | busiest 11.2 9.1 10.0 7.3 percent | busiest point touches 72 102 206 296 pieces.
+ Points level over the second half within 4 percent at 1,000 to 4,000, 7 percent at 500 (small, noisy). p = about 0.2: under the mark 0.3. NOT PASSED. Hump without the busiest point's pieces: none at 500 and 1,000. Lumpy at 2,000 and 4,000, not one hump.
+F. CONTROL, NOT A CANDIDATE (written before running). Same with point price e^2.2 and e^3.2 at 1,000 and 4,000 pieces. If crowding fades fast there, the pieces can make smooth space and the paper's price, at equal lengths, sits on the crowded side. If not, it is the pieces.
+
+RESULT F.  busiest at 1,000 and 4,000 pieces: paper's price 9.1, 7.3 percent. e^2.2: 8.9, 7.9. e^3.2: 9.3, 10.0. A higher point price does NOT cure the crowding. Points at e^3.2 and 4,000 pieces still moving. Single short runs.
+ SO: the point price is not the lever. Either still not settled, or the pieces and causal rule themselves like crowding.

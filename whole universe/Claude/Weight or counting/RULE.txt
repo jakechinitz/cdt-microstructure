@@ -1,0 +1,43 @@
+WEIGHT OR COUNTING? (written before running, 26 Dec, after 22:07). My own version of the control GPT proposes.
+Same pieces, moves, causal rule, held time 10, volume about 640. Two weights:
+  PAPER     4 for every point (ln = 1.386)
+  COUNTING  1 for every point (ln = 0), every web counts the same
+Thin start (all necks) and even start (no necks), about 60 s each, looked at along the way.
+Volume price chosen by a short tuning run so that both sit near 640 pieces, then held.
+MARKS. IT IS THE WEIGHT: with counting alone the largest part is at least 50 percent from both starts. IT IS THE PIECES: with counting alone the web still breaks up, largest part under 25 percent from both.
+
+RESULT 1, about 640 pieces, 10,000 sweeps and more. Largest part, seven looks each
+  PAPER     thin 17 9 14 22 13 12 13    even 13 10 9 17 14 14 10  percent    42-57 necks (29-57)
+  COUNTING  thin 51 57 64 74 64 65 65   even 52 60 53 57 63 66 56  percent   9-24 necks
+ Both starts agree in both cases. MARK MET: IT IS THE WEIGHT, at this size.
+TEST 2 (written before running). CONTROLS, NOT CANDIDATES.
+ a. Where does it break? Factor for a point e^0.35, e^0.7, e^1.05 (1.4, 2.0, 2.9; paper 4), 640 pieces, both starts.
+ b. Bigger, 1,400 pieces: counting alone, both starts. Still at least 50 percent?
+ c. Is the big part a decent space or one crowded lump? Share of it that touches its own busiest point. Above 30 percent: a lump.
+
+RESULT 2 (last four looks averaged; thin start / even start)
+  factor for a point     largest part       busiest point's share of that part
+  1    (counting)        67 / 60 percent     28 / 32
+  1.4                    48 / 30             30 / 40
+  2.0                    19 / 22             54 / 40
+  2.9                    12 / 21             55 / 47
+  4    (paper)           15 / 14             59 / 62
+  1, at 1,400-1,500 pieces   94 / 95         12 / 14       2 to 8 necks
+ Smooth change, no sharp jump at this size. Breaks somewhere between 1 and 2.
+ Counting alone gets BETTER with size: 64 -> 95 percent in one part. The paper's weight does not: 9 and 16 percent at about 1,100 pieces (GPT, Fragmentation, its alpha 1 rows).
+SO. In the slice-free universe with equal lengths, the paper's factor 4 for each point is what breaks space up. GPT's local count (121 ways against 8) is right for its small patch but does not carry over to whole webs.
+NOT SAID. Counting alone is not the theory, and one connected part is not yet four-dimensional or de Sitter. Not tested above 1,500 pieces.
+CAN THE 4 BE WEAKER? One channel on a triangle is the least whole number and gives 4. The paper's regular triangle carries exactly one channel (C.8: A_ch = (root 3 / 4) a_reg^2). So not by choice.
+POINTER. C.8 (line 5208 on): "a tick renews every label once", "one layer holds N/2 complete four-label records". The paper has layers of its own. If they are the slices, slices are not an extra assumption. With slices the same weight gave one hump at 2,000 pieces from both starts.
+
+FROM THE PAPER, read after the runs. I should have looked here first.
+ J.10 (lines 13570 on) already gives this weight for equal lengths WITH slices: kappa_0 = 2 ln 2, Delta = 0. It was tested at 5,000 to 40,000 (4,1) pieces: two seeds land in different shapes, the size test fails at 40,000, the reference point passes. So my one hump at 2,000 pieces with slices is NOT a lead to chase, and slices alone are not the cure. The paper leaves three readings open. One: the cells' labels, part of the full weight, could move the boundary.
+LABELS, exact sums (labels.py). Four different labels -3..3 on a cell's faces, weight exp(-eta K^2). Checks: 1680 states, mean K^2 = 50.223, as in the paper.
+ ln of the weight against separate cells: ring of three -0.028, point with 4 cells -0.074, neck of 5 cells -0.210.
+ Labels disfavour necks, the right direction, by a factor 0.81 a neck. A point is paid 4 (ln 1.386), and space only holds together once that falls below about 2, a drop of about 0.7. So labels look several times too weak. Estimate from single necks, not a run of whole webs.
+
+IS THE WEIGHT TRANSLATED RIGHT? (GPT's question, 22:15). Yes for the geometry part. Paper J.12 (line 13746 on): one channel on a space triangle, r on a time triangle, whole numbers. Then kappa_0 + 6 Delta = 2 r ln 2, that is 4^r for each point. Equal lengths is r = 1, which gives 4. Paper J.10 gives the same 2 ln 2.
+THE ONE THING NOT DERIVED IS r. Length ratio alpha = (3 r^2 + 1)/4: r = 1, 2, 3, 4, 5 gives 1, 3.25, 7, 12.25, 19.
+For r = 2 and up a triangle with only one time edge has no whole-number area (0.901 at r = 2) or cannot exist (r = 3 up). Then every triangle has 0 or 2 time edges, and slices FOLLOW locally (GPT's argument in Simplex without slices). So slices are then a result of whole-number channels, not an extra assumption.
+r = 1 is the only slice-free case, and it breaks up in all runs so far, not yet at equilibrium.
+NEXT: derive r from the paper before any run. Do not choose it because a value gives de Sitter. The old 0.326 is just r = 3 with no reason given for the 3.

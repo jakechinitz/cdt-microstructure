@@ -1,0 +1,20 @@
+thin         frames 330 | T +0.36 +- 0.03 | Tf -0.24 +- 0.02 | T below 0:  4% | busiest 17.6% | busiest point by sheet, biggest centred:  6  6  7 10 14 19 14 10  7  6
+spread       frames 330 | T +0.34 +- 0.04 | Tf -0.25 +- 0.02 | T below 0:  5% | busiest 17.2% | busiest point by sheet, biggest centred:  7  7  7 10 14 18 14 10  7  6
+contactA     frames 330 | T +0.31 +- 0.03 | Tf -0.23 +- 0.02 | T below 0:  8% | busiest 18.3% | busiest point by sheet, biggest centred:  6  6  7 10 14 19 14 10  7  6
+contactB     frames 330 | T +0.37 +- 0.03 | Tf -0.26 +- 0.02 | T below 0:  3% | busiest 17.5% | busiest point by sheet, biggest centred:  6  6  7 10 14 19 15 11  7  6
+even2048     frames  94 | T +0.24 +- 0.03 | Tf -0.25 +- 0.04 | T below 0:  5% | busiest 14.2% | busiest point by sheet, biggest centred:  4  5  8 12 15 19 15 11  7  5
+hump2048     frames  90 | T +0.19 +- 0.04 | Tf -0.21 +- 0.04 | T below 0: 13% | busiest 13.7% | busiest point by sheet, biggest centred:  5  6  8 12 14 18 13 11  8  6
+thin         frames 330 | alternation rank 0.62 +- 0.02 | typical alternation size 7%
+spread       frames 330 | alternation rank 0.61 +- 0.03 | typical alternation size 6%
+contactA     frames 330 | alternation rank 0.62 +- 0.02 | typical alternation size 7%
+contactB     frames 330 | alternation rank 0.61 +- 0.02 | typical alternation size 6%
+even2048     frames  94 | alternation rank 0.77 +- 0.05 | typical alternation size 7%
+hump2048     frames  90 | alternation rank 0.68 +- 0.04 | typical alternation size 6%
+
+SMOOTH CDT SETTING FOR COMPARISON (k0 = 2.0, Delta = 0.4, exact slices, short runs from this morning, not settled)
+ 1,024: T +0.31, +0.35 | Tf -0.18, -0.20 | alternation rank 0.66, 0.46 | size 5%
+ 2,048: T +0.17, +0.20 | Tf -0.10, -0.14 | alternation rank 0.58, 0.73 | size 5%
+VERDICT by RULE.txt: UNCLEAR, because Tf is below 0 in every run. The smooth CDT webs also give Tf below 0, so Tf is a flawed check (in thin layers any point holds a big share).
+READING with the comparison (made after the fact): no stuttering beyond what the smooth setting shows. T is above 0 in all six runs. Alternation is 6 to 7% in ours, 5% in smooth CDT.
+WATCH: alternation rank rises from 0.61 at 1,024 to 0.68 and 0.77 at 2,048. Smooth CDT also rises. Repeat at 4,096.
+LIMIT: no stuttering example exists at these sizes, so the test has not been shown to catch one.

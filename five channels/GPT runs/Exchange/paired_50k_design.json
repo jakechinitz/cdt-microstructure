@@ -1,0 +1,67 @@
+{
+ "pilot": {
+  "starts": [
+   {
+    "path": "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Boundary growth 2026-12-25\\R5 200k\\Exchange\\fresh8171.json",
+    "sha256": "5c7599c76d85a8815bfab9c0d7efdfef38e37811653be0734a1d65d638fec362"
+   },
+   {
+    "path": "C:\\cdt_phase_test\\r5_200k_2026-12-27\\C40\\pilot.json",
+    "sha256": "a1ccaaa15763a2f5d0a5435b763c5bcdfc3928fbe950d2f220679be5dd59d96d"
+   },
+   {
+    "path": "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Boundary growth 2026-12-25\\R5 200k\\Exchange\\fresh3299.json",
+    "sha256": "d1465a20b5087d3127274f4ef837319eb2048d4c4f63cbdf0f52d7d1e1c28190"
+   },
+   {
+    "path": "C:\\cdt_phase_test\\r5_200k_2026-12-27\\C15\\pilot.json",
+    "sha256": "21d44736189ef907ca958346ec241e8e9c252f67094dcf8c3260541a7645696c"
+   }
+  ],
+  "seeds": [
+   1056676533905723153,
+   1006354585781295096,
+   1043832537349591266,
+   578210750886926166
+  ],
+  "signature": {
+   "driver.py": "2c9b03e17e1483ca5d1e02e21012a15a8dc0d296b68a02f9f83de65a499a3f20",
+   "exchange_math.py": "ecbdc4516a469507934f8f191bec95fd6c410ebf024c5ae200643761cadc53c7",
+   "geometry.py": "9601a072e7ef12fefeb308115ccfe7a63c1c2bc3ddab6570db7b68a5fd54c9b1",
+   "settings.py": "53c0b2888d865f48c93f57748333fbb4be36eb013a16a91f9c1795b42cfdf430",
+   "exchange2.dll": "9b297dc315fdbb0ea9f5a76cfe3414d1c8ee34939300ea9ddd103f8229c176e5"
+  },
+  "lams": [
+   -32.0,
+   -16.0,
+   0.0,
+   16.0
+  ],
+  "cp": [
+   3.4215623928143537,
+   0.5849849021308499,
+   1.0201344462762552,
+   0.001,
+   64000.0
+  ],
+  "attempts": 450560,
+  "first": 0,
+  "stop": 250,
+  "source": "None",
+  "target": 2
+ },
+ "folders": [
+  "C:\\cdt_phase_test\\exchange5_X50k01",
+  "C:\\cdt_phase_test\\exchange5_O50k01"
+ ],
+ "start_after": 250,
+ "last": 12750,
+ "reference_sweeps": 50000,
+ "comparisons": [
+  "same settings and starts, separate random streams",
+  "track geometry by walker across swaps",
+  "only target slot 2 vs all zero-bias controls for direct target measurements",
+  "inspect inherited peak persistence, band crossings and approach from different starts",
+  "no equilibrium or scaling claim from this comparison alone"
+ ]
+}

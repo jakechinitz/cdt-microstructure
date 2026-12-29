@@ -1,0 +1,2 @@
+joined_off_6000.txt pieces 1026 necks   3 parts   3 | largest  90% next  7%  2% | parts over 10%: 1 | largest part: 928 pieces, its busiest point holds 16%
+joined_on_6000.txt pieces 1020 necks   0 parts   1 | largest 100% next  0%  0% | parts over 10%: 1 | largest part: 1020 pieces, its busiest point holds 13%

@@ -1,0 +1,25 @@
+LONG TIME CIRCLES (written before running, 26 Dec, after 19:42)
+
+WHY. GPT: the shortest way round the time circle never changes. CDT fixes its total time too (its number of slices), and only asks that it be long enough. Then a blob of space forms with a thin stalk, and the blob is de Sitter. Our circles were 3 to 16 steps. So the fixed length may be harmless, and our circles too short.
+
+TEST. GPT's fixed sampler, same rules, same weight, nothing tuned. Circles of 10 and 20 steps, about 8,000 pieces. Two starts each:
+  thin   smallest space everywhere (5 cells a slice), grown to size
+  even   same large space in every slice from the start (two joined polygons)
+MEASURE. Each edge carries how often it crosses a marked cut (0, +1, -1). The marked cut moves with the web and has no effect on it. It gives a smooth time running once round, solved on the web itself. From how pieces are spread over it: size of space V along time (V ~ square root of pieces per unit smooth time). Checked: a seed with equal slices must read flat.
+MARKS
+ a. A BLOB FORMS: from the even start the largest V becomes at least 3 times the smallest, and keeps to one hump.
+ b. STARTS AGREE: same circle, busiest share within 20 percent, largest/smallest V within 30 percent.
+ c. NOT COLLAPSED INTO ONE MOMENT: the hump (half height) covers at least 3 steps.
+FAIL SIGNS. Even start stays even: no blob, or too slow. All pieces round one or two points: collapse, as in CDT's bad phase.
+CHECKS PASSED: equal slices read flat (all 1.00), the crossing count closes round every triangle, before and after 200,000 moves.
+
+RESULT 1, 19:50. 6,000 sweeps each (48 million tries a run). About 8,000 pieces.
+              busiest point   points   largest/smallest V over the last half   one hump?
+ 20, thin         3.7%         570        3.3 to 4.8                           no, several bumps
+ 20, even         3.8%         448        2.9 to 3.5                           no, one dent
+ 10, thin         5.2%         524        5.5 to 6.1                           two humps, frozen in place
+ 10, even         4.4%         317        1.5 to 1.7                           no, stays even
+ a. NO BLOB from the even starts. MARK FAILED.
+ b. Busiest point agrees between starts (within 20 percent) on both circles. New, and good. V agrees for 20 steps (3.5 against 2.9), not for 10. PARTLY.
+ The number of points still differs a lot (570 against 448, 524 against 317) and is moving together slowly. So the runs are NOT settled, and "no blob" is not yet a verdict on the theory.
+ The round trip stayed 20 and 10 in every reading.

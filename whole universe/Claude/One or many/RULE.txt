@@ -1,0 +1,14 @@
+ONE UNIVERSE OR MANY? (written before running, 26 Dec, after 21:43)
+METHOD. Find every neck: a closed surface of 5 cells, the smallest there is. Cut the web at all of them at once. Count the parts and the volume in each. No clock needed.
+GPT'S 12 WEBS (512 target, 566 to 674 pieces): 31 to 54 necks, as many parts, largest part 8 to 19 percent. MANY SMALL ONES. Even start 0 necks, one part.
+TEST. Does it change with size? GPT's sampler with block moves, held time 10, its weight. 2,048 and 4,096 target, thin start (all necks) and even start (no necks), about 75 s each, looked at along the way.
+MARKS. ONE UNIVERSE: largest part at least 50 percent from BOTH starts. MANY: largest under 20 percent from both, or the even start keeps breaking up. Anything else: not settled.
+
+RESULT. Largest part, share of all pieces, at a quarter, half, three quarters and the end of the run
+ thin start, 2,170 pieces   36  34  32  21 percent    parts 33  52  66  85
+ thin start, 4,200 pieces   98  68  50  47 percent    parts 11  18  25  44
+ even start, both sizes     100 percent all along, no necks at all in a minute
+ NOT SETTLED (points 372 against 191 at 2,048). But the direction is one way: the big part keeps breaking up, necks keep growing in number. At 512 the even start also went from 0 necks to about 50 in 16,000 sweeps.
+ The biggest part is itself crowded: one point touches 19 to 27 percent of it.
+ LEANING: at equal lengths and without slices, the paper's weight makes MANY SMALL UNIVERSES, not one. Not proven: no run at 2,048 or more has settled.
+ LIKELY WHY (reading, not a test): the weight pays 4 for every point, and a thin chain of necks has the most points for its pieces.

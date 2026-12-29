@@ -1,0 +1,6 @@
+circle 20 start even pieces 8000 points 400 failing the causal rule 0
+sweep 0 N4 8000 N0 400 busiest 0.013 | round trip 20 | bad loops 0 | V max/min 1.0, hump covers 0.00 of time | V: 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00
+sweep 1500 N4 8300 N0 411 busiest 0.026 | round trip 20 | bad loops 0 | V max/min 2.3, hump covers 0.60 of time | V: 1.15 0.99 1.04 1.12 0.99 1.00 0.91 0.92 0.89 0.95 1.37 1.17 1.23 0.81 0.60 1.11 0.86 0.70 1.09 1.10
+sweep 3000 N4 8252 N0 431 busiest 0.032 | round trip 20 | bad loops 0 | V max/min 3.3, hump covers 0.80 of time | V: 1.05 0.98 0.95 1.13 1.17 1.06 0.96 0.99 1.14 0.98 1.10 1.40 1.12 1.24 0.79 0.42 0.92 0.87 0.73 0.99
+sweep 4500 N4 8190 N0 432 busiest 0.034 | round trip 20 | bad loops 0 | V max/min 3.5, hump covers 0.75 of time | V: 0.61 0.70 1.15 0.75 1.04 1.11 1.20 1.13 1.18 1.12 1.40 1.15 1.06 1.21 1.21 1.09 0.96 0.40 0.46 1.08
+sweep 6000 N4 8146 N0 448 busiest 0.038 | round trip 20 | bad loops 0 | V max/min 2.9, hump covers 0.75 of time | V: 0.84 1.11 0.69 0.89 1.09 1.26 1.00 1.08 1.05 1.12 1.26 1.07 1.04 1.25 1.08 1.22 0.75 0.44 0.94 0.81

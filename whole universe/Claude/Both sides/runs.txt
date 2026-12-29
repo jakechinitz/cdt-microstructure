@@ -1,0 +1,100 @@
+== o1
+## steps 10 start thin target 500 price ln = 1.39 sweeps 45410 | pieces 632 points 122 busiest 0.1269
+AVG 870 readings, centred on busiest point
+ all pieces     0.94 0.92 0.96 0.97 1.01 0.90 0.91 0.96 1.05 1.24 1.27 1.12 0.88 0.90 0.94 0.93 1.10 1.12 0.95 0.93
+ without its   0.94 0.92 0.96 0.97 1.01 0.90 0.91 0.96 0.97 0.49 0.33 0.41 0.83 0.90 0.94 0.93 1.10 1.12 0.95 0.93
+== o2
+## steps 10 start thin target 1000 price ln = 1.39 sweeps 13310 | pieces 1081 points 116 busiest 0.1662
+AVG 331 readings, centred on busiest point
+ all pieces     0.43 0.41 0.38 0.53 0.66 0.73 0.60 1.35 1.52 2.34 1.78 2.04 1.51 1.35 0.98 0.95 0.72 0.67 0.55 0.51
+ without its   0.43 0.41 0.38 0.53 0.66 0.73 0.60 1.35 1.33 1.32 0.85 1.11 1.25 1.35 0.98 0.95 0.72 0.67 0.55 0.51
+== o3
+## steps 10 start thin target 2000 price ln = 1.39 sweeps 7750 | pieces 2109 points 166 busiest 0.1018
+AVG 185 readings, centred on busiest point
+ all pieces     1.02 1.15 0.84 0.95 0.85 1.02 0.71 1.00 1.18 1.62 1.27 1.61 1.19 0.95 0.56 0.56 0.46 0.80 0.94 1.34
+ without its   1.02 1.15 0.84 0.95 0.85 1.02 0.71 1.00 1.08 0.96 0.73 1.03 1.02 0.95 0.56 0.56 0.46 0.80 0.94 1.34
+== o4
+## steps 10 start thin target 1000 price ln = 2.20 sweeps 14130 | pieces 1159 points 173 busiest 0.1585
+AVG 321 readings, centred on busiest point
+ all pieces     0.64 0.69 0.79 0.85 0.97 0.87 1.06 0.99 1.13 1.73 2.17 1.49 1.01 0.93 0.86 0.75 0.89 0.81 0.75 0.60
+ without its   0.64 0.69 0.79 0.85 0.97 0.87 1.06 0.99 0.97 0.97 0.87 0.74 0.82 0.93 0.86 0.75 0.89 0.81 0.75 0.60
+== o5
+## steps 10 start even target 500 price ln = 1.39 sweeps 44570 | pieces 632 points 122 busiest 0.1538
+AVG 962 readings, centred on busiest point
+ all pieces     0.96 0.96 0.98 0.94 0.87 0.90 0.94 0.96 1.06 1.51 1.33 1.07 0.91 1.01 0.91 0.94 0.97 0.93 0.90 0.96
+ without its   0.96 0.96 0.98 0.94 0.87 0.90 0.94 0.96 0.86 0.52 0.34 0.31 0.76 1.01 0.91 0.94 0.97 0.93 0.90 0.96
+== o6
+## steps 10 start even target 1000 price ln = 1.39 sweeps 17370 | pieces 1096 points 119 busiest 0.1602
+AVG 386 readings, centred on busiest point
+ all pieces     0.50 0.46 0.48 0.47 0.48 0.49 0.50 0.91 1.33 2.56 2.34 2.54 1.51 1.36 0.94 0.88 0.68 0.56 0.52 0.49
+ without its   0.50 0.46 0.48 0.47 0.48 0.49 0.50 0.91 1.24 1.64 1.34 1.52 1.35 1.36 0.94 0.88 0.68 0.56 0.52 0.49
+== o7
+## steps 10 start even target 2000 price ln = 1.39 sweeps 10720 | pieces 2132 points 154 busiest 0.0885
+AVG 256 readings, centred on busiest point
+ all pieces     0.89 1.01 0.87 0.99 0.82 0.99 0.93 1.21 1.12 1.39 1.13 1.38 1.06 1.05 0.83 0.90 0.75 0.85 0.77 1.05
+ without its   0.89 1.01 0.87 0.99 0.82 0.99 0.93 1.21 1.00 0.84 0.73 0.84 0.90 1.05 0.83 0.90 0.75 0.85 0.77 1.05
+== o8
+## steps 10 start thin target 1000 price ln = 3.20 sweeps 18860 | pieces 1377 points 291 busiest 0.1182
+AVG 409 readings, centred on busiest point
+ all pieces     1.10 1.01 0.98 0.85 0.90 0.73 1.01 0.74 0.82 1.11 2.12 0.85 1.02 0.79 1.11 0.78 0.88 1.03 1.20 0.98
+ without its   1.10 1.01 0.98 0.85 0.90 0.73 1.01 0.74 0.82 0.57 0.74 0.40 1.02 0.79 1.11 0.78 0.88 1.03 1.20 0.98
+== p1
+LOW : 115/1069(14%) 117/1088(14%) 119/1078(14%) 122/1080(13%) 126/1089(13%) 127/1073(12%) 130/1076(13%) 132/1078(13%) 135/1082(17%) 134/1077(15%) 139/1071(14%) 140/1080(12%)
+    2:0.0023 3:0.0004 4:0.0022 5:0.0000 6:0.0000 7:0.0023 8:0.0004 9:0.0022 10:0.0000 11:0.0209 12:0.0208 13:0.0405 14:0.0016
+== p2
+HIGH: 212/1096(11%) 210/1106(9%) 218/1108(9%) 223/1125(9%) 227/1125(8%) 223/1117(8%) 219/1112(8%) 228/1133(8%) 230/1138(9%) 226/1127(9%) 226/1116(9%) 231/1142(9%)
+    2:0.0064 3:0.0004 4:0.0028 5:0.0000 6:0.0000 7:0.0063 8:0.0004 9:0.0028 10:0.0000 11:0.0121 12:0.0121 13:0.0190 14:0.0123
+== p3
+LOW : 80/570(16%) 84/597(21%) 83/578(14%) 85/573(13%) 87/586(15%) 90/596(17%) 90/559(13%) 99/605(13%) 105/604(13%) 113/606(13%) 115/626(12%) 117/609(14%)
+    2:0.0029 3:0.0003 4:0.0021 5:0.0000 6:0.0000 7:0.0028 8:0.0003 9:0.0021 10:0.0000 11:0.0204 12:0.0204 13:0.0364 14:0.0042
+== p4
+HIGH: 148/692(12%) 144/684(12%) 133/645(11%) 133/649(12%) 139/667(11%) 134/649(10%) 134/644(12%) 135/645(10%) 133/646(10%) 138/663(9%) 138/671(9%) 143/693(9%)
+    2:0.0050 3:0.0002 4:0.0018 5:0.0000 6:0.0000 7:0.0050 8:0.0002 9:0.0018 10:0.0000 11:0.0140 12:0.0140 13:0.0215 14:0.0135
+== q1
+after high start: points 171 pieces 734
+## steps 10 start thin target 500 price ln = 1.39 sweeps 47010 | pieces 642 points 129 busiest 0.1115 | points at half time 122, end 130
+AVG 880 readings, centred on busiest point
+ all pieces     0.96 0.98 0.97 0.95 0.93 0.95 0.99 0.98 0.98 1.12 1.31 1.11 0.97 0.98 0.97 0.94 0.99 0.99 0.94 0.98
+ without its   0.96 0.98 0.97 0.95 0.93 0.95 0.99 0.98 0.98 0.50 0.36 0.45 0.97 0.98 0.97 0.94 0.99 0.99 0.94 0.98
+== q2
+after high start: points 404 pieces 2104
+## steps 10 start thin target 2000 price ln = 1.39 sweeps 14420 | pieces 2065 points 292 busiest 0.0999 | points at half time 295, end 286
+AVG 332 readings, centred on busiest point
+ all pieces     0.76 0.60 0.63 0.83 0.84 0.68 0.73 0.72 0.80 1.49 1.95 2.27 1.13 0.77 0.89 0.91 0.92 1.00 1.10 0.96
+ without its   0.76 0.60 0.63 0.83 0.84 0.68 0.73 0.72 0.80 1.12 0.92 1.68 1.13 0.77 0.89 0.91 0.92 1.00 1.10 0.96
+== q3
+after high start: points 255 pieces 1150
+## steps 10 start thin target 1000 price ln = 1.39 sweeps 31280 | pieces 1118 points 226 busiest 0.0913 | points at half time 229, end 229
+AVG 638 readings, centred on busiest point
+ all pieces     1.08 1.01 0.92 0.90 0.91 1.06 1.00 0.98 0.99 1.14 1.39 1.00 1.02 0.92 1.02 0.98 0.88 0.91 0.93 0.95
+ without its   1.08 1.01 0.92 0.90 0.91 1.06 1.00 0.98 0.99 0.72 0.45 0.54 1.02 0.92 1.02 0.98 0.88 0.91 0.93 0.95
+== q4
+after high start: points 716 pieces 4004
+## steps 10 start thin target 4000 price ln = 1.39 sweeps 6070 | pieces 4062 points 474 busiest 0.0729 | points at half time 494, end 490
+AVG 125 readings, centred on busiest point
+ all pieces     0.64 0.90 0.75 1.18 0.95 0.89 0.66 1.52 1.99 1.35 1.10 1.26 1.13 0.33 0.33 1.17 2.14 0.88 0.34 0.48
+ without its   0.64 0.90 0.75 1.18 0.95 0.89 0.66 1.52 1.99 0.94 0.49 0.83 1.13 0.33 0.33 1.17 2.14 0.88 0.34 0.48
+== u1
+after high start: points 237 pieces 1086
+## steps 10 start thin target 1000 price ln = 2.20 sweeps 20280 | pieces 1281 points 276 busiest 0.0889 | points at half time 273, end 271
+AVG 455 readings, centred on busiest point
+ all pieces     1.02 1.11 0.95 0.95 0.99 0.87 0.89 1.01 1.10 0.92 1.56 0.91 0.92 0.99 1.01 0.97 0.92 1.08 0.87 0.99
+ without its   1.02 1.11 0.95 0.95 0.99 0.87 0.89 1.01 1.10 0.61 0.44 0.55 0.92 0.99 1.01 0.97 0.92 1.08 0.87 0.99
+== u2
+after high start: points 671 pieces 4014
+## steps 10 start thin target 4000 price ln = 2.20 sweeps 4260 | pieces 4152 points 546 busiest 0.0793 | points at half time 572, end 524
+AVG 95 readings, centred on busiest point
+ all pieces     0.70 1.79 1.92 1.05 1.02 1.15 0.78 0.50 0.44 0.77 2.73 0.81 0.58 0.40 0.48 1.26 1.33 1.13 0.73 0.42
+ without its   0.70 1.79 1.92 1.05 1.02 1.15 0.78 0.50 0.42 0.62 1.63 0.57 0.51 0.40 0.48 1.26 1.33 1.13 0.73 0.42
+== u3
+after high start: points 244 pieces 1146
+## steps 10 start thin target 1000 price ln = 3.20 sweeps 20540 | pieces 1465 points 333 busiest 0.0925 | points at half time 321, end 345
+AVG 468 readings, centred on busiest point
+ all pieces     0.94 0.97 0.96 0.92 0.90 0.97 1.12 0.87 1.07 0.85 1.70 0.83 0.99 1.08 1.01 1.03 0.86 0.93 1.15 0.83
+ without its   0.94 0.97 0.96 0.92 0.90 0.97 1.12 0.87 1.07 0.59 0.45 0.50 0.99 1.08 1.01 1.03 0.86 0.93 1.15 0.83
+== u4
+after high start: points 661 pieces 3978
+## steps 10 start thin target 4000 price ln = 3.20 sweeps 5490 | pieces 4321 points 769 busiest 0.1002 | points at half time 749, end 774
+AVG 131 readings, centred on busiest point
+ all pieces     0.70 0.57 0.60 0.62 0.44 0.56 0.79 0.77 0.41 0.71 2.48 1.22 0.70 1.10 1.57 1.60 0.95 1.70 1.56 0.94
+ without its   0.70 0.57 0.60 0.62 0.44 0.56 0.79 0.77 0.38 0.54 1.11 0.82 0.68 1.10 1.57 1.60 0.95 1.70 1.56 0.94

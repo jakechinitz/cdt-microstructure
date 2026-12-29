@@ -1,0 +1,30 @@
+FASTER MOVES (written before running, 19:53). Same webs allowed, same weight. Only WHICH move is tried changes, with exact odds for the way back.
+ - a new edge gets a label picked only among those that make legal pieces (was: any of three)
+ - moves that almost never succeed (point into a whole piece, relabel) are tried less often
+ - the copy rule is used where the split rule cannot apply
+CHECKS FIRST. (1) GPT's exact list from the 60-piece seed: 1/70, 45/70, 24/70 for 60, 62, 64 pieces, within 0.6 points. (2) 4-spheres without labels. (3) GPT's causal.py on the final webs.
+THEN the 20-step circle from both starts. MARK for settled: number of points within 5 percent between starts, busiest point within 20 percent.
+
+CHECKS
+ (1) first tries read 60 pieces 10 percent too often. Cause: my test let in thousands of webs that are not on GPT's list, not the move. Limited to the 18 webs of the list, 300 million tries each: 1.413 / 63.787 / 34.799 and 1.426 / 64.345 / 34.229 against 1.429 / 64.286 / 34.286. PASS.
+ (2) 4-spheres: 11 of 11, total variation 0.0032. PASS.
+ Moves accepted: 1.7 percent, was 1.0.
+
+RESULT 2, 20 steps, 8,000 pieces, stopped by the clock at 15,000 of 18,000 sweeps (final webs not kept).
+            widest/narrowest V at 3, 6, 9, 12, 15 thousand sweeps     points    busiest
+ thin        4.0   5.6   8.4  13.3  15.2   (still rising)              531        4.3%
+ even        1.7   2.7   2.3   2.8   3.3   (rising slowly)             481        3.7%
+ Thin start: a narrow stretch is forming (V down to 0.14 of average) and space gathers in the rest, still lumpy. Could be the start of blob and stalk. NOT SETTLED: the points differ by 10 percent (mark 5) and the shapes disagree.
+
+TEST 3 (written before running). Same, 2,000 pieces, 60,000 sweeps, so that it can settle. MARKS as before: points within 5 percent, busiest within 20 percent, widest/narrowest (average over the second half) within 30 percent. Then: blob or not.
+
+RESULT 3, 20 steps, 2,000 pieces. Stopped by hand at 48,000 sweeps, Jake: tests are too long. Keep tests to about a minute from here.
+          points (2nd half)   busiest   widest/narrowest V
+ thin        306               7.3%       5.6
+ even        325               7.4%       5.9
+ THE TWO STARTS AGREE on busiest point, V ratio and average shape. Points differ by 6 percent (mark 5): just missed, and still creeping up. So nearly settled.
+ AVERAGE SHAPE (second half, centred on the middle of space, 20 bins of time, 1 = mean):
+ thin 0.80 0.81 0.72 0.72 0.75 0.76 0.89 0.89 1.00 1.90 2.65 1.89 0.97 0.77 0.73 0.77 0.76 0.82 0.73 0.69
+ even 0.74 0.81 0.85 0.82 0.75 0.81 0.82 0.79 1.03 1.76 2.45 1.79 1.08 0.93 0.84 0.81 0.80 0.68 0.71 0.72
+ One hump, about 3 steps wide, on a level floor of about 0.75. A de Sitter shape would be broad and the floor close to empty. This looks more like a narrow spike, the direction of CDT's collapsed phase. Small size, so not a verdict.
+ Measured with avg.py. Final webs not kept (stopped).

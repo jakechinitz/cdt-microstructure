@@ -1,8 +1,26 @@
 # Whole universes, with no time slices
 
-Started 26 December 2026, 18:55. **This is the current build.** It does what CDT does: set the pieces and their weight, let a computer add, remove and swap pieces, and look at the whole universes that come out.
+**Retired on 27 December 2026.** The current model is [`five channels`](<../five channels/README.md>). This one used equal edge lengths (r = 1) and allowed pieces that cross layers.
 
-**Status at 19:40: the simulator passes its small exact tests. The first universes have not settled. There is no de Sitter result.** GPT's tests are still running, and this is a snapshot.
+**How it ended:**
+
+| Pieces | 1,024 | 4,096 | 8,192 |
+| --- | ---: | ---: | ---: |
+| Width of the hump, in layers | 2.9 | 4.0 | 4.0 |
+| De Sitter growth from 1,024 | | 4.0 | 4.8 |
+
+- Up to 4,096 pieces the hump widened at the de Sitter rate, and the widths from both starts agreed.
+- At 8,192 it stopped widening. One of the runs also stuttered strongly: every second layer held one giant point.
+- A size limit in the program was checked and is not the likely cause.
+- The paper had already placed this setting on the border of the stuttering phase.
+
+Later work is in `Claude` and `GPT`: better moves, longer runs, the stuttering check and the audit of the size limit. The rest of this page is as written on 26 December.
+
+---
+
+Started 26 December 2026, 18:55. It does what CDT does: set the pieces and their weight, let a computer add, remove and swap pieces, and look at the whole universes that come out.
+
+**Status at 19:40 on 26 December: the simulator passes its small exact tests. The first universes have not settled. There is no de Sitter result.**
 
 ## What goes in
 

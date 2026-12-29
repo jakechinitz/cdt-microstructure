@@ -1,0 +1,944 @@
+{
+ "C15": {
+  "groups": [
+   {
+    "kind": "spatial",
+    "lo": 0,
+    "hi": 1000000,
+    "total": 2363,
+    "present": 85,
+    "same": 80,
+    "still100": 35,
+    "median_change": 33.0
+   },
+   {
+    "kind": "spatial",
+    "lo": 0,
+    "hi": 20,
+    "total": 1541,
+    "present": 2,
+    "same": 2,
+    "still100": 1,
+    "median_change": 65.0
+   },
+   {
+    "kind": "spatial",
+    "lo": 20,
+    "hi": 50,
+    "total": 588,
+    "present": 18,
+    "same": 15,
+    "still100": 4,
+    "median_change": 38.0
+   },
+   {
+    "kind": "spatial",
+    "lo": 50,
+    "hi": 100,
+    "total": 204,
+    "present": 42,
+    "same": 40,
+    "still100": 14,
+    "median_change": 24.0
+   },
+   {
+    "kind": "spatial",
+    "lo": 100,
+    "hi": 1000000,
+    "total": 30,
+    "present": 23,
+    "same": 23,
+    "still100": 16,
+    "median_change": 34.0
+   },
+   {
+    "kind": "time",
+    "lo": 0,
+    "hi": 1000000,
+    "total": 3574,
+    "present": 177,
+    "same": 151,
+    "still100": 42,
+    "median_change": 34.0
+   },
+   {
+    "kind": "time",
+    "lo": 0,
+    "hi": 20,
+    "total": 2662,
+    "present": 20,
+    "same": 14,
+    "still100": 1,
+    "median_change": 27.0
+   },
+   {
+    "kind": "time",
+    "lo": 20,
+    "hi": 50,
+    "total": 628,
+    "present": 34,
+    "same": 26,
+    "still100": 3,
+    "median_change": 17.0
+   },
+   {
+    "kind": "time",
+    "lo": 50,
+    "hi": 100,
+    "total": 201,
+    "present": 55,
+    "same": 46,
+    "still100": 6,
+    "median_change": 24.0
+   },
+   {
+    "kind": "time",
+    "lo": 100,
+    "hi": 1000000,
+    "total": 83,
+    "present": 68,
+    "same": 65,
+    "still100": 32,
+    "median_change": 52.0
+   },
+   {
+    "kind": "all",
+    "lo": 0,
+    "hi": 1000000,
+    "total": 5937,
+    "present": 262,
+    "same": 231,
+    "still100": 77,
+    "median_change": 34.0
+   },
+   {
+    "kind": "all",
+    "lo": 0,
+    "hi": 20,
+    "total": 4203,
+    "present": 22,
+    "same": 16,
+    "still100": 2,
+    "median_change": 31.0
+   },
+   {
+    "kind": "all",
+    "lo": 20,
+    "hi": 50,
+    "total": 1216,
+    "present": 52,
+    "same": 41,
+    "still100": 7,
+    "median_change": 20.0
+   },
+   {
+    "kind": "all",
+    "lo": 50,
+    "hi": 100,
+    "total": 405,
+    "present": 97,
+    "same": 86,
+    "still100": 20,
+    "median_change": 24.0
+   },
+   {
+    "kind": "all",
+    "lo": 100,
+    "hi": 1000000,
+    "total": 113,
+    "present": 91,
+    "same": 88,
+    "still100": 48,
+    "median_change": 45.0
+   }
+  ],
+  "old": 113,
+  "new": 90,
+  "old100_new100": 48
+ },
+ "C15B": {
+  "groups": [
+   {
+    "kind": "spatial",
+    "lo": 0,
+    "hi": 1000000,
+    "total": 2363,
+    "present": 84,
+    "same": 79,
+    "still100": 21,
+    "median_change": 28.0
+   },
+   {
+    "kind": "spatial",
+    "lo": 0,
+    "hi": 20,
+    "total": 1541,
+    "present": 2,
+    "same": 2,
+    "still100": 0,
+    "median_change": 42.0
+   },
+   {
+    "kind": "spatial",
+    "lo": 20,
+    "hi": 50,
+    "total": 588,
+    "present": 18,
+    "same": 15,
+    "still100": 2,
+    "median_change": 30.0
+   },
+   {
+    "kind": "spatial",
+    "lo": 50,
+    "hi": 100,
+    "total": 204,
+    "present": 42,
+    "same": 40,
+    "still100": 7,
+    "median_change": 25.0
+   },
+   {
+    "kind": "spatial",
+    "lo": 100,
+    "hi": 1000000,
+    "total": 30,
+    "present": 22,
+    "same": 22,
+    "still100": 12,
+    "median_change": 33.0
+   },
+   {
+    "kind": "time",
+    "lo": 0,
+    "hi": 1000000,
+    "total": 3574,
+    "present": 169,
+    "same": 149,
+    "still100": 44,
+    "median_change": 34.0
+   },
+   {
+    "kind": "time",
+    "lo": 0,
+    "hi": 20,
+    "total": 2662,
+    "present": 15,
+    "same": 10,
+    "still100": 0,
+    "median_change": 22.0
+   },
+   {
+    "kind": "time",
+    "lo": 20,
+    "hi": 50,
+    "total": 628,
+    "present": 35,
+    "same": 27,
+    "still100": 3,
+    "median_change": 24.0
+   },
+   {
+    "kind": "time",
+    "lo": 50,
+    "hi": 100,
+    "total": 201,
+    "present": 53,
+    "same": 50,
+    "still100": 11,
+    "median_change": 29.0
+   },
+   {
+    "kind": "time",
+    "lo": 100,
+    "hi": 1000000,
+    "total": 83,
+    "present": 66,
+    "same": 62,
+    "still100": 30,
+    "median_change": 57.0
+   },
+   {
+    "kind": "all",
+    "lo": 0,
+    "hi": 1000000,
+    "total": 5937,
+    "present": 253,
+    "same": 228,
+    "still100": 65,
+    "median_change": 31.0
+   },
+   {
+    "kind": "all",
+    "lo": 0,
+    "hi": 20,
+    "total": 4203,
+    "present": 17,
+    "same": 12,
+    "still100": 0,
+    "median_change": 22.0
+   },
+   {
+    "kind": "all",
+    "lo": 20,
+    "hi": 50,
+    "total": 1216,
+    "present": 53,
+    "same": 42,
+    "still100": 5,
+    "median_change": 24.0
+   },
+   {
+    "kind": "all",
+    "lo": 50,
+    "hi": 100,
+    "total": 405,
+    "present": 95,
+    "same": 90,
+    "still100": 18,
+    "median_change": 28.0
+   },
+   {
+    "kind": "all",
+    "lo": 100,
+    "hi": 1000000,
+    "total": 113,
+    "present": 88,
+    "same": 84,
+    "still100": 42,
+    "median_change": 51.0
+   }
+  ],
+  "old": 113,
+  "new": 81,
+  "old100_new100": 42
+ },
+ "C40": {
+  "groups": [
+   {
+    "kind": "spatial",
+    "lo": 0,
+    "hi": 1000000,
+    "total": 1960,
+    "present": 76,
+    "same": 72,
+    "still100": 27,
+    "median_change": 30.0
+   },
+   {
+    "kind": "spatial",
+    "lo": 0,
+    "hi": 20,
+    "total": 1265,
+    "present": 0,
+    "same": 0,
+    "still100": 0,
+    "median_change": null
+   },
+   {
+    "kind": "spatial",
+    "lo": 20,
+    "hi": 50,
+    "total": 520,
+    "present": 22,
+    "same": 20,
+    "still100": 5,
+    "median_change": 40.0
+   },
+   {
+    "kind": "spatial",
+    "lo": 50,
+    "hi": 100,
+    "total": 142,
+    "present": 30,
+    "same": 28,
+    "still100": 7,
+    "median_change": 20.0
+   },
+   {
+    "kind": "spatial",
+    "lo": 100,
+    "hi": 1000000,
+    "total": 33,
+    "present": 24,
+    "same": 24,
+    "still100": 15,
+    "median_change": 30.0
+   },
+   {
+    "kind": "time",
+    "lo": 0,
+    "hi": 1000000,
+    "total": 2861,
+    "present": 161,
+    "same": 137,
+    "still100": 42,
+    "median_change": 32.0
+   },
+   {
+    "kind": "time",
+    "lo": 0,
+    "hi": 20,
+    "total": 2120,
+    "present": 9,
+    "same": 5,
+    "still100": 0,
+    "median_change": 12.0
+   },
+   {
+    "kind": "time",
+    "lo": 20,
+    "hi": 50,
+    "total": 540,
+    "present": 39,
+    "same": 30,
+    "still100": 3,
+    "median_change": 25.0
+   },
+   {
+    "kind": "time",
+    "lo": 50,
+    "hi": 100,
+    "total": 138,
+    "present": 57,
+    "same": 52,
+    "still100": 12,
+    "median_change": 26.0
+   },
+   {
+    "kind": "time",
+    "lo": 100,
+    "hi": 1000000,
+    "total": 63,
+    "present": 56,
+    "same": 50,
+    "still100": 27,
+    "median_change": 42.0
+   },
+   {
+    "kind": "all",
+    "lo": 0,
+    "hi": 1000000,
+    "total": 4821,
+    "present": 237,
+    "same": 209,
+    "still100": 69,
+    "median_change": 32.0
+   },
+   {
+    "kind": "all",
+    "lo": 0,
+    "hi": 20,
+    "total": 3385,
+    "present": 9,
+    "same": 5,
+    "still100": 0,
+    "median_change": 12.0
+   },
+   {
+    "kind": "all",
+    "lo": 20,
+    "hi": 50,
+    "total": 1060,
+    "present": 61,
+    "same": 50,
+    "still100": 8,
+    "median_change": 31.0
+   },
+   {
+    "kind": "all",
+    "lo": 50,
+    "hi": 100,
+    "total": 280,
+    "present": 87,
+    "same": 80,
+    "still100": 19,
+    "median_change": 25.0
+   },
+   {
+    "kind": "all",
+    "lo": 100,
+    "hi": 1000000,
+    "total": 96,
+    "present": 80,
+    "same": 74,
+    "still100": 42,
+    "median_change": 38.0
+   }
+  ],
+  "old": 96,
+  "new": 78,
+  "old100_new100": 42
+ },
+ "C40B": {
+  "groups": [
+   {
+    "kind": "spatial",
+    "lo": 0,
+    "hi": 1000000,
+    "total": 1960,
+    "present": 80,
+    "same": 78,
+    "still100": 28,
+    "median_change": 32.0
+   },
+   {
+    "kind": "spatial",
+    "lo": 0,
+    "hi": 20,
+    "total": 1265,
+    "present": 1,
+    "same": 1,
+    "still100": 1,
+    "median_change": 90.0
+   },
+   {
+    "kind": "spatial",
+    "lo": 20,
+    "hi": 50,
+    "total": 520,
+    "present": 20,
+    "same": 19,
+    "still100": 1,
+    "median_change": 22.0
+   },
+   {
+    "kind": "spatial",
+    "lo": 50,
+    "hi": 100,
+    "total": 142,
+    "present": 33,
+    "same": 32,
+    "still100": 11,
+    "median_change": 29.0
+   },
+   {
+    "kind": "spatial",
+    "lo": 100,
+    "hi": 1000000,
+    "total": 33,
+    "present": 26,
+    "same": 26,
+    "still100": 15,
+    "median_change": 44.0
+   },
+   {
+    "kind": "time",
+    "lo": 0,
+    "hi": 1000000,
+    "total": 2861,
+    "present": 169,
+    "same": 145,
+    "still100": 44,
+    "median_change": 28.0
+   },
+   {
+    "kind": "time",
+    "lo": 0,
+    "hi": 20,
+    "total": 2120,
+    "present": 16,
+    "same": 13,
+    "still100": 0,
+    "median_change": 18.0
+   },
+   {
+    "kind": "time",
+    "lo": 20,
+    "hi": 50,
+    "total": 540,
+    "present": 41,
+    "same": 35,
+    "still100": 8,
+    "median_change": 26.0
+   },
+   {
+    "kind": "time",
+    "lo": 50,
+    "hi": 100,
+    "total": 138,
+    "present": 55,
+    "same": 44,
+    "still100": 7,
+    "median_change": 24.0
+   },
+   {
+    "kind": "time",
+    "lo": 100,
+    "hi": 1000000,
+    "total": 63,
+    "present": 57,
+    "same": 53,
+    "still100": 29,
+    "median_change": 44.0
+   },
+   {
+    "kind": "all",
+    "lo": 0,
+    "hi": 1000000,
+    "total": 4821,
+    "present": 249,
+    "same": 223,
+    "still100": 72,
+    "median_change": 32.0
+   },
+   {
+    "kind": "all",
+    "lo": 0,
+    "hi": 20,
+    "total": 3385,
+    "present": 17,
+    "same": 14,
+    "still100": 1,
+    "median_change": 22.0
+   },
+   {
+    "kind": "all",
+    "lo": 20,
+    "hi": 50,
+    "total": 1060,
+    "present": 61,
+    "same": 54,
+    "still100": 9,
+    "median_change": 24.0
+   },
+   {
+    "kind": "all",
+    "lo": 50,
+    "hi": 100,
+    "total": 280,
+    "present": 88,
+    "same": 76,
+    "still100": 18,
+    "median_change": 25.0
+   },
+   {
+    "kind": "all",
+    "lo": 100,
+    "hi": 1000000,
+    "total": 96,
+    "present": 83,
+    "same": 79,
+    "still100": 44,
+    "median_change": 44.0
+   }
+  ],
+  "old": 96,
+  "new": 81,
+  "old100_new100": 44
+ },
+ "M64": {
+  "groups": [
+   {
+    "kind": "spatial",
+    "lo": 0,
+    "hi": 1000000,
+    "total": 2366,
+    "present": 94,
+    "same": 89,
+    "still100": 38,
+    "median_change": 30.0
+   },
+   {
+    "kind": "spatial",
+    "lo": 0,
+    "hi": 20,
+    "total": 1256,
+    "present": 2,
+    "same": 2,
+    "still100": 0,
+    "median_change": 50.0
+   },
+   {
+    "kind": "spatial",
+    "lo": 20,
+    "hi": 50,
+    "total": 837,
+    "present": 18,
+    "same": 18,
+    "still100": 3,
+    "median_change": 33.0
+   },
+   {
+    "kind": "spatial",
+    "lo": 50,
+    "hi": 100,
+    "total": 228,
+    "present": 45,
+    "same": 41,
+    "still100": 14,
+    "median_change": 18.0
+   },
+   {
+    "kind": "spatial",
+    "lo": 100,
+    "hi": 1000000,
+    "total": 45,
+    "present": 29,
+    "same": 28,
+    "still100": 21,
+    "median_change": 30.0
+   },
+   {
+    "kind": "time",
+    "lo": 0,
+    "hi": 1000000,
+    "total": 3685,
+    "present": 198,
+    "same": 179,
+    "still100": 81,
+    "median_change": 28.0
+   },
+   {
+    "kind": "time",
+    "lo": 0,
+    "hi": 20,
+    "total": 2658,
+    "present": 16,
+    "same": 10,
+    "still100": 1,
+    "median_change": 36.0
+   },
+   {
+    "kind": "time",
+    "lo": 20,
+    "hi": 50,
+    "total": 713,
+    "present": 42,
+    "same": 34,
+    "still100": 7,
+    "median_change": 20.0
+   },
+   {
+    "kind": "time",
+    "lo": 50,
+    "hi": 100,
+    "total": 222,
+    "present": 68,
+    "same": 63,
+    "still100": 19,
+    "median_change": 28.0
+   },
+   {
+    "kind": "time",
+    "lo": 100,
+    "hi": 1000000,
+    "total": 92,
+    "present": 72,
+    "same": 72,
+    "still100": 54,
+    "median_change": 35.0
+   },
+   {
+    "kind": "all",
+    "lo": 0,
+    "hi": 1000000,
+    "total": 6051,
+    "present": 292,
+    "same": 268,
+    "still100": 119,
+    "median_change": 28.0
+   },
+   {
+    "kind": "all",
+    "lo": 0,
+    "hi": 20,
+    "total": 3914,
+    "present": 18,
+    "same": 12,
+    "still100": 1,
+    "median_change": 42.0
+   },
+   {
+    "kind": "all",
+    "lo": 20,
+    "hi": 50,
+    "total": 1550,
+    "present": 60,
+    "same": 52,
+    "still100": 10,
+    "median_change": 23.0
+   },
+   {
+    "kind": "all",
+    "lo": 50,
+    "hi": 100,
+    "total": 450,
+    "present": 113,
+    "same": 104,
+    "still100": 33,
+    "median_change": 27.0
+   },
+   {
+    "kind": "all",
+    "lo": 100,
+    "hi": 1000000,
+    "total": 137,
+    "present": 101,
+    "same": 100,
+    "still100": 75,
+    "median_change": 31.0
+   }
+  ],
+  "old": 137,
+  "new": 143,
+  "old100_new100": 75
+ },
+ "R64": {
+  "groups": [
+   {
+    "kind": "spatial",
+    "lo": 0,
+    "hi": 1000000,
+    "total": 1924,
+    "present": 91,
+    "same": 88,
+    "still100": 33,
+    "median_change": 33.0
+   },
+   {
+    "kind": "spatial",
+    "lo": 0,
+    "hi": 20,
+    "total": 1085,
+    "present": 0,
+    "same": 0,
+    "still100": 0,
+    "median_change": null
+   },
+   {
+    "kind": "spatial",
+    "lo": 20,
+    "hi": 50,
+    "total": 624,
+    "present": 17,
+    "same": 15,
+    "still100": 4,
+    "median_change": 36.0
+   },
+   {
+    "kind": "spatial",
+    "lo": 50,
+    "hi": 100,
+    "total": 170,
+    "present": 38,
+    "same": 37,
+    "still100": 10,
+    "median_change": 30.0
+   },
+   {
+    "kind": "spatial",
+    "lo": 100,
+    "hi": 1000000,
+    "total": 45,
+    "present": 36,
+    "same": 36,
+    "still100": 19,
+    "median_change": 40.0
+   },
+   {
+    "kind": "time",
+    "lo": 0,
+    "hi": 1000000,
+    "total": 3165,
+    "present": 192,
+    "same": 177,
+    "still100": 73,
+    "median_change": 40.0
+   },
+   {
+    "kind": "time",
+    "lo": 0,
+    "hi": 20,
+    "total": 2316,
+    "present": 21,
+    "same": 17,
+    "still100": 5,
+    "median_change": 34.0
+   },
+   {
+    "kind": "time",
+    "lo": 20,
+    "hi": 50,
+    "total": 624,
+    "present": 44,
+    "same": 40,
+    "still100": 3,
+    "median_change": 30.0
+   },
+   {
+    "kind": "time",
+    "lo": 50,
+    "hi": 100,
+    "total": 154,
+    "present": 64,
+    "same": 59,
+    "still100": 27,
+    "median_change": 42.0
+   },
+   {
+    "kind": "time",
+    "lo": 100,
+    "hi": 1000000,
+    "total": 71,
+    "present": 63,
+    "same": 61,
+    "still100": 38,
+    "median_change": 44.0
+   },
+   {
+    "kind": "all",
+    "lo": 0,
+    "hi": 1000000,
+    "total": 5089,
+    "present": 283,
+    "same": 265,
+    "still100": 106,
+    "median_change": 38.0
+   },
+   {
+    "kind": "all",
+    "lo": 0,
+    "hi": 20,
+    "total": 3401,
+    "present": 21,
+    "same": 17,
+    "still100": 5,
+    "median_change": 34.0
+   },
+   {
+    "kind": "all",
+    "lo": 20,
+    "hi": 50,
+    "total": 1248,
+    "present": 61,
+    "same": 55,
+    "still100": 7,
+    "median_change": 34.0
+   },
+   {
+    "kind": "all",
+    "lo": 50,
+    "hi": 100,
+    "total": 324,
+    "present": 102,
+    "same": 96,
+    "still100": 37,
+    "median_change": 36.0
+   },
+   {
+    "kind": "all",
+    "lo": 100,
+    "hi": 1000000,
+    "total": 116,
+    "present": 99,
+    "same": 97,
+    "still100": 57,
+    "median_change": 42.0
+   }
+  ],
+  "old": 116,
+  "new": 138,
+  "old100_new100": 57
+ }
+}

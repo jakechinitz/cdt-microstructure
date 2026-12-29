@@ -1,0 +1,4 @@
+DO THE NEW VOLUME MOVES HELP WHEN MIXED IN? (written before running, 26 Dec, after 23:39)
+GPT timed each new move alone, with no ordinary moves. Each then freezes one part, so it must stall. The fair use is as an addition. Its own report says to keep the ordinary moves available.
+TEST. GPT's code and its four starts. Reset 20 times per start. Arm O: 200 ordinary sweeps with its grouped moves. Arm M: the same 200 sweeps, plus both volume moves interleaved, taking roughly a third of the total time. Measure change in hump amplitude A squared per second, as GPT does.
+HELPS: pooled ratio M/O at least 1.3, bootstrap low end above 1, and better on at least 3 of 4 starts. Otherwise NO CLEAR GAIN: run the ordinary sampler longer and build no more moves.

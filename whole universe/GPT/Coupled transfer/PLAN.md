@@ -1,0 +1,5 @@
+# Coupled transfer test, December 26
+
+Keep the four signed period-ten inputs and the equal-length weight from Volume transfer. Move one spatial 3-to-2 change and one time 4-to-2 change to a separate pair of intervals via a shared smaller web. The two sites within each pair use the same interval or its immediate neighbour. Hold M and n fixed. No new physics or smoothing preference.
+
+Require exact reversal of signed simplices and winding, independent replay, wall counts and endpoint checks before timing. Include failures. Use all four saved starts, 32 resets per start with short and tenfold effort. Set attempt count from timing only. Compare to the stored grouped kernel at 10 and 100 sweeps. Primary score is pooled squared displacement per second of |FFT(V)[1]| / M. Require longer score above one and improvement on at least three starts to advance. Also inspect centered changes, full histogram distance and spatial harmonic. Bootstrap resets within start and method. This is a mobility screen. No inference about equilibrium geometry from resets.

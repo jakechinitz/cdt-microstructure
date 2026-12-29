@@ -1,0 +1,12 @@
+# Replica exchange for the unsliced paired ensemble
+
+Use the four starts of Grouped contacts at target 1,024 with degree 10, free shortest winding and the same angular weight and volume control. Each ladder starts all five walkers from its own start. Use independent seeds 931741 through 931744. No mixing of starts between ladders. Test runs are separate. Use 3,000 sweeps per walker with alternating even and odd adjacent exchanges every ten sweeps, 300 recorded rounds. Use the final 150 rounds for averages. Save direct samples of the free slot every 20 sweeps. No change to the paper or existing runs.
+
+The observable A is the absolute first Fourier coefficient of the fractional counts in the ten dual wall intervals. It is invariant under origin choice and reversal. Use harmonic restraints 0.5 ((A-c)/0.105)^2 at c = 0.05, 0.21, free, 0.45, 0.61, spanning the prior trajectories with overlap. The middle slot has zero restraint. No preferred curve enters the original weight. To use a block acceptance correction the inner transition must be reversible. Use five repetitions of one sweep, one group proposal, one sweep per block, retaining the original step distribution. Include rejected repeats.
+
+Before production require replay of the prior unrestrained implementation with its old scheduling, a check of the dual observable against the Python reconstruction, a finite stationary-law test and log replay of local and exchange decisions. Audit independent frame geometry and degrees again after production.
+
+Predeclared screens for scaling
+* Each adjacent pair accepts at least 10% in each ladder. Each persistent walker completes at least two end-to-end-and-back trips. Evaluate actual motion separately. Count walkers visiting both A <= 0.20 and A >= 0.45, requiring one low-high-low or high-low-high traverse per walker. Slot visits alone do not count as geometry change.
+* On the unrestrained slot use split rank and folded R-hat below 1.05 and at least 100 effective observations per ladder on A, peak bin fraction, distance, busiest vertex, N0 and L. Retain the largest-part screen and log returns to layers. Compare A to a reconstruction using only the four biased slots, with a provisional absolute tolerance of 0.03 in every ladder. This is a consistency check with dependent observations.
+* Report all starts and screen failures. Compare amplitude and cost with the earlier grouped runs at matched sweeps and over their full duration. No phase or de Sitter inference and no larger volume on failure.

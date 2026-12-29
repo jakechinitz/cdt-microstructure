@@ -1,0 +1,3 @@
+# Follow-up on spatial volume
+
+The time-edge move preserves all spatial tetrahedra. Inspecting the four starts revealed candidates for a second move. A stellar subdivision of a spatial tetrahedron replaces two cones by eight smaller cones, four on each side. Undo one such subdivision, insert it on a different spatial wall at least two intervals away and preserve the total. Use the same common-parent argument and the same four inputs. Run the inverse and geometry checks first, then 32 reset trials per start at the short horizon. Check the spatial wall profile directly. Compare to the original grouped moves, and to the first transfer on A. Only test the longer horizon if the new move passes the short four-volume screen. This is exploratory.

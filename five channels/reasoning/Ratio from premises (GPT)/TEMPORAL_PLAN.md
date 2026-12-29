@@ -1,0 +1,5 @@
+# Temporal incidence check
+
+27 December 2026. Follow-up after same_point.py. No new simulation. Use the same two final thirds. Count whether each spatial tetrahedron has one future and one past incident piece, and whether its owners across a spatial triangle have the same tip in either direction. Count additional wedges per side of a spatial triangle from its link. Check the identity sum of additional wedges = K12 + 2 K22 + K23.
+
+At each chosen vertex count incidences of three kinds. A base is one of the two four-simplices attached to a spatial tetrahedron containing this vertex. An apex is a four-simplex with this vertex as the tip opposite the spatial tetrahedron. The remainder are pieces with no spatial tetrahedron. Check total = twice spatial tetrahedra at the point + apex count + remainder. Decompose the existing neighbour versus second-neighbour log ratio at the exact same four-dimensional maxima using a symmetric average over the two orders of including the two extra terms. Report both starts, including the weaker stutter. Do not use the result to fix a coupling or change the release criterion.

@@ -1,0 +1,9 @@
+LONG MIXED RUN (written before running, 26 Dec 23:50). Jake: "Ok try the long run".
+WHAT. GPT's sampler with both of its volume moves mixed in (every 10 sweeps, 5,000 time-edge tries and 14,000 vertex tries). Physical weight unchanged: equal lengths, paired faces, 4^points, about 1,024 pieces, 10 layers, no hold on the shortest loop. Four starts: GPT's thin, spread, contact A, contact B webs (Replica exchange, sweep 3,000). Target 100,000 sweeps each, on Jake's PC, resumable.
+SAFETY CHECK (in Claude's workspace). 512 pieces, mixed and ordinary sampler must give the same averages of points, busiest point, hump size A within 3 combined errors.
+JUDGE after dropping the first fifth. Quantities: hump size A, distance, busiest share, unsliced share, points.
+  AGREE: R-hat below 1.05 on all five, and at least 100 independent looks per chain for each.
+  NOT SETTLED: R-hat above 1.05 but fewer than 100 looks in some chain.
+  REAL DISAGREEMENT: R-hat above 1.05 with at least 100 looks in every chain.
+  R-hat below 1.05 with fewer than 100 looks: AGREES SO FAR, short of the mark.
+PROFILE. Volume per layer is described only if the starts agree. Ten layers are too few to test the de Sitter shape, so no de Sitter verdict will be given from this run.

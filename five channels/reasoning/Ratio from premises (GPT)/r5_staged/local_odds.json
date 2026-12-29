@@ -1,0 +1,16 @@
+{
+ "C15": {
+  "eligible28": 31973,
+  "coin28_given_valid": 1,
+  "p28_per_attempt_before_final_filters": 0.012753057834098165,
+  "coin24_if_plus_two_B": 0.10513426274030083,
+  "relative_to_reference_24": 0.6659750360501073
+ },
+ "C40": {
+  "eligible28": 32000,
+  "coin28_given_valid": 1,
+  "p28_per_attempt_before_final_filters": 0.012714305580388184,
+  "coin24_if_plus_two_B": 0.10513426843475543,
+  "relative_to_reference_24": 0.6659750360501073
+ }
+}

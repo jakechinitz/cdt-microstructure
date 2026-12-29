@@ -1,0 +1,132 @@
+{
+ "signature": {
+  "driver.py": "2c9b03e17e1483ca5d1e02e21012a15a8dc0d296b68a02f9f83de65a499a3f20",
+  "exchange_math.py": "ecbdc4516a469507934f8f191bec95fd6c410ebf024c5ae200643761cadc53c7",
+  "geometry.py": "9601a072e7ef12fefeb308115ccfe7a63c1c2bc3ddab6570db7b68a5fd54c9b1",
+  "settings.py": "53c0b2888d865f48c93f57748333fbb4be36eb013a16a91f9c1795b42cfdf430",
+  "exchange2.dll": "9b297dc315fdbb0ea9f5a76cfe3414d1c8ee34939300ea9ddd103f8229c176e5"
+ },
+ "exact": {
+  "states": 256,
+  "marginal_error": 0.0,
+  "block_balance": 3.469446951953614e-18,
+  "swap_balance": 3.469446951953614e-18,
+  "two_schedule_invariance": 2.7755575615628914e-17,
+  "broken_sign_error": 0.10615872696532706,
+  "missing_block_correction_error": 0.10276160485945095
+ },
+ "historical": {
+  "median": {
+   "C40": 0.07923752047649191,
+   "C40B": 0.10735997116112539,
+   "C15": 0.15981988019647952,
+   "C15B": 0.20224674873793608
+  },
+  "cross_pair_acceptance": {
+   "C40_C40B": 0.6803827963476847,
+   "C40_C15": 0.323861920016687,
+   "C40_C15B": 0.17510397286518686,
+   "C40B_C15": 0.460598481774648,
+   "C40B_C15B": 0.2583920206537015,
+   "C15_C15B": 0.5865336524208313
+  }
+ },
+ "fresh": {
+  "fresh8171.json": {
+   "hash": "5c7599c76d85a8815bfab9c0d7efdfef38e37811653be0734a1d65d638fec362",
+   "peak": 308,
+   "N0": 8560,
+   "N41": 64000,
+   "N32": 48640,
+   "links": true
+  },
+  "fresh3299.json": {
+   "hash": "d1465a20b5087d3127274f4ef837319eb2048d4c4f63cbdf0f52d7d1e1c28190",
+   "peak": 341,
+   "N0": 9040,
+   "N41": 64000,
+   "N32": 48640,
+   "links": true
+  }
+ },
+ "replay": {
+  "C40": {
+   "first_two_profiles": true,
+   "counts": true,
+   "peak": true,
+   "reload": true,
+   "rollback": true,
+   "accepted": [
+    618,
+    594,
+    3692,
+    3686,
+    985,
+    72,
+    67
+   ],
+   "rng": "a357104736dec6ec1eeaa86458e48ff1eacd38c4c7bd9c582314b6e08dbf1efc"
+  },
+  "C40B": {
+   "first_two_profiles": true,
+   "counts": true,
+   "peak": true,
+   "reload": true,
+   "rollback": true,
+   "accepted": [
+    617,
+    627,
+    3561,
+    3567,
+    984,
+    86,
+    77
+   ],
+   "rng": "1c70c970939f4e20ce73679b0ae052fb1fb922371f0d7a3d7b2114f63141fcac"
+  },
+  "C15": {
+   "first_two_profiles": true,
+   "counts": true,
+   "peak": true,
+   "reload": true,
+   "rollback": true,
+   "accepted": [
+    643,
+    642,
+    3625,
+    3627,
+    1002,
+    69,
+    72
+   ],
+   "rng": "709847e307d6580b5b8de0563fc78ac6c36d6dd0f9c742af86d874409f73ceb7"
+  },
+  "C15B": {
+   "first_two_profiles": true,
+   "counts": true,
+   "peak": true,
+   "reload": true,
+   "rollback": true,
+   "accepted": [
+    682,
+    656,
+    3637,
+    3638,
+    1016,
+    72,
+    77
+   ],
+   "rng": "109e0f3a5818d0b61f311df8bc7ec4af424cd52a43185fd264ff8f234eb776e2"
+  }
+ },
+ "folder": "checks_20261228_060157",
+ "initial_scores": [
+  0.06571962263783865,
+  0.08994729940215743,
+  0.0975443892609949,
+  0.142139790197098
+ ],
+ "slot_checks": 360,
+ "resumed_exchange_schedules": 100,
+ "ok": true
+}

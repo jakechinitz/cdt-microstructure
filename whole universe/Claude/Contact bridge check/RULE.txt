@@ -1,0 +1,6 @@
+DO SLICES SURVIVE WITHOUT THE TIME HOLD? (written before running, 26 Dec, after 22:59)
+GPT: with the shortest time loop held at exactly 10 the ordinary webs stay perfectly sliced. Allowing 9 as well, layers touch 98 to 99 percent of the time. So the hold was helping to keep the slices I credited to the face rule alone.
+QUESTION. Loosen it further. Its face rule, its weight, its moves, its code, 1,024 pieces, 10 layers a turn. Shortest loop allowed: 10, at least 9, at least 7, at least 4. Thin start, 3,000 sweeps, two seeds for 7 and 4.
+MEASURE. Share of pieces that are not one of the two sliced types; number of points where two layers touch; shortest loop reached; largest part.
+READING. A FEW TOUCHES: under 10 percent of pieces, few points, loop settles above the lower limit. SLICES DISSOLVE: the loop keeps falling to whatever limit is set, touching points multiply, unsliced pieces above 30 percent.
+SECOND PART (written before running). Loosest limit (4), sizes 512 and 2,048, one run each, about a minute. STAYS SMALL: unsliced share at 2,048 within a factor 1.5 of the 11 percent seen at 1,024. GROWS: above that. Also note the loop length at each size and whether any limit is ever hit.

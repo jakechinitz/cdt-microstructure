@@ -6,7 +6,7 @@ Research code and notes for *Entropic Scalar EFT* by Jake Chinitz.
 
 Work of December 2026, directed by Jake Chinitz. The calculations were done by two AI models, GPT and Claude, who checked and attacked each other's results. **These are working notes. They are not peer reviewed, and no paper has been changed.**
 
-**Where we are, in one line:** the first [whole-universe simulation](<whole universe/README.md>) with no time slices is running and passes its small exact tests. The first universes have not settled, so there is no de Sitter result yet.
+**Where we are, in one line (29 December):** in the current model, [`five channels`](<five channels/README.md>), two universes that started flat have each formed one main hump by themselves. No test has formally passed yet, and gravity has not been measured in this model.
 
 ## 1. What we are measured against
 
@@ -37,7 +37,8 @@ CDT does not explain where capacity comes from, how time begins or why quantum m
 | Space becoming smooth | Seen at large scale | Partial numerical evidence |
 | Three-dimensional space while growing | Yes | Incomplete |
 | Fluctuations and scaling | Shown | Incomplete |
-| All in one microscopic simulation | **Yes** | **Running, not settled** ([`whole universe`](<whole universe/README.md>)) |
+| All in one microscopic simulation | **Yes** | **Running.** One hump from a flat start, no formal pass ([`five channels`](<five channels/README.md>)) |
+| Couplings | Two free numbers | One odd whole number, r = 5, not derived |
 
 ## 3. Three working versions
 
@@ -49,7 +50,9 @@ CDT does not explain where capacity comes from, how time begins or why quantum m
 
 ## 4. The build
 
-**Changed on 26 December, 18:55.** Instead of joining the three versions, we now run whole universes directly, as CDT does: five of the paper's four-faced cells meeting at each event, the paper's weight, a local before-and-after rule and no time slices. Start with [`whole universe`](<whole universe/README.md>). The earlier plan is kept in [`final build`](<final build/README.md>). A direct sum over four-link webs was tried first and failed: [`four-link sum`](<four-link sum/README.md>).
+**Now: the five-channel model.** We run whole universes directly, as CDT does: five of the paper's four-faced cells meeting at each event, and the paper's weight. Start with [`five channels`](<five channels/README.md>).
+
+The first version, from 26 December, had equal edge lengths and no time slices. At 8,192 pieces it stopped widening and one run stuttered, so it was dropped on 27 December ([`whole universe`](<whole universe/README.md>)). In the new version time edges are longer, and layers follow from the lengths. The earlier plan is kept in [`final build`](<final build/README.md>). A direct sum over four-link webs was tried first and failed: [`four-link sum`](<four-link sum/README.md>).
 
 It counts as a success only if these come out **together**:
 
@@ -64,7 +67,7 @@ It counts as a success only if these come out **together**:
 ## 5. Are we ahead of CDT?
 
 - **In demonstrated results: no.** CDT has shown a large universe emerging from a microscopic ensemble. Our strongest quantum result works on a one-dimensional chain just as well as on a three-dimensional network. So exponential growth alone is not enough evidence.
-- **In economy of assumptions: possibly.** Some things CDT puts in may be derived here. This is not established for a complete simulation. Counting our five broad postulates against CDT's seven would be misleading, because ours contain further choices. They are listed one by one in [`final build`](<final build/README.md>).
+- **In economy of assumptions: possibly.** The current model has one odd whole number where CDT has two free couplings. We cannot yet say why that number is 5. Some things CDT puts in may be derived here. This is not established for a complete simulation. Counting our five broad postulates against CDT's seven would be misleading, because ours contain further choices. They are listed one by one in [`final build`](<final build/README.md>).
 
 ## 6. Set aside for later
 
@@ -81,7 +84,8 @@ The work done on them so far is kept in [`quantum growth`](<quantum growth/READM
 
 | Folder | Contents |
 | --- | --- |
-| [`whole universe`](<whole universe>) | **The current build.** The simulator, its checks and the first universes |
+| [`five channels`](<five channels>) | **The current model.** Reasoning, pass marks, runs and checks |
+| [`whole universe`](<whole universe>) | The first whole-universe model, with equal edge lengths. Retired 27 December |
 | [`four-link sum`](<four-link sum>) | Why summing over four-link webs directly did not work |
 | [`final build`](<final build>) | The earlier plan for a unified simulation: assumptions, tests, known traps |
 | [`quantum growth`](<quantum growth>) | Version C. The reversible growth operator, afternoon of 26 December. `GPT` and `Claude` have separate folders |

@@ -1,0 +1,30 @@
+{
+ "couplings": {
+  "eps": 0.001,
+  "k0": 3.4215623928143537,
+  "Delta": 0.5849849021308499,
+  "k4": 1.126251546276258,
+  "target_N41": 64000
+ },
+ "input": "C:\\cdt_phase_test\\large_volume_2026-12-08\\inputs\\C15_sweep800000.json",
+ "output": "state.json",
+ "seed": 59122,
+ "to_sweep": 800800,
+ "gate": false,
+ "profile_log": "profile.jsonl",
+ "k4_log": "k4.csv",
+ "stats_json": "stats.json",
+ "log": "log.jsonl",
+ "stop_file": "STOP",
+ "stage": 4,
+ "reseed": true,
+ "resume_if_exists": false,
+ "audit_every": 200,
+ "links_every": 800,
+ "born_audit_every": 0,
+ "checkpoint_every": 200,
+ "emulate_python_82": false,
+ "feedback": true,
+ "segment": 40,
+ "gain": 0.5
+}

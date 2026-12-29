@@ -1,0 +1,8 @@
+RULE_R5 READ AT 200,000 SWEEPS (28 Dec 14:40, Claude). Last half of each run.
+ 0 Dead zone: no.
+ 1 Starts: largest-layer share and largest-point share agree within 2 errors. Width: C15 12.49 +- 0.45 against C15B 10.78 +- 0.30, 3.1 errors. Mark is 3. Missed narrowly. (All four share the ancestor A5c.)
+ 2 Stuttering L: C40 -0.03, C40B 0.090, C15 0.151, C15B 0.146. Clean needs 0.135 in both. Fail needs 0.165. BETWEEN.
+   Last 40,000 sweeps: 0.080, 0.123, 0.123, 0.139. The rough pair is falling, the smooth pair is rising toward it.
+ 3, 4 Width growth and gravity: not measured, one size only.
+VERDICT: UNDECIDED. The rule allows the one extension.
+SEPARATE, from GPT's exchange test (first 24,000 sweeps, not under this rule): fresh8171 has eight layers alternating (823 587 969 593 1095 739 923 666, contrast 0.16 then 0.19). fresh3299 is clean (0.05). Its hump is still forming and that test nudges webs, so the ordinary-sampler run has to confirm it.

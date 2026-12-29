@@ -1,0 +1,63 @@
+{
+ "starts": [
+  {
+   "seed": 16171,
+   "box": [
+    1,
+    1,
+    1,
+    2
+   ],
+   "file": "fresh16171.json",
+   "sha256": "2526fa69aa9ac6442aab93d54fb3c53ec6ec90009c615f60e0736c76985df2b4",
+   "N0": 2480,
+   "N41": 16000,
+   "N32": 12160,
+   "peak": 375
+  },
+  {
+   "seed": 16399,
+   "box": [
+    1,
+    1,
+    2,
+    2
+   ],
+   "file": "fresh16399.json",
+   "sha256": "f1f17f842ce627c13db07cb009df1cbe6df0c5908f28df40420934bbd101e1b9",
+   "N0": 2160,
+   "N41": 16000,
+   "N32": 12160,
+   "peak": 246
+  }
+ ],
+ "engine": {
+  "driver.py": "2c9b03e17e1483ca5d1e02e21012a15a8dc0d296b68a02f9f83de65a499a3f20",
+  "exchange_math.py": "ecbdc4516a469507934f8f191bec95fd6c410ebf024c5ae200643761cadc53c7",
+  "geometry.py": "9601a072e7ef12fefeb308115ccfe7a63c1c2bc3ddab6570db7b68a5fd54c9b1",
+  "settings.py": "53c0b2888d865f48c93f57748333fbb4be36eb013a16a91f9c1795b42cfdf430",
+  "exchange2.dll": "9b297dc315fdbb0ea9f5a76cfe3414d1c8ee34939300ea9ddd103f8229c176e5"
+ },
+ "k4_source": "7f93dae24c68f53fee288e6ce0aa7528829712c03922c60e4d4d856e7c95ab00",
+ "cp": [
+  3.4215623928143537,
+  0.5849849021308499,
+  1.0451969462762551,
+  0.001,
+  16000.0
+ ],
+ "attempts": 112640,
+ "sweeps_per_epoch": 4,
+ "period": 40,
+ "seeds": [
+  43016171,
+  43016399
+ ],
+ "lams": [
+  0.0,
+  0.0
+ ],
+ "swaps": false,
+ "feedback": false,
+ "calibration_only": true
+}

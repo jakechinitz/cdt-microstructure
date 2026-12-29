@@ -1,0 +1,6 @@
+circle 10 start thin pieces 200 points 50 failing the causal rule 0
+sweep 0 N4 200 N0 50 busiest 0.100 | round trip 10 | bad loops 0 | V max/min 1.0, hump covers 0.50 of time | V: 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00
+sweep 1500 N4 8078 N0 556 busiest 0.066 | round trip 10 | bad loops 0 | V max/min 5.7, hump covers 0.30 of time | V: 0.42 0.36 0.56 1.03 0.90 0.93 1.08 1.36 1.60 2.02 2.08 0.93 0.70 0.48 0.37 0.88 1.58 1.25 0.80 0.66
+sweep 3000 N4 8168 N0 555 busiest 0.056 | round trip 10 | bad loops 0 | V max/min 5.6, hump covers 0.30 of time | V: 0.36 0.36 0.52 0.95 0.86 0.94 1.11 1.52 1.88 1.99 1.69 0.98 0.61 0.45 0.58 1.35 1.69 1.00 0.67 0.48
+sweep 4500 N4 8156 N0 540 busiest 0.055 | round trip 10 | bad loops 0 | V max/min 6.1, hump covers 0.25 of time | V: 0.34 0.38 0.65 0.89 0.86 0.94 1.09 1.45 1.69 2.09 1.76 1.09 0.72 0.63 0.70 1.12 1.46 1.12 0.60 0.43
+sweep 6000 N4 8042 N0 524 busiest 0.052 | round trip 10 | bad loops 0 | V max/min 5.5, hump covers 0.25 of time | V: 0.37 0.36 0.66 0.72 0.83 0.97 1.15 1.47 1.93 1.99 1.63 1.07 0.63 0.56 0.68 1.16 1.54 1.04 0.71 0.53

@@ -1,0 +1,10 @@
+{
+  "pid": 64876,
+  "armed": "2026-12-28T07:06:15.5585857-05:00",
+  "pilot": "Xpilot01",
+  "epochs": 250,
+  "max_parallel": 4,
+  "extension": false,
+  "output": "C:/cdt_phase_test/exchange5_Xpilot01",
+  "launcher_sha256": "58335B2AF5B94F9BE1E985432E0EECDB081DE035F6B6483D9426DEC4169938C1"
+}

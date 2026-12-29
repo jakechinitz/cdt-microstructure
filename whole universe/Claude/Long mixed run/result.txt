@@ -1,0 +1,6 @@
+sweeps [100000, 100000, 100000, 100000] dropping first 20%
+hump size A     means   0.453   0.419   0.443   0.480 | error 0.021 0.027 0.023 0.020 | looks   26   23   25   31 | settling  3073  3433  3216  2621 | Rhat 1.043
+distance        means   9.923  10.038   9.951   9.797 | error 0.091 0.121 0.108 0.103 | looks   41   30   30   37 | settling  1946  2651  2702  2150 | Rhat 1.022
+busiest share   means   0.175   0.174   0.179   0.177 | error 0.004 0.005 0.006 0.005 | looks   39   32   22   34 | settling  2066  2502  3569  2333 | Rhat 1.009
+unsliced share  means   0.169   0.194   0.187   0.159 | error 0.008 0.012 0.012 0.008 | looks   41   20   17   36 | settling  1961  4011  4620  2239 | Rhat 1.056
+points          means  98.401  98.637  98.640  97.658 | error 0.381 0.357 0.298 0.320 | looks   84   86  131  105 | settling   953   934   611   763 | Rhat 1.012
