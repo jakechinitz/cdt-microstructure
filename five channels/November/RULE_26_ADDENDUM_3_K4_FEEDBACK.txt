@@ -1,0 +1,15 @@
+THIRD ADDENDUM TO RULE 26: THE PILOTS ARE RESTARTED WITH A k4 FEEDBACK AFTER EVERY BLOCK
+19 November 2026, 17:45 EST (container clock). Seen: the block summaries of the first pilot attempt (sweep counters,
+mean pin residual, N_32/N_41, N_0/N_41, mean largest vertex order). No snapshot or profile has been analysed.
+
+WHAT WENT WRONG. The container engine pins N_41 with eps (N_41 - target)^2 at fixed k4. With action
+ S = -(k0 + 6 Delta) N_0 + k4 (N_41 + N_32) + Delta N_41 + eps (N_41 - target)^2, a mean pin residual d is equivalent
+ to the critical ensemble at couplings moved along the count line: (k0, Delta) -> (k0 - 12 eps d, Delta + 2 eps d).
+ The block feedback of pilot.py waited for N_32/N_41 to stop drifting and left d = 94, then 31 to 33 (P16) and
+ 89, 31, 12 (P32) for 52,000 and 21,000 sweeps: effective couplings (2.30, 0.77), then about (3.04, 0.65) and
+ (3.28, 0.61). N_32/N_41 fell from 1.23 to 0.90 and 0.83 meanwhile. Those sweeps are discarded.
+RESTART. From the last states of the first attempt (P16 sweep 702,330, P32 sweep 491,197), blocks of 150 s, k4 moved
+ after every block by 0.7 times 2 eps d/(1 + N_32/N_41), d from the last four fifths of the block.
+ Window: the last two thirds of the restarted run, as before. Reported with it: the mean pin residual over the
+ window and the shift of (k0, Delta) it implies. If |d| > 3 over the window the run is labelled off-point.
+ Everything else of rule 26 and its two addenda stands.

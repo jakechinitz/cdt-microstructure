@@ -1,0 +1,92 @@
+{
+ "engine": {
+  "marks": "66121386462d26580892d4884017d399e9cf7c190a3c121c0762a02b0e9ad08b",
+  "reference": {
+   "driver.py": "2c9b03e17e1483ca5d1e02e21012a15a8dc0d296b68a02f9f83de65a499a3f20",
+   "exchange_math.py": "ecbdc4516a469507934f8f191bec95fd6c410ebf024c5ae200643761cadc53c7",
+   "geometry.py": "9601a072e7ef12fefeb308115ccfe7a63c1c2bc3ddab6570db7b68a5fd54c9b1",
+   "settings.py": "53c0b2888d865f48c93f57748333fbb4be36eb013a16a91f9c1795b42cfdf430",
+   "exchange2.dll": "9b297dc315fdbb0ea9f5a76cfe3414d1c8ee34939300ea9ddd103f8229c176e5"
+  },
+  "wrapper": "032d53fdadd9469ee7531b0057db8dc1242adab8191d7fa14b8ba9151d326f07",
+  "fast": "98f588be1d32ba5d2df563051886a500d6433503d59b305a998c57e53f02a757",
+  "adapter": "5c3c26f7a37b061f00760bb6cb8b6956219e78f3f187631c1accd8816321210b"
+ },
+ "tests": [
+  {
+   "label": "test32",
+   "id": 0,
+   "attempts": 450560,
+   "initial_N41": 31996,
+   "exact": true,
+   "profiles": true,
+   "audits": true,
+   "restart": true,
+   "seconds": 11.011437200009823
+  },
+  {
+   "label": "ramp",
+   "id": 0,
+   "attempts": 450632,
+   "initial_N41": 31996,
+   "exact": true,
+   "profiles": true,
+   "audits": true,
+   "restart": true,
+   "seconds": 9.306821700185537
+  },
+  {
+   "label": "test32",
+   "id": 1,
+   "attempts": 450560,
+   "initial_N41": 31954,
+   "exact": true,
+   "profiles": true,
+   "audits": true,
+   "restart": true,
+   "seconds": 11.765087699517608
+  },
+  {
+   "label": "ramp",
+   "id": 1,
+   "attempts": 450632,
+   "initial_N41": 31954,
+   "exact": true,
+   "profiles": true,
+   "audits": true,
+   "restart": true,
+   "seconds": 8.89052340015769
+  },
+  {
+   "label": "settle",
+   "id": 0,
+   "attempts": 901120,
+   "initial_N41": 64000,
+   "exact": true,
+   "profiles": true,
+   "audits": true,
+   "restart": true,
+   "seconds": 17.69010680168867
+  },
+  {
+   "label": "settle",
+   "id": 1,
+   "attempts": 901120,
+   "initial_N41": 64000,
+   "exact": true,
+   "profiles": true,
+   "audits": true,
+   "restart": true,
+   "seconds": 17.70731659978628
+  }
+ ],
+ "checkpoint": true,
+ "validation": "C:\\cdt_phase_test\\r3Fast64Validation_20261231_120023_513530",
+ "queue": "0aed89b175813e46c3e9fa2103db05c0669e333967ea76eb5660b52e35d4ce35",
+ "time": "2026-12-31T12:02:42-05:00",
+ "scoring": true,
+ "scorer_hash": "d0eb44eac8e19654c95a0683fa751f072c122578df0eca174881a9459524d6d3",
+ "validation_sha": "e111c9ebf7a90f98e3190fb2f121f1ca5a9087067e2721a1b581f7dbec973a6a",
+ "recorded": "2026-12-31T12:02:51-05:00",
+ "free_bytes": 469312761856
+}

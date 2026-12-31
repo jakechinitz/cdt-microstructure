@@ -1,0 +1,5 @@
+# After the easy flips disappear
+
+Post-pilot diagnostic. The two mixed arms lost 133 and 143 original spatial edges by sweep 500, mostly early. To separate that transient from sustained movement, start from each exact mixed endpoint. Use the same fresh ordinary stream within each comparison and distinct streams between endpoints. Try three fixed frequencies, 0, 1, 8 times the prior 250 spatial and 100 timelike attempts per sweep. All arms have 250 additional sweeps. Same weight, pin, box and auxiliary spring. No adaptive choices. Six short, sequential diagnostics on two lineages.
+
+Primary comparison is how many free spatial edges present at the branch point are gone per CPU second at the end. Require at least 1.5 times the ordinary rate for each branch with the higher frequency and more loss of original grid edges in each. Compare higher frequency to the lower as a separate question. Also report changes in retained branch-point tetrahedra, initial vertex survival and distinct newly touched locations. Check volume over the last 100 sweeps. This is a sampler test, not a changed production queue or an extension of a physics score.

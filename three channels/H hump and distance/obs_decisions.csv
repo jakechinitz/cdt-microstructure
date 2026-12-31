@@ -1,0 +1,41 @@
+samples,mode,web,primary,repeat,high,parity,near,matched
+384,dual,H1,reference,reference,no warning,no warning,higher,higher
+384,dual,H2,reference,reference,no warning,no warning,higher,higher
+384,dual,H3,same,same,no warning,no warning,higher,higher
+384,dual,H4,same,same,no warning,no warning,higher,higher
+384,strict,H1,reference,reference,unavailable,unavailable,unavailable,unavailable
+384,strict,H2,reference,reference,unavailable,unavailable,unavailable,unavailable
+384,strict,H3,unavailable,unavailable,unavailable,unavailable,unavailable,unavailable
+384,strict,H4,unavailable,unavailable,unavailable,unavailable,unavailable,unavailable
+384,level,H1,reference,reference,no warning,no warning,higher,no warning
+384,level,H2,reference,reference,no warning,no warning,higher,higher
+384,level,H3,same,same,no warning,no warning,higher,higher
+384,level,H4,same,same,no warning,no warning,no warning,no warning
+384,arrows,H1,reference,reference,no warning,no warning,no warning,no warning
+384,arrows,H2,reference,reference,no warning,no warning,no warning,no warning
+384,arrows,H3,same,same,no warning,no warning,no warning,no warning
+384,arrows,H4,same,same,no warning,no warning,no warning,no warning
+384,alllower,H1,reference,reference,no warning,no warning,no warning,no warning
+384,alllower,H2,reference,reference,no warning,no warning,no warning,no warning
+384,alllower,H3,same,same,no warning,no warning,no warning,no warning
+384,alllower,H4,same,same,no warning,no warning,no warning,no warning
+96,dual,H1,reference,reference,no warning,no warning,higher,unavailable
+96,dual,H2,reference,reference,no warning,no warning,higher,unavailable
+96,dual,H3,same,same,no warning,no warning,higher,unavailable
+96,dual,H4,same,same,no warning,no warning,higher,unavailable
+96,strict,H1,reference,reference,unavailable,unavailable,unavailable,unavailable
+96,strict,H2,reference,reference,unavailable,unavailable,unavailable,unavailable
+96,strict,H3,unavailable,unavailable,unavailable,unavailable,unavailable,unavailable
+96,strict,H4,unavailable,unavailable,unavailable,unavailable,unavailable,unavailable
+96,level,H1,reference,reference,no warning,no warning,no warning,unavailable
+96,level,H2,reference,reference,no warning,no warning,no warning,unavailable
+96,level,H3,same,same,no warning,no warning,no warning,unavailable
+96,level,H4,same,same,no warning,no warning,higher,unavailable
+96,arrows,H1,reference,reference,no warning,no warning,no warning,unavailable
+96,arrows,H2,reference,reference,no warning,no warning,no warning,unavailable
+96,arrows,H3,same,same,no warning,no warning,no warning,unavailable
+96,arrows,H4,same,same,no warning,no warning,no warning,unavailable
+96,alllower,H1,reference,reference,no warning,no warning,no warning,unavailable
+96,alllower,H2,reference,reference,no warning,no warning,no warning,unavailable
+96,alllower,H3,same,same,no warning,no warning,no warning,unavailable
+96,alllower,H4,same,same,no warning,no warning,no warning,unavailable

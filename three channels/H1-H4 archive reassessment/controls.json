@@ -1,0 +1,134 @@
+{
+ "M64": {
+  "from_run": "C15",
+  "initial": 0.21972795464063452,
+  "later": 0.07478186333416734,
+  "leaders": [
+   {
+    "layer": 61,
+    "high": false,
+    "original": 882239524,
+    "final": 882239524
+   },
+   {
+    "layer": 62,
+    "high": true,
+    "original": 27496177,
+    "final": 1289231039
+   },
+   {
+    "layer": 63,
+    "high": false,
+    "original": 21744813,
+    "final": 21744813
+   },
+   {
+    "layer": 64,
+    "high": true,
+    "original": 17452146,
+    "final": 17452146
+   },
+   {
+    "layer": 65,
+    "high": false,
+    "original": 30573194,
+    "final": 1000890067
+   },
+   {
+    "layer": 66,
+    "high": true,
+    "original": 8566104,
+    "final": 8566104
+   },
+   {
+    "layer": 67,
+    "high": false,
+    "original": 29087376,
+    "final": 29087376
+   },
+   {
+    "layer": 68,
+    "high": true,
+    "original": 20744094,
+    "final": 20744094
+   }
+  ],
+  "comparison": {
+   "all_ids": 0.010723039215686275,
+   "alive": 28,
+   "still_top": 12,
+   "order_ratio": 0.7033224608520072,
+   "neighbor_retained": 0.029294171920652007,
+   "old_share_of_final": 0.04003362404118945,
+   "simplices_retained": 0.0,
+   "n_common": 0,
+   "n_old": 60441
+  }
+ },
+ "R64": {
+  "from_run": "C40",
+  "initial": 0.05423378432299365,
+  "later": 0.08447660735099112,
+  "leaders": [
+   {
+    "layer": 62,
+    "high": true,
+    "original": 311,
+    "final": 311
+   },
+   {
+    "layer": 63,
+    "high": false,
+    "original": 17126415,
+    "final": 17126415
+   },
+   {
+    "layer": 64,
+    "high": true,
+    "original": 17452146,
+    "final": 17452146
+   },
+   {
+    "layer": 65,
+    "high": false,
+    "original": 5548672,
+    "final": 5548672
+   },
+   {
+    "layer": 66,
+    "high": true,
+    "original": 201685119,
+    "final": 382035891
+   },
+   {
+    "layer": 67,
+    "high": false,
+    "original": 6154538,
+    "final": 6154538
+   },
+   {
+    "layer": 68,
+    "high": true,
+    "original": 20744094,
+    "final": 20744094
+   },
+   {
+    "layer": 69,
+    "high": false,
+    "original": 183420125,
+    "final": 16719267
+   }
+  ],
+  "comparison": {
+   "all_ids": 0.00926909336680506,
+   "alive": 26,
+   "still_top": 17,
+   "order_ratio": 0.8736572323561518,
+   "neighbor_retained": 0.02888206490165159,
+   "old_share_of_final": 0.033577769201080666,
+   "simplices_retained": 0.0,
+   "n_common": 0,
+   "n_old": 53689
+  }
+ }
+}

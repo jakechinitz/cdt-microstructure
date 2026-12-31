@@ -1,0 +1,5 @@
+# Additional one-copy identification check
+
+Exploratory. Both development files have been decoded, including their appreciable leakage. No 140k, 170k or 200k response has been decoded. Keep the primary criteria unchanged.
+
+Can the time-only calibrated reader identify what was planted using one anonymous web and its unedited original, without seeing the opposite sign? Measure the same three finite element cosine components after subtracting the corresponding original. Compare by ordinary Euclidean distance to the six signed templates from the mean development half differences (plus, cross, trace), and the zero template for sham. Predict both family and physical sign for each signal. Report exact matches, right family irrespective of sign, false shear alarms on shams and on scalar probes. Report on complementary pairs as a diagnostic too. Keep each web separate. No fitted threshold, relabelling or removal of hard files. These templates assume signal sizes and a matched blank. They cannot search a history with no known blank.

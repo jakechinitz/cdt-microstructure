@@ -1,0 +1,18 @@
+ADDENDUM TO RULE 26: THE J.14 RATIO AT THE r = 5 COUPLINGS. FIXED BEFORE ANY PILOT ANALYSIS
+19 November 2026, 17:50 EST (session clock). The two pilots of F4 are running. Seen of them so far: sweep counters,
+N_0, the largest vertex order and one volume profile per run from the log. No snapshot has been analysed and no
+profile statistic has been computed. F2 is done (both designated patches full rank) and is not affected.
+
+WHY. G_0/a^2 = sqrt(3)/(16 ln 2) does not depend on the bundle. The measured side of J.14 does. A fallback host has
+ to pass the same normalization test, R = G_vol/G_0 = 0.076503 s0^(4/3)/k_1 inside 0.80 to 1.25.
+F4b On each pilot, with the registered analysis code of the alpha = 7 test (match_analysis.py and verdict.py as
+    archived in 01 Current Papers/Microstructure CDT/evidence/20261020_alpha7_checkpoint/match), unchanged, on the
+    profiles logged every 10 sweeps after the first third of the run: blob eligibility (fit error, width, half-window
+    stationarity), s0, k_1 and R with its jackknife error.
+    Same code on the registered A2 and A4 profile logs as a check of the harness (registered R = 1.060 and 1.064).
+READING. Reported only: the windows are 10 to 50 times shorter than the registered 200,000 sweeps and start from
+ states equilibrated at other couplings. R inside 0.80 to 1.25 at both volumes: the fallback is not excluded by the
+ normalization at pilot level. R outside by more than two jackknife errors at both volumes: the fallback fails J.14
+ at pilot level, and escaping the bifurcation phase by a larger bundle costs the Newton normalization.
+EXPECTATION. Published stiffness k_1 falls toward the A phase, so R should rise with kappa_0. Guess R = 1.5 (range
+ 1.2 to 2.0) at kappa_0 = 3.42: above the band more likely than inside it.

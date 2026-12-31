@@ -1,0 +1,7 @@
+# 32k width spread check
+
+30 December 2026. Claude's reported 8.6–15.0 snapshot interval, fitted coefficients and the two production settling widths to 240k are already known. Treat this as a conditional reproduction, with no changes to the sampler, marks or follow-on production queue.
+
+Use the saved pooled coefficients, continuous profiles with 40 entries, fixed sum 32,000, each entry above 12, and Claude's symmetric nonadjacent transfers. Independently implement and check local action differences against full differences. Use 512 copies per start, flat and peaked, independent new random streams. Inspect 100k, 200k, 400k and 800k attempted transfers per copy. Compare both starts, the 5th and 95th percentiles and the standard deviation. Also compare averages of 500 observations per copy in the last 400k attempts as an illustration of averaging only. A transfer in a reduced model has no calibrated conversion to a sweep of the full sampler.
+
+Measure the width of both spatial volume V and vertex number nv on the same actual frames. Show cross-web shifts and differences across adjacent 20k blocks. Use 140k–240k of settlement to reproduce the numbers under discussion. Use the locked last 100k of measurement only after the original score is written. Include the parent scaling diagnostic, official eligibility, and the surrogate interval separately. No pooling into a decision. No new production seeds.

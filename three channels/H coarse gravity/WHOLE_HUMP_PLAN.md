@@ -1,0 +1,11 @@
+# Whole-hump information alongside the existing scores
+
+30 December 2026. Before computing the flat-lineage whole-hump contrasts. Earlier H4 findings, 16k marks and 32k settling diagnostics on a smaller arc are known. No change to any acceptance condition.
+
+Use Claude's mask of spatial tetrahedron count strictly above 35% of the largest layer, including all components, on each saved frame. For each eligible layer j compare log observable j with the mean log of its two immediate periodic neighbours. Multiply by +1 for the reference high parity and −1 otherwise. Average over eligible j. For distance use eligible neighbours only, as in claude_h4_frame.py. For peak order allow all neighbours. Also log the same-interior peak statistic, to detect edge sensitivity. Report 100 times log contrast for each measure to match Claude's units. Average the signed contrasts over frames. Ten log points is descriptive only.
+
+For each size, fix parity from the first 10k settling frame, with no change for later reversals. Also store even-positive contrasts so changes of parity across sizes are visible. Use 128 reproducible uniform spatial origins per layer or all if fewer. Distances divided by cube root of slice tetrahedron count. Report every 10k sweeps, including settling. The measurement summary uses 110k through 200k inclusive, within the original scored window. Do not score unfinished histories.
+
+Save per-layer records on every 1,000-sweep checkpoint. Freeze the parent leader IDs at the final 16k checkpoint for each branch separately. Track whether each remains in the graph, in the layer's top three and in first place. Report all layers and the fixed parent hump, as well as the current hump. Break ties by smaller persistent ID and flag them. Also compare to the 10k early reference at each size. For 16k, no previous smaller size exists. Log the opening flat geometry as a same-size baseline only. Keep growth-ramp records. Retain the handoff hashes. Supplement the two current sizes only. 
+
+For a retrospective check of H4, use the 10k parity and compare at 10, 30, 50, 70 (nearest available), 90, 110, 150, 200, 250, 300, 350, 400, 460, 520 and 590k. No exact frame list was provided in the message. Use the same definitions and 128 origins.

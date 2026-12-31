@@ -1,0 +1,146 @@
+{
+  "bond": {
+    "choi_ranks": {
+      "one_half": 4,
+      "joint_full_bond": 4,
+      "independent_halves": 16
+    },
+    "all_cuts": {
+      "A": {
+        "rank": 2,
+        "bits": 1.0000000000000002,
+        "purity": 0.49999999999999956
+      },
+      "R": {
+        "rank": 2,
+        "bits": 1.0000000000000002,
+        "purity": 0.49999999999999956
+      },
+      "H": {
+        "rank": 2,
+        "bits": 1.0000000000000002,
+        "purity": 0.49999999999999956
+      },
+      "X": {
+        "rank": 2,
+        "bits": 1.0000000000000002,
+        "purity": 0.49999999999999956
+      },
+      "AR": {
+        "rank": 1,
+        "bits": 6.406853007629834e-16,
+        "purity": 0.9999999999999991
+      },
+      "AH": {
+        "rank": 4,
+        "bits": 1.9999999999999996,
+        "purity": 0.24999999999999978
+      },
+      "AX": {
+        "rank": 4,
+        "bits": 1.9999999999999996,
+        "purity": 0.24999999999999978
+      },
+      "RH": {
+        "rank": 4,
+        "bits": 1.9999999999999996,
+        "purity": 0.24999999999999978
+      },
+      "RX": {
+        "rank": 4,
+        "bits": 1.9999999999999996,
+        "purity": 0.24999999999999978
+      },
+      "HX": {
+        "rank": 1,
+        "bits": 6.406853007629834e-16,
+        "purity": 0.9999999999999991
+      },
+      "ARH": {
+        "rank": 2,
+        "bits": 1.0000000000000002,
+        "purity": 0.49999999999999956
+      },
+      "ARX": {
+        "rank": 2,
+        "bits": 1.0000000000000002,
+        "purity": 0.49999999999999956
+      },
+      "AHX": {
+        "rank": 2,
+        "bits": 1.0000000000000002,
+        "purity": 0.49999999999999956
+      },
+      "RHX": {
+        "rank": 2,
+        "bits": 1.0000000000000002,
+        "purity": 0.49999999999999956
+      }
+    },
+    "actual_ARH": {
+      "rank": 2,
+      "bits": 1.0000000000000002,
+      "purity": 0.49999999999999956
+    },
+    "independent_three": {
+      "rank": 8,
+      "bits": 3.0,
+      "purity": 0.125
+    },
+    "traces_one_supported_triple": {
+      "full": [
+        1.0,
+        0.9999999999999993,
+        1.0
+      ],
+      "double": [
+        0.5,
+        0.49999999999999944,
+        0.125
+      ],
+      "deficit_pi_over_2": [
+        1.189207115002721,
+        1.1892071150027204,
+        1.6817928305074288
+      ]
+    }
+  },
+  "records": [
+    {
+      "ticks": 1,
+      "endpoint_choi_rank": 4,
+      "allocated_pair_slots_dimension": 4,
+      "paths_all_initials": 4,
+      "paths_fixed_initial": 2,
+      "paths_fixed_both_endpoints": 1,
+      "endpoint_choi_error": 1.1102230246251565e-16
+    },
+    {
+      "ticks": 2,
+      "endpoint_choi_rank": 4,
+      "allocated_pair_slots_dimension": 16,
+      "paths_all_initials": 8,
+      "paths_fixed_initial": 4,
+      "paths_fixed_both_endpoints": 2,
+      "endpoint_choi_error": 0.0
+    },
+    {
+      "ticks": 3,
+      "endpoint_choi_rank": 4,
+      "allocated_pair_slots_dimension": 64,
+      "paths_all_initials": 16,
+      "paths_fixed_initial": 8,
+      "paths_fixed_both_endpoints": 4,
+      "endpoint_choi_error": 1.1102230246251565e-16
+    },
+    {
+      "ticks": 7,
+      "endpoint_choi_rank": 4,
+      "allocated_pair_slots_dimension": 16384,
+      "paths_all_initials": 256,
+      "paths_fixed_initial": 128,
+      "paths_fixed_both_endpoints": 64,
+      "endpoint_choi_error": 1.1102230246251565e-16
+    }
+  ]
+}

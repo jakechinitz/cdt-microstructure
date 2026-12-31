@@ -1,0 +1,79 @@
+{
+ "locked": "2026-12-29T21:46:37.152644-05:00",
+ "starts": [
+  {
+   "file": "start312558.json",
+   "seed": 312558,
+   "box": [
+    1,
+    1,
+    1,
+    2
+   ],
+   "vertices": 2480,
+   "n41": 16000,
+   "n32": 12160,
+   "sha256": "5949555b3e13df23cb6226ef7cc462ef4fcfd7c4003e06cede3dbf9e793df8c7"
+  },
+  {
+   "file": "start332639.json",
+   "seed": 332639,
+   "box": [
+    1,
+    1,
+    2,
+    2
+   ],
+   "vertices": 2160,
+   "n41": 16000,
+   "n32": 12160,
+   "sha256": "a0f890c5785aa1f11179b2bbc81ecfb7e497ce1325365569244aedec2cea0a1f"
+  }
+ ],
+ "streams": [
+  914204418715730390,
+  829746806989658990
+ ],
+ "cp_initial": [
+  2.20205311516,
+  0.326138328034,
+  0.925,
+  0.001,
+  16000.0
+ ],
+ "period": 40,
+ "attempts_per_sweep": 28160,
+ "settle": 80000,
+ "measure": 200000,
+ "score_last": 100000,
+ "lams": [
+  0.0,
+  0.0
+ ],
+ "exchange": false,
+ "signature": {
+  "driver.py": "2c9b03e17e1483ca5d1e02e21012a15a8dc0d296b68a02f9f83de65a499a3f20",
+  "exchange_math.py": "ecbdc4516a469507934f8f191bec95fd6c410ebf024c5ae200643761cadc53c7",
+  "geometry.py": "9601a072e7ef12fefeb308115ccfe7a63c1c2bc3ddab6570db7b68a5fd54c9b1",
+  "settings.py": "53c0b2888d865f48c93f57748333fbb4be36eb013a16a91f9c1795b42cfdf430",
+  "exchange2.dll": "9b297dc315fdbb0ea9f5a76cfe3414d1c8ee34939300ea9ddd103f8229c176e5"
+ },
+ "hashes": {
+  "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Free webs 2026-12-26\\Three channels flat pair\\pair.py": "a4e6514bc23191895b884cd643bbff57a3aae2108ce287bb5f00eebff0437a1a",
+  "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Free webs 2026-12-26\\Three channels flat pair\\RULE_R3_FLAT.md": "f31a9a136f937fb99f9e5e563b6348adb6dda4f8c5e0e595071f0b87d4829c74",
+  "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Free webs 2026-12-26\\Three channels flat pair\\score.py": "bda03899a992ca7ceec1c5374cebcaec09fcad4dfaead0b12ef9e7842974da90",
+  "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Boundary growth 2026-12-25\\R5 200k\\Exchange\\Fresh16k\\mesh16.py": "207ac8136e759354c91daaab9176714d5952cde87cdf7aec1e00f486abb0dc90",
+  "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Boundary growth 2026-12-25\\R5 200k\\Exchange\\Fresh16k\\read_pair16_v2.py": "8ef6d60f9a9f18ae477356c3734bd904ef9d429daeb648e300bcc27a77cb0f67",
+  "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Boundary growth 2026-12-25\\R5 200k\\Exchange\\validation.json": "8f8b1a5cd29c2a827619270b4f18978bcb30b6c3908e9910a83a618e288d7e75",
+  "C:\\cdt_phase_test\\cdt4z.exe": "a4e41ee7e0aa1f0438d90b51ca213bc1bbe1aa806876cdb95b618780d119731d",
+  "C:\\cdt_phase_test\\match\\match_analysis.py": "98e4e60bbb9dd46390f2eca5ecf9acad8e78f417b4decb573a4202b3cb09ed5f",
+  "C:\\cdt_phase_test\\match\\verdict.py": "c5d0fedf4b80e8f5e2f99d2fb1ccd48091024e7fdcee70d83eb8d8c2566c1bc4",
+  "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Free webs 2026-12-26\\Five channels\\score_grown32.py": "ed44ca4270e4bdfa599424d22ac0faf7ab6bcceb8453b147bbfffd6efe3fd15c",
+  "C:\\cdt_phase_test\\anchor_128k_2026-12-17\\tools\\read_71.py": "b17bde7a44bd14978c75092ec5eae8e6ab41aee6da14485fee9367a3fa376216",
+  "C:\\cdt_phase_test\\anchor_128k_2026-12-17\\tools\\read_71_a1.py": "ac38c415f3a4aaf2aa54ff92d666da1054921cc8a4a3998005abe2046c51ba14",
+  "C:\\cdt_phase_test\\anchor_128k_2026-12-17\\tools\\read_71_a2.py": "81f40944343faa703dcf86c62b8c50b302295a8c91346c32aab9c0e1989c10d6",
+  "C:\\cdt_phase_test\\anchor_128k_2026-12-17\\tools\\read_71_a3.py": "9a81a4383759e783abd5312083be40cecba0aa022d459b97e6e7a081ab41345b",
+  "C:\\cdt_phase_test\\anchor_128k_2026-12-17\\tools\\read_71_a4.py": "c817c3b021b03fa4c1d860e50a8a93d36da8d9ad9c4f906f5168713f6905427b",
+  "C:\\cdt_phase_test\\anchor_128k_2026-12-17\\tools\\read_71_a4_revised.py": "41f2c7640b3381dda2ebbb65234c3494f98a84c0a68be7981e86bcf9722c5947"
+ }
+}

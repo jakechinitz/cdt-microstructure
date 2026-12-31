@@ -1,0 +1,7 @@
+# Independent input check | 29 December 2026
+
+The measured ratio, earlier runs, and the November pilot expectations are known. This is an exploratory cross-check. No blind claim. Use no Jake simulation output in the external calculation, including the observed width. No normalization to A4, adjustment to the current value, or choice by closeness. Keep the locked verdicts.
+
+1. Trace the same-history and ensemble statements separately. Test the strongest equality claim. Express any difference as a response of the sum over histories. Separate physical force, bare coefficient, and finite homogeneous profile.
+2. Verify the dated local forecast, pilot and subsequent forecast in that order.
+3. Before consulting external numbers, use independently published 3+1 dimensional, spherical, extended CDT data nearest the paper's r = 5 couplings. Prefer paired measurements of width and kinetic stiffness with explicit conventions in a single study. Prefer a table over plot digitization. At the closest available fixed Delta, linearly interpolate each measured parameter between the nearest bracketing kappa0 values, then apply the J.11 conversion. If only ratios are available, or the profile normalization or denominators are unknown, retain corresponding limits. No extrapolation. Report the parameter mismatch and do not label a proxy or finite-size estimate an infrared prediction. Distinguish external measurements from deduction using the commitments.

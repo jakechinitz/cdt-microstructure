@@ -1,0 +1,26 @@
+{
+  "locked_local": "2026-12-29T14:22:06.791120-05:00",
+  "locked_utc": "2026-12-29T19:22:06.791120+00:00",
+  "clock": "PC time, no third-party certification",
+  "phase": "measurement",
+  "latest_verified_sweep": 31000,
+  "checkpoint": "C:\\cdt_phase_test\\ordinary5_Grown32k01\\measurement\\block_00031000\\verified.json",
+  "checkpoint_sha256": "a7460c8bdb072c66d45a71bc9ba78696cbb05d1842fc1733e464d41ed9a0cb7d",
+  "profile_tail_complete_sample": 31784,
+  "excluded_through": 100000,
+  "scored_start": 100200,
+  "early_widths_known": true,
+  "live_gravity_estimated_by_this_review": false,
+  "sha256": {
+    "02 Research/Free webs 2026-12-26/Five channels/RULE_R5_ADDENDUM_3.md": "8c65c3044b559898919c88c7dbb3f5e832a345dc488941ec25558ee7b823c54e",
+    "02 Research/Free webs 2026-12-26/Five channels/score_grown32_addendum3.py": "1958164c0b8f6154b85437803ea147ec95586007b2d09cc4c8a8f4c3becdb3cb",
+    "02 Research/Free webs 2026-12-26/Five channels/width_limit_check.py": "8f76db4ea6c0a0a441bd47ada62279dea691d5c8c4b1987c558acf1bd9d0f1fd",
+    "02 Research/Free webs 2026-12-26/Five channels/RULE_R5_ADDENDUM_2_GROWN32_GRAVITY.lock.json": "a57b0dd398cbe1ffdc4176868d4721f65f4f629dd7dc61f79c292e1ac1fde8c7",
+    "02 Research/Free webs 2026-12-26/Five channels/GROWN32_SCORER_LOCK.json": "e05bd9a588e929a0cde6395aecc413e581673022596ceeed9fdd3224ec537a0e",
+    "02 Research/Free webs 2026-12-26/Five channels/score_grown32.py": "ed44ca4270e4bdfa599424d22ac0faf7ab6bcceb8453b147bbfffd6efe3fd15c",
+    "02 Research/Free webs 2026-12-26/Five channels/RULE_R5_ADDENDUM_2_GROWN32_GRAVITY.md": "ef73d6ab47728540c9c0c8e9c24c5a6118f04bdf85039b72cda511b3b818bca0",
+    "C:/cdt_phase_test/ordinary5_Grown32k01/design.json": "a18b463639a59afde10661022542252af0dd160603a1a8cb44776f5e1c0d6aff",
+    "C:/cdt_phase_test/match/match_analysis.py": "98e4e60bbb9dd46390f2eca5ecf9acad8e78f417b4decb573a4202b3cb09ed5f",
+    "02 Research/Boundary growth 2026-12-25/R5 200k/Exchange/Fresh16k/clearance.py": "ebddbe176ac95ec531dd3f4d79cf48b348e49aa5c9069e51b4b02061cc017785"
+  }
+}

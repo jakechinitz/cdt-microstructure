@@ -1,0 +1,26 @@
+DOES MOVING ALONG THE COUNT LINE ESCAPE THE BIFURCATION PHASE?
+19 November 2026. Rule: RULE_21_COUNT_LINE_VS_BIFURCATION_LINE.txt (written before the computation, committed with
+its output). Output: cline.out. Published inputs: arXiv:1503.08580 (transfer-matrix location of the C/C_b line at
+s = 30k), arXiv:1510.08672 and 1704.04373 (volume dependence at kappa_0 = 2.2). Manuscript read, not edited.
+
+ANSWER
+ No. The published C/C_b line at 30k has slope -0.19 in (kappa_0, Delta); the count line kappa_0 + 6 Delta = 6 ln 2 of
+ the alpha = 7 host has slope -1/6. They run nearly parallel, with the count line 0.05 to 0.09 above the 30k line for
+ kappa_0 = 2.2 to 3.6. The line rises by 0.28 to 0.36 from 30k to infinite volume at kappa_0 = 2.2 (the range comes
+ from the two volume conventions: s in 1503.08580, N_41 in the fitted form). Applied along the line, the whole
+ alpha = 7 count line lies 0.19 to 0.31 inside the bifurcation phase at infinite volume. Expectations held.
+ Bundles: r = 4 (alpha = 12.25) sits within 0.08 of the infinite-volume line, inside or at it; r = 5 (alpha = 19) lies
+ 0.15 to 0.27 outside, in the de Sitter phase.
+
+CAVEATS
+ - The volume shift is published at kappa_0 = 2.2 only; a uniform shift along the line is an assumption.
+ - The bare CDT measure is used. The theory's own measure carries the closure decoration; whether it moves the line
+   is the open question (check below).
+ - Where the r = 5 line meets the A phase at larger kappa_0 is not checked here.
+
+READING
+ - The registered alpha = 7 volumes (16k to 64k) are on the de Sitter side by finite size alone. The persistent
+   alternation at 64k (Q_FLUCTUATION_PRELIM) is consistent with that.
+ - Position along the line is set by the wedge amplitude and per-cell normalizations (19 November note, section 3);
+   it cannot fix this. A host in the large-volume de Sitter phase needs a larger channel bundle (r = 5), a different
+   microscopic count, or a closure measure that moves the line.

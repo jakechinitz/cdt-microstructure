@@ -1,0 +1,24 @@
+RULE 27: REGISTERED-QUALITY RUNS AT THE r = 5 COUPLINGS. FIXED BEFORE ANY RUN STARTS. OPTIONAL
+19 November 2026, 19:12 EST (container clock). Follows FALLBACK_HOST_R5_2026-11-19.txt. Runs start only when Jake
+launches them. Lower priority than the alpha = 7 continuation of rule 15.
+
+SEEN. The pilots of rule 26: one blob at 16k and 32k, G_vol/G_0 = 1.51 and 1.97 on short windows (1.68 and 2.07
+ scaled to the registered alpha = 7 value), alternation q = 0.074 (16k, persistent, decaying) and 0.045 (32k).
+RUNS (C:\cdt_phase_test\alpha7_vm\fallback_r5_2026-11-19; engine cdt4z.exe as registered, gate off, plain measure,
+(kappa_0, Delta) = (3.4215623928, 0.5849849021), k4 feedback eps = 0.001 from k4 = 1.0195, checkpoint every 2,500)
+   R5_16   from the final A2 state (16k, sweep 650,000), seed 9721, to sweep 1,050,000 (400,000 new)
+   R5_32   from the final A4 state (32k, sweep 470,000), seed 9722, to sweep 870,000 (400,000 new)
+   R5_64   from the final A5 state (64k, sweep 300,000), seed 9723, to sweep 700,000 (400,000 new)
+ The registered runs are read and never written. op2_watch_r5.py logs every checkpoint as in rule 15.
+ANALYSIS. The registered code of the alpha = 7 test, unchanged, on the last 200,000 sweeps of each run.
+ Q1 Blob eligibility (fit error at most 0.05, 2.5 <= w <= K/8, half-window |z| <= 3).
+ Q2 R = 0.076503 s0^(4/3)/k_1, primary run R5_32 as in the amendment of the alpha = 7 test. AGREE if 0.80 <= R <= 1.25.
+    DISAGREE if |ln R| - 2 s > ln 1.25. UNDETERMINED otherwise. NOT EVALUATED if R5_32 is not an eligible blob.
+ Q3 Mean q and mean signed alternation over the checkpoints of the last 200,000 sweeps at each volume, errors from
+    10 blocks. NO ALTERNATION if every mean q is below 0.05 and |Q(64k) - Q(16k)| is below two combined errors.
+READING. Q2 DISAGREE: r = 5 fails the normalization at registered quality and is closed as a host. Q2 AGREE with Q3
+ NO ALTERNATION: the pilot was wrong and r = 5 is a candidate host, a named revision of the bundle.
+EXPECTATION. Q1 eligible at 32k and 64k. Q2 DISAGREE with R between 1.5 and 2.2. Q3 no alternation at 32k and 64k;
+ 16k uncertain.
+COST. About 0.055, 0.11 and 0.22 s per sweep at these couplings (N_32/N_41 = 0.74): 6, 12 and 24 hours.
+ R5_32 alone answers Q2. A STOP file in a run folder stops it at the next checkpoint.

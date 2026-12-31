@@ -1,0 +1,130 @@
+{
+ "sweeps": 1000,
+ "source": "7378fb287f527b21379d8b7d060cb8fdbd47426190196299a6b03193ed0b74ca",
+ "N41": 47696,
+ "N0": 4020,
+ "N32": 78728,
+ "densities": [
+  0.08428379738342838,
+  1.650620597115062
+ ],
+ "match": false,
+ "generators": 8,
+ "rank": 4,
+ "layers": [
+  {
+   "layer": 0,
+   "N3": 1490,
+   "index": 1,
+   "distinct": 27,
+   "residual": 5.161697935163285e-16
+  },
+  {
+   "layer": 1,
+   "N3": 1485,
+   "index": 1,
+   "distinct": 30,
+   "residual": 5.298115904239462e-16
+  },
+  {
+   "layer": 2,
+   "N3": 1473,
+   "index": 1,
+   "distinct": 20,
+   "residual": 7.142476687453781e-16
+  },
+  {
+   "layer": 3,
+   "N3": 1499,
+   "index": 1,
+   "distinct": 29,
+   "residual": 9.2706965116043e-16
+  },
+  {
+   "layer": 4,
+   "N3": 1512,
+   "index": 1,
+   "distinct": 19,
+   "residual": 9.98834345232367e-16
+  },
+  {
+   "layer": 5,
+   "N3": 1468,
+   "index": 1,
+   "distinct": 19,
+   "residual": 9.16851656366772e-16
+  },
+  {
+   "layer": 6,
+   "N3": 1485,
+   "index": 1,
+   "distinct": 37,
+   "residual": 8.573822053113744e-16
+  },
+  {
+   "layer": 7,
+   "N3": 1475,
+   "index": 1,
+   "distinct": 27,
+   "residual": 7.97352748748974e-16
+  },
+  {
+   "layer": 8,
+   "N3": 1493,
+   "index": 1,
+   "distinct": 30,
+   "residual": 6.915446736399995e-16
+  },
+  {
+   "layer": 9,
+   "N3": 1478,
+   "index": 1,
+   "distinct": 19,
+   "residual": 5.59742902095958e-16
+  },
+  {
+   "layer": 10,
+   "N3": 1484,
+   "index": 1,
+   "distinct": 33,
+   "residual": 8.676180212292605e-16
+  },
+  {
+   "layer": 11,
+   "N3": 1523,
+   "index": 1,
+   "distinct": 35,
+   "residual": 7.180378508521924e-16
+  },
+  {
+   "layer": 12,
+   "N3": 1480,
+   "index": 1,
+   "distinct": 23,
+   "residual": 6.859328495177477e-16
+  },
+  {
+   "layer": 13,
+   "N3": 1501,
+   "index": 1,
+   "distinct": 31,
+   "residual": 6.547779782056304e-16
+  },
+  {
+   "layer": 14,
+   "N3": 1526,
+   "index": 1,
+   "distinct": 28,
+   "residual": 5.544370407253113e-16
+  },
+  {
+   "layer": 15,
+   "N3": 1476,
+   "index": 1,
+   "distinct": 17,
+   "residual": 5.089234156544907e-16
+  }
+ ],
+ "worst_error": 1.5695574437112717e-15,
+ "peak_MiB": 188.4
+}

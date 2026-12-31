@@ -1,0 +1,3 @@
+# Follow-up after the first 18 full histories
+
+In periodic time a small separating surface can require a pair of cross-sections. For all empty five-facet boundaries, check whether toggling the boundary together with the wraparound time seam yields an exact binary partition. Use propagation along a spanning tree and verify every dual adjacency. If so the boundary represents the same mod-two direction as the temporal seam. For every pair of these boundaries find the smaller volume fraction isolated by their symmetric difference. Report the largest fraction and whether any reaches one third. Overlapping boundaries can cancel shared facets, so this is at most ten facets. This supplement addresses an ambiguity in interpreting a negative result on individual boundaries.
