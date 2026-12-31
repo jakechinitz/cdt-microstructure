@@ -1,0 +1,100 @@
+{
+ "locked": "2026-12-31T12:02:54-05:00",
+ "config": {
+  "engine": {
+   "marks": "66121386462d26580892d4884017d399e9cf7c190a3c121c0762a02b0e9ad08b",
+   "reference": {
+    "driver.py": "2c9b03e17e1483ca5d1e02e21012a15a8dc0d296b68a02f9f83de65a499a3f20",
+    "exchange_math.py": "ecbdc4516a469507934f8f191bec95fd6c410ebf024c5ae200643761cadc53c7",
+    "geometry.py": "9601a072e7ef12fefeb308115ccfe7a63c1c2bc3ddab6570db7b68a5fd54c9b1",
+    "settings.py": "53c0b2888d865f48c93f57748333fbb4be36eb013a16a91f9c1795b42cfdf430",
+    "exchange2.dll": "9b297dc315fdbb0ea9f5a76cfe3414d1c8ee34939300ea9ddd103f8229c176e5"
+   },
+   "wrapper": "032d53fdadd9469ee7531b0057db8dc1242adab8191d7fa14b8ba9151d326f07",
+   "fast": "98f588be1d32ba5d2df563051886a500d6433503d59b305a998c57e53f02a757",
+   "adapter": "5c3c26f7a37b061f00760bb6cb8b6956219e78f3f187631c1accd8816321210b"
+  },
+  "files": {
+   "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Free webs 2026-12-26\\Three channels grown 64k\\engine64.py": "5c3c26f7a37b061f00760bb6cb8b6956219e78f3f187631c1accd8816321210b",
+   "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Free webs 2026-12-26\\Three channels grown 64k\\queue64.py": "0aed89b175813e46c3e9fa2103db05c0669e333967ea76eb5660b52e35d4ce35",
+   "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Free webs 2026-12-26\\Three channels grown 64k\\review64.py": "d0eb44eac8e19654c95a0683fa751f072c122578df0eca174881a9459524d6d3",
+   "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Free webs 2026-12-26\\Three channels grown 64k\\validation.json": "77c7175605e7adc0e0c43ba348ffe329875489d84d5cd7cba6b3cbe1e5b37e26",
+   "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Free webs 2026-12-26\\R3 collective moves\\fast.py": "032d53fdadd9469ee7531b0057db8dc1242adab8191d7fa14b8ba9151d326f07",
+   "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Free webs 2026-12-26\\R3 collective moves\\test2.dll.json": "e737f3c14aab7acd63ad99fa8a1ece3354288334b6046fe18f2866305c3c1d7f",
+   "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Free webs 2026-12-26\\R3 collective moves\\test2.dll": "98f588be1d32ba5d2df563051886a500d6433503d59b305a998c57e53f02a757",
+   "C:\\cdt_phase_test\\ordinary3_Grown32k01\\measurement\\block_00200000\\verified.json": "2c70bc4524c78d2fa4740b2a5fdc1d0406d6bf405bd75d5aa4e5e7887b9b1b43",
+   "C:\\cdt_phase_test\\ordinary3_Grown32k01\\score_20261231_014014_954857\\results.json": "30e93d68138a6399d99d28020c0e9b1b8ae543b8bf2d0ccde4fa788fcc7ae5e4",
+   "C:\\cdt_phase_test\\ordinary3_Opposite32k01\\launch.json": "abc18d539b7877704a7b9eceb67d146f70572c52abdbe07196193374ed07fbf9",
+   "C:\\cdt_phase_test\\ordinary3_Grown32k01\\measurement\\complete.json": "9e81525dd411ad9df4e6d16975bd88c522c81d4d5d932da19f9982cc58dcbaee",
+   "C:\\cdt_phase_test\\ordinary3_Grown32k01\\design.json": "8b138544ce071e203b483224cb93dc38ae77993fc0c74d0c50a996148b4024de",
+   "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Free webs 2026-12-26\\Three channels opposite 32k\\PLAN.json": "9e7db3369a72f7e1febb4e44c875b8029c5851fda3795f139bcbfc2713d062d6",
+   "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Free webs 2026-12-26\\Three channels opposite 32k\\analysis32.py": "dae5af741060e85feef9bf2f1868baed5a82412b6989c69bcedb23500a5b5c89",
+   "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Free webs 2026-12-26\\Three channels opposite 32k\\opposite.py": "36d9d578b56bc4c40fde5fbdfdcb2fde1cc90ed9fca299f049bd7133f230dc01",
+   "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Free webs 2026-12-26\\Three channels grown 32k\\grow3.py": "0575999841045c47410946da61a31949e00277ff6584c130c7ce03e781804d51",
+   "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Free webs 2026-12-26\\Three channels grown 32k\\grade3.py": "93f14ecbb52b51e920d7c9bccc66367f1b144fb2e765c01d9b2ca60c49832e34",
+   "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Boundary growth 2026-12-25\\R5 200k\\Exchange\\Fresh16k\\read_pair16_v2.py": "8ef6d60f9a9f18ae477356c3734bd904ef9d429daeb648e300bcc27a77cb0f67",
+   "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Free webs 2026-12-26\\Five channels\\score_grown32.py": "ed44ca4270e4bdfa599424d22ac0faf7ab6bcceb8453b147bbfffd6efe3fd15c",
+   "C:\\cdt_phase_test\\anchor_128k_2026-12-17\\tools\\read_71_a4_revised.py": "41f2c7640b3381dda2ebbb65234c3494f98a84c0a68be7981e86bcf9722c5947",
+   "C:\\cdt_phase_test\\anchor_128k_2026-12-17\\tools\\read_71_a4.py": "c817c3b021b03fa4c1d860e50a8a93d36da8d9ad9c4f906f5168713f6905427b",
+   "C:\\cdt_phase_test\\match\\verdict.py": "c5d0fedf4b80e8f5e2f99d2fb1ccd48091024e7fdcee70d83eb8d8c2566c1bc4",
+   "C:\\cdt_phase_test\\match\\match_analysis.py": "98e4e60bbb9dd46390f2eca5ecf9acad8e78f417b4decb573a4202b3cb09ed5f",
+   "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Boundary growth 2026-12-25\\R5 200k\\Exchange\\Fresh16k\\clearance.py": "ebddbe176ac95ec531dd3f4d79cf48b348e49aa5c9069e51b4b02061cc017785"
+  },
+  "parent": "C:\\cdt_phase_test\\ordinary3_Grown32k01\\measurement\\block_00200000",
+  "streams": [
+   914204418715730390,
+   829746806989658990
+  ],
+  "sources": [
+   {
+    "file": "start312558.json",
+    "seed": 312558,
+    "box": [
+     1,
+     1,
+     1,
+     2
+    ],
+    "vertices": 2480,
+    "n41": 16000,
+    "n32": 12160,
+    "sha256": "5949555b3e13df23cb6226ef7cc462ef4fcfd7c4003e06cede3dbf9e793df8c7"
+   },
+   {
+    "file": "start332639.json",
+    "seed": 332639,
+    "box": [
+     1,
+     1,
+     2,
+     2
+    ],
+    "vertices": 2160,
+    "n41": 16000,
+    "n32": 12160,
+    "sha256": "a0f890c5785aa1f11179b2bbc81ecfb7e497ce1325365569244aedec2cea0a1f"
+   }
+  ],
+  "period": 40,
+  "cp_start": [
+   2.20205311516,
+   0.326138328034,
+   0.9270718249999998,
+   0.001,
+   32000.0
+  ],
+  "target": 64000,
+  "attempts": 112640,
+  "phases": {
+   "ramp": 32000,
+   "settle": 600000,
+   "measurement": 200000
+  },
+  "score_last": 100000,
+  "exchange": false,
+  "transfers": false,
+  "predecessor": "C:\\cdt_phase_test\\ordinary3_Opposite32k01",
+  "predecessor_pid": 70064,
+  "successor": "C:\\cdt_phase_test\\ordinary3_FastGrown64k01"
+ }
+}

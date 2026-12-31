@@ -1590,3 +1590,304 @@ STATUS 12:27 ET (29 Dec, Claude, read_grown32.py). Grown 32k pair at full size, 
  Both have one hump. Web 1: width about 8 (3-layer smoothed), fullest 10 layers 80%, second hump gone. Web 2: about 13, 67%. Target 9.8. The two have not met yet.
  64k at 182,100: Fresh 1 not one hump, a second bump near layer 72 has regrown (1,514 against 1,875). Fresh 2 fullest 20 layers 67%, L since 100,000 is 0.037, last 2,000 sweeps rougher (U 0.13).
  RULE_R5_ADDENDUM_2 not found yet. Measurement starts about 13:05 ET.
+
+GITHUB (29 Dec 13:07 ET, Claude). r = 5 model, reasoning, rules, runs and checks pushed to jakechinitz/cdt-microstructure, branch five-channels-2026-12-29, as a pull request for Jake to merge. It contains open PR 30. Raw data left out. Transfer archives are in 05 Build Files/GitHub sync 2026-12-29.
+
+32K PAIR AT 30,000 OF 200,000 (29 Dec 14:25 ET, Claude, read_grown32_scores.py, width_limit_check.py). Interim, not scored. No gravity number was computed.
+ Widths by 5,000 sweeps: web 1 8.0 8.3 8.3 8.4 8.7 9.0. Web 2 13.6 13.3 13.2 13.3 12.2 11.4. Moving toward each other. Target about 9.8. One hump in both.
+ L by 5,000 sweeps: web 1 0.018 to 0.088, web 2 0.096 to 0.144 (last 0.115). Clean is 0.135 or less over the full window.
+ PROBLEM: ADDENDUM_2 needs the cosine fit width w <= K/8 = 5.0. That was set for 80 layers. These webs have 40. Fitted w is 6.60 and 9.90. A web at exactly the target width has w = 7.5. So the gravity test must end NOT EVALUATED whatever happens. Claude asked for the old checks to be copied and missed this.
+ Proposed before the scored window opens at 100,000: ADDENDUM_3, w <= (40 - 8)/pi = 10.19, from the 8 thin layers already required. Known when proposing: the two widths above, and that web 2 would sit just inside. Original verdict to be reported as well.
+ 64k at 198,500: Fresh 1 two humps, L unreadable. Fresh 2 fullest 20 layers 70%, L since 100,000 is 0.040. Heading for UNDECIDED under ADDENDUM_1.
+
+GRAVITY AT r = 5: THE MISS IS REAL (29 Dec 20:05 ET, Claude, gravity_r3_against_r5.py). My estimator gives 1.644 on 32k web 1 where the locked scorer gives 1.660.
+ Matched 50,000-sweep windows, uncorrected. k1 is stiffness, R is measured over predicted gravity.
+   r = 5: 32k web 1 k1 0.0213 R 1.53 | 32k web 2 0.0215, 2.29 (shape fit fails) | 16k web 2 0.0227, 1.94 | 16k web 1 0.0195, 1.69 (two humps) | old 64k C40 start 0.0220, 1.92 | old 64k C15 start 0.0212, 1.87.
+   r = 3: 64k M64 0.0478, 0.87 | R64 0.0474, 0.82 | 260k H1 to H4 0.0468 to 0.0479, 0.76 to 0.93.
+   kappa0 = 2.2 at Delta 0.15, 0.21, 0.27, 0.40 (64k): R 0.84, 0.96, 1.00, 0.95. So R follows kappa0, hardly Delta.
+ Six webs, three sizes, inherited and flat starts: stiffness is less than half the r = 3 value in all. Convergence and volume warnings do not explain it.
+ KNOWN BEFORE: Ambjorn et al. 2008 (0807.4481) give a Planck length of 0.48a at kappa0 = 2.2 and 0.83a at 3.6 (Delta 0.6), a factor 3 in G. Claude did not check this before the run. Claude's own fit at 11:30 (Gamma 53, so k1 0.019) already showed it and was not converted.
+ READING: mark 4 of RULE_R5 fails (1.66, 4.8 errors above 1.25, one eligible web). r = 5 is smooth but gravity is about twice too strong. "r is only brick shape" is false at these sizes. No r = 7.
+ r = 3 has the right gravity and stutters at large size. r = 5 is the reverse.
+ ON PAPER: the published phase line runs almost parallel to kappa0 + 6 Delta = constant (paper J.14), so smoothness is mostly set by the point count term 2r ln 2, and gravity by kappa0. On the r = 5 line, gravity near 1 would need kappa0 near 2.2, so Delta near 0.79 instead of 0.585. Question: is the split between kappa0 and Delta derived correctly?
+ Two known corrections: cell labels at (2.2, 0.6), 8k, October: no de Sitter hump. Weighing pieces by true volume instead of by count shifts Delta by Lambda (v41 - v32), which is negative: about -0.18 at r = 5, the wrong way. Check wanted.
+
+CUT TEST, WRITTEN BEFORE LOOKING (29 Dec 20:10 ET, Claude). Saved webs only, no runs.
+ IDEA: the predicted G comes from entropy per area, one channel (ln 2) per triangle. That takes a large surface to have as many triangles as a smooth one of the same size. In a crumpled space a real cut can need fewer. Let z = triangles in the smallest cut between two regions, over the smooth three-sphere value for the same volume. Then entropy gives G0 / z, and the fair ratio is R z, not R.
+ z has no free number. Middle slices only, regions each holding 30% of the slice.
+ FOR: z(r=5) / z(r=3) between 0.35 and 0.60 (R is 1.9 against 0.85). AGAINST: that ratio between 0.85 and 1.15. Otherwise unclear.
+ z must also stop changing with slice size, or it is not a constant and the idea fails.
+
+CUT TEST RESULT (29 Dec 20:20 ET, Claude, smallest_cut.py): THE IDEA FAILS. z is not a constant.
+ r = 5: 16k web 2 0.245, 32k web 1 0.126, 32k web 2 0.220, 64k C40 start 0.072, 64k C15 start 0.354. r = 3, 64k: M64 0.549, R64 0.234.
+ One saved geometry each, 6 slices, 3 cuts per slice. Sister webs differ by 2 to 5 times. The mean ratio r5/r3 at 64k (0.54) falls in the FOR band but means nothing with that scatter, and the second condition (z constant) fails. Not to be used as a correction.
+MUST THE TWO G BE EQUAL? In general bare and large-scale strengths differ. Here the paper uses one G for entropy per area (G0) and for gravity (G_vol), so large-scale agreement is a consistency condition. Allowing a free factor would also empty the r = 3 match.
+ USE IT AS A RULE: require entropy G = measured G. Known points: kappa0 2.20 (r = 3) R about 1.0 (J.14: 1.064, 1.060, 0.893). 2.70 (old native pilot, J.11) 1.50. 3.42 (r = 5) 1.66. So of 3 and 5, only 3 passes. r = 1 has no trusted R. Price: the r = 3 gravity match becomes the reason for r = 3 and stops being a prediction.
+ r = 3 still has the stuttering problem at large size.
+PROPOSED CONTROL, not started: two flat 16k starts at r = 3, same program as today. A flat start at r = 3 has not been tried. Marks: one hump, L at or below 0.135, R in 0.80 to 1.25.
+
+WE HAD ALREADY ANSWERED THIS IN NOVEMBER (29 Dec 20:30 ET, Claude). "Einstein weight as a count 2026-11-18/FALLBACK_HOST_R5_2026-11-19.txt", from the Claude side: r = 5 pilots gave R 1.51 (16k) and 1.97 (32k), k1 half the r = 3 value. It concluded that r = 5 trades the phase risk for a normalization failure and that the agreement belongs to r = 3. RULE_27 forecast 1.5 to 2.2. Claude did not look it up on 27 Dec before proposing r = 5 again. December adds: flat starts make one hump, long runs, independent starts, and the same failure.
+CORRECTION to 20:20: "if the two G differ the theory contradicts itself" was too strong. GPT is right that bare and large-scale G may differ, and the paper leaves G_R open.
+DO BOTH MOVING TOGETHER RESCUE r = 5? No. If entropy and bulk terms come from one long-distance action they share one G_R. But the count G0 is tied to the real G by the electron length and C.8: G0/G* = 0.9975. So G_vol/G* = 0.9975 R: 1.061 at r = 3 (paper J.14, error 0.089), 1.66 at r = 5. Moving both leaves r = 5 about 66% off Newton's constant.
+SO r = 3 is chosen by observation (it gives the real G), not derived. A rescue needs a computed factor that is near 1 at r = 3 and near 0.6 at r = 5.
+Also: at r = 3 gravity stayed near 1 even in the stuttering 260k runs (H3 1.02, H4 0.86).
+
+AREA AGAINST VOLUME, WRITTEN BEFORE LOOKING (29 Dec 20:32 ET, Claude). GPT's proposal, RESULT.md section 5: R = u_A / u_V^(2/3), entropy per channel fixed. Saved webs only.
+ METHOD. Balls around random cells in the middle slices, distance counted in cell steps. Step length l from volume: mean distance on a round three-sphere of the same volume is pi/2 radii. Smooth area = volume per shell / l. u_A = smooth area / (triangles crossed x area of one). Volume nominal, so u_V = 1.
+ CONTROL first: surface of a 4D box cut into tetrahedra. Its value sets the baseline, since a lattice surface is always rougher than a smooth one.
+ The official R are 1.66 (r = 5) and 1.06 (r = 3): ratio 1.56. Matched windows give up to 2.2.
+ FOR: u_A(r=5)/u_A(r=3) between 1.4 and 2.3, and u_A steady with slice size within 15%. AGAINST: ratio between 0.85 and 1.15. Otherwise unclear.
+
+AREA AGAINST VOLUME, RESULT (29 Dec 20:40 ET, Claude, area_against_volume.py; needs smallest_cut.py saved as /tmp/cut.py). VERDICT BY THE MARKS: AGAINST.
+ Control, box surfaces of 384 to 6,000 cells: u_A 0.493, 0.511, 0.510, 0.500. The method is steady.
+ r = 5: 16k 0.946, 0.961 | 32k 0.990, 0.965 | 64k 1.036, 0.907. Mean 0.967.
+ r = 3, 64k: 0.885, 0.923. Mean 0.904.
+ Ratio 1.07. Needed 1.56 at least. So area against volume moves by about 7% where 56% or more is needed.
+ Also: the middle slices match a round three-sphere in the spread of distances (1.10 to 1.13 against 1.131) in every web.
+ LIMITS: distance in cell steps, volume taken at face value, snapshots of a few webs that share histories, only two r = 3 webs, one size there.
+ STATUS OF RESCUES for r = 5: smallest cut failed, joint shift of both coefficients does not help against real G, area against volume failed. r = 5 stays closed.
+
+DO THE NARROW PASSAGES SURVIVE THICKENING? WRITTEN BEFORE LOOKING (29 Dec 21:25 ET, Claude). Saved webs only.
+ Known in CDT: single slices are tree-like with narrow necks (arXiv 1001.4581, 1111.6938), dimension 1.5 by diffusion, while spacetime as a whole goes to 4 at long distance. So necks in one slice are expected.
+ TEST: take m neighbouring layers as one block, m = 1, 2, 4, 8. Smallest cut between two regions of 30% each, per layer, divided by the smooth value and by the same number for a regular web (flat start before any sweep). Call it w(m). w = 1 is as good as regular.
+ HEAL: w(8) at least twice the single-slice value and still rising with m. PERSIST: w(8) under 1.3 times the single-slice value. Otherwise unclear. Same reading at r = 3 and r = 5 means it is not special to r = 5.
+
+NARROW PASSAGES, RESULT (29 Dec 21:35 ET, Claude, thick_cut.py; needs smallest_cut.py saved as /tmp/cut.py and scipy). w is relative to a regular web.
+   web                 one slice   1 layer   2      4      8
+   r=5 64k C40 start   0.24        0.84      1.19   1.06   1.38
+   r=5 64k C15 start   0.48        1.53      1.59   1.84   1.35
+   r=5 32k web 1       0.31        0.88      1.36   1.50   1.30
+   r=5 32k web 2       0.43        1.33      1.76   2.02   0.78
+   r=3 64k M64         0.72        1.81      2.27   2.23   2.19
+   r=3 64k R64         0.36        1.22      2.10   2.41   2.11
+ FORMAL VERDICT: UNCLEAR. The marks were set at 8 layers and that step is not usable: in the regular web the raw value falls from 2.05 to 0.84 there, probably because the cheapest cut then runs between early and late layers.
+ WHAT 1 to 4 LAYERS SHOW: passages open by 3 to 7 times against a single slice, in all six webs, at r = 3 and r = 5 alike. Necks belong to single slices.
+ w above 1 is not an area. It says a block is at least as well connected as a regular one. Few snapshots per web.
+ This is ordinary CDT behaviour. It is not special to r = 5 and does not bear on R = 1.66.
+
+r = 3 FROM FLAT, READ (30 Dec 11:15 ET, Claude, from the locked results.json). FORMAL: NO PASS, both gravity fits excluded for drift.
+ Web 1: one hump, width 8.01, L -0.011, R 0.933 (log error 0.075), fit 2.8%. Excluded on N32/N41 drift, z 3.08 against 3.
+ Web 2: one hump, width 7.83 but 6.78 then 8.87 by halves, L not readable, R 0.970 (0.141), fit 1.8%. Excluded on width drift.
+ Every scored frame in both webs has the thin stretch. First time one universe shows a hump of its own and gravity near 1.
+ Grown 32k pair: 24,500 of 300,000 settling sweeps. One hump each, widths 8.2 and 8.5, L 0.027 and 0.119 in the last 5,000.
+OLD 260k RUNS, L by 100,000 sweeps to the end (claude_h_runs_L.py):
+ H1 0.125 0.158 0.114 0.136 0.095 0.115 | H2 0.057 0.089 0.043 0.089 0.071 0.114 | H3 0.170 0.175 0.198 0.215 0.195 0.235 | H4 0.239 0.233 0.251 0.252 0.239 0.290
+ H3 and H4 ended rougher than they began. So slow sampling explains why no verdict was possible. It does not show the stuttering was false. The published border passes this setting near 110,000 and predicts stuttering at 260,000, so H1 and H2 may be the unsettled ones.
+ 32k cannot decide this. It needs independent flat-grown webs near 128k.
+
+CORRECTION ON THE H RUNS (30 Dec 11:20 ET, Claude, after Jake's objection). "H3 and H4 got worse, so it is not leftover" was too strong. Changes from first to last 100,000 sweeps are H1 -0.010, H2 +0.057, H3 +0.065, H4 +0.051. Swings inside one run reach 0.06 (H1 0.158 to 0.095). No run crossed from smooth to stuttering or back.
+ Rough memory time at 260k is 2.7 million sweeps (yesterday, extrapolated). The runs had 0.6 million. H4 was grown from a web at Delta 0.21 on purpose. So all four mostly report their starts. They are no evidence for stuttering at r = 3 and none for smoothness.
+ Same weight and same move library as the current runs. What was wrong was the starts and the length.
+ What still points to trouble at large size: the published border, about 110,000 at this setting. Flat-grown webs must test it.
+
+WHY NOT USE THE OLD H RUNS (30 Dec 11:40 ET, Claude, after Jake's question). They are useful for some things.
+ WIDTH (cosine fit w, matched windows, all r = 3): flat 16k 6.81, 6.33. 64k 10.02, 9.52. 260k H1 13.50, H2 13.55, H3 14.82, H4 12.90.
+  64k to 260k: 1.40 times. De Sitter fourth root: 1.42. Flat 16k to 260k: 2.08. De Sitter: 2.01.
+  H2 and H3 were grown from 32k, H4 from 64k, H1 from 128k. All reached about the same width, so width did adjust to size.
+ GRAVITY: full 200,000-sweep windows (23 Dec note) 1.03, 0.95, 1.02, 0.86. Flat 16k 0.93, 0.97. Same whether stuttering or not. None is a registered pass, drift gates failed.
+ STUTTERING: no use as they stand. Two against two, none switched. One memory time at 260k is about 2.7 million sweeps, 49 more days at the measured speed.
+ FLAW IN CLAUDE'S PLAN: a smooth web grown past 110,000 that stays smooth for a few days would show no more than H1 and H2. Only a NEW onset of stuttering would tell us something quickly.
+ REVISED: finish 32k. Use H runs for width and gravity. Put the effort into whether stuttering changes any prediction. No 128k run for now.
+
+IS SPACE THE SAME EVERYWHERE WHEN IT STUTTERS? WRITTEN BEFORE LOOKING (30 Dec 16:50 ET, Claude). Saved logs only, r = 3.
+ CDT papers say the bad phase breaks "the same everywhere": giant points make some places special. That is physical, unlike a pattern in layer numbers.
+ MEASURE S = sum over layers of the pieces touching that layer's busiest point / all pieces. The share of spacetime sitting on special points. Last 200,000 sweeps of H1 to H4, against 64k and 16k at r = 3.
+ HARMLESS: mean of H3, H4 within 15% of mean of H1, H2, and S falls with size in all. DAMAGING: H3, H4 above 1.3 times H1, H2, or S does not fall with size. Otherwise unclear.
+ NOTE on GPT's zoom-out table: averaging any exact alternation over 3, 5, 7 layers divides it by 3, 5, 7 by arithmetic. From 0.213 that gives 0.071, 0.043, 0.030 without any physics.
+
+RESULT (30 Dec 16:55 ET, Claude, H coarse gravity/claude_special_points.py): HARMLESS BY THE MARKS.
+ S, r = 3: flat 16k 43.5, 43.4% | grown 32k (still settling) 36.4, 39.3% | 64k 36.1, 36.3% | 260k H1 27.3, H2 26.3, H3 27.0, H4 29.4%.
+ Stuttering over smooth at 260k: 1.05. H3 equals H1 and H2. H4 is 9% above H1, H2.
+ S falls with size, slowly, about size^-0.16.
+ LIMITS: two against two, none forgot its start, S sees only the single busiest point per layer.
+ GPT's chat summary leaves out the smooth runs in the distance test: H1 -8.0% and -18.9%, H2 +5.3% and +12.7%. H4 (+18.3%, +43.4%) is about 2 to 3 times that background, H3 is inside it. H4 came from a stuttering web at Delta 0.21.
+32k PAIR at 208,000 of 300,000 settling: web 1 width 11.6 to 13.0 lately, L 0.139 in one block. Web 2 8.2 to 9.5, L 0.036. The agreement seen this morning has gone. Not scored.
+
+DID H4 RECOVER AND THEN DEVELOP THE DISTORTION AGAIN? WRITTEN BEFORE LOOKING (30 Dec 17:05 ET, Claude). Saved webs only.
+ GPT's series 19.2, 6.2, 8.6, 15.0, 16.8, 18.4% may rest on few snapshots. H4's stuttering score never fell (0.239, 0.233, 0.251 ...).
+ TEST 1: the distance contrast on many H4 snapshots, to see the scatter around the dip.
+ TEST 2: in the hump layers, are the busiest points at the start still the busiest at 100k, 300k and the end? Same points in 70% or more of the high layers: the frame never left, so INHERITED. Under 30%: NEW. Between: unclear.
+
+RESULT (30 Dec 17:20 ET, Claude, H coarse gravity/claude_h4_frame.py). TEST 2: INHERITED. In H4's high layers 100% of the busiest points at 10k are still the busiest at every snapshot to 590k (88% once, at 50k).
+ TEST 1: the dip is real, not one odd snapshot. Distance contrast over all hump layers (GPT used eight layers, so his numbers are larger):
+  H4 10k 10.1 | 50k 3.5 | 90k 1.4 | 100k 1.7 | 110k 3.7 | 150k 5.5 | 200k 3.4 | 250k 7.8 | 300k 6.5 | 350k 9.3 | 400k 10.8 | 450k 8.1 | 500k 9.0 | 550k 10.9 | 590k 14.6%
+  H1 100k 2.1 | 110k 5.5 | 200k 7.6 | 300k 0.3 | 400k 0.8 | 500k -0.6 | 590k 0.5%
+ READING: the distances relaxed and came back around the same giant points. Not an independent new onset. But at r = 3 the distortion rose from about 2% to 15% over 500,000 sweeps, so the weight does not remove it while that frame is there. H1 also keeps 80 to 90% of its busiest points, so its smoothness is inherited as well.
+ Earlier fact: at 64k and r = 3 the run M64, started from full stuttering, read smooth.
+
+GROWN 32K, r = 3, AT 224,000 OF 300,000 SETTLING (30 Dec 17:17 ET, Claude). Not scored.
+ Web 1: local score L by 5,000-sweep blocks was 0.01 to 0.03 early, 0.035 to 0.06 at 120k to 165k, 0.08 at 185k, 0.09 to 0.14 since 190k. Width 12 to 13 (target 9.5). Web 2: L 0.00 to 0.06, width 8.5 to 9.
+ GPT's whole-hump peak alternation for web 1 is only +1.5%. A whole-hump average can miss a local region. Web 1 comes from a flat start, so a lasting rise would be a NEW onset. Mark stays 0.135 over the scored window.
+
+32K LOCAL SCORE BY 20,000 SWEEPS (30 Dec 17:45 ET, Claude, claude_local_L.py). Settling, not scored.
+ Web 1 from 19k: 0.016 0.013 0.002 0.026 0.039 0.056 0.033 0.073 0.061 0.120 0.116. Region now layers 12 to 20. Chance fraction p 0.14 and 0.20, so not distinct from chance (mark 0.10).
+ Web 2 from 19k: 0.108 0.066 0.092 0.108 0.114 0.101 0.068 0.013 0.044 0.031 -0.017. It held about 0.10 for 120,000 sweeps and then cleared by itself.
+ READING: web 1's rise has levelled off under 0.135. Web 2 shows that a mild pattern can come and go at r = 3 and this size.
+
+HOW MUCH SHOULD THE WIDTH WANDER? WRITTEN BEFORE LOOKING (30 Dec 18:00 ET, Claude). Settling data, no scoring.
+ Fit the layer-to-layer action from r = 3 32k snapshots, then simulate that action alone at 32,000 on 40 layers. Its spread of widths is the natural spread, free of slow sampling.
+ NATURAL: 12.5 and 8.7 both inside the middle 90% of simulated widths. NOT NATURAL: either one outside the middle 99%. Otherwise unclear.
+ A 100,000-sweep average is not one frame, so this only says whether such shapes are normal, not whether the averages should differ.
+
+DOES ONE LAYER-TO-LAYER RULE HOLD AT EVERY SIZE? WRITTEN BEFORE LOOKING (30 Dec 18:10 ET, Claude). r = 3, saved data.
+ Fit Gamma and mu/Gamma at 16k (flat), 32k (grown), 64k (M64, R64), 260k (H1 to H4). If the rule is the same, width growing as size^(1/4) follows from it, and the slow wander of a single width does not matter.
+ YES: every Gamma within 10% of the mean and every mu/Gamma within 2 errors of the mean. NO: Gamma or mu/Gamma changes steadily with size by more than that. Otherwise unclear.
+
+RESULTS (30 Dec 18:20 ET, Claude, Three channels grown 32k/claude_*.py).
+ NATURAL WIDTH at 32k from the fitted r = 3 rule, 400 copies, flat and hump starts agree: mean 11.8, sd 1.8, middle 90% 8.6 to 15. Real since 120k: web 1 12.2, web 2 8.8. VERDICT: BORDERLINE. Web 1 is ordinary, web 2 is at the narrow edge. By effective layers web 2 (13.8) is below the model's lowest 0.5% (about 14.8), so it is the odd one. Early short model runs had not settled and are not used.
+ THE TARGET 9.5 AND 9.3 comes from each web's own 16k width, which carries the same wander (about 15%). From the old webs the 32k value is about 10.8 (64k) and 10.6 (260k). Mean of web 1 and web 2 over the last 100,000: 10.6. Widths from cosine fits, about 5% different from direct readings.
+ SAME RULE AT EVERY SIZE? FORMALLY UNCLEAR. Gamma: 16k 22.6, 24.2 | 32k 24.4, 25.9 | 64k 26.3, 26.1 | 260k 26.4, 27.1, 26.0, 25.7. From 32k up all within 6% of 26. r = 5 gave about 53.
+  mu/Gamma: 16k 1.73, 1.86 | 32k 0.74, 1.17 | 64k 0.93, 0.95 | 260k 0.75, 0.56, 0.82, 1.18. The 16k webs differ and the rest scatter beyond their errors. It follows each web's present width.
+ SO a single pair cannot resolve a 19% step when the natural spread is about 15% and changes slowly.
+
+GRAVITY PREVIEW ON SETTLING DATA, 32k, r = 3 (30 Dec 19:15 ET, Claude, same estimator as gravity_r3_against_r5.py, no centring correction). Before any measured sweep. Marks unchanged.
+ Web 1: 100-200k w 9.35 k1 0.0430 R 1.11 fit 3.6% | 150-250k w 9.65 k1 0.0426 R 1.16 fit 4.4%. Web 2: w 7.30 k1 0.0402 R 0.86 fit 2.1% | w 7.30 k1 0.0396 R 0.87 fit 1.9%.
+ Stiffness agrees within 8%. The gap in R comes from the width, since R goes as width^(4/3). The locked correction raised R by about 6 to 8% on earlier webs.
+ EXPECTED TONIGHT: web 1 about 1.1 to 1.25 with the fit near its 5% limit, web 2 about 0.85 to 0.95.
+
+GROWN 32K, r = 3, AT 97,000 OF 200,000 MEASURED SWEEPS (30 Dec 22:35 ET, Claude). Before the scored window (100,200 to 200,000). Not scored.
+ WIDTHS TRADED PLACES. Average-shape width per 50k sweeps from settling 60k. Web 1: 8.6 9.0 9.7 9.6 9.4 8.6 7.7. Web 2: 7.2 7.3 7.3 7.3 8.1 9.2 9.3. Supports slow wander over two fixed widths. (claude_width_by_50k.py)
+ GRAVITY PREVIEW, uncorrected, all 97k: web 1 w 8.30 k1 0.0444 R 0.92 fit 2.4%; web 2 w 9.20 k1 0.0407 R 1.15 fit 2.6%. My 19:15 forecast had them the other way round, so it was wrong on which web reads high. Drift checks may fail because the widths are moving.
+ LOCAL SCORE. Web 1 whole measurement -0.002. Web 2 whole measurement 0.114 (layers 33 to 0, p 0.01); by 20k from 17k: 0.146 0.175 0.086 0.101. Web 2 is the one to watch against 0.135.
+ H3: GPT archive reassessment has it at .113 in the parent and .161, .207, .214 on r = 3. It strengthened at r = 3. H4 inherited .206 and read .231 to .264. So the H4-only account I gave Jake was too kind to r = 3 at 260k.
+
+DO THE CELL LABELS PUSH AGAINST STUTTERING? WRITTEN BEFORE LOOKING (31 Dec 01:16 ET, Claude). Saved r = 3 webs, 16k and 32k. No runs.
+ Label weight of a web = minus the sum over space edges of the paper's ring term (J.4): order 3 +0.02166, 4 -0.00331, 5 +0.00052, 6 -0.000081. Leading term only. GPT's exact small spheres give about half of it.
+ (a) Layer by layer at fixed layer size: does the label weight fall as the layer's busiest point grows? (b) First-order shift of the mean log of the busiest point when labels are switched on = covariance with the label weight over snapshots.
+ MATTERS: both webs of a size agree in sign and |shift| above 5%. SMALL: |shift| below 2%. Otherwise unclear. Slow memory makes (b) rough.
+RESULT (31 Dec 01:17 ET, Claude, Label trace and geometry/claude_label_push.py). About 50 snapshots a web.
+ (b) 16k: busiest points -7.4% +- 3.4, -5.3% +- 1.5. 32k: -0.4% +- 1.0, +0.7% +- 1.0. (a) no steady sign in any web. VERDICT: UNCLEAR at 16k (right direction, weak), SMALL at 32k. Ring terms only.
+ The label PULL is weak. October (measure_test_2026-10-08) found the per-cell normalization is the strong part: it moves Delta by about 1. That report calls the fitted centring mu and the no-free-fugacity principle in direct conflict.
+ GPT slab_order.py: two webs with the same counts and the same slice label sum, one even (peak 50), one alternating (80, 44). So slice labels cannot see that kind of alternation directly.
+
+SCORED WINDOW SO FAR, 100k to 190k of 200k (31 Dec 01:20 ET, Claude, uncorrected gravity). Not the locked score.
+ Gravity: web 1 w 7.70 k1 0.0452 R 0.82 fit 1.0%; web 2 w 9.65 k1 0.0482 R 1.03 fit 2.1%.
+ web 1 100k to 190k L 0.092 layers 14-21 p 0.07
+ web 2 100k to 190k L 0.168 layers 32-39 p 0.00
+
+DOES THE LABEL WEIGHT FAVOR OR SUPPRESS THE ALTERNATION? WRITTEN BEFORE LOOKING (31 Dec 01:35 ET, Claude). Saved 32k webs, 101,000 on. J.2 rule (penalty 3, beta 1). No runs.
+ A high layer losing weight is not enough, because the low layer next to it gains. What counts is the whole-web label weight against the strength of the alternation: shift = covariance(ln weight, signed whole-hump alternation) over snapshots.
+ SUPPRESSES: shift below -10% of the mean alternation by 2 errors in web 2, same sign in web 1. FAVORS: the reverse. SMALL: |shift| under 10% in both. Otherwise unclear.
+ The ring term is checked by summing the labels directly (integration in beta) on real slices: slope of true ln weight on ring term.
+RESULT (31 Dec, Claude, Label trace and geometry/claude_label_vs_alternation.py, claude_label_sum.py and .c). 94 snapshots a web, 100,000 to 193,000.
+ Direct label sum checked on GPT's spheres: -0.1675 (exact -0.1721), -0.1444 (exact -0.1417). On 22 real webs the true ln weight = 0.70 +- 0.16 times the ring term, so the ring term is a fair guide and reads a bit high.
+ Shift of the alternation if the labels were switched on, ring term: web 1 +7.2% +- 5.5, web 2 +1.6% +- 6.5. Times 0.70: about +5% and +1%. Halves disagree in sign in both webs. Busy layers against their neighbours: ln weight +0.07 +- 0.07 and +0.06 +- 0.06 per layer, no difference.
+ VERDICT BY THE MARKS: SMALL. No sign that shared labels suppress the alternation. First order only, two webs, slow memory.
+
+WHERE SHARED LABELS MATTER (31 Dec 01:30 ET, Claude, reading full paper lines 2598-2618, 5213-5240, 19864-19954, 20240-20250).
+ The selected vacuum (Q.11b, D = 1) needs no centring constant. The fitted centring belongs only to the Sections 24-25 ensemble. So my 01:20 remark to Jake that it is the weakest link was wrong for the model being run.
+ C.8 uses shared faces to count events: N cells carry 2N labels, so one event per PAIR of cells per tick, V_site = v_ev/(2 L*). If each cell kept its own four labels, the count would be one event per cell, V_site doubles, and G0/G* goes from 0.9975 to 0.9975 x 2^(2/3) = 1.58. So the open point is the Newton match, not the stuttering.
+ DIRECTION: C.8 already says one orientation class owns every face once. Try: the label belongs to the face, one class writes it and the other holds the same record. Then see whether Q.11 can be rewritten with residual registers on that class only, keeping the angular weight and D = 1. No simulation.
+
+GROWN 32K, r = 3, LOCKED SCORE (saved 31 Dec 01:40 ET, read 07:55 ET, Claude).
+ WEB 1 PASSES EVERY LOCKED CHECK. One hump, L 0.085, width 9.68 (expected 9.53), no drift, R 0.820 +- 7.9% (band 0.80 to 1.25, near the low edge). First full pass in the r = 3 work.
+ WEB 2 does not pass. One hump, gravity eligible at R 1.052, but L 0.160 (pass 0.135, fail 0.165) with the moving-pattern veto. Width 12.23 (9.31 expected). The two webs are flagged as differing in width, point and layer, so no equilibrium claim.
+
+FOUR FOLLOW-UPS AT HALF, 100,800 of 200,000 (31 Dec 08:00 ET, Claude, claude_halfway.py). A status look, not the protocol's reading.
+ 0 to 100k: LowA L 0.069 width 9.27 R 0.89 | LowB L 0.098 width 10.45 R 0.92 | HighA L -0.037 width 11.43 R 1.02 | HighB L 0.080 width 10.88 R 0.99. Gravity uncorrected.
+ By 20k: LowA 0.042 0.103 0.028 0.074 0.010. LowB 0.038 0.067 0.114 0.144 0.149 (veto in the last). HighA 0.079 0.042 -0.028 0.079 0.055. HighB 0.092 0.046 0.069 0.115 0.073.
+ Both stuttering starts are low in every block. LowB, a smooth start, is rising. So the starting difference in stuttering is not being kept so far. The starts were picked as extremes, so some return to the middle is expected. Widths still lean the way they started.
+ LOCKED GRAVITY POOL, grown 32k pair: both webs eligible, R 0.929, spread 12.5%, decision AGREE. First eligible pooled gravity at r = 3. (r = 5 read 1.66.)
+
+DERIVING r: THE PATCH ROUTE. WRITTEN BEFORE COMPUTING (31 Dec 08:10 ET, Claude). Paper algebra, no runs.
+ Known: r odd (ports, with one channel on a space face). r = 1 is equal lengths, where space and time links cannot be told apart. Nothing yet stops 5, 7.
+ IDEA. A time tetrahedron of the 2-2 kind shows 4 r facets. A patch with b loops has V = 2r - 1 + b cells. A closed ring of cells, two free facets each, has V = 2r. In the theory's own four-port graph the shortest ring has SIX cells (H.9a). So a pure native ring gives r = 3. r = 1 would need a ring of 2, r = 5 a ring of 10. The paper's own 2-2 patch at r = 3 is such a six-ring, one cell on each edge of the tetrahedron.
+ TEST. Must the patch hold a ring, or does a tree do? Rank of trees of 5 cells against the needed 19 at r = 3, over all ways of handing out the facets.
+ RING FORCED: every 5-cell tree falls short of 19. RING NOT FORCED: some tree reaches 19. Same question at r = 5 (needs 31, trees have 9 cells).
+RESULT (31 Dec 08:20 ET, Claude, Free webs 2026-12-26/Deriving r/NOTE.md). RING NOT FORCED: five-cell trees reach rank 19. That route is dropped.
+ FOUND ON THE WAY: r = 1 + 2g, g = new cells per time face, the same for both kinds of time tetrahedron. This explains why r is odd. g = 1 gives r = 3 and works symmetrically (ranks 7 and 19). Events per piece at r = 3 are 0.88 to 0.98. Remaining premise: one new cell per time face per layer. Next test: does a g = 2 patch factor through g = 1?
+
+DERIVING r, NEXT TWO TRIES. WRITTEN BEFORE COMPUTING (31 Dec 09:05 ET, Claude). Paper algebra, no runs, no gravity or phase result used.
+ TRY 3, SPLIT. Is an r = 5 layer the same rule as two r = 3 layers? Take a slice kept unchanged through the layers and compare ln W. PASS: they differ only by a volume term. FAIL: a term in the number of points is left over, which is a slice factor, and the single weight (D = 1) forbids those.
+ TRY 4, FLATNESS. Empty space should be able to be flat on average. Three conditions: mean missing angle zero (a) round space triangles, (b) round time triangles, (c) round edges inside a slice. Unknowns N32/N41 and N0/N41, so only special shapes of brick satisfy all three. Solve for the shape, as a continuous r.
+  SELECTS 3: one solution with r between 2 and 4. SELECTS ANOTHER: one solution elsewhere. NO USE: no solution, or every r works.
+ This is the fourth route tried knowing the answer is 3. The ring route failed. A hit here must be weighed with that in mind.
+RESULTS (31 Dec 09:15 ET, Claude). TRY 3 SPLIT: FAIL. One r = 5 layer minus two r = 3 layers = -2 ln2 per point of the slice, exactly. TRY 4 FLATNESS: NO USE. Every r of 2 or more satisfies it (N0/N41 0.0877 needed, 0.0877 found), so flatness does not pick a brick.
+
+TRY 5, FAITHFUL RESOLUTION. WRITTEN BEFORE COMPUTING r = 5 (31 Dec 09:20 ET, Claude).
+ The paper already demands maximum path entropy for histories (H.2, line 6631 on: "maximum caliber"). At every r the edge a and G0 are the same, so histories can be compared per unit of physical four-volume. Count ln(number of webs) per event volume from the critical kappa4 of saved runs. Only counts and kappa4 are read, no gravity, width or stuttering.
+ Lower end: r = 1 lets layers touch (GPT's proof), so there are places where no renewal happened. "A tick renews every label once" (C.8) needs r of 2 or more, so 3 or more by the odd rule.
+ PASS: entropy per event volume is higher at r = 3 than at r = 5, for Euclidean and Lorentzian volumes. FAIL: r = 5 is equal or higher.
+ Known already from 27 Dec: about 0.8 per piece at r = 1 and 1.1 at r = 3.
+RESULT TRY 5 (31 Dec 09:45 ET, Claude, Deriving r/NOTE.md second pass). PASS. ln webs per event volume: r = 3 0.79 to 0.86, r = 5 0.44 to 0.46. Ceiling for every r of 5 or more: 0.664. r = 1 is higher (1.8 to 3.2) and must be excluded separately, by "a tick renews every label" read as at least one new cell per time face.
+ CHAIN: one channel per space face (premise), r = 1 + 2g (counted), g >= 1 (reading of C.8), most path entropy (rule of the paper, extended to geometry) gives r = 3. Conditional, two readings to defend.
+ CORRECTION: my 27 Dec 1.1 nats per piece at r = 3 used the wrong Delta term. Right value 0.78.
+
+r = 3 (31 Dec 11:20 ET, Claude). GPT broke step 3: space can grow 5 to 8 in one layer at r = 1, 3 and 5. Accepted, r = 3 is not derived. The entropy ceiling against r of 5 or more was not examined and stands for now. Remaining gap: why not r = 1. See Deriving r/NOTE.md third pass.
+FOUR FOLLOW-UPS at 153,800 (status look). By 20k from 100k: LowA 0.067 0.028. LowB 0.144 0.184 (veto). HighA 0.010 0.039. HighB 0.094 0.078. The two High starts are low in all seven blocks. LowB, a smooth start, now stutters while LowA from the same web does not. Expected end about 14:10 ET.
+
+r = 3, FOURTH PASS (31 Dec 11:45 ET, Claude, Deriving r/NOTE.md). GPT's audit accepted. New count: complete renewal of a binary channel needs a record of dimension d^2 (H.8, P.9 line 18751). Present 1 + record 2 = 3 channels, for any number of ticks end to end. Premise: a time face carries its present channel and the smallest record that makes the renewal reversible. Weak point: whether the record counts as area. If every tick is kept the count is 1 + 2n.
+
+r = 3 DERIVATION CLOSED (31 Dec 11:35 ET, Claude). P.9 excludes history from area, so the record count fails. r = 3 is an explicit postulate from here on. Not a regulator: gravity depends on r (0.93 against 1.66). Next question is size, not r.
+
+FOUR FOLLOW-UPS at 189,800 of 200,000 (31 Dec 13:40 ET, Claude, status look, not scored). From 100k on, gravity uncorrected:
+ LowA L 0.016 width 12.5 R 1.18 | LowB L 0.185 (p 0.041) width 9.9 R 0.92 | HighA L 0.043 width 11.6 R 1.13 | HighB L 0.083 width 11.4 R 1.00.
+ LowB by 20k: 0.038 0.067 0.114 0.144 0.149 0.144 0.184 0.200 0.217, the last blocks in the same layers (16 to 24). A web with a flat ancestry and a calm start has built steady, growing alternation at r = 3. No sign of clearing yet. So "a passing wobble" is not shown for this path. Both High paths stayed low in every block.
+64K RUN, NOTE BEFORE ANY 64K DATA. GPT's rule keeps w <= 10.19 (40 layers). Parents had w 7.68 and 9.58. Times 1.19 gives 9.1 and 11.4, and the model's typical width gives about 11. So gravity will probably be excluded for one or both webs because 40 layers is tight. That would be no verdict, not a failure.
+
+DOES STUTTERING CHANGE THE DIMENSION OF THE UNIVERSE? WRITTEN BEFORE LOOKING (31 Dec 14:00 ET, Claude). Saved 260k webs, r = 3. No runs.
+ Published CDT papers say that past the border the diffusion (spectral) dimension grows far above 4 at long walks. H1 and H2 are calm, H3 and H4 stutter, all at 260k, where the published fit puts the border at 0.387, above our 0.326.
+ MEASURE D(s) = -2 dlnP/dlns, P = chance of return after s steps, averaged over all pieces.
+ SAME: peak D of H3 and H4 within 0.3 of the H1, H2 mean and under 4.5. DIFFERENT: either one higher by more than 0.5, or above 5. Otherwise unclear.
+NOT DONE at 260k (31 Dec 14:00 ET, Claude). My two parallel reads of the 260k files ran just before the Claude app and its Linux VM restarted, probably out of memory. The four runs kept going (195,000 logged at 13:58:57, about 35 s late). Do not repeat at 260k while runs are live.
+SMALL VERSION INSTEAD, WRITTEN BEFORE LOOKING. Same measure and marks on the 32k paths, one process: LowB (stuttering now) against LowA, HighA, HighB (calm).
+RESULT, SMALL VERSION (31 Dec 14:06 ET, Claude, Three channels opposite 32k/claude_dimension_32k.py). Peak diffusion dimension, mean of 4 to 5 checkpoints: LowB (stuttering) 2.99, LowA 3.10, HighA 3.09, HighB 3.04. SAME by the marks. Size caps the peak near 3 at 32k, so this says stuttering does not raise it here, not that space is four-dimensional. The 260k comparison (H1, H2 against H3, H4) is the one that matters and is not done.
+BORDER. GPT's table reproduced to 0.01 (limit 0.55, exponent 2.71): 16k 0.09, 32k 0.20, 64k 0.28, 112k 0.33, 128k 0.34, 260k 0.39. Two consequences: LowB stutters at 32k where the fit puts us 0.13 on the smooth side, and 64k is still on the smooth side, so a clean 64k run cannot show that the border is harmless. At fixed pieces a growing universe ends well past the line, so nearness at 110k is not a continuum limit for this theory.
+
+FOUR FOLLOW-UPS, LOCKED (31 Dec, GPT REPORT.md, read by Claude). HighA PASSES (L 0.040, R 1.149, no exclusions). LowA R 1.280 drift, LowB L 0.185 R 1.011 drift, HighB L 0.084 R 0.990 drift. LowB high in the last four 20k blocks. High starts 0 of 20 blocks high.
+
+DOES THE STUTTER PATTERN REACH FURTHER AS WEBS GROW? WRITTEN BEFORE LOOKING (31 Dec 14:40 ET, Claude). Saved profiles, r = 3.
+ s(t) = (-1)^t x [ln biggest point of layer t minus the mean of its two neighbours], hump layers only (above 35%). G(d) = average of s(t)s(t+d) over average of s^2. The neighbour step alone gives values at d = 1 and 2, so read d = 3 and more. REACH = sum of G(d), d = 3 to 8.
+ NEAR-CRITICAL LOOK: reach rises with every step 16k, 32k, 64k, 260k (means over webs). NOT SEEN: no steady rise. Few webs and slow memory, so this is a first look only.
+RESULT (31 Dec 14:45 ET, Claude, Three channels opposite 32k/claude_stutter_reach.py). NOT SEEN. Mean reach 16k -0.59, 32k -0.12, 64k 0.27, 260k -0.39. Single webs run from -2.3 to 2.5 at the same size, so the scatter hides any trend. LowB's pattern flips after about 5 layers, so it is a local patch. H4's pattern runs across the hump.
+ CRITICAL EDGE. r = 3 fixes Delta at 0.326. The fitted line moves to about 0.55, so the setting cannot follow it. With cells of fixed size the theory needs the right physics at long distance past the line, not a critical point.
+
+260K DIMENSION TEST, GPT (31 Dec, H spectral dimension/REPORT.md, read by Claude). SAME by the marks written at 14:00. Peaks H1 3.532, H2 3.519, H3 3.526, H4 3.516, repeat 3.504 3.542 3.461 3.519. His control graph shows the method can see a large overshoot.
+
+IS THE DIMENSION HEADING FOR FOUR AS WEBS GROW? WRITTEN BEFORE LOOKING (31 Dec 14:55 ET, Claude). Same measure and bins at 16k and 64k, r = 3, saved webs, one small process. Known: 32k about 3.05, 260k 3.52.
+ Fit peak = D - c / N^(1/4) over 16k, 32k, 64k, 260k. HEADING FOR FOUR: D between 3.6 and 4.4 and every point within 0.10 of the line. OVERSHOOT: D above 4.4. Otherwise unclear. The choice of 1/N^(1/4) (one over the web's length) is mine.
+RESULT (31 Dec 15:00 ET, Claude, H spectral dimension/claude_dimension_by_size.py). UNCLEAR. Peaks 16k 2.95, 32k 3.06, 64k 2.94, 260k 3.52, line misses 64k by 0.24.
+ LIKELY CAUSE, found after looking: the average includes walks that start in the thin tail between ends of the hump, which is almost a line. The 64k and 260k webs have 80 layers, the small ones 40, so 64k has the most tail for its size. SECOND TRY (after the fact, so exploratory): start walks only in hump layers above 35% of the peak. Same fit and marks.
+RESULT, HUMP START (31 Dec 15:08 ET, Claude, claude_dimension_hump_start.py, one checkpoint a web). 16k 3.41, 32k 3.42 and 3.32, 64k 3.35. The dip at 64k goes away, so the tail did cause it. Single webs scatter 3.1 to 3.7. LowB 3.24 against 3.33, 3.06, 3.68. No trend with size seen between 16k and 64k, so "heading for four" stays UNCLEAR. The 260k webs need the same hump start (GPT's low-memory tool) before the sizes can be compared. GPT's calm against stuttering comparison is not affected in kind, since all four H webs have 80 layers and about the same size.
+
+GPT, H hump and distance (31 Dec, read by Claude). Hump-start peaks at 260k: H1 4.04 4.08, H2 4.25 4.15, H3 4.04 4.09, H4 4.14 3.97. SAME. In-layer distance contrast grows with distance: H4 +5.0 to +14.0, repeat +4.9 to +12.6 (warning met twice). H3 -1.8 to -9.2, repeat -1.3 to -9.4. H1, H2 3.9 to 4.9 at long range.
+ CORRECTION: HighA passed the stuttering and gravity checks but still had width, layer and point drift. Web 1 remains the only pass with no drift at all.
+
+DOES THE UNEVENNESS SURVIVE WHEN PATHS MAY LEAVE THE LAYER? WRITTEN BEFORE LOOKING (31 Dec 15:20 ET, Claude). Small saved webs only, one process: LowB, 32k web 2 at 160k and C15 (64k, stuttering, Delta 0.15) against LowA and R64.
+ GPT measures distance inside one layer. Nothing real is confined to one layer. Take the same pairs of cells and find the shortest path through the whole web.
+ For webs whose in-layer far contrast (90% radius) is 6 points or more. WASHES OUT: spacetime contrast under a third of it. STAYS: over two thirds. Otherwise unclear. NO TEST if no web reaches 6.
+RESULT (31 Dec 15:25 ET, Claude, H hump and distance/claude_leave_the_layer.py). Far contrast (90% radius) in the layer against through spacetime, one snapshot each, 24 to 40 starts a layer:
+ LowB 180k +8.8 to +0.1 | LowB 200k +2.0 to -2.7 | web 2 160k +3.6 to -3.5 | C15 +5.4 to -1.0 | LowA +3.4 to +0.3 | R64 (calm) +13.1 to -1.1.
+ VERDICT: WASHES OUT in the one stuttering web that reached 6 points (LowB 180k). The calm R64 also reached 13 in the layer and washes out. Values of about 3 look like noise. In-layer unevenness is therefore not special to stuttering in single snapshots. H4 at 260k is the case that matters and is NOT done. It needs GPT's low-memory reader.
+ Dimension, hump start: about 3.4 at 16k to 64k, 4.0 to 4.25 at 260k. A peak that could still rise.
+
+DOES THE UNIVERSE LOOK THE SAME FROM EVERY PLACE? WRITTEN BEFORE LOOKING (31 Dec 15:35 ET, Claude). 32k paths, saved checkpoints 140k to 200k, one small process. GPT's spacetime route test compares neighbouring layers, and any path uses both kinds, so it cannot see place-to-place differences.
+ From random pieces in the thickest layers (above 80% of the peak), count pieces within s steps through the whole web. Spread = standard deviation of ln(count) between starting places, read where the typical count is 1% and 10% of the web.
+ SAME: LowB (stuttering) within 1.25 times the calm mean at both sizes. UNEVEN: above 1.25 times at both. Otherwise unclear.
+GPT, ROUTES (31 Dec, read by Claude). H4 far contrast 13.1 and 13.5 in the layer, 0.83 and 1.06 through the whole web. H3 8.7, 9.1 to 0.55, 0.39. All 18 qualifying snapshots wash out.
+RESULT, SAME FROM EVERY PLACE (31 Dec 15:42 ET, Claude, H hump and distance/claude_same_from_everywhere.py). 5 checkpoints a path, 96 starts each. Spread of ln(count within reach) at 1% and 10% of the web: LowA 0.386 0.384 | LowB 0.416 0.427 | HighA 0.376 0.362 | HighB 0.401 0.394. LowB over calm mean 1.07 and 1.12. SAME by the marks, LowB slightly the most uneven. The 260k webs are the ones that matter, not done.
+
+GPT, OBSERVERS (31 Dec, read by Claude). H3 and H4 place-to-place spread within 0.97 to 1.09 of the calm mean, two-way and forward. PASS in both sets. In his report but not in the message to Jake: with two-way paths, starting near a giant point reaches 1.53 to 1.63 times more at 10% of the web, in all four webs, calm ones too. That met his persistent warning everywhere.
+THE FORWARD FADE IS MOSTLY FILLING UP (31 Dec 16:35 ET, Claude, H hump and distance/claude_future_fills_up.py). 32k: one piece's forward reach covers 0.08, 0.6, 0.97, 1.0 of the layers +1, +2, +3, +4. At 260k GPT's cumulative shares rise by a constant 0.045 a step from step 4, so whole layers are filled there too. After 3 or 4 steps every start sees everything, so the giant-point advantage must vanish. The calm against stuttering comparison is not harmed (the 1% scale is before filling). The claim "differences fade at large distance" is not supported by the forward test.
+ READING: stuttering webs are not worse than calm ones on any whole-web measure so far. Giant points are a feature of every r = 3 web at these sizes.
+
+WAVE TEST BOX (31 Dec 17:35 ET, Claude, reading Spherical wave check/Boundary/Randomized and saved 32k paths. No runs, no marks, a check of a reported number).
+ In GPT's small torus the number of points is exactly 432 at sweeps 0, 100, 500, 1,000, 1,250 and 1,500. None removed and none added. N0/N41 is 0.083 and N32/N41 about 2.2. Real r = 3 webs have 0.160 and 1.26. So the box is still a crystal with half the points it should have.
+ Real 32k webs with the ordinary moves alone: after 1,000 sweeps 53% of points and 85% of space cells are gone, after 2,000 63% and 92%, after 20,000 90% and 100%.
+ CAUSE, likely: the volume centre was set to 4,408 for a target of 5,184. That pushes at +1.55 per piece, so adding one point (6 pieces) costs 9.3 extra. The ordinary sampler is not the bottleneck and a new point-swapping move is not needed. Start from a web with the natural number of points instead.
+
+WAVE DETECTOR ON THE SPHERE (31 Dec 18:20 ET, Claude, reading Local sphere/REPORT.md). Not a detector yet. Asked blind which shear was planted, 12 of 24 right, 16 of 24 when comparing the two signs. Plain link counting got the signs right 6 of 6 as well, so the reading is not shown to be about shape. The four-dimensional reader is at coin-flip level (3/6, 4/6).
+PROPOSAL, A TORUS TEST WITH NO DIRECTION PROBLEM. On a torus the three ways round give fixed directions everywhere. For each layer take the 3 by 3 matrix M of harmonic windings (t3.harmonic_shape, used in cdt_tt_protocol/fast_moduli_proxy.py, October). Its five trace-free parts are the longest-wave stretch-and-squeeze of space.
+ GENERAL RELATIVITY FIXES THE ANSWER: S = V/(16 pi G) x [ (1/4) tr(h^-1 h')^2 (trace-free) - (2/3)(V'/V)^2 ]. So the stiffness of shape against the stiffness of volume must stand in the ratio (1/4) to (2/3), with the same G. No free number.
+ This tests the strength of the tensor part. It does not show travelling waves. Needs torus webs at r = 3 with natural counts (N0/N41 near 0.16, N32/N41 near 1.26). I found the tool but no finished result of this test. Nothing run.
+
+TORUS SHAPE TEST, REVIEW (31 Dec 18:50 ET, Claude, reading Torus shape stiffness/CHECKS, DERIVATION, DRAFT). Instrument checks look sound. Old webs miss the density gate (N0/N41 0.084 to 0.109 against 0.160).
+ CORRECTION to my 18:20 note and to what I told Jake. Einstein's ratio is -3/8, not +3/8: size and shape have opposite signs. CDT size stiffness comes out positive, so +3/8 needs an extra assumption (GPT's derivation). So the ratio is not a clean yes or no.
+ WAY ROUND IT: the shape term has the right sign by itself. S = V/(64 pi G) tr(h^-1 h')^2 gives, with n = 2 N3, c_H = (a^3/(6 sqrt2)) / (128 pi G c tau). Take c tau / a from the spherical J.11 fit at the same couplings (web 1: 0.365) and a^2/G0 = 6.403: c_H is about 0.005 for G = G0. That gives G_shape / G0 directly, with no sign problem. Price: it borrows the layer height from the sphere. The ratio stays as a second reading.
+ SCREEN: 16k with 8 layers has a points ceiling of 0.163, so it can also pass the density gate and is about half the work of 32k with 16 layers.
+
+CDT'S OWN STUTTER NUMBER (31 Dec 19:30 ET, Claude, reading CDT bifurcation comparison/REPORT.md). OP2 and L use the same busiest-point counts, so agreement checks the score, not the physics.
+ The useful table is the 64k sweep of Delta: 0.15 4.23% | 0.21 3.19% | 0.27 3.12% | 0.326 2.36%, 2.16% (r = 3) | 0.40 1.79%. A smooth ramp with r = 3 toward the calm end at 64k. Published border there is about 0.28.
+ OP2 has no pass line, so a high value does not by itself place a web in the bifurcation phase. H4 (2.79% against 1.1% calm) is far off its calm partners, H3 (1.61%) only moderately.
+ Disagreement kept: the two 32k parents had L 0.100 and 0.182 with OP2 2.80% and 2.85%.
+ FOR THE 64K PAIR: compare its OP2 with this ramp (same size, but 40 layers against 80, so descriptive only).

@@ -1,0 +1,70 @@
+{
+ "config": {
+  "inputs": {
+   "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Free webs 2026-12-26\\Three channels opposite 32k\\PROTOCOL.md": "6f4d49dad78388cfc5220e2fe23c19137836095fc29b4c969d0b1b9965a36147",
+   "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Free webs 2026-12-26\\Three channels opposite 32k\\opposite.py": "36d9d578b56bc4c40fde5fbdfdcb2fde1cc90ed9fca299f049bd7133f230dc01",
+   "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Free webs 2026-12-26\\Three channels opposite 32k\\analysis32.py": "dae5af741060e85feef9bf2f1868baed5a82412b6989c69bcedb23500a5b5c89",
+   "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Free webs 2026-12-26\\Three channels grown 32k\\PRELAUNCH.json": "8b138544ce071e203b483224cb93dc38ae77993fc0c74d0c50a996148b4024de",
+   "C:\\cdt_phase_test\\ordinary3_Grown32k01\\frozen.json": "9dde19a1e7a23b2807e168d6a9b065ce33c7ef41e592ba0d71a514df4f904adc",
+   "C:\\cdt_phase_test\\ordinary3_Grown32k01\\launch.json": "89c467fe4bc0e8e1f0c7eabff67b618faccb11c364989e8f3b24c95e4fa44632",
+   "C:\\cdt_phase_test\\ordinary3_Grown32k01\\measurement\\block_00180000\\verified.json": "cb5170f4853899c70bb0cfbeed9efa83bd86a502244036375ddf5bde3d75d07e",
+   "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Boundary growth 2026-12-25\\R5 200k\\Exchange\\Fresh16k\\read_pair16_v2.py": "8ef6d60f9a9f18ae477356c3734bd904ef9d429daeb648e300bcc27a77cb0f67",
+   "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Free webs 2026-12-26\\Five channels\\score_grown32.py": "ed44ca4270e4bdfa599424d22ac0faf7ab6bcceb8453b147bbfffd6efe3fd15c",
+   "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Free webs 2026-12-26\\H coarse gravity\\hump_metrics.py": "9a32634e8a31e856b8911e993db0dfed0132fc85c545c2345daf254752bdf952",
+   "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Free webs 2026-12-26\\H coarse gravity\\spatial.py": "1d2aa06a4a648c23093166bd060e4d480febafabe620143df57b2bd53af772a2",
+   "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Free webs 2026-12-26\\H coarse gravity\\point_union.py": "7b60b95212fb8b8b3695ccbdbb25334586e720bcc6bc371397a744d082357f90",
+   "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Free webs 2026-12-26\\H coarse gravity\\dual.py": "434f285c690359658eb8a211fcd96093a4717eca0e047c8ec5dc426276e9a996",
+   "C:\\Users\\user\\OneDrive\\Documents\\Sol and Fable\\02 Research\\Free webs 2026-12-26\\H coarse gravity\\contrast.py": "705d0e3f947688122637a91a648a74c1dc123d7e2333bdb02947bfd184280dbb",
+   "C:\\cdt_phase_test\\ordinary3_Grown32k01\\measurement\\block_00180000\\0.npz": "62a763cd93c644f9c679b40ae4f9efb343899ecc2372b34993e8b75d0bbf99cb",
+   "C:\\cdt_phase_test\\ordinary3_Grown32k01\\measurement\\block_00180000\\1.npz": "2e27ba3ed6fa2bfe5ada7008657c63e83aefd596665a1fb041c566852c9780e0"
+  },
+  "parent_seeds": [
+   914204418715730390,
+   829746806989658990
+  ],
+  "signature": {
+   "driver.py": "2c9b03e17e1483ca5d1e02e21012a15a8dc0d296b68a02f9f83de65a499a3f20",
+   "exchange_math.py": "ecbdc4516a469507934f8f191bec95fd6c410ebf024c5ae200643761cadc53c7",
+   "geometry.py": "9601a072e7ef12fefeb308115ccfe7a63c1c2bc3ddab6570db7b68a5fd54c9b1",
+   "settings.py": "53c0b2888d865f48c93f57748333fbb4be36eb013a16a91f9c1795b42cfdf430",
+   "exchange2.dll": "9b297dc315fdbb0ea9f5a76cfe3414d1c8ee34939300ea9ddd103f8229c176e5"
+  },
+  "parent": "C:\\cdt_phase_test\\ordinary3_Grown32k01\\measurement\\block_00180000",
+  "period": 40,
+  "names": [
+   "LowA",
+   "LowB",
+   "HighA",
+   "HighB"
+  ],
+  "source_ids": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "cp": [
+   2.20205311516,
+   0.326138328034,
+   0.9270718249999998,
+   0.001,
+   32000.0
+  ],
+  "attempts": 56320,
+  "sweeps": 200000,
+  "exchange": false
+ },
+ "locked": "2026-12-31T01:04:59.540310-05:00",
+ "seeds": [
+  283659611942513459,
+  332502724825425184,
+  251789574169733478,
+  625015167723368249
+ ],
+ "passed": [
+  "reload",
+  "recorded 4-sweep replay",
+  "per-stream reproducibility",
+  "score and geometry readers"
+ ]
+}

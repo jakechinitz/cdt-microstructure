@@ -1,0 +1,3 @@
+# Source convention audit before holdout decoding
+
+The first 110k file gave a reversed sign. In plant.py, U is AB minus CD. In create.py, positive is stored as True for U × phase ≥ 0. True invokes force(A,B,C), which REMOVES AB. Thus the physical maximizing input as specified in PLAN.md has file label −1. Reverse the labels for both phases, all four drivers and both parents. No change to the geometry, loading, template, sample set, threshold or initial prediction about the retained diagonal. Save the literal filename scores too. Independently reconstruct all switches from the saved edges, verify the maximizing rule disk by disk and report any discrepancy. First decoded input was 0 at 110000. No holdout was decoded when this was recorded.

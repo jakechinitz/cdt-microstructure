@@ -1,0 +1,123 @@
+IS THERE A FALLBACK HOST? THE NEXT CHANNEL BUNDLE, r = 5 (alpha = 19)
+19 November 2026. Rule: RULE_26_FALLBACK_HOST_R5.txt and its three addenda (each committed before the step it
+governs). Scripts: r5_patch.py, couplings_r.py, count_r5.py, pilot2.py, snapobs.py, signed.py, mkprofile.py, ratio.py
+(which calls the registered match_analysis.py and verdict.py unchanged). Manuscript read, not edited.
+
+ANSWER
+ 1. The construction allows r = 5 and nothing else nearby. Port parity makes r odd; r = 3 was taken as the first
+    value after the isotropic one. At r = 5 both designated patches have full rank (7 and 31). r = 7 lands on the
+    published A line, r >= 9 inside phase A. r = 5 sits in the middle of the de Sitter phase.
+ 2. r = 5 does not keep the Newton normalization. With the registered code the pilot ratio G_vol/G_0 is 1.51 at 16k
+    and 1.97 at 32k, 1.6 and 1.9 times the alpha = 7 value on windows of the same length. Scaled to the registered
+    alpha = 7 result that is R = 1.7 and 2.1 against the band 0.80 to 1.25. The stiffness k_1 is half the alpha = 7
+    value. By the reading fixed in advance the fallback fails J.14 at pilot level.
+ 3. So changing the bundle trades the phase risk for a normalization failure. There is no cheap fallback host. The
+    agreement of J.14 belongs to r = 3: it is not what plain CDT in the de Sitter phase gives in general.
+ 4. Phase at r = 5: one blob at both volumes. At 32k the alternation of the starting state is gone. At 16k an
+    alternation of 0.07 persists and is still decaying, so the pilot does not settle the phase there.
+
+F1 WHAT FIXES r = 3
+ A patch of four-port cells has B = 4V - 2E external ports, an even number. A (1, n, n, n) tetrahedron has 1 + 3n, so n
+ is odd. The 16 October construction took n = 3 as the first value after n = 1 (alpha = 1, Delta = 0). Nothing else
+ in the manuscript fixes it. The status row "Integer bundles select alpha = 7" says more than the construction does:
+ integer bundles allow alpha = 1, 7, 19, 37, ..., and minimality picks 7. The r = 4 row of rule 21 is not available.
+
+F2 THE PATCHES AT r = 5: CLOSES
+   patch                                   inputs                        target dim   rank   Gram condition number
+   (3,1) chain of 7, ports (1,5,5,5)       all cells free (7^7)          7            7      22.6
+   (3,1) same                              pair code on (1,2),(3,4),(5,6) 7           7      24.6
+   (2,2) ring of 10, ports (5,5,5,5)       pair code on 5 pairs (13^5)   31           31     1,555
+ Ring: the 31st singular value of the evaluation matrix is 1.4e-4 of the largest and the 32nd is 4e-15. Held-out
+ residuals 1e-15 to 1e-14. The same script at r = 3 returns the 16 October values (rank 7 with 10.73 and 9.68, rank
+ 19 with 25.81). Random port assignments with the same bundle sizes, five each: chains 7, 7, 1 and two null maps (a
+ cell with three ports on one face meets Inv(V_9 x V_3) = 0); rings 25, 19, 25, 7, 7. Full rank is a property of the
+ designated wiring, as at r = 3 (rings 13, 19, 7, 13, 13 there).
+ Count form of the weight on 20 closed causal triangulations: ln2 [10 N_0 + (6 - S_41) N_41 + (10 - S_32) N_32] with
+ S_41 = 6.8624, S_32 = 10.0184, equal to the hinge-by-hinge Regge sum to 3e-13.
+ Method. Coherent states at random, non-closing normals lose the invariant amplitude to cancellation (residual 1e-5
+ at r = 3). The evaluation uses closed configurations with a 0.03 rad tilt.
+
+F3 WHERE THE BUNDLES SIT
+   r    alpha   kappa_0   Delta    published phase diagram (spherical)
+   1    1       1.386     0        isotropic point
+   3    7       2.202     0.326    de Sitter side at 16k to 64k; C_b line reaches it near 1.1e5 (J.14)
+   5    19      3.422     0.585    1.3 below the A line (kappa_0 = 4.7 at Delta = 0.6); C_b line near Delta = 0.0 to 0.1
+                                   at 30k, 0.15 to 0.27 below the point at infinite volume (uniform shift, rule 21)
+   7    37      4.695     0.835    on the A line
+   9    61      5.986     1.082    phase A
+
+F4 PILOTS AT (3.4216, 0.5850), CONTAINER ENGINE, PLAIN CDT WEIGHT
+ First attempt, discarded: the block feedback left k4 off its critical value. With the N_41 pin that is the critical
+ ensemble at couplings moved along the count line, (2.30, 0.77) then (3.04, 0.65), for 52,000 and 21,000 sweeps
+ (third addendum). Restart with feedback after every block:
+   run     from                N_41     sweeps     window     k4       pin residual   N_32/N_41   N_0/N_41
+   P16b    A2, then attempt 1  16,000   160,972    107,315    1.0195   0.17           0.730       0.180
+   P32b    A4, then attempt 1  32,000   66,046     44,031     1.0200   -0.01          0.744       0.172
+ The residuals move (kappa_0, Delta) by less than 0.002. At alpha = 7 the ratios are 1.24 to 1.25 and 0.171 to 0.174.
+ Profile. One blob in both, registered eligibility passed: fit error 0.027 and 0.036 (limit 0.05), width 5.71 and
+ 8.44 slices, half-window |z| below 3. The stalk holds about 25 tetrahedra per slice against 12 at alpha = 7.
+ Alternation q (215 and 88 snapshots): 0.074 +- 0.006 at 16k, 0.045 +- 0.007 at 32k.
+   By the rule: 32k is DE SITTER-LIKE AT THIS VOLUME and the alternation of its starting state (0.112) dissolved.
+   16k has one blob and fails the q criterion.
+   Added after the summaries: the signed alternation with fixed slice parity. 16k: -0.069 +- 0.007, same sign in 87
+   percent of snapshots, falling through the run from 0.19 at the restart (acquired during the off-point attempt;
+   A2 had 0.012). It is persistent and not equilibrated. 32k: -0.018 +- 0.019, no persistent sign. alpha = 7 chains
+   of rule 20 for comparison: +0.029 +- 0.007 (16k), +0.145 (64k, 12 snapshots).
+ Largest vertex order over N_4: 0.053 and 0.037, above the alpha = 7 value at 16k (0.032).
+
+F4b THE J.14 RATIO (first and second addenda)
+ Harness. The registered code on the registered logs returns the registered values (A2 1.0602, A4 1.0642), also
+ reading every tenth sweep (1.0597, 1.0651). Short windows read low: A2 0.84 (67k), 0.75 (39.5k), 0.69 (26k).
+   volume   run                      window    eligible   s0      k_1               R       ln error
+   16k      P16b, r = 5              107,315   yes        0.545   0.0225 +- 0.0016   1.513   0.076
+   16k      A2, alpha = 7, matched   107,315   no (z 4.1) 0.663   0.0463 +- 0.0031   0.955   0.080
+   32k      P32b, r = 5              44,031    yes        0.660   0.0224 +- 0.0016   1.966   0.074
+   32k      A4, alpha = 7, matched   44,031    yes        0.612   0.0394 +- 0.0035   1.011   0.091
+   rho = 1.58 (ln error 0.11) at 16k and 1.95 (0.12) at 32k. R_5 = rho x registered value = 1.68 (1.35 to 2.09 at
+   two sigma) and 2.07 (1.64 to 2.62). Both lie outside 0.80 to 1.25 by more than two errors.
+ Same engine on both sides at 16k (the alpha = 7 chain of rule 20, 39,500 sweeps): 1.158 against 0.619, rho = 1.87.
+ Off-point attempt at effective (3.03, 0.65), 39,500 sweeps, not equilibrated: 1.63. Nothing along the r = 5 count
+ line points back toward the band.
+
+F5 WHAT THE SWITCH WOULD TOUCH
+ Unchanged: G_0/a^2 = sqrt3/(16 ln2), the C.8 calibration (G_0/G_* = 0.9975), every galaxy and cosmology result.
+ None of them contains alpha.
+ Measured at alpha = 7 and to be redone: the couplings of J.12, the registered ratio of 24.10 and J.14 with its six
+ runs, the trace test and the quenched-scalar analyses on the saved geometries, the 1,920-slab check of Q.11b (the
+ identity is general; the numbers are alpha = 7), the summary line of Part I and the status rows. The slice
+ duration grows from about 7 to about 11 L_*.
+
+HITS AND MISSES AGAINST THE WRITTEN EXPECTATIONS
+ - F2 closes, as expected. The ring's condition number (1,555) is above the guessed range (10 to 1,000).
+ - F3 as expected: r = 5 is the only bundle after r = 3 inside phase C away from the A line.
+ - F4: one blob in both, as expected. q below 0.05 held at 32k and failed at 16k. Wrong: the largest vertex order
+   over N_4 is above the alpha = 7 value, and N_0/N_41 is 0.17 to 0.18 where 0.25 was guessed.
+ - F4b: expected R = 1.5 (1.2 to 2.0), above the band more likely than inside. Found 1.7 and 2.1.
+ - Harness error: the slow k4 feedback of the first attempt. Found from the block summaries before any analysis.
+
+WHAT IT MEANS
+ - The J.14 agreement has teeth. The registered prior was R = 1.4 with disagreement more likely; alpha = 7 gave 1.06;
+   the registered addendum lists 1.30 for the published point (2.2, 0.6), and r = 5 gives 1.7 to 2.1. Of the three
+   points, the count point of r = 3 is the one where the bulk stiffness matches the boundary count.
+ - The same result removes the bundle as an escape. If the 128k run shows the bifurcation phase at alpha = 7, the
+   remaining routes are the measure (whether the closure weight moves the line) and whether the normalization and
+   the long-distance response survive on the other side of the line. A different r is not one of them.
+ - What changed is the stiffness: k_1 = 0.039 to 0.046 at the alpha = 7 point and 0.022 at r = 5, at larger kappa_0,
+   with similar widths. At alpha = 7 the registered ratio had already fallen to 0.89 at 64k. The continuation runs
+   log profiles, so the ratio at 64k and 128k can be read with the same code once they have run.
+
+CAVEATS
+ - Pilot windows are 2 to 5 times shorter than the registered 200,000 sweeps and the states came from alpha = 7
+   through an off-point episode. The matched comparison removes the short-window bias only if the slow modes are
+   alike at the two couplings. A registered-quality answer needs the runs of RULE_27 (prepared, not started).
+ - The container engine pins N_41 with a fixed k4 per block; the registered engine moves k4 every 40 sweeps. On the
+   alpha = 7 control the container chain reads 0.62 against 0.75 for the registered log at equal window.
+ - The 16k alternation at r = 5 is unexplained. It may be a relic of the start. It is larger than at alpha = 7.
+ - Header times of rules 15 and 20 to 22 were estimates; from rule 25 on they are read from the clock.
+
+FOR THE PAPER, IF WANTED
+ J.14, last sentences of the volume-dependence paragraph: the r = 5 patches close (ranks 7 and 31) and a pilot at
+ its couplings gives G_vol/G_0 between 1.5 and 2.1 at 16k and 32k, so a larger bundle escapes the line at the price
+ of the normalization.
+ Status row "Integer bundles select alpha = 7": parity allows r = 1, 3, 5, ...; r = 3 is the first after the
+ isotropic value.

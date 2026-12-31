@@ -1,0 +1,7 @@
+# Spatial phase repair
+
+After inspecting the first set, every intended cos(Z) was positive when averaged coordinates were used on eligible disks. All eight spatial files in each group repeated the other eight diagonal patterns. This makes the first spatial test invalid. Preserve those files and original scores. Change the spatial origin by π/2, replacing cos(Z) by sin(Z) at each disk and the derivative template sin(Z) by −cos(Z). Keep the same X,Y axes, signed drivers, layer phase, opposite pairs, parent split, tolerances, scalar and random controls, and unit-deficit check. Require both signs on at least a quarter of sites in each web. All original arrays and scripts remain available.
+
+This repair is exploratory because each parent geometry was already examined. Use the previous disjoint disks with the existing compiled move, native consistency checks and exact forward and reverse connectivity. For speed the exhaustive audit of each disjoint patch already completed together and in complementary sets is reused. Also do the full native check on the first positive construction in each group. No stimulation of the production chains.
+
+The optional independent material-axis check found two of 419 patches with a singular two-dimensional polar frame. Assign zero signal to these two in that diagnostic alone while retaining the full denominator. No disk is dropped from the source, the ports or the magnetic detector.

@@ -1,0 +1,13 @@
+SECOND ADDENDUM TO RULE 26: MATCHED WINDOWS FOR THE RATIO. FIXED BEFORE ANY PILOT ANALYSIS
+19 November 2026, 17:27 EST (container clock). The pilots are still running and no pilot profile has been
+analysed.
+
+SEEN. The registered code, run here on the registered alpha = 7 profile logs, returns the registered values
+ (A2: R = 1.0602, A4: R = 1.0642, 200,000-sweep windows), also when only every tenth sweep is read (1.0597, 1.0651).
+ On short windows it reads low: the last 67,000 sweeps of A2 give R = 0.84 and the last 32,000 of A4 give 0.91,
+ neither stationary by the half-window rule. The windows the pilots can reach are that short.
+RULE. For each pilot, R is compared with the same code on the last window of equal length of the registered
+ alpha = 7 run of the same volume (A2 for P16, A4 for P32), every tenth sweep in both. Reported: both values, their
+ ratio rho with the jackknife errors combined in quadrature, and the estimate R_5 = rho times the registered
+ full-window value (1.060, 1.064). The reading of the first addendum applies to R_5.
+ Half-window stationarity is reported and is expected to fail on windows this short at either coupling.

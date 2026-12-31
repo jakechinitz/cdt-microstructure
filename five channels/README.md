@@ -1,8 +1,17 @@
 # The five-channel model (r = 5)
 
-**This is the current model.** Snapshot of 29 December 2026, 1 pm Eastern. Runs are still going.
+**Closed on 29 December 2026. Gravity came out wrong.** The current model is [`three channels`](<../three channels/README.md>).
 
-**Where it stands:** two universes that started completely flat, with no hump put in, each formed one main hump. That is what we hoped to see. **No test has formally passed yet.** Gravity has not been measured at r = 5.
+**How it ended.** Both flat starts, grown to 32,000 pieces, were smooth with one hump. But the strength of gravity was **1.66** times the predicted value in web 1, against a passing range of 0.80 to 1.25. Web 2 did not qualify (poor fit and drift).
+
+- Under the width rule locked first, web 1 was too wide to count, so that verdict is NOT EVALUATED. Under the later rule ([`ADDENDUM_3`](rules/RULE_R5_ADDENDUM_3.md)), added after early widths had been seen, it is **DISAGREE**.
+- November had already found the same at pilot level, 1.51 and 1.97 ([`FALLBACK_HOST_R5`](November/FALLBACK_HOST_R5_2026-11-19.txt)). That result was overlooked when r = 5 was proposed again on 27 December.
+- Three ways out were tried: the smallest cut, bare against effective gravity, and area against volume. None closed the gap ([`GPT analysis`](<GPT analysis>)).
+- As the rule said, 7 and 9 were not tried in its place.
+
+**It also means r is not just the shape of the bricks.** Point 6 of section 2 said the physics should not depend on r. Gravity did.
+
+All gravity readings are in [`GRAVITY.md`](<../three channels/GRAVITY.md>). Everything below is the snapshot of 29 December, 1 pm Eastern, kept as it was written.
 
 ## 1. The model
 
@@ -103,6 +112,8 @@ The older 32k starts (A4, A6) came from r = 3 runs and share an ancestor. They w
 | [`rules`](rules) | Pass marks, written before the data they judge, with hashes |
 | [`GPT runs`](<GPT runs>) | Run programs, plans and reports. [`Exchange/Fresh16k`](<GPT runs/Exchange/Fresh16k>) holds the flat 16k starts and the growth to 32k |
 | [`Claude checks`](<Claude checks>) | Independent readings of the same runs |
+| [`GPT analysis`](<GPT analysis>) | Why r = 5 gave 1.66, and the attempts to rescue it. Added 31 December |
+| [`November`](November) | The first r = 5 test, from November. Added 31 December |
 | [`engine/src`](engine/src) | The C++ geometry engine these runs use. `checkpoint.cpp` also needs nlohmann/json |
 
 The full record, with failures and corrections, is [`checks/LOG.txt`](../checks/LOG.txt), from "TICKS PER LAYER" on. Raw run data, geometries, logs and compiled files are left out. The programs keep their original local paths, so they need editing to run elsewhere. In a few files a user name in a path was replaced by `user`. The rule files are byte for byte as hashed.

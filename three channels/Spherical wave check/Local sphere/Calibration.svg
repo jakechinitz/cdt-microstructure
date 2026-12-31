@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="748" viewBox="0 0 1120 748">
+<rect width="1120" height="748" fill="#f8f9f5"/>
+<text x="40" y="48" font-weight="650" font-size="30" font-family="Segoe UI,Arial,sans-serif" text-anchor="start" fill="#16363a">Can the detector distinguish the planted patterns?</text>
+<text x="40" y="83" font-weight="400" font-size="18" font-family="Segoe UI,Arial,sans-serif" text-anchor="start" fill="#16363a">Six held-out snapshots from two lineages. Opposite edits are compared on the same geometry.</text>
+<text x="40" y="151" font-weight="600" font-size="22" font-family="Segoe UI,Arial,sans-serif" text-anchor="start" fill="#16363a">Spatial probe response</text>
+<text x="440" y="151" font-weight="600" font-size="17" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#16363a">Plus channel</text>
+<line x1="260.0" y1="192" x2="260.0" y2="356" stroke="#d2dcd3" stroke-width="1"/>
+<text x="260.0" y="182" font-weight="400" font-size="14" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#436365">-1.5</text>
+<line x1="350.0" y1="192" x2="350.0" y2="356" stroke="#d2dcd3" stroke-width="1"/>
+<text x="350.0" y="182" font-weight="400" font-size="14" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#436365">-0.75</text>
+<line x1="440.0" y1="192" x2="440.0" y2="356" stroke="#93a7a0" stroke-width="2"/>
+<text x="440.0" y="182" font-weight="400" font-size="14" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#436365">0</text>
+<line x1="530.0" y1="192" x2="530.0" y2="356" stroke="#d2dcd3" stroke-width="1"/>
+<text x="530.0" y="182" font-weight="400" font-size="14" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#436365">0.75</text>
+<line x1="620.0" y1="192" x2="620.0" y2="356" stroke="#d2dcd3" stroke-width="1"/>
+<text x="620.0" y="182" font-weight="400" font-size="14" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#436365">1.5</text>
+<text x="40" y="222" font-weight="400" font-size="17" font-family="Segoe UI,Arial,sans-serif" text-anchor="start" fill="#16363a">Matching input</text>
+<line x1="260" y1="216" x2="620" y2="216" stroke="#e2e6df" stroke-width="1"/>
+<circle cx="546.9818656292639" cy="210" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="558.538556193712" cy="222" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<circle cx="579.3053308706811" cy="210" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="539.4245330753388" cy="222" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<circle cx="533.7429936477243" cy="210" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="492.74186738294867" cy="222" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<text x="40" y="262" font-weight="400" font-size="17" font-family="Segoe UI,Arial,sans-serif" text-anchor="start" fill="#16363a">Other polarization</text>
+<line x1="260" y1="256" x2="620" y2="256" stroke="#e2e6df" stroke-width="1"/>
+<circle cx="429.7660929336019" cy="250" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="380.2151185368574" cy="262" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<circle cx="524.0179641036358" cy="250" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="401.6724087465736" cy="262" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<circle cx="425.76087547727053" cy="250" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="437.6234842352169" cy="262" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<text x="40" y="302" font-weight="400" font-size="17" font-family="Segoe UI,Arial,sans-serif" text-anchor="start" fill="#16363a">Trace drive</text>
+<line x1="260" y1="296" x2="620" y2="296" stroke="#e2e6df" stroke-width="1"/>
+<circle cx="448.7517967067731" cy="290" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="365.8748606211741" cy="302" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<circle cx="357.4567209236285" cy="290" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="471.466467012404" cy="302" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<circle cx="392.02383544585757" cy="290" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="462.47124673797805" cy="302" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<text x="40" y="342" font-weight="400" font-size="17" font-family="Segoe UI,Arial,sans-serif" text-anchor="start" fill="#16363a">Random drive</text>
+<line x1="260" y1="336" x2="620" y2="336" stroke="#e2e6df" stroke-width="1"/>
+<circle cx="453.284390256467" cy="330" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="371.1538378385736" cy="342" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<circle cx="387.42786497758715" cy="330" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="409.30933213062696" cy="342" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<circle cx="430.04689997404444" cy="330" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="456.41194632181606" cy="342" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<text x="875" y="151" font-weight="600" font-size="17" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#16363a">Cross channel</text>
+<line x1="695.0" y1="192" x2="695.0" y2="356" stroke="#d2dcd3" stroke-width="1"/>
+<text x="695.0" y="182" font-weight="400" font-size="14" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#436365">-1.5</text>
+<line x1="785.0" y1="192" x2="785.0" y2="356" stroke="#d2dcd3" stroke-width="1"/>
+<text x="785.0" y="182" font-weight="400" font-size="14" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#436365">-0.75</text>
+<line x1="875.0" y1="192" x2="875.0" y2="356" stroke="#93a7a0" stroke-width="2"/>
+<text x="875.0" y="182" font-weight="400" font-size="14" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#436365">0</text>
+<line x1="965.0" y1="192" x2="965.0" y2="356" stroke="#d2dcd3" stroke-width="1"/>
+<text x="965.0" y="182" font-weight="400" font-size="14" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#436365">0.75</text>
+<line x1="1055.0" y1="192" x2="1055.0" y2="356" stroke="#d2dcd3" stroke-width="1"/>
+<text x="1055.0" y="182" font-weight="400" font-size="14" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#436365">1.5</text>
+<line x1="695" y1="216" x2="1055" y2="216" stroke="#e2e6df" stroke-width="1"/>
+<circle cx="969.8941920969337" cy="210" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="934.4992774312782" cy="222" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<circle cx="1003.756553119917" cy="210" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="941.0618210289796" cy="222" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<circle cx="952.2642502545916" cy="210" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="926.9966517859466" cy="222" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<line x1="695" y1="256" x2="1055" y2="256" stroke="#e2e6df" stroke-width="1"/>
+<circle cx="890.6605505420073" cy="250" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="871.326211204239" cy="262" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<circle cx="922.9560988261564" cy="250" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="844.9443534198621" cy="262" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<circle cx="843.2456548760401" cy="250" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="885.1583934368238" cy="262" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<line x1="695" y1="296" x2="1055" y2="296" stroke="#e2e6df" stroke-width="1"/>
+<circle cx="886.2269688171571" cy="290" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="893.4164028494456" cy="302" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<circle cx="813.9195943870311" cy="290" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="889.4682653062223" cy="302" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<circle cx="884.0371552164061" cy="290" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="883.6955571354308" cy="302" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<line x1="695" y1="336" x2="1055" y2="336" stroke="#e2e6df" stroke-width="1"/>
+<circle cx="866.6024323519065" cy="330" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="921.1981647368282" cy="342" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<circle cx="806.1639609149177" cy="330" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="880.751638899642" cy="342" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<circle cx="900.3755072730022" cy="330" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="878.4589694981519" cy="342" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<text x="40" y="411" font-weight="600" font-size="22" font-family="Segoe UI,Arial,sans-serif" text-anchor="start" fill="#16363a">4D magnetic response</text>
+<text x="440" y="411" font-weight="600" font-size="17" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#16363a">Plus channel</text>
+<line x1="260.0" y1="452" x2="260.0" y2="616" stroke="#d2dcd3" stroke-width="1"/>
+<text x="260.0" y="442" font-weight="400" font-size="14" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#436365">-2.5</text>
+<line x1="350.0" y1="452" x2="350.0" y2="616" stroke="#d2dcd3" stroke-width="1"/>
+<text x="350.0" y="442" font-weight="400" font-size="14" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#436365">-1.25</text>
+<line x1="440.0" y1="452" x2="440.0" y2="616" stroke="#93a7a0" stroke-width="2"/>
+<text x="440.0" y="442" font-weight="400" font-size="14" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#436365">0</text>
+<line x1="530.0" y1="452" x2="530.0" y2="616" stroke="#d2dcd3" stroke-width="1"/>
+<text x="530.0" y="442" font-weight="400" font-size="14" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#436365">1.25</text>
+<line x1="620.0" y1="452" x2="620.0" y2="616" stroke="#d2dcd3" stroke-width="1"/>
+<text x="620.0" y="442" font-weight="400" font-size="14" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#436365">2.5</text>
+<text x="40" y="482" font-weight="400" font-size="17" font-family="Segoe UI,Arial,sans-serif" text-anchor="start" fill="#16363a">Matching input</text>
+<line x1="260" y1="476" x2="620" y2="476" stroke="#e2e6df" stroke-width="1"/>
+<circle cx="421.0573343442858" cy="470" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="408.688213913386" cy="482" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<circle cx="483.6476968898468" cy="470" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="394.3047369358872" cy="482" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<circle cx="488.87261098799246" cy="470" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="441.92128628563523" cy="482" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<text x="40" y="522" font-weight="400" font-size="17" font-family="Segoe UI,Arial,sans-serif" text-anchor="start" fill="#16363a">Other polarization</text>
+<line x1="260" y1="516" x2="620" y2="516" stroke="#e2e6df" stroke-width="1"/>
+<circle cx="422.0730352298876" cy="510" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="474.5851397230063" cy="522" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<circle cx="588.1873855736545" cy="510" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="407.5438566677812" cy="522" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<circle cx="411.8467273510027" cy="510" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="455.1019015918915" cy="522" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<text x="40" y="562" font-weight="400" font-size="17" font-family="Segoe UI,Arial,sans-serif" text-anchor="start" fill="#16363a">Trace drive</text>
+<line x1="260" y1="556" x2="620" y2="556" stroke="#e2e6df" stroke-width="1"/>
+<circle cx="403.75653526025485" cy="550" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="431.7208866756144" cy="562" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<circle cx="449.34090320749067" cy="550" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="424.7301502019993" cy="562" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<circle cx="491.61292328246344" cy="550" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="499.6010472001467" cy="562" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<text x="40" y="602" font-weight="400" font-size="17" font-family="Segoe UI,Arial,sans-serif" text-anchor="start" fill="#16363a">Random drive</text>
+<line x1="260" y1="596" x2="620" y2="596" stroke="#e2e6df" stroke-width="1"/>
+<circle cx="407.1426722978205" cy="590" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="461.42794694348794" cy="602" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<circle cx="413.53989663496077" cy="590" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="448.7546621304578" cy="602" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<circle cx="455.23620264237485" cy="590" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="483.3799218225588" cy="602" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<text x="875" y="411" font-weight="600" font-size="17" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#16363a">Cross channel</text>
+<line x1="695.0" y1="452" x2="695.0" y2="616" stroke="#d2dcd3" stroke-width="1"/>
+<text x="695.0" y="442" font-weight="400" font-size="14" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#436365">-2.5</text>
+<line x1="785.0" y1="452" x2="785.0" y2="616" stroke="#d2dcd3" stroke-width="1"/>
+<text x="785.0" y="442" font-weight="400" font-size="14" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#436365">-1.25</text>
+<line x1="875.0" y1="452" x2="875.0" y2="616" stroke="#93a7a0" stroke-width="2"/>
+<text x="875.0" y="442" font-weight="400" font-size="14" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#436365">0</text>
+<line x1="965.0" y1="452" x2="965.0" y2="616" stroke="#d2dcd3" stroke-width="1"/>
+<text x="965.0" y="442" font-weight="400" font-size="14" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#436365">1.25</text>
+<line x1="1055.0" y1="452" x2="1055.0" y2="616" stroke="#d2dcd3" stroke-width="1"/>
+<text x="1055.0" y="442" font-weight="400" font-size="14" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#436365">2.5</text>
+<line x1="695" y1="476" x2="1055" y2="476" stroke="#e2e6df" stroke-width="1"/>
+<circle cx="849.7818538140597" cy="470" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="969.4503730774265" cy="482" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<circle cx="882.8755630405058" cy="470" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="818.9128964771538" cy="482" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<circle cx="878.5277987449932" cy="470" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="885.3142982821475" cy="482" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<line x1="695" y1="516" x2="1055" y2="516" stroke="#e2e6df" stroke-width="1"/>
+<circle cx="921.0863858797962" cy="510" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="840.848344033675" cy="522" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<circle cx="957.1272935007084" cy="510" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="838.2899759450639" cy="522" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<circle cx="904.8765121925405" cy="510" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="812.3628835984213" cy="522" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<line x1="695" y1="556" x2="1055" y2="556" stroke="#e2e6df" stroke-width="1"/>
+<circle cx="858.7103152569175" cy="550" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="952.5211221739704" cy="562" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<circle cx="892.047845438538" cy="550" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="780.8282566710966" cy="562" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<circle cx="820.1425231537836" cy="550" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="862.0333871802253" cy="562" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<line x1="695" y1="596" x2="1055" y2="596" stroke="#e2e6df" stroke-width="1"/>
+<circle cx="806.515258976049" cy="590" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="971.9731475617592" cy="602" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<circle cx="759.6953730554883" cy="590" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="798.5838208444904" cy="602" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<circle cx="940.7783105364816" cy="590" r="5.5" fill="#027777" stroke="white" stroke-width="1.1"/>
+<circle cx="888.6860265553805" cy="602" r="5.5" fill="#ba521a" stroke="white" stroke-width="1.1"/>
+<text x="40" y="673" font-weight="400" font-size="17" font-family="Segoe UI,Arial,sans-serif" text-anchor="start" fill="#16363a">A clean detector reads positive on the matching input and near zero on the others. Raw readings multiplied by 1,000.</text>
+<text x="40" y="710" font-weight="650" font-size="16" font-family="Segoe UI,Arial,sans-serif" text-anchor="start" fill="#027777">Parent 312558</text>
+<text x="195" y="710" font-weight="650" font-size="16" font-family="Segoe UI,Arial,sans-serif" text-anchor="start" fill="#ba521a">Parent 332639</text>
+<text x="385" y="710" font-weight="400" font-size="16" font-family="Segoe UI,Arial,sans-serif" text-anchor="start" fill="#16363a">Each panel uses its own scale. The four-dimensional input also varies in space.</text>
+</svg>
